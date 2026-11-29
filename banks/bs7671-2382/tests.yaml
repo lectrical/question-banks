@@ -1,0 +1,22 @@
+tests:
+  - id: bs7671-exam
+    title: BS 7671 exam (60 questions)
+    time_limit_minutes: 120
+    pass_mark_percent: 60
+    sections:
+      - section: lo1-scope-principles
+        count: 4
+      - section: lo2-definitions
+        count: 2
+      - section: lo3-general-characteristics
+        count: 6
+      - section: lo4-protection-for-safety
+        count: 15
+      - section: lo5-selection-erection
+        count: 14
+      - section: lo6-inspection-testing
+        count: 4
+      - section: lo7-special-locations
+        count: 7
+      - section: lo8-part-8-appendices
+        count: 8

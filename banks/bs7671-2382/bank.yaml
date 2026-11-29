@@ -1,0 +1,32 @@
+id: bs7671-2382
+title: BS 7671 Wiring Regulations (2382)
+description: Questions set out by the 8 learning outcomes of the City & Guilds 2382 exam.
+colour: "#2F6FDE"
+icon: bolt
+authors: [lectrical]
+licence: CC-BY-4.0
+sections:
+  - id: lo1-scope-principles
+    title: 1. Understand the scope, object and fundamental principles of BS 7671
+    file: sections/lo1-scope-principles.yaml
+  - id: lo2-definitions
+    title: 2. Understand the definitions used within BS 7671
+    file: sections/lo2-definitions.yaml
+  - id: lo3-general-characteristics
+    title: 3. Understand how to assess the general characteristics of electrical installations
+    file: sections/lo3-general-characteristics.yaml
+  - id: lo4-protection-for-safety
+    title: 4. Understand requirements of protection for safety for electrical installations
+    file: sections/lo4-protection-for-safety.yaml
+  - id: lo5-selection-erection
+    title: 5. Understand the requirements for selection and erection of equipment for electrical installations
+    file: sections/lo5-selection-erection.yaml
+  - id: lo6-inspection-testing
+    title: 6. Understand the requirements of inspection and testing of electrical installations
+    file: sections/lo6-inspection-testing.yaml
+  - id: lo7-special-locations
+    title: 7. Understand the requirements of special installations or locations as identified in BS 7671
+    file: sections/lo7-special-locations.yaml
+  - id: lo8-part-8-appendices
+    title: 8. Understand the information contained within Part 8 and the appendices of BS 7671
+    file: sections/lo8-part-8-appendices.yaml
