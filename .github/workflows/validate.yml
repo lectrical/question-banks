@@ -1,0 +1,16 @@
+name: Validate banks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+      - name: Install the validator
+        run: dart pub global activate --source git https://github.com/lectrical/learn --git-path packages/bank_format
+      - name: Validate
+        run: dart pub global run bank_format:validate .

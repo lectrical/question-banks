@@ -1,0 +1,26 @@
+id: sample-electrical
+title: Electrical sample bank
+description: A small starter set on BS 7671 and inspection and testing. Check it, then replace or add to it.
+colour: "#F5A623"
+icon: bolt
+authors: [lectrical]
+licence: CC-BY-4.0
+sections:
+  - id: bs7671
+    title: BS 7671 Wiring Regulations
+    children:
+      - id: bs7671-part-4
+        title: Part 4 — Protection for safety
+        file: sections/bs7671-part-4.yaml
+      - id: bs7671-part-6
+        title: Part 6 — Inspection and testing
+        file: sections/bs7671-part-6.yaml
+  - id: inspection-testing
+    title: Inspection and testing practice
+    children:
+      - id: it-safe-isolation
+        title: Safe isolation
+        file: sections/it-safe-isolation.yaml
+      - id: it-test-sequence
+        title: Test sequence
+        file: sections/it-test-sequence.yaml

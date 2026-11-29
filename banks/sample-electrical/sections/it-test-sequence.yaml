@@ -1,0 +1,53 @@
+section: it-test-sequence
+questions:
+  - id: q-0d4ed07e
+    question: Which test is normally carried out first on a new installation?
+    answers:
+      - text: Continuity of protective conductors
+        correct: true
+      - Insulation resistance
+      - Earth fault loop impedance
+      - RCD operation
+    hint: Dead tests come before live tests.
+    explanation: Testing starts with the dead tests, and **continuity of protective conductors** comes first. It confirms the earth path exists before any other test relies on it.
+    reference: Section 643
+    difficulty: 1
+    tags: [test-sequence]
+  - id: q-9949eca9
+    question: Which of these are dead tests?
+    answers:
+      - Continuity of protective conductors
+      - Insulation resistance
+      - Polarity (by continuity)
+      - text: All of the above
+        correct: true
+    keep_order: true
+    explanation: Continuity, insulation resistance and polarity (checked with a continuity tester) are all done with the installation **isolated**.
+    reference: Section 643
+    difficulty: 1
+    tags: [test-sequence]
+  - id: q-76a4c67f
+    question: Which of these is a live test?
+    answers:
+      - Continuity of ring final circuit conductors
+      - Insulation resistance
+      - text: Earth fault loop impedance
+        correct: true
+      - Continuity of protective bonding
+    explanation: The **earth fault loop impedance** test is measured with the supply connected, so it is a live test. It is done after the dead tests have confirmed the installation is safe to energise.
+    reference: Section 643
+    difficulty: 1
+    tags: [test-sequence, zs]
+  - id: q-d4b18c35
+    question: At its rated residual operating current (IΔn), a general-type 30 mA RCD must trip within what time?
+    answers:
+      - 40 ms
+      - 200 ms
+      - text: 300 ms
+        correct: true
+      - 1 s
+    hint: The 40 ms figure belongs to a different test current.
+    explanation: A general (non-delay) RCD must operate within **300 ms** at its rated residual current. 40 ms applies when tested at 5 × IΔn.
+    reference: Section 643, GN3
+    difficulty: 2
+    tags: [rcd, test-sequence]

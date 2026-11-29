@@ -1,0 +1,51 @@
+section: bs7671-part-6
+questions:
+  - id: q-6d009261
+    question: What is the minimum insulation resistance for a 230 V final circuit?
+    answers:
+      - 0.5 MΩ
+      - text: 1.0 MΩ
+        correct: true
+      - 2.0 MΩ
+      - 200 MΩ
+    hint: Table 64 lists the minimum values by circuit voltage.
+    explanation: For circuits up to and including 500 V (other than SELV and PELV), Table 64 sets a test voltage of 500 V d.c. and a minimum insulation resistance of **1.0 MΩ**.
+    reference: Reg 643.3, Table 64
+    difficulty: 1
+    tags: [insulation-resistance]
+  - id: q-0a38d750
+    question: What test voltage is used for insulation resistance testing on a 400 V three-phase circuit?
+    answers:
+      - 250 V d.c.
+      - text: 500 V d.c.
+        correct: true
+      - 1000 V d.c.
+      - 400 V a.c.
+    explanation: Circuits up to and including 500 V nominal are tested at **500 V d.c.** (Table 64). 1000 V d.c. is for circuits above 500 V.
+    reference: Table 64
+    difficulty: 2
+    tags: [insulation-resistance]
+  - id: q-099cbf64
+    question: Which certificate is issued for a new electrical installation?
+    answers:
+      - text: Electrical Installation Certificate (EIC)
+        correct: true
+      - Electrical Installation Condition Report (EICR)
+      - Minor Electrical Installation Works Certificate
+      - Periodic Inspection Report
+    explanation: A new installation, or a new circuit, gets an **Electrical Installation Certificate**. An EICR records the condition of an existing installation, and a Minor Works certificate covers additions or alterations that don't include a new circuit.
+    reference: Chapter 64
+    difficulty: 1
+    tags: [certification]
+  - id: q-96ed4738
+    question: Which document records the result of a periodic inspection and test?
+    answers:
+      - Electrical Installation Certificate (EIC)
+      - text: Electrical Installation Condition Report (EICR)
+        correct: true
+      - Minor Electrical Installation Works Certificate
+      - Schedule of circuit details only
+    explanation: Periodic inspection and testing is recorded on an **Electrical Installation Condition Report**, with its schedules of inspections and test results.
+    reference: Chapter 65
+    difficulty: 1
+    tags: [certification, periodic]

@@ -1,0 +1,54 @@
+section: it-safe-isolation
+questions:
+  - id: q-2285d702
+    question: In the diagram, what is the part labelled B?
+    image: images/gs38-probe.png
+    answers:
+      - Exposed metal tip
+      - text: Finger barrier
+        correct: true
+      - Fused test lead
+      - Insulated handle
+    hint: It stops your fingers slipping towards the live tip.
+    explanation: Part **B** is the finger barrier (finger guard). GS38 recommends probes with finger barriers, a short exposed tip (A) and fused or current-limited leads (C).
+    reference: HSE GS38
+    difficulty: 1
+    tags: [gs38, test-equipment]
+  - id: q-c7b51f99
+    question: According to HSE GS38, what is the maximum length of exposed metal tip on a test probe?
+    answers:
+      - 2 mm
+      - text: 4 mm
+        correct: true
+      - 6 mm
+      - 10 mm
+    hint: Smaller is better. The recommended figure is half of the maximum.
+    explanation: GS38 says the exposed tip should be **no more than 4 mm**, and preferably 2 mm or less, or spring-loaded retractable probes should be used.
+    reference: HSE GS38
+    difficulty: 2
+    tags: [gs38, test-equipment]
+  - id: q-dcdff065
+    question: After proving a circuit dead with a voltage indicator, what must you do next?
+    answers:
+      - Start work straight away
+      - text: Prove the voltage indicator again on a known live source or proving unit
+        correct: true
+      - Test the circuit with a non-contact voltage detector
+      - Switch the circuit back on to check the isolator works
+    hint: How do you know the tester didn't fail during the test?
+    explanation: The tester is proved **before and after** proving dead. If it failed during the test, a live circuit would look dead, so proving it again on a known source or proving unit confirms the result.
+    reference: HSE GS38, safe isolation procedure
+    difficulty: 1
+    tags: [safe-isolation]
+  - id: q-2dc25987
+    question: Which device should be used to prove that a circuit is dead?
+    answers:
+      - A non-contact voltage detector
+      - A neon screwdriver
+      - text: A two-pole voltage indicator that meets GS38
+        correct: true
+      - A multimeter set to resistance
+    explanation: A **two-pole voltage indicator** built to GS38 gives a reliable result. Non-contact detectors and neon screwdrivers can give false readings, and a multimeter on the wrong range can be dangerous.
+    reference: HSE GS38
+    difficulty: 1
+    tags: [safe-isolation, test-equipment]

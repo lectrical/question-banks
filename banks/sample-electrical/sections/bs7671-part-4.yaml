@@ -1,0 +1,71 @@
+section: bs7671-part-4
+questions:
+  - id: q-071d46c9
+    question: What is the maximum disconnection time for a 230 V final circuit rated 32 A supplying socket-outlets in a TN system?
+    answers:
+      - 0.2 s
+      - text: 0.4 s
+        correct: true
+      - 1 s
+      - 5 s
+    hint: Look at Table 41.1 for TN systems at 230 V.
+    explanation: |
+      Table 41.1 gives **0.4 s** for TN systems at a nominal voltage of 230 V.
+      It applies to final circuits up to 63 A with socket-outlets and up to 32 A supplying only fixed equipment.
+    reference: Reg 411.3.2.2, Table 41.1
+    difficulty: 1
+    tags: [ads, disconnection-times]
+  - id: q-d16f2bd0
+    question: What is the maximum disconnection time for the same 230 V final circuit in a TT system?
+    answers:
+      - text: 0.2 s
+        correct: true
+      - 0.4 s
+      - 1 s
+      - 5 s
+    hint: TT systems rely on the earth electrode, so the times are shorter.
+    explanation: |
+      Table 41.1 gives **0.2 s** for TT systems at 230 V.
+      The fault path in a TT system goes through the general mass of earth, so protection must act faster.
+    reference: Reg 411.3.2.2, Table 41.1
+    difficulty: 2
+    tags: [ads, disconnection-times, tt]
+  - id: q-7017dfd5
+    question: What is the maximum disconnection time for a distribution circuit in a TN system?
+    answers:
+      - 0.4 s
+      - 1 s
+      - text: 5 s
+        correct: true
+      - 10 s
+    explanation: A disconnection time of up to **5 s** is allowed for distribution circuits (and final circuits above the Table 41.1 limits) in TN systems.
+    reference: Reg 411.3.2.3
+    difficulty: 2
+    tags: [ads, disconnection-times]
+  - id: q-bfa27409
+    question: Additional protection by an RCD is required for socket-outlets with a rated current not exceeding what value?
+    answers:
+      - 13 A
+      - 20 A
+      - text: 32 A
+        correct: true
+      - 63 A
+    hint: The limit was raised in Amendment 2.
+    explanation: |
+      Socket-outlets rated up to **32 A** need additional protection by an RCD with a rated residual operating current not exceeding 30 mA.
+      Amendment 2 raised this from 20 A.
+    reference: Reg 411.3.3
+    difficulty: 2
+    tags: [rcd, additional-protection]
+  - id: q-354ba5c1
+    question: Which of these is a method of basic protection?
+    answers:
+      - text: Insulation of live parts
+        correct: true
+      - Automatic disconnection of supply
+      - Protective equipotential bonding
+      - Additional protection by RCD
+    explanation: Basic protection stops contact with live parts in normal use. **Insulation of live parts** and barriers or enclosures are the usual methods. The other answers are fault protection or additional protection.
+    reference: Section 416
+    difficulty: 1
+    tags: [basic-protection]

@@ -1,0 +1,10 @@
+tests:
+  - id: sample-mock
+    title: Sample mock test
+    time_limit_minutes: 15
+    pass_mark_percent: 60
+    sections:
+      - section: bs7671
+        count: 5
+      - section: inspection-testing
+        count: 5
