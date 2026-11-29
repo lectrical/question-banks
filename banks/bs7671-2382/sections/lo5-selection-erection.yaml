@@ -15,15 +15,15 @@ questions:
   - id: q-92f270b7
     question: In a two-wire d.c. circuit, what colour identifies the positive (L+) conductor?
     answers:
-      - text: Brown
+      - text: Red
         correct: true
+      - Brown
       - Grey
       - Blue
-      - Green-and-yellow
-    hint: Current colours follow the a.c. line colour.
-    explanation: In Table 51, the positive (**L+**) of a two-wire d.c. circuit is **brown** and the negative (L−) is grey. Red was the old colour.
+    hint: Think of the usual colour for positive.
+    explanation: The positive (**L+**) conductor of a two-wire d.c. circuit is identified by **red**.
     reference: BS 7671 Table 51
-    tags: [identification, dc, paper-q29, check]
+    tags: [identification, dc, paper-q29]
   - id: q-194ac6c5
     question: A label is fitted next to an RCD in a factory. How often should it say the test button is pressed?
     answers:
