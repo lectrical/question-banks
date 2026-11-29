@@ -1,0 +1,8 @@
+# Keeps the GitHub Actions used here on current versions (e.g. off
+# deprecated Node.js runtimes) by opening a pull request when one updates.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
