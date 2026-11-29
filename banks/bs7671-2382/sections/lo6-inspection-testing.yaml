@@ -1,2 +1,50 @@
 section: lo6-inspection-testing
-questions: []
+questions:
+  - id: q-fce39c31
+    question: What is the lowest insulation resistance allowed for a 25 V a.c. SELV circuit?
+    answers:
+      - '0.25 MΩ'
+      - text: '0.5 MΩ'
+        correct: true
+      - '1.0 MΩ'
+      - '2.0 MΩ'
+    hint: SELV and PELV are tested at 250 V d.c.
+    explanation: Table 64 gives a test voltage of 250 V d.c. and a minimum of **0.5 MΩ** for SELV and PELV circuits.
+    reference: BS 7671 Table 64
+    tags: [insulation-resistance, paper-q42]
+  - id: q-33b0f28c
+    question: A general (non-delayed) RCD to BS EN 61008 gives additional protection in a TN system. Tested at its rated residual current, what is the longest it may take to trip?
+    answers:
+      - '40 ms'
+      - '200 ms'
+      - text: '300 ms'
+        correct: true
+      - '1 s'
+    hint: 40 ms is the limit at five times the rated current.
+    explanation: At IΔn, a general non-delayed RCD must trip within **300 ms**.
+    reference: BS 7671 Reg 643.8
+    tags: [rcd, testing, paper-q43]
+  - id: q-0ffe0695
+    question: How should a periodic inspection be carried out?
+    answers:
+      - text: Without dismantling, or with partial dismantling where needed
+        correct: true
+      - With everything fully dismantled
+      - Remotely, from the records only
+      - With the whole installation switched off throughout
+    hint: Inspection shouldn't cause more risk than it finds.
+    explanation: Periodic inspection is done **without dismantling, or with partial dismantling as needed**, together with testing.
+    reference: BS 7671 Chapter 65
+    tags: [periodic-inspection, paper-q44]
+  - id: q-6944dece
+    question: Why does BS 7671 set an order for the tests in Regulations 643.2 to 643.6?
+    answers:
+      - To finish faster by doing the live tests first
+      - So the supply never needs to be isolated
+      - text: Because a fault found by one test could make later tests invalid
+        correct: true
+      - To follow the order of the test instrument's dial
+    hint: Imagine testing earth loop impedance with a broken protective conductor.
+    explanation: The tests are done in order because a **fault not found by an earlier test could affect the results of later ones**, or make them dangerous.
+    reference: BS 7671 Reg 643.1
+    tags: [test-sequence, paper-q45]

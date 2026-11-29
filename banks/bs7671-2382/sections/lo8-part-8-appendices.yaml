@@ -1,2 +1,98 @@
 section: lo8-part-8-appendices
-questions: []
+questions:
+  - id: q-2874645b
+    question: What do the regulations in Part 8 of BS 7671 deal with?
+    answers:
+      - Special installations or locations
+      - Protection for safety
+      - Inspection and testing
+      - text: Functional requirements
+        correct: true
+    hint: Part 7 is special locations; Part 6 is inspection and testing.
+    explanation: Part 8 covers **functional requirements**, including prosumer's electrical installations (Chapter 82).
+    reference: BS 7671 Part 8
+    tags: [part-8, paper-q53]
+  - id: q-cde7a514
+    question: What is the operating mode called when a prosumer's electrical installation (PEI) runs while disconnected from the public supply?
+    answers:
+      - Grid-parallel mode
+      - text: Island mode
+        correct: true
+      - Standby mode
+      - Bypass mode
+    hint: It stands alone, cut off from the network.
+    explanation: A PEI working without the public supply is in **island mode**.
+    reference: BS 7671 Chapter 82
+    tags: [pei, paper-q54]
+  - id: q-3dd90b19
+    question: For a prosumer's electrical installation (PEI), what does EEMS stand for?
+    answers:
+      - Emergency Earthing Monitoring System
+      - text: Electrical Energy Management System
+        correct: true
+      - Electrical Equipment Maintenance Schedule
+      - Energy Export Metering Service
+    hint: It decides how energy is used, stored and exported.
+    explanation: EEMS means **Electrical Energy Management System**.
+    reference: BS 7671 Chapter 82
+    tags: [pei, paper-q55]
+  - id: q-dee3d72e
+    question: Which appendix of BS 7671 lists the British Standards and other documents it refers to?
+    answers:
+      - text: Appendix 1
+        correct: true
+      - Appendix 3
+      - Appendix 4
+      - Appendix 6
+    hint: It comes first.
+    explanation: '**Appendix 1** lists the British Standards and other documents referred to. Appendix 3 is time/current characteristics, 4 is current-carrying capacity and 6 is model forms.'
+    reference: BS 7671 Appendix 1
+    tags: [appendices, paper-q56]
+  - id: q-570eb9c4
+    question: What current makes a 32 A Type D circuit-breaker to BS EN 60898 operate within 0.4 s?
+    answers:
+      - '160 A'
+      - '320 A'
+      - text: '640 A'
+        correct: true
+      - '800 A'
+    hint: Type B is 5 × In, Type C 10 × In.
+    explanation: Type D breakers need **20 × In**, so 20 × 32 A = **640 A**.
+    reference: BS 7671 Appendix 3
+    tags: [appendices, circuit-breakers, paper-q57]
+  - id: q-283df0c7
+    question: Which separate schedules must go with an Electrical Installation Certificate?
+    answers:
+      - text: A schedule of circuit details and a schedule of test results
+        correct: true
+      - A schedule of inspections and a schedule of circuit routes
+      - A schedule of circuit details and a schedule of test instruments
+      - A schedule of test instruments and a schedule of circuit routes
+    hint: One lists the circuits, the other what was measured on them.
+    explanation: The EIC is accompanied by a **schedule of circuit details and a schedule of test results**.
+    reference: BS 7671 Appendix 6
+    tags: [certification, appendices, paper-q58, check]
+  - id: q-cb244729
+    question: A 27 m radial circuit is wired in 4.0 mm² 70 °C flat twin and earth, protected by a 32 A Type B breaker, with a design current of 23 A. What is the voltage drop?
+    answers:
+      - '3.45 V'
+      - text: '6.83 V'
+        correct: true
+      - '9.94 V'
+      - '12.42 V'
+    hint: 4 mm² flat twin and earth is 11 mV/A/m.
+    explanation: 'VD = (mV/A/m × Ib × L) ÷ 1000 = (11 × 23 × 27) ÷ 1000 ≈ **6.83 V**.'
+    reference: BS 7671 Appendix 4, Table 4D5
+    tags: [voltage-drop, calculation, appendices, paper-q59]
+  - id: q-a104c334
+    question: A single-phase PFC tester is used at the origin of a three-phase installation. Roughly what do you multiply the reading by to estimate a fault between all three lines?
+    answers:
+      - '1.73'
+      - text: '2'
+        correct: true
+      - '3'
+      - '0.87'
+    hint: It is a rule of thumb, slightly on the safe side of √3.
+    explanation: As a rule of thumb, the three-phase symmetrical fault current is about **twice** the single-phase line-to-neutral value.
+    reference: IET Guidance Note 3 and On-Site Guide
+    tags: [pfc, testing, paper-q60]

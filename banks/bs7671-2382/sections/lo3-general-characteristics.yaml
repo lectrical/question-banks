@@ -1,2 +1,74 @@
 section: lo3-general-characteristics
-questions: []
+questions:
+  - id: q-3262dbba
+    question: In which system of earthing shown in BS 7671 can the supply network include a combined protective and neutral (PEN) conductor?
+    answers:
+      - TT
+      - TN-S
+      - text: TN-C-S
+        correct: true
+      - IT
+    hint: The "C" means combined.
+    explanation: In a **TN-C-S** system the neutral and protective functions are combined in a PEN conductor in part of the supply (PME).
+    reference: BS 7671 Reg 312.2 (system figures)
+    tags: [earthing-systems, paper-q07]
+  - id: q-a4eccedb
+    question: Which characteristic of a public supply can only be found out by asking the distributor?
+    answers:
+      - External earth fault loop impedance (Ze)
+      - Prospective fault current at the origin
+      - Maximum demand of the installation
+      - text: Nominal voltage
+        correct: true
+    hint: The others can be measured or calculated.
+    explanation: Ze and prospective fault current can be **measured**, and maximum demand is **assessed by calculation**. The **nominal voltage** is a declared value, so it is found by enquiry.
+    reference: BS 7671 Reg 313.1
+    tags: [supply-characteristics, check, paper-q08]
+  - id: q-8d9c8d1d
+    question: An installation has several final circuits. How must it be divided to meet BS 7671?
+    answers:
+      - All circuits may share one protective device
+      - Lighting and power circuits must be on separate RCDs
+      - text: Each circuit must be connected to a separate way in a distribution board
+        correct: true
+      - Every circuit must have its own main switch
+    hint: Think about being able to isolate and protect each circuit on its own.
+    explanation: Each final circuit shall be **connected to a separate way in a distribution board**, and wiring of each circuit kept electrically separate.
+    reference: BS 7671 Reg 314.4
+    tags: [division-of-installation, paper-q09]
+  - id: q-37ee4601
+    question: Which of these is NOT one of the general categories of external influence in BS 7671?
+    answers:
+      - Environment
+      - Utilisation
+      - Construction of buildings
+      - text: Contamination
+        correct: true
+    hint: The categories are coded A, B and C.
+    explanation: 'The three categories are **A – Environment**, **B – Utilisation** and **C – Construction of buildings**. Contamination is not a category.'
+    reference: BS 7671 Appendix 5
+    tags: [external-influences, paper-q10]
+  - id: q-2dddd660
+    question: When assessing the compatibility of characteristics, what should be considered?
+    answers:
+      - The distributor's tariff
+      - text: Electromagnetic compatibility (EMC)
+        correct: true
+      - Building Regulations Part L
+      - The cable colour code
+    hint: Equipment can upset other equipment through interference.
+    explanation: Compatibility includes harmful effects between equipment, including **electromagnetic compatibility (EMC)**.
+    reference: BS 7671 Chapter 33
+    tags: [compatibility, paper-q11]
+  - id: q-f790f7ca
+    question: Which of these is an example of a safety service?
+    answers:
+      - Intruder alarm system
+      - Comfort heating
+      - text: Smoke and heat extraction equipment
+        correct: true
+      - Standby lighting
+    hint: Safety services protect people in an emergency. Standby supplies are not safety services.
+    explanation: '**Smoke and heat extraction** is listed as a safety service, along with emergency lighting and fire alarms. Standby systems are not safety services.'
+    reference: BS 7671 Chapter 56
+    tags: [safety-services, paper-q12]

@@ -1,2 +1,50 @@
 section: lo1-scope-principles
-questions: []
+questions:
+  - id: q-75ee6b04
+    question: Which of these is covered by the scope of BS 7671?
+    answers:
+      - Electrical equipment on board a ship
+      - text: Supporting systems for fibre-optic cabling
+        correct: true
+      - Lightning protection systems for buildings
+      - Railway traction and signalling equipment
+    hint: Most of the others are listed in Regulation 110.2 as excluded.
+    explanation: The scope of BS 7671 includes the **support of fibre-optic cabling systems**. Ships, lightning protection and railway traction equipment are excluded and covered by their own standards.
+    reference: BS 7671 Regs 110.1 and 110.2
+    tags: [scope, paper-q01]
+  - id: q-1d99450b
+    question: Which of these installations is outside the scope of BS 7671?
+    answers:
+      - A marina
+      - A swimming pool
+      - A construction site
+      - text: An offshore installation
+        correct: true
+    hint: It is a location at sea with its own standards.
+    explanation: '**Offshore installations** are excluded from BS 7671. Marinas, swimming pools and construction sites are special locations covered in Part 7.'
+    reference: BS 7671 Reg 110.2
+    tags: [scope, paper-q02]
+  - id: q-c529f2e7
+    question: Fundamental principles in BS 7671 aim to give an installation which two things?
+    answers:
+      - Lowest installed cost and safety
+      - text: Safety and proper functioning for the intended use
+        correct: true
+      - Energy efficiency and good appearance
+      - Speed of installation and proper functioning
+    hint: Chapter 13 states the object of the fundamental principles.
+    explanation: Chapter 13 sets out requirements so the installation provides **safety and proper functioning** for its intended use.
+    reference: BS 7671 Chapter 13
+    tags: [fundamental-principles, paper-q03]
+  - id: q-6293e3f3
+    question: When a designer works out the nature of demand for an installation, what should they take into account?
+    answers:
+      - text: The loads expected on the various circuits
+        correct: true
+      - The client's electricity tariff
+      - The colour and style of the accessories
+      - The make of the consumer unit
+    hint: Think about what each circuit will actually have to supply.
+    explanation: The number and type of circuits are decided from things like the location of points of demand and the **loads to be expected on the various circuits**, including daily and yearly variation.
+    reference: BS 7671 Reg 132.3
+    tags: [design, paper-q04]

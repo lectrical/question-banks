@@ -1,2 +1,26 @@
 section: lo2-definitions
-questions: []
+questions:
+  - id: q-d50bb8a5
+    question: A fault of negligible impedance occurs between a line conductor and an exposed-conductive-part. What does Part 2 call the current that flows?
+    answers:
+      - Overload current
+      - Protective conductor current
+      - text: Earth fault current
+        correct: true
+      - Touch current
+    hint: The fault path is to an exposed-conductive-part, so it returns via earth.
+    explanation: Part 2 defines **earth fault current** as the current resulting from a fault of negligible impedance between a line conductor and an exposed-conductive-part or a protective conductor.
+    reference: BS 7671 Part 2 (Definitions)
+    tags: [definitions, paper-q05]
+  - id: q-4babf100
+    question: For a three-phase and neutral installation fed from a low-voltage public supply, what is the nominal voltage U?
+    answers:
+      - '230 V'
+      - '110 V'
+      - text: '400 V'
+        correct: true
+      - '690 V'
+    hint: U is between line conductors; U₀ is line to earth.
+    explanation: '**U** is the nominal voltage between line conductors: **400 V**. U₀, line to earth, is 230 V.'
+    reference: BS 7671 Part 2 (Definitions) and Appendix 2
+    tags: [definitions, voltage, paper-q06]
