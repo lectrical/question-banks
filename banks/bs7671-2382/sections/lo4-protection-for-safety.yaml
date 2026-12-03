@@ -95,7 +95,7 @@ questions:
     hint: Distribution circuits in TN systems may take up to 5 s to disconnect.
     explanation: A distribution circuit may disconnect in **5 s**, so use the 5 s table for BS 88-2 fuses, giving **2.80 Ω** for 20 A.
     reference: BS 7671 Reg 411.3.2.3 and Table 41.4
-    tags: [ads, zs, paper-q20, check]
+    tags: [ads, zs, paper-q20]
   - id: q-888d5624
     question: For overload protection of a buried cable, using a ground temperature of 20 °C, what factor is applied to the cable's Iz for co-ordination?
     answers:
@@ -167,7 +167,7 @@ questions:
     hint: It is larger than most bonding conductors.
     explanation: For EMC, the copper earthing busbar for ICT equipment should have a csa of **at least 50 mm²**.
     reference: BS 7671 Section 444
-    tags: [emc, earthing, paper-q26, check]
+    tags: [emc, earthing, paper-q26]
   - id: q-ee2511ec
     question: An isolator is used to switch off machinery for mechanical maintenance. If the person doing the work can't watch it all the time, what must the isolator allow?
     answers:

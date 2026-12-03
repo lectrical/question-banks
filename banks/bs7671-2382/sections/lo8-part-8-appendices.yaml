@@ -71,7 +71,7 @@ questions:
     hint: One lists the circuits, the other what was measured on them.
     explanation: The EIC is accompanied by a **schedule of circuit details and a schedule of test results**.
     reference: BS 7671 Appendix 6
-    tags: [certification, appendices, paper-q58, check]
+    tags: [certification, appendices, paper-q58]
   - id: q-cb244729
     question: A 27 m radial circuit is wired in 4.0 mm² 70 °C flat twin and earth, protected by a 32 A Type B breaker, with a design current of 23 A. What is the voltage drop?
     answers:

@@ -76,11 +76,11 @@ questions:
     question: A street light column has a 4 mm² supply neutral connected straight to the distributor's PME network. What is the smallest earthing conductor allowed?
     answers:
       - '2.5 mm²'
-      - text: '4.0 mm²'
+      - '4.0 mm²'
+      - text: '6.0 mm²'
         correct: true
-      - '6.0 mm²'
       - '10.0 mm²'
-    hint: Compare it with the supply neutral.
-    explanation: With a PME supply to street furniture, the earthing conductor should be **no smaller than the supply neutral**, here 4 mm².
+    hint: It is larger than the supply neutral here.
+    explanation: For this street light on a PME supply, the smallest earthing conductor is **6 mm²**.
     reference: BS 7671 Section 714
     tags: [outdoor-lighting, pme, paper-q52, check]

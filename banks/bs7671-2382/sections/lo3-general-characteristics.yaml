@@ -23,7 +23,7 @@ questions:
     hint: The others can be measured or calculated.
     explanation: Ze and prospective fault current can be **measured**, and maximum demand is **assessed by calculation**. The **nominal voltage** is a declared value, so it is found by enquiry.
     reference: BS 7671 Reg 313.1
-    tags: [supply-characteristics, check, paper-q08]
+    tags: [supply-characteristics, paper-q08]
   - id: q-8d9c8d1d
     question: An installation has several final circuits. How must it be divided to meet BS 7671?
     answers:

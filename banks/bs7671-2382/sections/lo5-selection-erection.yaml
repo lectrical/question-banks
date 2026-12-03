@@ -71,7 +71,7 @@ questions:
     hint: MF stands for maintenance-free.
     explanation: Joints not accessible for inspection must be in a **maintenance-free** accessory to BS 5733, marked with the **MF symbol (MF in a circle)**.
     reference: BS 7671 Reg 526.3
-    tags: [connections, paper-q33, check]
+    tags: [connections, paper-q33]
   - id: q-e4ee5406
     question: A non-armoured cable is buried less than 50 mm deep in a wall, in a prescribed zone along the top of the wall. Up to what distance from the top may it run?
     answers:
@@ -143,18 +143,18 @@ questions:
     hint: The a.c. figure is 230 V.
     explanation: For d.c. auxiliary circuits, the nominal voltage should preferably **not exceed 220 V**.
     reference: BS 7671 Section 557
-    tags: [auxiliary-circuits, paper-q39, check]
+    tags: [auxiliary-circuits, paper-q39]
   - id: q-aa3b5e03
     question: A lighting circuit has E14 lampholders. What is the highest protective device rating allowed?
     answers:
-      - '16 A'
-      - '10 A'
-      - text: '6 A'
+      - text: '16 A'
         correct: true
+      - '10 A'
+      - '6 A'
       - '32 A'
-    hint: Small lampholders (B15, E14) have a lower limit than B22 or E27.
-    explanation: Table 55.1 limits E14 and B15 lampholders to a **6 A** protective device; B22, E27 and E40 to 16 A.
-    reference: BS 7671 Table 55.1
+    hint: The same limit covers B15, B22, E14, E27 and E40 lampholders.
+    explanation: A lighting circuit with B15, B22, E14, E27 or E40 lampholders may be protected by a device rated at no more than **16 A**.
+    reference: BS 7671 Section 559
     tags: [lighting, paper-q40]
   - id: q-a39feadc
     question: A safety service supply is classed as "short break". What is the longest changeover time allowed?
