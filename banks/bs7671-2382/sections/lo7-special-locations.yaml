@@ -33,8 +33,8 @@ questions:
         correct: true
       - '1.0 m'
     hint: Tent pegs and ground anchors go into pitches.
-    explanation: Buried cables on caravan parks should generally be at least **0.6 m** deep, unless given extra mechanical protection, and run outside pitch areas where possible.
-    reference: BS 7671 Section 708
+    explanation: Buried cables on caravan parks should be at least **0.6 m** deep. Cables that run under pitches also need extra protection, because of tent pegs and ground anchors.
+    reference: BS 7671 Reg 708.521.7.2
     tags: [caravan-parks, paper-q48]
   - id: q-51a3f735
     question: How far, horizontally, must a BS 1363 socket-outlet be from the boundary of zone 1 in a bathroom?
@@ -80,7 +80,7 @@ questions:
       - text: '6.0 mm²'
         correct: true
       - '10.0 mm²'
-    hint: It is larger than the supply neutral here.
-    explanation: For this street light on a PME supply, the smallest earthing conductor is **6 mm²**.
-    reference: BS 7671 Section 714
-    tags: [outdoor-lighting, pme, paper-q52, check]
+    hint: There is a fixed minimum for supply neutrals up to 10 mm².
+    explanation: On a PME supply the earthing conductor may carry neutral current if the supply neutral breaks. For supply neutrals up to **10 mm²**, it must be at least **6 mm²** copper. Larger neutrals use Table 54.8.
+    reference: BS 7671 Reg 714.411.203
+    tags: [outdoor-lighting, pme, paper-q52]

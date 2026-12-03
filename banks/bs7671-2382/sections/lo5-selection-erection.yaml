@@ -32,7 +32,7 @@ questions:
       - text: Every six months
         correct: true
       - Every year
-    hint: Amendment 2 changed this from quarterly.
+    hint: The 18th Edition (2018) changed this from quarterly.
     explanation: The RCD notice tells users to test it by pressing the test button **every six months**.
     reference: BS 7671 Reg 514.12.2
     tags: [rcd, notices, paper-q30]

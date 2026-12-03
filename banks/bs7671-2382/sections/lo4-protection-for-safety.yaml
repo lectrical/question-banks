@@ -104,9 +104,9 @@ questions:
       - text: '0.9'
         correct: true
       - '1.45'
-    hint: Buried cables are de-rated slightly because the ground holds heat.
-    explanation: For cables buried directly in the ground or in ducts, the co-ordination uses **0.9 × Iz**.
-    reference: BS 7671 Reg 433.1 (note) and Appendix 4
+    hint: Buried cable ratings assume 20 °C ground. The usual overload rule assumes 30 °C air.
+    explanation: The usual 1.45 overload rule is based on cables in **30 °C air**. Buried cable ratings are based on **20 °C ground**, so an overload could make the cable too hot. Using **0.9 × Iz** allows for this.
+    reference: BS 7671 Section 433
     tags: [overload, paper-q21]
   - id: q-3462ff09
     question: Which a.c. final circuit must always have an AFDD to BS EN 62606?
@@ -165,9 +165,9 @@ questions:
         correct: true
       - '95 mm²'
     hint: It is larger than most bonding conductors.
-    explanation: For EMC, the copper earthing busbar for ICT equipment should have a csa of **at least 50 mm²**.
+    explanation: The size depends on the supply. For ICT installations supplied at **200 A or more per phase**, the copper earthing busbar must be at least **50 mm²**. This supply is 250 A, so that applies.
     reference: BS 7671 Section 444
-    tags: [emc, earthing, paper-q26]
+    tags: [emc, earthing, paper-q26, check]
   - id: q-ee2511ec
     question: An isolator is used to switch off machinery for mechanical maintenance. If the person doing the work can't watch it all the time, what must the isolator allow?
     answers:
