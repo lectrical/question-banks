@@ -1,8 +1,14 @@
-# Keeps the GitHub Actions used here on current versions (e.g. off
-# deprecated Node.js runtimes) by opening a pull request when one updates.
+# Workflow steps are pinned to exact commits. Dependabot opens a pull request
+# when one has a newer version, so the pins don't go stale. It waits a week
+# after a release first, so a bad release is usually caught before it arrives.
 version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
