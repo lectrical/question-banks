@@ -2351,3 +2351,255 @@ questions:
     difficulty: 2
     tags: [overcurrent-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-960a0c13
+    question: The omission of overload devices under Regulation 433.3 must not be applied to which of these?
+    answers:
+      - text: Locations with a fire hazard or an explosive atmosphere
+        correct: true
+      - Locations where the supply is from a distributor
+      - Installations with parallel conductors
+      - Locations with restricted access for ordinary persons
+    hint: Look at Regulation 433.3.
+    explanation: The omission rules are not applied in locations with a **fire hazard or explosive atmosphere**, or in special locations whose own rules differ. The other options are not excluded by this regulation.
+    reference: BS 7671 Reg 433.3
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3c4e0810
+    question: An overload device may be left out for a conductor unlikely to carry overload current, if it is protected against fault current under which Section?
+    answers:
+      - text: Section 434
+        correct: true
+      - Section 433
+      - Section 435
+      - Section 436
+    hint: Look at the list in Regulation 433.3.1.
+    explanation: Item (ii) of 433.3.1 allows the omission where the load or supply makes overload unlikely, provided the conductor is protected against fault current under **Section 434**.
+    reference: BS 7671 Reg 433.3.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-114702fe
+    question: In an IT system, which of these can protect a circuit that has no overload device?
+    answers:
+      - text: An RCD that operates immediately on the second fault
+        correct: true
+      - An RCD that operates immediately on the first fault
+      - An insulation monitoring device in any installation
+      - A fault current device at the origin only
+    hint: Look at the list in Regulation 433.3.2.1.
+    explanation: Without overload protection, an IT system circuit needs an RCD that operates on the **second fault**, or the other means listed. An insulation monitoring device is allowed only where the system is permanently supervised, so not in any installation.
+    reference: BS 7671 Reg 433.3.2.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-72d94c25
+    question: In an IT system with no neutral conductor, an overload device may be left out of how many line conductors if each circuit has an RCD?
+    answers:
+      - text: One line conductor
+        correct: true
+      - Two line conductors
+      - Every line conductor
+      - One line conductor and the neutral
+    hint: Look at Regulation 433.3.2.2.
+    explanation: The device may be omitted in **one** line conductor when there is no neutral and each circuit has an RCD. The other options leave too much of the circuit without overload protection.
+    reference: BS 7671 Reg 433.3.2.2
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e7a3eb31
+    question: Which of these circuits may have its overload device omitted for safety reasons?
+    answers:
+      - text: The secondary circuit of a current transformer
+        correct: true
+      - A ring final circuit for socket-outlets
+      - A circuit supplying a cooker
+      - A lighting circuit in an office
+    hint: Look at the examples in Regulation 433.3.3.
+    explanation: Overload devices may be omitted where unexpected disconnection could cause danger or damage. The secondary circuit of a **current transformer** is one of the examples given; ordinary socket, cooker and lighting circuits are not.
+    reference: BS 7671 Reg 433.3.3
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d124ab63
+    question: What must not be fitted in conductors in parallel that are protected by one overload device?
+    answers:
+      - text: A branch circuit
+        correct: true
+      - A spur from a ring final circuit
+      - A fixing or support
+      - A change of direction
+    hint: Look at Regulation 433.4.
+    explanation: Branch circuits, and devices for isolation or switching, must not be in the parallel conductors. Ring final circuits, with or without spurs, are specifically not ruled out, so a spur is not the answer.
+    reference: BS 7671 Reg 433.4
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e0da374f
+    question: Where one device protects conductors in parallel that share current equally, what do you use as Iz?
+    answers:
+      - text: The sum of their current-carrying capacities
+        correct: true
+      - The capacity of the smallest conductor
+      - The average of their capacities
+      - The capacity of the largest conductor
+    hint: Look at Regulation 433.4.1.
+    explanation: "With equal sharing, add together the capacities of every parallel conductor: that **total** is Iz. Measures for equal sharing are in Regulation 523.7."
+    reference: BS 7671 Reg 433.4.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d4b05bd2
+    question: Currents in parallel conductors are treated as unequal if they differ by more than what percentage of each conductor's design current?
+    answers:
+      - text: 10 %
+        correct: true
+      - 5 %
+      - 15 %
+      - 20 %
+    hint: Look at the note to Regulation 433.4.2.
+    explanation: The note treats a difference of more than **10 %** as unequal. In that case each conductor's design current and overload protection are considered individually.
+    reference: BS 7671 Reg 433.4.2
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-34f8f375
+    question: Which set of methods may be used to determine the prospective fault current?
+    answers:
+      - text: Calculation, measurement or enquiry
+        correct: true
+      - Calculation, testing or inspection
+      - Measurement, estimation or inspection
+      - Enquiry, inspection or assessment
+    hint: Look at Regulation 434.1.
+    explanation: The prospective fault current is found at every relevant point by **calculation, measurement or enquiry**.
+    reference: BS 7671 Reg 434.1
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-397976b1
+    question: Where must a fault current protective device normally be installed?
+    answers:
+      - text: Where a change reduces the current-carrying capacity of the conductors
+        correct: true
+      - Where the circuit leaves the distribution board
+      - Where the prospective fault current is at its highest
+      - Where the circuit divides into branch circuits
+    hint: Look at Regulation 434.2.
+    explanation: The device goes where a smaller cross-section or other change **cuts the current-carrying capacity**, unless one of the three later regulations in Section 434 gives an exception.
+    reference: BS 7671 Reg 434.2
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e0c3a3bc
+    question: What must be absent from the conductor between a change in capacity and a fault current device installed further along?
+    answers:
+      - text: Branch circuits or socket-outlets
+        correct: true
+      - Joints or terminations
+      - Fixings or supports
+      - Bends or changes of direction
+    hint: Look at the conditions in Regulation 434.2.1.
+    explanation: The part of the conductor before the device must have **no branch circuits or socket-outlets**, and must also meet the length and risk conditions listed.
+    reference: BS 7671 Reg 434.2.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-174f0599
+    question: A fault current device may be on the supply side of a change in cable type if what is true?
+    answers:
+      - text: It protects the load-side wiring against fault current
+        correct: true
+      - The load-side wiring is no longer than 3 m
+      - The load-side wiring has no socket-outlets
+      - The device is at the origin of the installation
+    hint: Look at Regulation 434.2.2.
+    explanation: The device must have an operating characteristic that **protects the wiring on the load side** against fault current, as set out in 434.5.2. The length and socket-outlet conditions belong to 434.2.1.
+    reference: BS 7671 Reg 434.2.2
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fa49310c
+    question: For which of these may a fault current device be omitted, if the stated conditions are met?
+    answers:
+      - text: A lead from a generator to its own control panel
+        correct: true
+      - A ring final circuit in a dwelling
+      - A circuit supplying a cooker
+      - A distribution circuit to an outbuilding
+    hint: Look at the list in Regulation 434.3.
+    explanation: A lead from a generator, transformer, rectifier or battery to its **control panel** needs no device of its own when the panel holds the protection. Ordinary circuits do not qualify.
+    reference: BS 7671 Reg 434.3
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d5ac5f9d
+    question: For more than two conductors in parallel, where one device may not be effective, where are fault current devices needed?
+    answers:
+      - text: Both at the supply and at the load end of every conductor
+        correct: true
+      - Only at the supply end of every conductor
+      - Only at the load end of every conductor
+      - At the supply end of the group
+    hint: Look at the measures listed in Regulation 434.4.
+    explanation: With three or more conductors a device is needed at **both ends** of each. With two, the supply end of each is enough.
+    reference: BS 7671 Reg 434.4
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5ca4c848
+    question: The rated short-circuit breaking capacity of a fault current device must normally be not less than what?
+    answers:
+      - text: The maximum prospective fault current where it is installed
+        correct: true
+      - The prospective fault current at the origin
+      - The design current of the circuit
+      - The minimum prospective fault current where it is installed
+    hint: Look at Regulation 434.5.1.
+    explanation: The breaking capacity must be at least the **maximum prospective fault current at the device's own position**. A lower value is allowed only with a suitably rated, co-ordinated device on the supply side.
+    reference: BS 7671 Reg 434.5.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8eeaa216
+    question: Which busbar trunking rating is compared with the rms prospective fault current?
+    answers:
+      - text: The rated short-time withstand current
+        correct: true
+      - The rated peak withstand current
+      - The rated operational current
+      - The rated insulation voltage
+    hint: Look at Regulation 434.5.3.
+    explanation: The rated short-time withstand current (Icw) is compared with the **rms** prospective fault current. The peak withstand current is compared with the peak value instead.
+    reference: BS 7671 Reg 434.5.3
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2c55434e
+    question: When may an overload device be assumed to give fault current protection to the conductors on its load side?
+    answers:
+      - text: When its breaking capacity is at least the maximum prospective fault current at its position
+        correct: true
+      - When it is a current-limiting type
+      - When it is installed at the origin of the installation
+      - When it protects only one circuit
+    hint: Look at Regulation 435.1.
+    explanation: An overload device meeting 433.1 may be assumed to give fault protection if its breaking capacity is **not less than the maximum prospective fault current** where it is installed. The assumption is checked where there is doubt, such as for conductors in parallel.
+    reference: BS 7671 Reg 435.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-caa19495
+    question: With separate overload and fault current devices, what must the fault device's let-through energy not exceed?
+    answers:
+      - text: What the overload device can withstand without damage
+        correct: true
+      - What the load-side conductors can carry continuously
+      - The breaking capacity of the supply-side device
+      - The energy rating of the protective conductor
+    hint: Look at Regulation 435.2.
+    explanation: The two devices are co-ordinated so the energy let through by the fault device is **no more than the overload device can withstand** without damage.
+    reference: BS 7671 Reg 435.2
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
