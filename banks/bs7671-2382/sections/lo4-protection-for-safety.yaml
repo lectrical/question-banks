@@ -797,3 +797,283 @@ questions:
     difficulty: 2
     tags: [other-shock-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5f086433
+    question: Which type of equipment can be used for double or reinforced insulation protection without any insulation added on site?
+    answers:
+      - text: Class II equipment
+        correct: true
+      - Class I equipment
+      - Class III equipment
+      - Class 0 equipment
+    hint: Look at Regulation 412.2.1.1 under the equipment requirements for double or reinforced insulation.
+    explanation: Equipment that is already **Class II** is accepted as it is, as is equipment its product standard declares equivalent, such as assemblies with total insulation. Either kind must have passed type tests and carry the markings its standards require.
+    reference: BS 7671 Reg 412.2.1.1
+    difficulty: 1
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-afcfd549
+    question: Which insulation must be applied while erecting the installation to equipment that has basic insulation only?
+    answers:
+      - text: Supplementary insulation
+        correct: true
+      - Reinforced insulation
+      - Functional insulation
+      - Additional insulation of the cables
+    hint: Look at Regulation 412.2.1.2, then compare it with the next regulation.
+    explanation: Basic insulation alone is not enough, so **supplementary insulation** is added during erection to reach a level of safety equal to Class II equipment. Reinforced insulation is the answer for equipment with uninsulated live parts instead (Reg 412.2.1.3).
+    reference: BS 7671 Reg 412.2.1.2
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8657c1f4
+    question: Which insulation is applied during erection to equipment that has uninsulated live parts, where its construction prevents double insulation?
+    answers:
+      - text: Reinforced insulation
+        correct: true
+      - Supplementary insulation
+      - Basic insulation
+      - Functional insulation
+    hint: Look at Regulation 412.2.1.3, next to the rule for equipment with basic insulation.
+    explanation: Uninsulated live parts need **reinforced insulation** applied on site, and this is accepted only where the construction rules out double insulation. Supplementary insulation is for equipment that already has basic insulation (Reg 412.2.1.2).
+    reference: BS 7671 Reg 412.2.1.3
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d7d5d75d
+    question: What is the lowest degree of protection an insulating enclosure must give to parts that are insulated from live parts by basic insulation alone?
+    answers:
+      - text: IP2X
+        correct: true
+      - IP1X
+      - IP3X
+      - IP4X
+    hint: Look at the first regulation on insulating enclosures in the double or reinforced insulation measure.
+    explanation: The enclosure must give at least **IPXXB or IP2X**, so IP2X is the lowest acceptable degree. IP1X is below that minimum, while IP3X and IP4X are higher degrees and not the lowest.
+    reference: BS 7671 Reg 412.2.2.1
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2d458028
+    question: Which of these must not pass through the wall of an insulating enclosure?
+    answers:
+      - text: Conductive parts likely to carry a potential
+        correct: true
+      - Operating handles of built-in equipment
+      - Mechanical joints needed by the equipment
+      - Protective conductors serving other equipment
+    hint: Look at the requirements for the insulating enclosure in Regulation 412.2.2.
+    explanation: No **conductive part that could carry a potential** to the outside may cross the enclosure. Mechanical joints such as operating handles may cross it if arranged so that shock protection is not impaired, and the enclosure must not use removable insulating fixings that could be swapped for metal ones.
+    reference: BS 7671 Reg 412.2.2.2
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8defb321
+    question: A lid on an insulating enclosure opens without a tool or key. How must the insulating barrier behind it be removable?
+    answers:
+      - text: Only with a tool or key
+        correct: true
+      - By hand, using a deliberate action
+      - Only with the supply isolated
+      - By hand, once the lid is open
+    hint: Look at the regulation on lids and doors in the insulating enclosure requirements.
+    explanation: Conductive parts reachable when the lid is open must sit behind a barrier giving at least IPXXB or IP2X, and that barrier is **removable only with a tool or key**. Isolating the supply does not change this.
+    reference: BS 7671 Reg 412.2.2.3
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1dde3c20
+    question: How must the terminals be marked for a protective conductor that runs through an insulating enclosure to serve other equipment?
+    answers:
+      - text: PE
+        correct: true
+      - E
+      - PEN
+      - "N"
+    hint: Look at the regulation on protective conductors inside an insulating enclosure.
+    explanation: Such a conductor may pass through only to serve other equipment, is insulated inside as if live, and its terminals are marked **PE**. The conductive parts enclosed must not be connected to it.
+    reference: BS 7671 Reg 412.2.2.4
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d7b03046
+    question: Which of these must be true of an insulating enclosure fitted around equipment?
+    answers:
+      - text: It does not harm the equipment's operation
+        correct: true
+      - It is connected to the protective conductor
+      - It is fixed with metal screws
+      - It is marked with the Class I symbol
+    hint: Look at the last regulation about the insulating enclosure.
+    explanation: "Protection by enclosure must not get in the way of how the equipment works. The other options go against the measure: enclosed conductive parts are not connected to a protective conductor, and fixings that could be replaced by metal ones are avoided."
+    reference: BS 7671 Reg 412.2.2.5
+    difficulty: 1
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1ee95d2a
+    question: When installing double-insulated equipment, what must fixing and connecting the conductors not do?
+    answers:
+      - text: Impair the protection the equipment provides
+        correct: true
+      - Reduce the clearance to other circuits
+      - Disturb the marking on the equipment
+      - Change the rated voltage of the circuit
+    hint: Look at the installation requirements that follow the insulating enclosure rules in 412.2.
+    explanation: Installation work must leave the protection built into the equipment as its specification intends, so fixing and connecting must not impair it.
+    reference: BS 7671 Reg 412.2.3.1
+    difficulty: 1
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-82518d11
+    question: Which conductor must be run to and terminated at every point and accessory on a circuit supplying Class II equipment?
+    answers:
+      - text: A circuit protective conductor
+        correct: true
+      - A main protective bonding conductor
+      - A supplementary bonding conductor
+      - A functional earthing conductor
+    hint: Look at the installation requirements in 412.2.3, and the exception it refers to.
+    explanation: A **circuit protective conductor** is provided so that, if the user later replaces Class II equipment with Class I equipment, the circuit is already protected. Bonding conductors are not what this regulation asks for.
+    reference: BS 7671 Reg 412.2.3.2
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-73bc3cab
+    question: What is the lowest rated voltage a cable can have for its wiring system to meet the double or reinforced insulation requirement, if it is also not below the system nominal voltage?
+    answers:
+      - text: 300/500 V
+        correct: true
+      - 450/750 V
+      - 600/1000 V
+      - 150/250 V
+    hint: Look at the regulation on wiring systems at the end of Regulation 412.2.
+    explanation: The cable's rated voltage must be at least the system's nominal voltage and at least **300/500 V**. The cable also needs mechanical protection of the basic insulation, from its non-metallic sheath or from non-metallic trunking, ducting or conduit.
+    reference: BS 7671 Reg 412.2.4.1
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-789310eb
+    question: In electrical separation, how is fault protection provided?
+    answers:
+      - text: Simple separation from other circuits and from Earth
+        correct: true
+      - Automatic disconnection by an overcurrent device
+      - Supplementary equipotential bonding of exposed parts
+      - Separation by barriers from other circuits only
+    hint: Look at how Regulation 413.1.1 defines the protective measure.
+    explanation: "Fault protection comes from **simple separation** between that circuit and both other circuits and Earth. Basic protection is separate: it comes from basic insulation, barriers or enclosures."
+    reference: BS 7671 Reg 413.1.1
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3d9a5813
+    question: Apart from the permitted exception, how many items of current-using equipment may be fed by a single unearthed source with simple separation?
+    answers:
+      - text: One
+        correct: true
+      - Two
+      - Three
+      - Four
+    hint: Look at the general limit set in Regulation 413.1.2.
+    explanation: Electrical separation is limited to **one item** of current-using equipment on one unearthed source. Supplying more is allowed only where the exception in Reg 413.1.3 is met.
+    reference: BS 7671 Reg 413.1.2
+    difficulty: 1
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a3306a41
+    question: Which protective measure can give basic protection for equipment in electrical separation, instead of the provisions in Section 416?
+    answers:
+      - text: Double or reinforced insulation
+        correct: true
+      - Automatic disconnection of supply
+      - Extra-low voltage by SELV
+      - Obstacles and placing out of reach
+    hint: Look at the requirements for basic protection under electrical separation, Regulation 413.2.
+    explanation: Each item needs basic protection under Section 416, or else comes under the measures of Section 412, which is **double or reinforced insulation**.
+    reference: BS 7671 Reg 413.2
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-610beef9
+    question: What is the highest voltage a separated circuit may have?
+    answers:
+      - text: 500 V
+        correct: true
+      - 50 V
+      - 230 V
+      - 400 V
+    hint: Look at the requirements for the source of a separated circuit.
+    explanation: The source must give simple separation as a minimum, and the circuit voltage can go no higher than **500 V**. The lower figures are common voltages but are not the limit.
+    reference: BS 7671 Reg 413.3.2
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-96e0d634
+    question: What is the least insulation that must be achieved between a separated circuit and any other circuit?
+    answers:
+      - text: Basic insulation
+        correct: true
+      - Supplementary insulation
+      - Reinforced insulation
+      - Functional insulation
+    hint: Look at the note under the rule on connections of live parts of a separated circuit.
+    explanation: Live parts of the separated circuit are not connected to another circuit, to Earth or to a protective conductor, and **basic insulation** is achieved between circuits as set out in Reg 416.1.
+    reference: BS 7671 Reg 413.3.3
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-734eb505
+    question: What is required of flexible cables in a separated circuit where they are liable to mechanical damage?
+    answers:
+      - text: They are visible along their whole length
+        correct: true
+      - They are enclosed in metallic conduit
+      - They are protected by a 30 mA RCD
+      - They are buried in the wall
+    hint: Look at the requirements for separated circuits in 413.3.
+    explanation: Where damage is possible the flexible cable must be **visible throughout** the exposed length, so a fault in it can be noticed.
+    reference: BS 7671 Reg 413.3.4
+    difficulty: 1
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4a1cb66d
+    question: Separated and other circuits share one wiring system. The rated voltage of the cables must be not less than which voltage?
+    answers:
+      - text: The highest nominal voltage of the circuits
+        correct: true
+      - The nominal voltage of the separated circuit
+      - The voltage of the source supplying the installation
+      - The limit of 500 V for separated circuits
+    hint: Look at the wiring system rules for separated circuits.
+    explanation: Where circuits share a system, the cable's rated voltage must reach the **highest nominal voltage** present, and each circuit needs overcurrent protection. Separate wiring systems are the recommended arrangement.
+    reference: BS 7671 Reg 413.3.5
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7e78354f
+    question: Exposed-conductive-parts of a separated circuit may touch those of another circuit. What does protection against shock then also depend on?
+    answers:
+      - text: The protective provisions of the other circuit's parts
+        correct: true
+      - The rating of the separated circuit's overcurrent device
+      - The earthing arrangement at the source
+      - The insulation of the separated circuit's cables
+    hint: Look at the note under the rule on exposed-conductive-parts of the separated circuit.
+    explanation: The exposed-conductive-parts must not be connected to a protective conductor, to other circuits' parts or to Earth. If they may come into contact with another circuit's parts, protection no longer rests on separation alone but also on **the provisions protecting those other parts**.
+    reference: BS 7671 Reg 413.3.6
+    difficulty: 3
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-305e1994
+    question: What is the upper voltage limit of SELV and PELV systems for DC?
+    answers:
+      - text: 120 V DC
+        correct: true
+      - 50 V DC
+      - 60 V DC
+      - 110 V DC
+    hint: Look at the requirements for protection by extra-low voltage, in Regulation 414.1.1.
+    explanation: Both systems stay within Band I, whose top figure for DC is **120 V**. The 50 V figure is the limit for AC, not DC.
+    reference: BS 7671 Reg 414.1.1
+    difficulty: 1
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
