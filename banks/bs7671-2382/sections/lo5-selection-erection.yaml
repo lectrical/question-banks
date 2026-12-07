@@ -2520,3 +2520,269 @@ questions:
     difficulty: 2
     tags: [rcd-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0fcb9d9e
+    question: Where must the PEN conductor be divided into neutral and protective conductors, relative to the RCDs in a TN system?
+    answers:
+      - text: On the supply side of the RCDs
+        correct: true
+      - On the load side of the RCDs
+      - Within the RCD enclosure
+      - At the first accessory on each circuit
+    hint: Look in Section 531, at the regulation for TN systems.
+    explanation: The split must be made **before** the RCDs, on their supply side. Beyond an RCD, neutral and protective conductors must not be connected together, or the device would not see the fault current correctly.
+    reference: BS 7671 Reg 531.3.5.2
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-55899874
+    question: Where an installation has more than one origin, where must RCDs be erected?
+    answers:
+      - text: At each origin
+        correct: true
+      - At the origin with the largest demand
+      - At the main earthing terminal
+      - At the point furthest from each origin
+    hint: Look in Section 531, at the regulation on the location of RCDs, and read its note.
+    explanation: The note says that where there is more than one origin, the requirement to erect RCDs at the origin of the part being protected applies to **each origin**.
+    reference: BS 7671 Reg 531.3.5.3.1
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0318e190
+    question: What is the maximum rated residual operating current of an RCD where the earth resistance RA is 167 Ω?
+    answers:
+      - text: 300 mA
+        correct: true
+      - 100 mA
+      - 500 mA
+      - 30 mA
+    hint: Look in Section 531, at the table linking earth resistance and RCD rating.
+    explanation: Table 53.1 pairs 167 Ω with **300 mA**. The next row down (500 Ω) allows only 100 mA, and 500 mA belongs to a lower resistance of 100 Ω.
+    reference: BS 7671 Reg 531.3.5.3.2
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-46f482a6
+    question: Where RCDs are used for the second-fault case with all exposed-conductive-parts interconnected, how many RCDs are required?
+    answers:
+      - text: One per circuit
+        correct: true
+      - One per installation
+      - One per distribution board
+      - One per group of circuits
+    hint: Look in Section 531, at the IT system regulations on a second fault.
+    explanation: "When the exposed-conductive-parts are interconnected, each circuit needs its own RCD: **one per circuit**. Grouping applies instead where the parts are not all interconnected."
+    reference: BS 7671 Reg 531.3.5.4.2
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-33335fc9
+    question: Where exposed-conductive-parts are not all interconnected, one RCD must protect which of these?
+    answers:
+      - text: Each group of interconnected exposed-conductive-parts
+        correct: true
+      - Each distribution board
+      - Each extraneous-conductive-part
+      - Each earth electrode
+    hint: Look in Section 531, at the IT system regulations on a second fault.
+    explanation: The RCD is allocated to each **group of interconnected exposed-conductive-parts**, with its characteristics chosen as for TT systems. The other options are not how the regulation divides the installation.
+    reference: BS 7671 Reg 531.3.5.4.3
+    difficulty: 3
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e27166e0
+    question: Which of these standards may an RCD for additional protection in an AC installation comply with?
+    answers:
+      - text: BS EN 62423
+        correct: true
+      - BS EN 60947-2
+      - BS EN 60898
+      - BS EN 62020
+    hint: Look in Section 531, at the regulation on RCDs for additional protection.
+    explanation: The list includes **BS EN 62423** alongside BS EN 61008, BS EN 61009 and BS 7288. BS EN 60947-2 is for CBRs and MRCDs, BS EN 60898 is for circuit-breakers and BS EN 62020 is for residual current monitors.
+    reference: BS 7671 Reg 531.3.6
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0e880f4b
+    question: Who is named as suitable to evaluate the risk of fire in a location?
+    answers:
+      - text: A person with competence in assessing fire risk
+        correct: true
+      - The supplier of the installation's electricity
+      - The occupier of the premises
+      - The manufacturer of the protective devices
+    hint: Look in Section 532, at the general regulation and its note.
+    explanation: The note says the evaluation should be done by **someone competent in assessing fire risk**. It is not left to the supplier, the occupier or the device manufacturer.
+    reference: BS 7671 Reg 532.1
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dcbbcd40
+    question: What is the maximum rated residual operating current of an RCD used for protection against the risk of fire?
+    answers:
+      - text: 300 mA
+        correct: true
+      - 30 mA
+      - 100 mA
+      - 500 mA
+    hint: Look in Section 532, at the regulation on RCDs.
+    explanation: RCDs for fire protection must not exceed **300 mA** and must be at the origin of the circuit protected. 30 mA is the figure for additional protection, a different purpose.
+    reference: BS 7671 Reg 532.2
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9950c620
+    question: Which standard applies to an RCM used for fire protection in an IT system?
+    answers:
+      - text: BS EN 62020
+        correct: true
+      - BS EN 61008
+      - BS EN 61009
+      - BS EN 60947-2
+    hint: Look in Section 532, at the regulation on residual current monitoring devices.
+    explanation: RCMs must comply with **BS EN 62020** and work with switchgear suitable for isolation. BS EN 61008 and BS EN 61009 are for RCCBs and RCBOs, and BS EN 60947-2 is for CBRs and MRCDs.
+    reference: BS 7671 Reg 532.3
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0d3c468f
+    question: Which of these may also be used with an IMD for fire protection in an IT system?
+    answers:
+      - text: A fault location system able to find the faulty circuit
+        correct: true
+      - A neutral earthing resistor
+      - A voltage-operated earth leakage unit
+      - A phase sequence relay
+    hint: Look in Section 532, at the regulation on insulation monitoring devices.
+    explanation: An IMD may be supported by a **fault location system** that can identify the faulty circuit. The other devices are not mentioned for this purpose.
+    reference: BS 7671 Reg 532.4
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-256b4a84
+    question: Which of these may be selected in a switchgear assembly to extinguish a fault arc?
+    answers:
+      - text: Optical detection with a protection system
+        correct: true
+      - A thermal overload relay
+      - A surge protective device
+      - An earth fault relay
+    hint: Look in Section 532, at the regulation on internal arc fault protection.
+    explanation: Internal arc fault protection such as an **optical detection system** working with a protection system can extinguish the arc. An assembly with arc ignition protected zones is the alternative approach.
+    reference: BS 7671 Reg 532.5
+    difficulty: 3
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0d0315a8
+    question: Which of these gives short-circuit protection but no overload protection?
+    answers:
+      - text: An aM fuse
+        correct: true
+      - A BS 1362 fuse
+      - A BS 3036 semi-enclosed fuse
+      - A BS EN 60898 circuit-breaker
+    hint: Look in Section 533, at the regulation on compliance with standards.
+    explanation: "**aM** fuses, with aR fuses and instantaneous trip circuit-breakers, give short-circuit protection only. The other devices are listed for general overcurrent protection."
+    reference: BS 7671 Reg 533.1.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0c104e45
+    question: In a fuse base using screw-in fuses, which contact takes the incoming supply conductor?
+    answers:
+      - text: The centre contact
+        correct: true
+      - The shell contact
+      - The carrier contact
+      - The base contact
+    hint: Look in Section 533, at the regulation on fuse bases.
+    explanation: The **centre contact** takes the supply conductor and the shell contact takes the load conductor, so the exposed shell is not live when the fuse is removed.
+    reference: BS 7671 Reg 533.1.2.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6dc66210
+    question: Which standard may a fuse link comply with if an ordinary person is likely to replace it?
+    answers:
+      - text: BS 1362
+        correct: true
+      - BS 88-2
+      - BS EN 60898
+      - BS EN 60947-3
+    hint: Look in Section 533, at the regulation on fuses replaced by ordinary persons.
+    explanation: For fuse links an ordinary person may replace, the options are BS 88-3, the semi-enclosed standard BS 3036, or **BS 1362**. BS 88-2 is a plausible but unlisted choice, and the other two standards cover circuit-breakers and switches.
+    reference: BS 7671 Reg 533.1.2.2
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0b0d9c62
+    question: What nominal diameter of tinned copper wire is specified for a 30 A semi-enclosed fuse element?
+    answers:
+      - text: 0.85 mm
+        correct: true
+      - 0.75 mm
+      - 1.25 mm
+      - 0.6 mm
+    hint: Look in Section 533, at the table of wire sizes for semi-enclosed fuses.
+    explanation: Table 533.1 gives **0.85 mm** for 30 A. The neighbouring rows give 0.75 mm for 25 A and 1.25 mm for 45 A.
+    reference: BS 7671 Reg 533.1.2.3
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-27a13f31
+    question: Where must a circuit-breaker marked with a voltage and a crossed-out IT symbol not be used?
+    answers:
+      - text: In IT systems
+        correct: true
+      - In TT systems
+      - In TN-S systems
+      - In TN-C-S systems
+    hint: Look in Section 533, at the regulation on circuit-breakers.
+    explanation: Devices with that marking are not for **IT systems** at the marked voltage. The marking comes from Annex H of the BS EN 60947-2 standard.
+    reference: BS 7671 Reg 533.1.3
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-135cdc82
+    question: In Regulation 433.1 terms, what is I2?
+    answers:
+      - text: The current that makes an overload device trip effectively inside its conventional time
+        correct: true
+      - The design current of the circuit
+      - The current-carrying capacity of the cable in service
+      - The rated current of the protective device
+    hint: Look in Section 533, at the regulation on choosing the rated current of the protective device.
+    explanation: I2 is the current that makes the overload device trip effectively inside its conventional time. The design current is Ib, the cable capacity is Iz and the device rating is In.
+    reference: BS 7671 Reg 533.2.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-416fe77b
+    question: Where a standard gives both service and ultimate short-circuit breaking capacities, which may be used to select a device for maximum fault current conditions?
+    answers:
+      - text: The rated ultimate capacity
+        correct: true
+      - The rated service capacity
+      - The rated short-time withstand current
+      - The rated making capacity
+    hint: Look in Section 533, at the regulation on selecting devices against fault current.
+    explanation: Selection on the **ultimate** capacity is acceptable for maximum fault current. The service capacity may be preferred in some circumstances, such as a device at the origin.
+    reference: BS 7671 Reg 533.3
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-58cbd582
+    question: Which of these is not covered by Section 534?
+    answers:
+      - text: Portable surge protective devices
+        correct: true
+      - Type 1 SPDs
+      - Type 2 SPDs
+      - Type 3 SPDs
+    hint: Look in Section 534, at the general regulation, near the end.
+    explanation: Section 534 deals with selecting and erecting SPDs of Types 1, 2 and 3, but excludes **portable SPDs** and the protective components built into appliances.
+    reference: BS 7671 Reg 534.1
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
