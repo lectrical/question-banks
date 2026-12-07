@@ -2786,3 +2786,297 @@ questions:
     difficulty: 2
     tags: [surge-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-235365b3
+    question: Which pair of SPD types may be installed at the origin of an installation?
+    answers:
+      - text: Type 1 or Type 2
+        correct: true
+      - Type 1 or Type 3
+      - Type 2 or Type 3
+      - Type 3
+    hint: Look in Section 534, at where SPDs are required, and compare the origin with the equipment end.
+    explanation: At the origin the choice is **Type 1 or Type 2**. Type 2 or Type 3 are the ones fitted close to sensitive equipment, to deal with switching transients from inside the building.
+    reference: BS 7671 Reg 534.4.1.1
+    difficulty: 1
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c4b42ea6
+    question: Under the LPZ concept, what must be installed where a cable crosses a zonal interface?
+    answers:
+      - text: A further SPD
+        correct: true
+      - An additional bonding conductor
+      - A surge counter
+      - An isolating transformer
+    hint: Look in Section 534, at the regulations on where SPDs are required.
+    explanation: Where a cable crosses from one lightning protection zone into another, a **further SPD** is fitted so the zone's protection is kept intact. The other options are not what the regulation asks for.
+    reference: BS 7671 Reg 534.4.1.2
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d29d0398
+    question: Section 443 requires SPDs and the structure has an external lightning protection system. Which type goes nearest the origin?
+    answers:
+      - text: Type 1
+        correct: true
+      - Type 2
+      - Type 3
+      - Type 1 or Type 3
+    hint: Look in Section 534, at where SPDs are required, and note whether the structure has external lightning protection.
+    explanation: A structure with an external lightning protection system, or one guarded against direct strikes, needs **Type 1** SPDs nearest the origin. Type 2 is the choice where there is no such protection.
+    reference: BS 7671 Reg 534.4.1.3
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d344eb26
+    question: Section 443 requires SPDs and the structure has no external lightning protection system. Which type goes nearest the origin?
+    answers:
+      - text: Type 2
+        correct: true
+      - Type 1
+      - Type 3
+      - Type 1 and Type 3
+    hint: Look in Section 534, at where SPDs are required, and note whether direct lightning protection is needed.
+    explanation: With no external lightning protection system and no need for protection against direct lightning, **Type 2** SPDs go nearest the origin. Type 1 is for the structures that do have such protection.
+    reference: BS 7671 Reg 534.4.1.4
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d75168fc
+    question: Which pair of SPD types suits sub-distribution boards, or a position next to the protected equipment?
+    answers:
+      - text: Type 2 or Type 3
+        correct: true
+      - Type 1 or Type 2
+      - Type 1 or Type 3
+      - Type 3 and Type 1
+    hint: Look in Section 534, at the regulation that refers to Figure 534.2.
+    explanation: Downstream of the origin, **Type 2 or Type 3** SPDs are used to reach the voltage protection level needed, and they must be coordinated with the SPDs at the origin.
+    reference: BS 7671 Reg 534.4.1.5
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8017f3ae
+    question: Which of these is a source of overvoltage for which the provision of SPDs should be considered?
+    answers:
+      - text: Metallic telecommunication services entering the installation
+        correct: true
+      - Cables run in a conduit
+      - Equipment with a Class II construction
+      - Circuits protected by an RCD
+    hint: Look in Section 534, at the regulation on sources other than the main supply.
+    explanation: Overvoltages on **incoming metallic telecommunication and signalling services** are one of the sources named. The other items are installation methods and protective measures, not sources of overvoltage.
+    reference: BS 7671 Reg 534.4.1.6
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-54199391
+    question: Between which conductors does common mode protection against transient overvoltages act?
+    answers:
+      - text: Between live conductors and PE
+        correct: true
+      - Between live conductors
+      - Between line conductors and neutral
+      - Between PE and extraneous-conductive-parts
+    hint: Look in Section 534, at the connection modes of SPDs.
+    explanation: "**Common mode** protection acts between the live conductors and PE. Protection between the live conductors themselves is differential mode."
+    reference: BS 7671 Reg 534.4.2
+    difficulty: 1
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8232c9f2
+    question: What does an SPD assembly of connection Type CT1 provide?
+    answers:
+      - text: Protection from every live conductor to PE
+        correct: true
+      - Protection from each line conductor to neutral
+      - Protection from each line conductor to PE
+      - Protection from neutral to PE
+    hint: Look in Section 534, at the connection types and Figure 534.3.
+    explanation: "**CT1** (the 4+0 configuration) gives a mode of protection from every live conductor, line and neutral, to PE. The arrangement with line-to-neutral plus neutral-to-PE is CT2."
+    reference: BS 7671 Reg 534.4.3.1
+    difficulty: 3
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-417b335a
+    question: What does an SPD assembly of connection Type CT2 provide?
+    answers:
+      - text: Line to neutral, and neutral to PE
+        correct: true
+      - Each live conductor to PE
+      - Line to PE, and neutral to PE
+      - Line to line, and line to PE
+    hint: Look in Section 534, at the connection types and Figure 534.4.
+    explanation: "**CT2** (the 3+1 configuration) has protection between each line conductor and neutral, and between neutral and PE. Protection from each live conductor to PE is CT1."
+    reference: BS 7671 Reg 534.4.3.2
+    difficulty: 3
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6d15fb48
+    question: Which of these parameters must be considered for SPD protection?
+    answers:
+      - text: Continuous operating voltage of the SPD
+        correct: true
+      - Insulation resistance of the SPD
+      - Conductor operating temperature of the SPD
+      - Earth electrode resistance of the SPD
+    hint: Look in Section 534, at the general regulation on selecting SPDs.
+    explanation: The list includes the voltage protection level, the **continuous operating voltage (Uc)**, discharge current, coordination, short-circuit current rating and follow current interrupt rating. The other options are not listed.
+    reference: BS 7671 Reg 534.4.4.1
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-96fc1fb5
+    question: What is the highest Up allowed for an SPD assembly on a 230/400 V installation?
+    answers:
+      - text: 2.5 kV
+        correct: true
+      - 1.5 kV
+      - 4 kV
+      - 6 kV
+    hint: Look in Section 534, at the regulation on selecting by voltage protection level.
+    explanation: The installed assembly must not exceed **2.5 kV** at 230/400 V, because the connecting leads add an inductive voltage drop. A lower-rated SPD may therefore be needed.
+    reference: BS 7671 Reg 534.4.4.2
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5920643d
+    question: What is the minimum required Uc for an SPD connected between line conductor and PE in an IT system?
+    answers:
+      - text: 1.1 U
+        correct: true
+      - 1.1 U/√3
+      - U/√3
+      - 0.64 × U
+    hint: Look in Table 534.2, in the IT system column.
+    explanation: Between line and PE in an IT system, Table 534.2 gives **1.1 U**. In TN and TT systems the same connection needs only 1.1U/√3, and U/√3 is the neutral-to-PE value in those systems.
+    reference: BS 7671 Reg 534.4.4.3
+    difficulty: 3
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c8bbf4e5
+    question: A building is protected against direct lightning strike. Which rating selects the SPDs at its origin?
+    answers:
+      - text: Impulse discharge current, Iimp
+        correct: true
+      - Nominal discharge current, Inspd
+      - Short-circuit current rating, Isccr
+      - Follow current interrupt rating, Ifi
+    hint: Look in Section 534, at the regulation on discharge current, and its reference to Table 534.4.
+    explanation: A building protected against direct strike has its origin SPDs chosen by **Iimp** using Table 534.4. In other cases the selection is by nominal discharge current, Inspd.
+    reference: BS 7671 Reg 534.4.4.4
+    difficulty: 3
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e5183368
+    question: What is the minimum Inspd for a Type 2 SPD between N and PE with CT2 connection in a three-phase system?
+    answers:
+      - text: 20 kA
+        correct: true
+      - 5 kA
+      - 10 kA
+      - 50 kA
+    hint: Look in Table 534.3, in the three-phase CT2 column.
+    explanation: Table 534.3 gives **20 kA** for N - PE in a three-phase CT2 arrangement. 10 kA is the single-phase CT2 value and 5 kA is the CT1 value.
+    reference: BS 7671 Reg 534.4.4.4.1
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-661f3d96
+    question: Where no risk analysis has been carried out, what is the minimum Iimp for a Type 1 SPD between N and PE with CT2 connection in a three-phase system?
+    answers:
+      - text: 50 kA
+        correct: true
+      - 12.5 kA
+      - 25 kA
+      - 20 kA
+    hint: Look in Table 534.4, in the three-phase CT2 column.
+    explanation: Table 534.4 gives **50 kA** for N - PE in a three-phase CT2 arrangement. 25 kA is the single-phase CT2 value and 12.5 kA is the CT1 value.
+    reference: BS 7671 Reg 534.4.4.4.2
+    difficulty: 3
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7956cecd
+    question: What must be used as the reference when selecting and erecting SPDs for coordination in operation?
+    answers:
+      - text: The manufacturer's data
+        correct: true
+      - The cable current-carrying capacity
+      - The earth electrode resistance
+      - The prospective fault current at the origin
+    hint: Look in Section 534, at the regulation on coordination of SPDs.
+    explanation: Coordination between two or more SPDs is achieved by following **the manufacturer's data**. The other options are real design quantities but are not the reference named here.
+    reference: BS 7671 Reg 534.4.4.5
+    difficulty: 1
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c1e03935
+    question: In general, how does the Isccr of an SPD relate to the largest prospective fault current where it connects?
+    answers:
+      - text: Not lower than it
+        correct: true
+      - Not higher than it
+      - Equal to half of it
+      - Equal to the nominal discharge current
+    hint: Look in Section 534, at the regulation on short-circuit current rating, and Figure 534.5.
+    explanation: The Isccr stated by the manufacturer must be **no lower** than the largest prospective fault current at the assembly's connection points.
+    reference: BS 7671 Reg 534.4.4.6
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0f59a56c
+    question: If declared, how does the Ifi of an SPD relate to the largest prospective fault current where it connects?
+    answers:
+      - text: Not lower than it
+        correct: true
+      - Not higher than it
+      - Not lower than half of it
+      - Not lower than the voltage protection level
+    hint: Look in Section 534, at the regulation on follow current interrupt rating, and Figure 534.5.
+    explanation: Where the manufacturer declares an Ifi, it must be **no lower** than the largest prospective fault current at the assembly's connection points.
+    reference: BS 7671 Reg 534.4.4.7
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4f4837c1
+    question: How must the rating of an external OCPD protecting an SPD assembly be chosen?
+    answers:
+      - text: The highest permissible rating within the manufacturer's maximum
+        correct: true
+      - The lowest rating that carries the circuit load
+      - A rating equal to the SPD's continuous operating voltage
+      - The same rating as the upstream protective device
+    hint: Look in Section 534, at the general regulation on overcurrent protection of SPD installations.
+    explanation: The external OCPD is selected under Section 434 at the **highest permissible rating**, giving the assembly a high surge current capability, while staying within the maximum the SPD manufacturer allows.
+    reference: BS 7671 Reg 534.4.5.1
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-57c40ec2
+    question: An SPD fails and its own external OCPD operates. What is the result?
+    answers:
+      - text: Supply continues, but there is no protection against further overvoltages
+        correct: true
+      - Supply is lost, but protection against overvoltages continues
+      - Supply continues, and protection against overvoltages continues
+      - Supply is lost, and there is no protection against overvoltages
+    hint: Look in Section 534, at the regulation on arrangement of SPDs and overcurrent protection, with Figure 534.6.
+    explanation: With the OCPD in the SPD branch, the equipment keeps its **supply**, but there is then no protection for the installation or the equipment against **later surges**.
+    reference: BS 7671 Reg 534.4.5.2
+    difficulty: 3
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-656d0b94
+    question: Where selectivity between OCPDs is necessary for an SPD installation, what must be taken into account?
+    answers:
+      - text: The manufacturer's instructions
+        correct: true
+      - The cable installation method
+      - The type of SPD used
+      - The earthing arrangement
+    hint: Look in Section 534, at the regulation on selectivity between OCPDs.
+    explanation: Where selectivity is needed to prevent danger or for proper functioning, **the manufacturer's instructions** are taken into account.
+    reference: BS 7671 Reg 534.4.5.3
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
