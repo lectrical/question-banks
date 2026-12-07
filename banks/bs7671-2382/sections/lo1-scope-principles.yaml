@@ -528,3 +528,227 @@ questions:
     difficulty: 3
     tags: [scope-principles]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-73d7532e
+    question: For voltage, which of these must equipment be suitable for?
+    answers:
+      - text: The highest steady voltage likely to be applied, and overvoltages
+        correct: true
+      - The nominal voltage of the supply only
+      - The average voltage over a day
+      - The voltage at the origin during testing
+    hint: Look at Section 133, under the heading for voltage.
+    explanation: Equipment is chosen for the **maximum steady-state voltage** it may see, together with any overvoltages that could occur. The nominal supply voltage alone does not cover these.
+    reference: BS 7671 Reg 133.2.1
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e1a0470d
+    question: Which of these must be considered when selecting equipment for the current it will carry?
+    answers:
+      - text: The current in abnormal conditions and how long it may flow
+        correct: true
+      - The starting current of the circuit only
+      - The current at the time of the first test
+      - The average current over a year
+    hint: Look at Section 133, under the heading for current.
+    explanation: The maximum steady current in normal service is considered, and so is the current likely in **abnormal conditions** and the time it may last, such as the operating time of a protective device.
+    reference: BS 7671 Reg 133.2.2
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4ae27c89
+    question: Which characteristic of the circuit must equipment be suitable for under Regulation 133.2.3?
+    answers:
+      - text: Frequency
+        correct: true
+      - Phase sequence
+      - Earthing arrangement
+      - Power factor
+    hint: Look at Section 133, under the heading after current.
+    explanation: Equipment has to suit whatever **frequencies** the circuit may carry. The other options are real characteristics, but they are not what this regulation names.
+    reference: BS 7671 Reg 133.2.3
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5a20889c
+    question: When equipment is selected on its power characteristics, what must be taken into account?
+    answers:
+      - text: The load factor and normal service conditions
+        correct: true
+      - The ambient temperature and cable length
+      - The earth fault loop impedance and disconnection time
+      - The voltage drop and diversity
+    hint: Look at Section 133, under the heading for power.
+    explanation: Equipment chosen by power must suit the duty required, allowing for the **load factor** and ordinary working conditions.
+    reference: BS 7671 Reg 133.2.4
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-40eabc68
+    question: How may equipment that is not designed for the conditions at its location be used?
+    answers:
+      - text: With adequate further protection provided by the installation
+        correct: true
+      - With a note on the schedule of test results
+      - With the agreement of the supply distributor
+      - With a reduced current rating applied
+    hint: Look at Section 133, under the heading for conditions of installation.
+    explanation: Equipment can be used only if the finished installation gives it **extra protection** suited to the location.
+    reference: BS 7671 Reg 133.3
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e8425bae
+    question: Equipment must be selected so that it does not cause harmful effects on which of these?
+    answers:
+      - text: Other equipment and the supply
+        correct: true
+      - The building fabric
+      - The manufacturer's warranty
+      - The inspection records
+    hint: Look at Section 133, under the heading for prevention of harmful effects; Chapter 33 gives examples.
+    explanation: Equipment must not harm **other equipment or impair the supply** in normal service, including during switching operations.
+    reference: BS 7671 Reg 133.4
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-91cfea44
+    question: Where is the use of a new material that departs from the Regulations required to be recorded?
+    answers:
+      - text: On the appropriate electrical certification
+        correct: true
+      - In the installation's operating manual
+      - On a label at the origin
+      - In the designer's calculations only
+    hint: Look at Section 133, under the heading for new materials, and think about Part 6.
+    explanation: Where a new material or invention departs from BS 7671, safety must be at least equal and the use is recorded on the **electrical certification** specified in Part 6.
+    reference: BS 7671 Reg 133.5
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-772f0ab5
+    question: Which of these must be taken into account when installing electrical equipment?
+    answers:
+      - text: The manufacturer's instructions
+        correct: true
+      - The client's preferred layout
+      - The cheapest available method
+      - The age of the supply
+    hint: Look at Section 134, the first regulation on erection.
+    explanation: Good workmanship, proper materials and **the manufacturer's instructions** all apply when equipment is installed.
+    reference: BS 7671 Reg 134.1.1
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c65ee0be
+    question: The process of erection must not impair what, as determined under Section 133?
+    answers:
+      - text: The characteristics of the equipment
+        correct: true
+      - The colour of the cables
+      - The cost of the installation
+      - The layout of the drawings
+    hint: Look at Section 134, the second regulation on erection.
+    explanation: Characteristics chosen under Section 133 must **not be impaired** by the way equipment is erected, for example by damage during installation.
+    reference: BS 7671 Reg 134.1.2
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-95a6c392
+    question: Every electrical joint and connection must be of proper construction as regards which of these?
+    answers:
+      - text: Conductance, insulation, mechanical strength and protection
+        correct: true
+      - Colour, size, cost and appearance
+      - Voltage drop, diversity, rating and length
+      - Accessibility, labelling, testing and cost
+    hint: Look at Section 134, the regulation on joints and connections.
+    explanation: Joints and connections must suit the needs for **conductance, insulation, mechanical strength and protection**. The other lists mix in matters from different regulations.
+    reference: BS 7671 Reg 134.1.4
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-239c1c7d
+    question: Equipment must be installed so that which of these is not exceeded?
+    answers:
+      - text: The design temperatures
+        correct: true
+      - The maximum demand
+      - The prospective fault current
+      - The rated frequency
+    hint: Look at Section 134, the regulation on temperature.
+    explanation: Equipment is installed so the **design temperatures** are not exceeded; this ties the installation method to the assumptions of the design.
+    reference: BS 7671 Reg 134.1.5
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0561e1c5
+    question: Equipment likely to cause high temperatures or arcs must be placed or guarded to reduce the risk of what?
+    answers:
+      - text: Ignition of flammable materials
+        correct: true
+      - Interference with other circuits
+      - Voltage drop in the circuit
+      - Corrosion of the enclosure
+    hint: Look at Section 134, the regulation on high temperatures and arcs.
+    explanation: Such equipment is placed or guarded to **minimise the risk of ignition** of flammable materials near it. A guarded exposed hot part also prevents accidental contact that could injure people or livestock.
+    reference: BS 7671 Reg 134.1.6
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-429097d5
+    question: Where necessary for safety, what must be provided?
+    answers:
+      - text: Suitable warning signs or notices
+        correct: true
+      - A second isolating device
+      - A copy of the design calculations
+      - A spare protective device
+    hint: Look at Section 134, the regulation near the end of the erection group.
+    explanation: Where safety needs it, **warning signs or notices** must be provided, for example to warn of a hazard or an unusual arrangement.
+    reference: BS 7671 Reg 134.1.7
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6c31849d
+    question: Who must carry out initial verification of a new installation?
+    answers:
+      - text: Skilled persons competent to check compliance
+        correct: true
+      - The installation's designer only
+      - The person who will use the installation
+      - The supply distributor's engineer
+    hint: Look at Section 134, the regulation on initial verification.
+    explanation: Inspection and testing is carried out by **skilled persons** who are competent to check compliance, and certification then follows under Chapter 64.
+    reference: BS 7671 Reg 134.2.1
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-93a22994
+    question: Who must recommend when the first periodic inspection and test is due?
+    answers:
+      - text: The designer of the installation
+        correct: true
+      - The installer who built it
+      - The person ordering the work
+      - The local authority
+    hint: Look at Section 134, the second regulation on verification; Chapter 64 is cited.
+    explanation: The **designer** makes this recommendation, and should take the maintainability requirements of Chapter 34 into account.
+    reference: BS 7671 Reg 134.2.2
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e0d3fec1
+    question: Which of these is recommended for every electrical installation?
+    answers:
+      - text: Periodic inspection and testing
+        correct: true
+      - Replacement of the cables after a set number of years
+      - An annual thermographic survey
+      - A repeat of the initial verification each year
+    hint: Look at Section 135, the first regulation, and Chapter 65.
+    explanation: Every installation is recommended to have **periodic inspection and testing**, as set out in Chapter 65. The other options are not recommended by that regulation.
+    reference: BS 7671 Reg 135.1
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
