@@ -4200,3 +4200,297 @@ questions:
     difficulty: 2
     tags: [earthing-arrangements]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c59491ef
+    question: Which of these must be connected to the main earthing terminal?
+    answers:
+      - Neutral conductors of final circuits
+      - Line conductors at the origin
+      - text: Circuit protective conductors
+        correct: true
+      - Overhead earth wires of the distributor
+    hint: Look in Section 542, at the main earthing terminal.
+    explanation: The main earthing terminal joins the earthing conductor to the **circuit protective conductors**, the protective bonding conductors, any functional earthing conductors and any lightning protection bonding conductor. Neutral and line conductors are live conductors and are not connected to it.
+    reference: BS 7671 Reg 542.4.1
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a2f2f49b
+    question: How must the joint be made that lets the earthing conductor be disconnected for measuring earth resistance?
+    answers:
+      - It can be opened by hand using a thumb screw
+      - It is a padlocked link
+      - text: It can be opened only by using a tool
+        correct: true
+      - It is a plug and socket
+    hint: Look in Section 542, at the main earthing terminal and the means of disconnection.
+    explanation: A means of disconnection must be in an accessible position so the earth resistance can be measured. It may share a position with the main earthing terminal or bar, but any joint must be openable **only with a tool**, so it cannot be opened by accident.
+    reference: BS 7671 Reg 542.4.2
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8bd67214
+    question: What is the smallest copper-equivalent size of a protective conductor that is not part of a cable, conduit or trunking and has no mechanical protection?
+    answers:
+      - 2.5 mm²
+      - 1.5 mm²
+      - 6 mm²
+      - text: 4 mm²
+        correct: true
+    hint: Look at the start of Section 543, at the cross-sectional area of protective conductors.
+    explanation: Such a conductor must be at least **4 mm²** copper equivalent when it has no mechanical protection. The smaller figure of 2.5 mm² applies only where mechanical protection is provided.
+    reference: BS 7671 Reg 543.1.1
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-66864950
+    question: A protective conductor is common to several circuits and is selected from Table 54.7. Which line conductor does its size have to match?
+    answers:
+      - The smallest line conductor of the circuits
+      - text: The largest line conductor of the circuits
+        correct: true
+      - The line conductor of the first circuit
+      - The average of the line conductors
+    hint: Look at the regulation in Section 543 that deals with a protective conductor shared by circuits.
+    explanation: When the table is used, a shared protective conductor is sized from the **largest** line conductor of the circuits it serves. If the size is calculated instead, the most onerous fault current and operating time among the circuits are used.
+    reference: BS 7671 Reg 543.1.2
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7cd58e26
+    question: Up to what disconnection time does the adiabatic equation for protective conductor size apply?
+    answers:
+      - 0.4 s
+      - 1 s
+      - 10 s
+      - text: 5 s
+        correct: true
+    hint: Look at the note beside the formula in Section 543.
+    explanation: The note under the formula says it is an adiabatic equation, applicable for disconnection times not exceeding **5 s**. Beyond that time the heat is no longer assumed to stay in the conductor.
+    reference: BS 7671 Reg 543.1.3
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-12607bbc
+    question: Using Table 54.7, what is the minimum size of a copper protective conductor for a 25 mm² copper line conductor?
+    answers:
+      - 25 mm²
+      - 12.5 mm²
+      - text: 16 mm²
+        correct: true
+      - 10 mm²
+    hint: Look at Table 54.7 and find the row for the line conductor size.
+    explanation: For a line conductor above 16 mm² and up to 35 mm², the table gives a protective conductor of **16 mm²** when both are the same material. Half the line size (12.5 mm²) applies only above 35 mm².
+    reference: BS 7671 Reg 543.1.4
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-502b29ba
+    question: Which of these may be used as a protective conductor?
+    answers:
+      - A gas pipe
+      - A flexible metal conduit
+      - A support wire
+      - text: The armouring of a cable
+        correct: true
+    hint: Look at the list of permitted types in Section 543, and the regulation after it that rules some out.
+    explanation: A metal cable covering such as a screen or **armouring** (or the sheath) is one of the listed types. Gas pipes, flexible conduit and support wires are among the things that must not be selected.
+    reference: BS 7671 Reg 543.2.1
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-36a5add3
+    question: A metal busbar trunking enclosure is used as a protective conductor. What must it allow at each predetermined tap-off point?
+    answers:
+      - Fitting of an RCD
+      - text: Connection of other protective conductors
+        correct: true
+      - Measurement of loop impedance
+      - Disconnection of the enclosure by hand
+    hint: Look in Section 543, at the three requirements for switchgear and trunking enclosures.
+    explanation: Besides assured continuity and an adequate cross-sectional area, the enclosure must allow **other protective conductors to be connected** at every predetermined tap-off point.
+    reference: BS 7671 Reg 543.2.2
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b131d662
+    question: Which of these must not be selected as a protective conductor?
+    answers:
+      - The sheath of a cable
+      - Steel conduit
+      - text: An oil pipe
+        correct: true
+      - The armouring of a cable
+    hint: Look in Section 543, at what may not be chosen as a protective conductor.
+    explanation: Gas pipes and **oil pipes** are excluded, together with flexible or pliable conduit, support wires, other flexible metallic parts and parts under mechanical stress in normal service. Cable sheaths, armouring and conduit can be used if the other requirements are met.
+    reference: BS 7671 Reg 543.2.3
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-783da4b1
+    question: Up to what cross-sectional area must a protective conductor of the single-core, cable-core, common-enclosure or fixed-conductor types be copper?
+    answers:
+      - 6 mm²
+      - text: 10 mm²
+        correct: true
+      - 16 mm²
+      - 25 mm²
+    hint: Look in Section 543, at the material of protective conductors.
+    explanation: Protective conductors of those types with a cross-sectional area of **10 mm²** or less must be copper. Larger ones are not covered by this requirement.
+    reference: BS 7671 Reg 543.2.4
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-259ea059
+    question: Which of these may be the protective conductor of its own circuit, if its continuity and cross-sectional area are adequate?
+    answers:
+      - A flexible conduit
+      - text: The sheath of a mineral insulated cable
+        correct: true
+      - A gas pipe
+      - A support wire
+    hint: Look in Section 543, at metal coverings and enclosures used as protective conductors.
+    explanation: The metal covering of a cable, notably a **mineral insulated cable** sheath, metal trunking, ducting and conduit may be used if the continuity and cross-section requirements of Reg 543.2.2 are met. Flexible conduit, gas pipes and support wires are not allowed.
+    reference: BS 7671 Reg 543.2.5
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7b862899
+    question: Which of these is a requirement before an extraneous-conductive-part is used as a protective conductor?
+    answers:
+      - It is identified with green-and-yellow sleeving
+      - It has a cross-sectional area of at least 16 mm²
+      - It is insulated from the main earthing terminal
+      - text: Precautions are taken against its removal
+        correct: true
+    hint: Look in Section 543, at the conditions for using an extraneous-conductive-part.
+    explanation: Among the conditions, precautions must be taken against its **removal** unless compensatory measures are provided. Its size must follow Reg 543.1.1, not a fixed 16 mm², and it is not insulated from earth.
+    reference: BS 7671 Reg 543.2.6
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-266a0ad3
+    question: Conduit forms the protective conductor. How is the earthing terminal of an accessory connected to the earthing terminal of its box?
+    answers:
+      - Through the accessory fixing screws
+      - Through the metal faceplate
+      - By the conduit alone
+      - text: By a separate protective conductor
+        correct: true
+    hint: Look in Section 543, at protective conductors formed by conduit, trunking, ducting or cable armour.
+    explanation: The accessory terminal must be linked to the box terminal by a **separate protective conductor**. Relying on the fixing screws, faceplate or conduit alone is not enough.
+    reference: BS 7671 Reg 543.2.7
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-828bfb68
+    question: How is the circuit protective conductor of a ring final circuit normally run?
+    answers:
+      - As a single conductor to the furthest socket-outlet
+      - As a spur from the first socket-outlet
+      - As a ring with its ends connected to the neutral bar
+      - text: As a ring with both ends at the origin earthing terminal
+        correct: true
+    hint: Look in Section 543, at protective conductors in ring final circuits.
+    explanation: The protective conductor is run as a **ring**, each end going to the earthing terminal where the circuit starts. The exception is where a metal covering or enclosure holds all the conductors of the ring.
+    reference: BS 7671 Reg 543.2.9
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1514b287
+    question: Which of these must not act as a PEN conductor?
+    answers:
+      - A single-core cable
+      - A conductor of a multicore cable
+      - text: A separate metal enclosure for cable
+        correct: true
+      - A bare fixed conductor
+    hint: Look in Section 543, near the end of the list of protective conductor types.
+    explanation: A separate **metal enclosure**, such as conduit or trunking, must not serve as a PEN conductor.
+    reference: BS 7671 Reg 543.2.10
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-005fa583
+    question: Against which of these must a protective conductor be suitably protected?
+    answers:
+      - Overvoltage
+      - Overload current
+      - text: Mechanical deterioration
+        correct: true
+      - Electromagnetic interference
+    hint: Look in Section 543, at the protection and connections of protective conductors.
+    explanation: A protective conductor must be protected against **mechanical** and chemical deterioration and against electrodynamic effects. Overvoltage, overload and interference are not named.
+    reference: BS 7671 Reg 543.3.1
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-77867f38
+    question: What voltage rating must the covering of a protective conductor of up to 6 mm² have, if it is not part of a multicore cable?
+    answers:
+      - 300/500 V
+      - 600/1000 V
+      - text: 450/750 V
+        correct: true
+      - 230/400 V
+    hint: Look in Section 543, at the protection of small protective conductors.
+    explanation: Such a conductor needs a covering at least equal to that of a single-core non-sheathed cable rated **450/750 V**. Protective conductors in a multicore cable, and metal conduit or similar used as a protective conductor, are excepted.
+    reference: BS 7671 Reg 543.3.2
+    difficulty: 3
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ed8e5a35
+    question: Which of these may be inserted in a protective conductor?
+    answers:
+      - A single-pole switching device
+      - A fuse link
+      - A single-pole circuit-breaker
+      - text: A test joint that opens only with a tool
+        correct: true
+    hint: Look in Section 543, at switching devices in protective conductors.
+    explanation: Joints for test purposes may be inserted if they can be disconnected **only with a tool**. Switching devices are allowed only in the listed cases, such as a linked multipole device that does not break the protective conductor before the live conductors.
+    reference: BS 7671 Reg 543.3.3.101
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-daa10b1b
+    question: With electrical earth monitoring, what must not be wired in line with the protective conductor?
+    answers:
+      - A pressure connector
+      - text: An operating sensor or coil
+        correct: true
+      - A cable lug
+      - A copper link
+    hint: Look in Section 543, at the regulation that mentions earth monitoring.
+    explanation: No dedicated devices, such as operating **sensors or coils**, may be placed in series with the protective conductor.
+    reference: BS 7671 Reg 543.3.4
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c2921e31
+    question: Which of these may form a protective conductor for other equipment?
+    answers:
+      - The metal casing of a motor
+      - The frame of a luminaire
+      - The metal body of a boiler
+      - text: The metal sheath of a cable
+        correct: true
+    hint: Look in Section 543, at exposed-conductive-parts and the regulations they refer to.
+    explanation: An exposed-conductive-part of equipment, such as a motor casing, luminaire frame or boiler, must not be used as a protective conductor for other equipment. The exceptions are the types permitted in the earlier regulations of Section 543, which include the **metal sheath of a cable**.
+    reference: BS 7671 Reg 543.3.5
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-623fd7d0
+    question: What must every joint in metallic conduit be?
+    answers:
+      - Mechanically continuous and electrically isolated
+      - Watertight and mechanically continuous
+      - text: Mechanically and electrically continuous
+        correct: true
+      - Accessible and electrically isolated
+    hint: Look at the end of the connections regulations in Section 543.
+    explanation: Every joint in metallic conduit must be **mechanically and electrically continuous**, so the conduit can carry fault current where it serves as a protective conductor.
+    reference: BS 7671 Reg 543.3.6
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
