@@ -1610,3 +1610,325 @@ questions:
     difficulty: 3
     tags: [cable-ratings]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6cac9b7b
+    question: Which conductor is counted in the same way as a neutral conductor when the number of loaded conductors is found?
+    answers:
+      - text: PEN conductor
+        correct: true
+      - Circuit protective conductor
+      - Earthing conductor
+      - Main protective bonding conductor
+    hint: Look in Section 523, at the end of the regulation on the number of conductors to be considered.
+    explanation: A PEN conductor carries load current, so it is counted like a neutral. A conductor that only serves as a protective conductor carries no load current in normal service and is left out of the count.
+    reference: BS 7671 Reg 523.6.4
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1b94c8f6
+    question: On which frequency content are the Appendix 4 rating tables based?
+    answers:
+      - text: The fundamental frequency only
+        correct: true
+      - The fundamental frequency and the third harmonic
+      - The fundamental frequency and all triplen harmonics
+      - The fundamental frequency with a 33 % harmonic allowance
+    hint: Look in Section 523, at the regulation added for harmonics and the Appendix 4 tables.
+    explanation: The Appendix 4 values take **no account of harmonics**. Where harmonics are present the designer must allow for them separately; the tables do not do it.
+    reference: BS 7671 Reg 523.6.201
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7b527fb7
+    question: Non-twisted single-core copper cables run in parallel in trefoil need the special configuration when their cross-sectional area is greater than what?
+    answers:
+      - text: 50 mm²
+        correct: true
+      - 35 mm²
+      - 70 mm²
+      - 95 mm²
+    hint: Look in Section 523, at the regulation on conductors in parallel and its equal current sharing conditions.
+    explanation: For non-twisted single-core cables in trefoil or flat formation, the special groupings and spacings are needed above **50 mm²** in copper. The 70 mm² figure is the one given for aluminium.
+    reference: BS 7671 Reg 523.7
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9de682a3
+    question: Where heat dissipation varies along a cable route, the current-carrying capacity must suit which conditions?
+    answers:
+      - text: Each part of the route, taken separately
+        correct: true
+      - The average conditions over the whole route
+      - The conditions at the origin end
+      - The conditions at the load end
+    hint: Look in Section 523, at the regulation on variation of installation conditions along a route.
+    explanation: Each part of the route has to be considered for its own heat dissipation, so the capacity at each part must be appropriate for that part. An average over the whole route is not what the regulation asks for.
+    reference: BS 7671 Reg 523.8
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-89cdf3e5
+    question: In the absence of more precise information, what factor applies to the capacity of a cable surrounded by thermal insulation for 0.5 m or more, compared with Reference Method C?
+    answers:
+      - text: "0.5"
+        correct: true
+      - "0.75"
+      - "0.89"
+      - "0.3"
+    hint: Look in Section 523, at the regulation on cables in thermal insulation.
+    explanation: A single cable totally surrounded by insulation over 0.5 m or more is rated at **0.5 times** its capacity when clipped direct. For shorter lengths the capacity is reduced appropriately, using the derating factors in Appendix 4 for sizes up to 10 mm².
+    reference: BS 7671 Reg 523.9
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6f0d766f
+    question: Single-core armoured cables may be single-point bonded only when their conductors have a cross-sectional area exceeding what?
+    answers:
+      - text: 50 mm²
+        correct: true
+      - 25 mm²
+      - 35 mm²
+      - 70 mm²
+    hint: Look in Section 523, at the regulation on armoured single-core cables.
+    explanation: Solid bonding at both ends is the normal method. Bonding at one point is the alternative, and it is allowed for conductors exceeding **50 mm²** with a non-conducting outer sheath, with insulation at the unbonded ends.
+    reference: BS 7671 Reg 523.201
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6f08a397
+    question: What is the minimum cross-sectional area of a copper conductor in a sheathed cable for a lighting circuit?
+    answers:
+      - text: 1.0 mm²
+        correct: true
+      - 0.5 mm²
+      - 0.75 mm²
+      - 1.5 mm²
+    hint: Look in Section 524, at Table 52.3.
+    explanation: Table 52.3 sets **1.0 mm²** for copper in lighting and power circuits wired in sheathed or non-sheathed cables. The 0.5 mm² figure is for signalling and control circuits, and 0.75 mm² is for flexible cables.
+    reference: BS 7671 Reg 524.1
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-abf91722
+    question: In a polyphase circuit with copper line conductors, the neutral must be at least the size of the line conductors up to what line conductor size?
+    answers:
+      - text: 16 mm²
+        correct: true
+      - 10 mm²
+      - 25 mm²
+      - 35 mm²
+    hint: Look in Section 524, at the regulation on the neutral conductor.
+    explanation: For copper line conductors up to and including **16 mm²** the neutral is not smaller than the line conductors. The 25 mm² figure is the equivalent for aluminium.
+    reference: BS 7671 Reg 524.2.1
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d63071c9
+    question: The neutral may need to be larger when triplen harmonics exceed what proportion of the fundamental line current?
+    answers:
+      - text: 33 %
+        correct: true
+      - 15 %
+      - 25 %
+      - 50 %
+    hint: Look in Section 524, at the regulation on the neutral and harmonic content.
+    explanation: Above **33 %** triplen harmonic content an increase in the neutral cross-sectional area may be required. The 15 % figure belongs to the neutral rules in Section 523, not to this one.
+    reference: BS 7671 Reg 524.2.2
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-583ff2ed
+    question: A polyphase circuit has copper line conductors larger than 16 mm². What is the smallest size the reduced neutral may have?
+    answers:
+      - text: 16 mm²
+        correct: true
+      - 10 mm²
+      - 25 mm²
+      - 35 mm²
+    hint: Look in Section 524, at the regulation allowing a smaller neutral, and read all its conditions.
+    explanation: A reduced neutral must still be at least **16 mm²** in copper. It must also carry the expected maximum current including harmonics, and be protected against overcurrent.
+    reference: BS 7671 Reg 524.2.3
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-91dbcd0f
+    question: Under normal service, the voltage at fixed equipment must exceed a lower limit taken from which document?
+    answers:
+      - text: The product standard for the equipment
+        correct: true
+      - The supplier's declared voltage
+      - The cable manufacturer's data
+      - The standard for the protective device
+    hint: Look in Section 525, the first regulation on voltage drop.
+    explanation: The lower voltage limit comes from the **product standard** relevant to the equipment. It is not set by the supply declaration or by the cable.
+    reference: BS 7671 Reg 525.1
+    difficulty: 2
+    tags: [voltage-drop]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-381a9582
+    question: Fixed equipment has no product standard. What must the voltage at its terminals not impair?
+    answers:
+      - text: The safe functioning of the equipment
+        correct: true
+      - The energy efficiency of the equipment
+      - The service life of the equipment
+      - The output rating of the equipment
+    hint: Look in Section 525, at the regulation for equipment not covered by a product standard.
+    explanation: Without a product standard to give a limit, the terminal voltage must be such that the **safe functioning** of the equipment is not impaired.
+    reference: BS 7671 Reg 525.201
+    difficulty: 2
+    tags: [voltage-drop]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4c821b16
+    question: The voltage drop limit in Appendix 4 is applied between the origin of the installation and which point?
+    answers:
+      - text: A socket-outlet, or fixed equipment at its terminals
+        correct: true
+      - The terminals of the consumer unit
+      - The supply side of the main switch
+      - The load side of the circuit protective device
+    hint: Look in Section 525, at the regulation that points to Appendix 4 for the voltage drop limits.
+    explanation: The drop is measured from the origin, usually the supply terminals, to a **socket-outlet or fixed equipment at its terminals**. If it stays within the Appendix 4 limit, the earlier voltage requirements are deemed met.
+    reference: BS 7671 Reg 525.202
+    difficulty: 2
+    tags: [voltage-drop]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-11d8bbd5
+    question: A greater voltage drop is accepted for a motor while starting. What must be verified?
+    answers:
+      - text: The voltage variations are within the limits for the equipment
+        correct: true
+      - The starting current is below the device rating
+      - The cable is one size larger than calculated
+      - The motor has a reduced-voltage starter
+    hint: Look in Section 525, at the regulation on motors and equipment with high inrush currents.
+    explanation: The larger drop is accepted only if the voltage variations stay within the limits of the product standard or, without one, the manufacturer's recommendations.
+    reference: BS 7671 Reg 525.203
+    difficulty: 3
+    tags: [voltage-drop]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3bd3dadb
+    question: Which of these must every connection between conductors provide?
+    answers:
+      - text: Durable electrical continuity
+        correct: true
+      - Resistance to flame propagation
+      - Immunity from electromagnetic interference
+      - Insulation resistance of at least 1 MΩ
+    hint: Look in Section 526, at the first regulation on electrical connections.
+    explanation: Every connection must give **durable electrical continuity**, with adequate mechanical strength and protection. The other options are not what this regulation asks of a connection.
+    reference: BS 7671 Reg 526.1
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-83721c8b
+    question: Which of these must be taken into account when the means of connection is selected?
+    answers:
+      - text: How many wires make up the conductor, and their shape
+        correct: true
+      - The length of the circuit
+      - The rating of the protective device
+      - The colour of the sheath
+    hint: Look in Section 526, at the regulation on selecting the means of connection.
+    explanation: "The choice of connector depends on the conductor itself: its material and insulation, its cross-sectional area, the **number and shape of the wires**, and how many conductors are joined. It also depends on terminal temperature and on locking where there is vibration or thermal cycling."
+    reference: BS 7671 Reg 526.2
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cd60bc8f
+    question: A cable is connected to a bare busbar. Its insulation and sheath must be suitable for which of these?
+    answers:
+      - text: The highest temperature the busbar reaches in operation
+        correct: true
+      - The prospective fault current at the busbar
+      - The nominal voltage of the busbar
+      - The ambient temperature of the enclosure
+    hint: Look in Section 526, at the regulation on the temperature attained by a connection.
+    explanation: The cable's insulation and sheath must withstand the **highest operating temperature of the busbar** or bare conductor, so that heat from the connection does not damage it.
+    reference: BS 7671 Reg 526.4
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3a37ad33
+    question: A termination or joint in a live conductor may be made within which of these?
+    answers:
+      - text: A suitable accessory complying with its product standard
+        correct: true
+      - A wrapping of insulating tape
+      - A sleeve slid over the joint
+      - A cavity formed by combustible timber
+    hint: Look in Section 526, at the regulation listing where joints and terminations are made.
+    explanation: Joints and terminations must be inside an accessory or an equipment enclosure that complies with its product standard, or an enclosure formed with non-combustible building material, or a combination. Tape or a loose sleeve is not an enclosure.
+    reference: BS 7671 Reg 526.5
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-825ac9fe
+    question: What must there be none of, to an appreciable extent, on the connections of conductors?
+    answers:
+      - text: Mechanical strain
+        correct: true
+      - Thermal movement
+      - Voltage drop
+      - Moisture
+    hint: Look in Section 526, at the short regulation on strain at connections.
+    explanation: Connections must not be subject to appreciable **mechanical strain**, which could loosen them or damage the conductors over time.
+    reference: BS 7671 Reg 526.6
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-47497133
+    question: A connection is made inside an enclosure. Besides adequate mechanical protection, what must the enclosure give?
+    answers:
+      - text: Protection against relevant external influences
+        correct: true
+      - Protection against overload
+      - Protection against earth faults
+      - Protection against unauthorised access
+    hint: Look in Section 526, at the regulation on connections made in an enclosure.
+    explanation: The enclosure must give mechanical protection and protection against the **external influences** that apply where it is installed.
+    reference: BS 7671 Reg 526.7
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1788f26a
+    question: The sheath is removed from a cable's cores at the end of a trunking. How must the cores be dealt with?
+    answers:
+      - text: Enclosed as for any joint in a live conductor
+        correct: true
+      - Sleeved individually and left exposed
+      - Covered with insulating tape only
+      - Left open if inside the trunking
+    hint: Look in Section 526, at the regulation on bare cores and the one it refers to for enclosures.
+    explanation: Cores with the sheath removed, and non-sheathed cables at the end of conduit, ducting or trunking, must be enclosed in the same way as any termination or joint in a live conductor.
+    reference: BS 7671 Reg 526.8
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b809f55d
+    question: Which of these helps avoid the wires of a fine wire conductor separating at a connection?
+    answers:
+      - text: Using terminals suitable for the conductor
+        correct: true
+      - Increasing the terminal screw torque
+      - Using a larger enclosure
+      - Reducing the conductor's rated current
+    hint: Look in Section 526, at the regulation on multiwire and fine wire conductors.
+    explanation: The wires must not separate or spread, so either **suitable terminals** are used or the conductor ends are suitably treated. Tightening harder or changing the enclosure does not address it.
+    reference: BS 7671 Reg 526.9.1
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b5ee2a1b
+    question: With which type of terminal is tinning the whole end of a fine wire conductor not permitted?
+    answers:
+      - text: Screw terminals
+        correct: true
+      - Spring-clamp terminals
+      - Push-in terminals
+      - Insulation displacement terminals
+    hint: Look in Section 526, at the last regulation on multiwire and fine wire conductors.
+    explanation: Soldering the whole end of a multiwire, fine wire or very fine wire conductor is not permitted when **screw terminals** are used.
+    reference: BS 7671 Reg 526.9.2
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
