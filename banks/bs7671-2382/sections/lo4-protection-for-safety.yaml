@@ -2603,3 +2603,269 @@ questions:
     difficulty: 3
     tags: [overcurrent-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-90867dab
+    question: Chapter 44 deals with voltage and electromagnetic disturbances. The requirements of which other chapter apply as well?
+    answers:
+      - text: Chapter 43
+        correct: true
+      - Chapter 41
+      - Chapter 42
+      - Chapter 53
+    hint: Look at the scope at the start of Chapter 44.
+    explanation: The scope of Chapter 44 says Chapter 43 **still applies alongside** it. The two sets of requirements are added together, not swapped. The chapter is also not meant for public distribution or generation systems.
+    reference: BS 7671 Reg 440.1
+    difficulty: 1
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ede10702
+    question: Which of these events is covered by the requirements of Regulation 442.1?
+    answers:
+      - text: Loss of the neutral of the low voltage supply
+        correct: true
+      - A direct lightning strike to the structure
+      - An overload on a final circuit
+      - An earth fault on a final circuit in a TT system
+    hint: Look at the scope of Section 442.
+    explanation: Section 442 deals with temporary overvoltages. Its scope lists a high voltage fault to Earth at the substation, **loss of the supply neutral**, a line-to-neutral short-circuit in the installation and accidental earthing of a line conductor in an IT system. Lightning, overloads and ordinary final circuit earth faults are dealt with elsewhere.
+    reference: BS 7671 Reg 442.1
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-caf9fd39
+    question: Which piece of information on the high voltage system does Section 442 say is needed?
+    answers:
+      - text: The maximum level of earth fault current
+        correct: true
+      - The maximum demand of the transformer
+      - The prospective short-circuit current at the low voltage terminals
+      - The number of low voltage feeders
+    hint: Look at the general regulation opening Section 442.
+    explanation: The designer and installer of the substation need to know the quality of the system earthing, the **maximum earth fault current** and the resistance of the earthing arrangement. The other options are not in that list.
+    reference: BS 7671 Reg 442.1.1
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fb3a6c2b
+    question: In Section 442, which earthing arrangement does the symbol RB stand for?
+    answers:
+      - text: The low voltage system neutral
+        correct: true
+      - The transformer substation
+      - The installation's exposed-conductive-parts
+      - The high voltage system neutral
+    hint: Look at the list of symbols in Regulation 442.1.2 and Figure 44.1.
+    explanation: RB is the earth resistance at the **neutral point of the low voltage system**. RE belongs to the transformer substation and RA to the installation's own exposed-conductive-parts, which are easy to mix up.
+    reference: BS 7671 Reg 442.1.2
+    difficulty: 3
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-833a682b
+    question: When must the high voltage and low voltage earthing systems be interconnected?
+    answers:
+      - text: When the low voltage system lies entirely inside the area of the high voltage earth
+        correct: true
+      - When the two earthing systems are in proximity to each other
+      - When the low voltage system is a TT system
+      - When the substation supplies more than one building
+    hint: Look at the end of Regulation 442.2, after Figure 44.1.
+    explanation: Interconnection is the general method, but it is **required** when the low voltage system lies entirely inside the area of the high voltage earth. Being close to each other only means either interconnection or separation may be used.
+    reference: BS 7671 Reg 442.2
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b486b5f8
+    question: For an installation outside a global earthing system, which additional connection to Earth must be made?
+    answers:
+      - text: From the PEN conductor
+        correct: true
+      - From the line conductors
+      - From the exposed-conductive-parts of the substation
+      - From the transformer enclosure
+    hint: Look at the end of Regulation 442.2.1.
+    explanation: Outside a global earthing system, an additional connection is made between the **PEN conductor** and Earth. Within a global earthing system the interconnected local earths already prevent dangerous touch voltages.
+    reference: BS 7671 Reg 442.2.1
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b68be733
+    question: What is the permissible power frequency stress voltage on equipment when a high voltage earth fault goes on for more than 5 s?
+    answers:
+      - text: Uo + 250 V
+        correct: true
+      - Uo + 1200 V
+      - 1.45 x Uo
+      - √3 x Uo
+    hint: Look at Table 44.2.
+    explanation: Table 44.2 gives **Uo + 250 V** for a fault longer than 5 s. Uo + 1200 V is the figure for a fault of 5 s or less. The other two values are the stress voltages for neutral loss and for a line-to-neutral short-circuit, in other regulations.
+    reference: BS 7671 Reg 442.2.2
+    difficulty: 3
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ab34593a
+    question: For overvoltages from an earth fault in the high voltage system, who mainly carries responsibility for compliance?
+    answers:
+      - text: The substation installer, owner or operator
+        correct: true
+      - The low voltage system installer
+      - The designer of the low voltage installation
+      - The owner of the low voltage installation
+    hint: Look at Regulation 442.2.3.
+    explanation: Compliance mainly falls to the **substation installer, owner or operator**, working with the high voltage operator. For this reason the calculation of U1, U2 and Uf is normally not needed by the low voltage installer.
+    reference: BS 7671 Reg 442.2.3
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0db69a1f
+    question: When a three-phase TN or TT supply loses its neutral conductor, up to what value can the stress voltage on equipment rated for line-to-neutral voltage reach?
+    answers:
+      - text: √3 x Uo
+        correct: true
+      - 1.45 x Uo
+      - 2 x Uo
+      - Uo + 250 V
+    hint: Look at Regulation 442.3.
+    explanation: With the neutral lost, equipment rated for line-to-neutral voltage can be stressed with the line-to-line voltage, up to **√3 x Uo**. The 1.45 x Uo figure belongs to a line-to-neutral short-circuit.
+    reference: BS 7671 Reg 442.3
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8e1b0d41
+    question: Which event in an IT system with a distributed neutral can temporarily stress equipment rated for line-to-neutral voltage at the line-to-line voltage?
+    answers:
+      - text: Accidental earthing of a line conductor
+        correct: true
+      - Loss of the neutral conductor
+      - A short-circuit between a line conductor and the neutral
+      - A fault between two line conductors
+    hint: Look at Regulation 442.4.
+    explanation: When a line conductor in an IT system becomes **earthed by accident**, insulation and components rated for line-to-neutral voltage can be stressed at the line-to-line voltage. Loss of the neutral is the similar case for TN and TT systems.
+    reference: BS 7671 Reg 442.4
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-60d0aa7d
+    question: Following a line-to-neutral short-circuit in the installation, what can the voltage from the remaining lines to neutral reach for up to 5 s?
+    answers:
+      - text: 1.45 x Uo
+        correct: true
+      - √3 x Uo
+      - 1.2 x Uo
+      - 2 x Uo
+    hint: Look at Regulation 442.5.
+    explanation: The remaining lines can rise to **1.45 x Uo** relative to neutral, lasting as long as 5 s. The √3 x Uo figure applies to loss of the neutral and to accidental earthing in an IT system.
+    reference: BS 7671 Reg 442.5
+    difficulty: 3
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1ff6e6d0
+    question: For which overvoltages does Section 443 not specify protection requirements?
+    answers:
+      - text: Those from lightning striking, or landing near, the building
+        correct: true
+      - Those of atmospheric origin carried by the supply distribution system
+      - Those from lightning hitting the supply system itself
+      - Those due to switching by equipment in the installation
+    hint: Look at the opening regulation of Section 443.
+    explanation: Section 443 covers overvoltages arriving through the supply, even from lightning hitting the network itself, and switching overvoltages from the installation's own equipment. **Lightning on the building itself** is left to a separate risk assessment standard.
+    reference: BS 7671 Reg 443.1.1
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8c37cad9
+    question: In a low-risk installation, when may protection against transient overvoltages be left out?
+    answers:
+      - text: When the owner declares it unnecessary and accepts the risk
+        correct: true
+      - When the supply is by underground cable
+      - When the equipment is of overvoltage category II
+      - When an SPD is fitted upstream by the network operator
+    hint: Look at Regulation Group 443.4.
+    explanation: Where the consequences are not those listed, protection is still required **unless the owner declares it is not needed**, accepting the risk of damage and consequential loss. The type of supply or equipment category does not remove the requirement.
+    reference: BS 7671 Reg 443.4.1
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ac6f5798
+    question: Protection against switching overvoltages shall be considered for which of these?
+    answers:
+      - text: Motors
+        correct: true
+      - Resistive heating elements
+      - Incandescent lamps
+      - Isolating switches
+    hint: Look at Regulation 443.4.2.
+    explanation: Switching overvoltages come from equipment that is inductive or capacitive in nature, for example **motors**, transformers and capacitor banks. Resistive loads do not give the same effect.
+    reference: BS 7671 Reg 443.4.2
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5756fc95
+    question: On what basis is equipment energised from the low voltage installation placed in an overvoltage category?
+    answers:
+      - text: Its rated impulse voltage
+        correct: true
+      - Its rated insulation voltage
+      - Its rated short-time withstand current
+      - Its rated operational voltage
+    hint: Look at the start of Regulation Group 443.6.
+    explanation: Equipment is sorted into **overvoltage categories** by its rated impulse voltage, which supports insulation coordination (see Table 443.2). The other ratings are real but are not the basis of the categories.
+    reference: BS 7671 Reg 443.6.1
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8d1cc36d
+    question: What is the required rated impulse voltage for category III equipment in a 230/400 V installation?
+    answers:
+      - text: 4 kV
+        correct: true
+      - 2.5 kV
+      - 6 kV
+      - 1.5 kV
+    hint: Look at Table 443.2, in the row for the nominal voltage.
+    explanation: In the 230/400 V row, category III is **4 kV**. Category II is 2.5 kV, category IV is 6 kV and category I is 1.5 kV, so a neighbouring column is the usual mistake.
+    reference: BS 7671 Reg 443.6.2
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9504cf74
+    question: Which of these makes the effects of electromagnetic disturbances potentially more severe?
+    answers:
+      - text: Large metal loops
+        correct: true
+      - Cables of large cross-sectional area
+      - Power and data cables run in separate routes
+      - Equipment in earthed metal enclosures
+    hint: Look at the scope of Section 444.
+    explanation: The effects are potentially more severe where **large metal loops** exist, or where different wiring systems share common routes. The induced voltage depends on the size of the loop and the rate of change of current.
+    reference: BS 7671 Reg 444.1
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9f6640ea
+    question: Which of these is listed as a typical source of electromagnetic disturbances in an installation?
+    answers:
+      - text: Variable speed drives
+        correct: true
+      - Filament lamps
+      - Immersion heaters
+      - Smoke detectors
+    hint: Look at Regulation 444.4.1.
+    explanation: Frequency convertors and regulators, including **variable speed drives**, are on the list. Others include motors, welding machines, lifts and switchgear.
+    reference: BS 7671 Reg 444.4.1
+    difficulty: 1
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f2b384ee
+    question: Which measure is to be considered, where appropriate, to reduce the effects of electromagnetic interference?
+    answers:
+      - text: Installing line, neutral and protective conductors close together
+        correct: true
+      - Installing power and signal cables in a common route
+      - Installing line and neutral conductors in separate containment
+      - Omitting equipotential bonding between the systems
+    hint: Look at the list of measures in Regulation 444.4.2.1.
+    explanation: Running the power conductors **close together** keeps cable loop areas small. Separating power and signal cables, and installing an equipotential bonding network, are also listed.
+    reference: BS 7671 Reg 444.4.2.1
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
