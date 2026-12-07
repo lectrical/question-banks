@@ -78,3 +78,199 @@ questions:
     reference: BS 7671 Chapter 56
     tags: [safety-services]
     labels: [safety-services, paper-q12]
+  - id: q-747e248d
+    question: Which characteristic of an installation is assessed in line with Chapter 34?
+    answers:
+      - Compatibility of equipment
+      - Continuity of service
+      - text: Maintainability
+        correct: true
+      - External influences
+    hint: Regulation 301.1 lists each characteristic beside the chapter that covers it.
+    explanation: Chapter 34 deals with **maintainability**. Compatibility of equipment is Chapter 33, external influences Chapter 32 and continuity of service Chapter 36.
+    reference: BS 7671 Reg 301.1
+    difficulty: 2
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e149bbae
+    question: Which quantity must be determined so the design stays within thermal limits and admissible voltage drop?
+    answers:
+      - Prospective fault current
+      - Total connected load
+      - text: Maximum demand
+        correct: true
+      - Earth fault loop impedance
+    hint: Look at the first regulation of Chapter 31, on demand and diversity.
+    explanation: The **maximum demand** is determined, and diversity may be allowed for when doing so. The total connected load is tempting, but it ignores diversity and so can overstate the demand.
+    reference: BS 7671 Reg 311.1
+    difficulty: 1
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-81620f17
+    question: In a three-phase 4-wire AC arrangement, which conductor is by definition not a live conductor but still carries operating current?
+    answers:
+      - Neutral conductor
+      - Line conductor
+      - Protective conductor (PE)
+      - text: PEN conductor
+        correct: true
+    hint: Look at the figures for current-carrying conductors in AC circuits, and the text below Fig 3.5.
+    explanation: A **PEN conductor** combines neutral and protective functions, so by definition it is not counted as live, yet it carries the operating current. A neutral conductor is live. A PE conductor carries no operating current.
+    reference: BS 7671 Reg 312.1.1
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cce90130
+    question: How are PEL and PEM conductors in DC circuits regarded?
+    answers:
+      - As live conductors that carry operating current
+      - As live conductors that carry no operating current
+      - As protective conductors that carry no operating current
+      - text: As operating-current carriers that are not live conductors
+        correct: true
+    hint: Look at the note beneath the DC arrangements in Regulation 312.1.2.
+    explanation: PEL and PEM conductors carry operating current but are **not live conductors**. That is why a DC arrangement is described as 2-wire or 3-wire without counting them as live.
+    reference: BS 7671 Reg 312.1.2
+    difficulty: 3
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-11a4065c
+    question: What do the Regulations require of standby systems, as opposed to safety services?
+    answers:
+      - The requirements of Chapter 35
+      - The requirements of Chapter 56
+      - text: No particular requirements
+        correct: true
+      - The requirements of Chapter 46
+    hint: Look at the notes to Regulation 313.2.
+    explanation: The Regulations give **no particular requirements** for standby systems; the supply for them is simply assessed separately. Chapters 35 and 56 apply to safety services.
+    reference: BS 7671 Reg 313.2
+    difficulty: 2
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eba49d96
+    question: Which of these is a reason for dividing an installation into circuits?
+    answers:
+      - To lower the earth fault loop impedance of each circuit
+      - text: To avoid unwanted RCD tripping from protective conductor current
+        correct: true
+      - To reduce the prospective fault current at the origin
+      - To avoid the need for main protective bonding
+    hint: Regulation 314.1 gives a list of reasons; read it beside Chapter 43 and Chapter 46.
+    explanation: Splitting the installation keeps the standing protective conductor current on each RCD low, so it is less likely to trip when there is no fault. Division of circuits does not remove the need for bonding or alter the fault current at the origin.
+    reference: BS 7671 Reg 314.1
+    difficulty: 2
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5fc3773a
+    question: Parts of an installation needing separate control are given separate circuits. What else must be taken into account?
+    answers:
+      - The type of earthing at the origin
+      - The rating of the main switch
+      - text: The effect of any single protective device operating
+        correct: true
+      - The total length of each cable run
+    hint: Look at the general requirements for dividing an installation, Section 314.
+    explanation: The designer must think about what is lost when any **single protective device** operates, so that the other circuits are unaffected by a failure elsewhere.
+    reference: BS 7671 Reg 314.2
+    difficulty: 2
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fac8a8cc
+    question: The number of final circuits should help compliance with which chapter on current-carrying capacity of conductors?
+    answers:
+      - Chapter 51
+      - Chapter 53
+      - Chapter 54
+      - text: Chapter 52
+        correct: true
+    hint: Regulation 314.3 names the chapters on overcurrent protection, isolation and conductors.
+    explanation: Regulation 314.3 ties the number of circuits and points to Chapter 43 (overcurrent), Chapter 46 and Section 537 (isolation and switching) and **Chapter 52** (current-carrying capacity of conductors).
+    reference: BS 7671 Reg 314.3
+    difficulty: 2
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3bca4d09
+    question: Which of these characteristics of equipment must be assessed for harmful effects on other equipment or the supply?
+    answers:
+      - Prospective short-circuit current
+      - text: Starting currents
+        correct: true
+      - Nominal voltage
+      - Earth fault loop impedance
+    hint: Look at the list under Chapter 33, on compatibility.
+    explanation: "**Starting currents** are one of the characteristics listed, along with items such as harmonic currents, unbalanced loads and power factor. The other options are properties of the supply or circuit rather than of the equipment."
+    reference: BS 7671 Reg 331.1
+    difficulty: 2
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9cbf85f3
+    question: Which kind of requirement must all electrical equipment in an installation meet under Section 332?
+    answers:
+      - Ingress protection
+      - Insulation coordination
+      - text: Electromagnetic compatibility
+        correct: true
+      - Harmonic distortion limits
+    hint: Section 332 follows the one on compatibility of equipment, in Chapter 33.
+    explanation: All equipment must meet the relevant **electromagnetic compatibility (EMC)** requirements and comply with the EMC standard that applies to it.
+    reference: BS 7671 Reg 332.1
+    difficulty: 1
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-807e7eed
+    question: Which chapter gives measures to reduce induced voltage disturbances and electromagnetic interference?
+    answers:
+      - text: Chapter 44
+        correct: true
+      - Chapter 43
+      - Chapter 46
+      - Chapter 52
+    hint: Regulation 332.2 sends the designer to a chapter within Part 4.
+    explanation: The designer must consider such measures, which are given in **Chapter 44**. Chapter 43 covers overcurrent protection and Chapter 46 isolation and switching.
+    reference: BS 7671 Reg 332.2
+    difficulty: 2
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-524428f5
+    question: Who must be consulted when assessing the frequency and quality of maintenance an installation will receive?
+    answers:
+      - The distributor
+      - The equipment manufacturer
+      - The building control body
+      - text: The person or body responsible for operation or maintenance
+        correct: true
+    hint: Look at the start of Chapter 34.
+    explanation: The party **responsible for operating or maintaining** the installation is consulted, because they know the maintenance it will really receive. The distributor is consulted about equipment that affects the supply, which is a different matter.
+    reference: BS 7671 Reg 341.1
+    difficulty: 1
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-509fec9a
+    question: Which of these is a recognised source for safety services?
+    answers:
+      - A capacitor bank
+      - A transformer fed from the normal supply
+      - text: Primary cells
+        correct: true
+      - A second circuit from the normal distribution board
+    hint: Look at Chapter 35, on safety services.
+    explanation: Recognised sources are storage batteries, **primary cells**, generator sets independent of the normal supply, and a separate feeder that is effectively independent of the normal one. A source that depends on the normal supply fails with it.
+    reference: BS 7671 Reg 351.1
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3007296f
+    question: Which of these must be considered when assessing the need for continuity of service for a circuit?
+    answers:
+      - Choice of wiring system
+      - Size of the earthing conductor
+      - Provision of supplementary bonding
+      - text: Use of monitoring devices
+        correct: true
+    hint: Look at Chapter 36, which follows safety services.
+    explanation: The characteristics to consider include system earthing, selectivity of protective devices, number of circuits, multiple supplies and the **use of monitoring devices**.
+    reference: BS 7671 Reg 361.1
+    difficulty: 2
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
