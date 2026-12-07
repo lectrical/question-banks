@@ -2869,3 +2869,311 @@ questions:
     difficulty: 2
     tags: [voltage-disturbances-emc]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3e785738
+    question: Which type of conductor is banned after the origin of an installation?
+    answers:
+      - text: PEN conductor
+        correct: true
+      - Neutral conductor
+      - Circuit protective conductor
+      - Earthing conductor
+    hint: Look at Regulation 444.4.3.1 in Section 444.
+    explanation: A combined protective and neutral (**PEN**) conductor may not be installed beyond the origin. The note refers to the ESQCR, which prohibit PEN conductors in consumers' installations. Separate neutral and protective conductors are used instead.
+    reference: BS 7671 Reg 444.4.3.1
+    difficulty: 1
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7b2ea9fb
+    question: In a TN-C-S installation, what is required downstream of the origin to avoid neutral currents in the bonded structure?
+    answers:
+      - text: Separate neutral and protective conductors
+        correct: true
+      - A combined neutral and protective conductor
+      - A bypass bonding conductor
+      - An isolating transformer
+    hint: Look at Regulation 444.4.3.2 and Figure 44.5.
+    explanation: Downstream of the origin the neutral and protective conductors are kept **separate**, so neutral current cannot return through the structure. A bypass conductor and an isolating transformer belong to the TT arrangements in 444.4.4.
+    reference: BS 7671 Reg 444.4.3.2
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a6756e38
+    question: Where the whole low voltage installation including its transformer is operated only by the user, which system should be installed?
+    answers:
+      - text: TN-S
+        correct: true
+      - TN-C-S
+      - TT
+      - IT
+    hint: Look at Regulation 444.4.3.3 and Figure 44.6.
+    explanation: When the user operates everything, including the private supply transformer, a **TN-S** system is installed, as shown in Figure 44.6. This again avoids neutral conductor currents in the bonded structure.
+    reference: BS 7671 Reg 444.4.3.3
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8d34a6f6
+    question: What is the minimum cross-sectional area of copper for a bypass bonding conductor used with screened signal cables common to several buildings in a TT system?
+    answers:
+      - text: 16 mm²
+        correct: true
+      - 10 mm²
+      - 25 mm²
+      - 6 mm²
+    hint: Look at Regulation 444.4.4 and Figure 44.8.
+    explanation: The bypass conductor must be at least **16 mm²** copper or an equivalent size. Where the supply live conductors to any building exceed 35 mm², the size comes from Table 54.8 instead.
+    reference: BS 7671 Reg 444.4.4
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1bc75c95
+    question: How many points may the system be earthed at where a TN or TT installation has multiple-source power supplies?
+    answers:
+      - text: One point
+        correct: true
+      - Two points
+      - One point per source
+      - One point per building
+    hint: Look at Regulation 444.4.6 and Figures 44.9 and 44.10.
+    explanation: The system is earthed at **one point only**. Earthing at several points lets neutral current flow in the protective conductor, so the currents no longer sum to zero and a stray magnetic field results.
+    reference: BS 7671 Reg 444.4.6
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bdffffdd
+    question: In a TN system, which conductors must the multipole device switch when transferring to an alternative supply?
+    answers:
+      - text: Line conductors and neutral conductor, if any
+        correct: true
+      - Line conductors only
+      - Neutral conductor only
+      - Line and protective conductors
+    hint: Look at Regulation 444.4.7, Transfer of supply.
+    explanation: Transfer is by a multipole device that switches the **line conductors and the neutral, if any**. This prevents electromagnetic fields caused by stray currents in the supply system.
+    reference: BS 7671 Reg 444.4.7
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-005347ab
+    question: For signal and data links between buildings with separate equipotential bonding systems, which medium is preferred?
+    answers:
+      - text: Metal-free optical fibre cable
+        correct: true
+      - Screened twisted-pair cable
+      - Coaxial cable
+      - Armoured multicore cable
+    hint: Look at Regulation 444.4.9, Separate buildings.
+    explanation: Where buildings have separate bonding systems, **metal-free optical fibre** or other non-conducting links are preferred, so no metallic path carries fault or stray currents between them.
+    reference: BS 7671 Reg 444.4.9
+    difficulty: 1
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6985a6c7
+    question: Which standard is to be applied within a building for telecommunications bonding networks?
+    answers:
+      - text: BS EN 50310
+        correct: true
+      - BS EN 61558-2-1
+      - BS EN 62305
+      - BS EN 62368-1
+    hint: Look at the list of standards in Regulation 444.4.10.
+    explanation: Regulation 444.4.10 lists the standards for control, signalling and communication circuits inside buildings. **BS EN 50310** covers bonding networks. BS EN 62305 relates to lightning protection, and the 61558 and 62368 standards are mentioned for isolation transformers between buildings.
+    reference: BS 7671 Reg 444.4.10
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d2d4d796
+    question: To which point must all protective and functional earthing conductors within a single building be connected?
+    answers:
+      - text: The main earthing terminal
+        correct: true
+      - The nearest earthing busbar
+      - The earth electrode
+      - The origin of the supply
+    hint: Look at Regulation 444.5.1.1, Within a single building.
+    explanation: The conductors are connected to the **main earthing terminal**, as Regulation 542.4.1 requires, unless legislation or Part 7 precludes it.
+    reference: BS 7671 Reg 444.5.1.1
+    difficulty: 1
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-773e81be
+    question: Which regulation sets the earthing requirements for data links joining several buildings?
+    answers:
+      - text: 542.1.3.3
+        correct: true
+      - 542.4.1
+      - "544.1"
+      - "528.1"
+    hint: Look at Regulation 444.5.1.2, Between buildings.
+    explanation: Regulation **542.1.3.3** sets the requirements for both protective and functional earthing between buildings. Regulation 542.4.1 deals with connection within a single building.
+    reference: BS 7671 Reg 444.5.1.2
+    difficulty: 3
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9769be74
+    question: What must be done when the screens of signal or data cables are earthed?
+    answers:
+      - text: Restrict power-system fault current in the screens
+        correct: true
+      - Insulate the screens from the bonding network
+      - Earth the screens at one end only
+      - Use screens of at least 16 mm²
+    hint: Look at the list in Regulation 444.5.2.
+    explanation: Care is needed to **limit fault current from the power system flowing through screens and cores** of signal or data cables. Screens of cables are normally bonded to the common bonding network unless safety requires otherwise.
+    reference: BS 7671 Reg 444.5.2
+    difficulty: 3
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a372fae9
+    question: What is the minimum round diameter of a copper bonding ring network conductor?
+    answers:
+      - text: 8 mm
+        correct: true
+      - 6 mm
+      - 10 mm
+      - 12 mm
+    hint: Look at Regulation 444.5.3 for minimum nominal dimensions.
+    explanation: A round bonding ring network conductor is at least **8 mm** in diameter. A flat conductor must be at least 25 mm x 3 mm.
+    reference: BS 7671 Reg 444.5.3
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5ed8aadc
+    question: Which of these must be connected to the equipotential bonding network?
+    answers:
+      - text: Functional earthing conductors of antenna systems
+        correct: true
+      - Cable sheaths of extra-low voltage lighting
+      - Exposed-conductive-parts of Class II equipment
+      - Metal pipes of an unrelated plumbing system
+    hint: Look at the list in Regulation 444.5.3.1.
+    explanation: The list includes metallic containment, screens and armouring of data cables, the earthed pole of DC supplies to ICT equipment, functional earthing conductors (including those of **antenna systems**) and protective conductors.
+    reference: BS 7671 Reg 444.5.3.1
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-483249cc
+    question: What should be considered where an earthing busbar is installed to support the bonding network of a significant amount of ICT equipment?
+    answers:
+      - text: A ring bonding conductor or a mesh bonding network
+        correct: true
+      - A star network of unscreened conductors
+      - A separate earth electrode for each cabinet
+      - Omitting the main earthing terminal connection
+    hint: Look at Regulation 444.5.7.1 and Annex A444 Figure A444.2.
+    explanation: Consideration is given to a **ring conductor or mesh network** for bonding. The busbar extends the main earthing terminal so ICT equipment connects by the shortest practicable route.
+    reference: BS 7671 Reg 444.5.7.1
+    difficulty: 3
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1991950f
+    question: What is the minimum copper cross-sectional area of an earthing busbar for a supply rated at 200 A per phase or above?
+    answers:
+      - text: 50 mm²
+        correct: true
+      - 25 mm²
+      - 35 mm²
+      - 70 mm²
+    hint: Look at Regulation 444.5.7.2.
+    explanation: With a supply of 200 A per phase or above the busbar is at least **50 mm²** copper. For smaller supplies the size is selected from Table 54.8.
+    reference: BS 7671 Reg 444.5.7.2
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-233a1b1f
+    question: Which regulations apply to Band I and Band II cables sharing the same cable management system or route?
+    answers:
+      - text: 528.1 and 528.2
+        correct: true
+      - 442.1 and 442.2
+      - 543.1 and 543.2
+      - 444.4.1 and 444.4.2
+    hint: Look at Regulation 444.6.1, General.
+    explanation: Such cables are installed according to Regulations **528.1 and 528.2**. Safety and EMC may need different segregation, and the design must satisfy both.
+    reference: BS 7671 Reg 444.6.1
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4e99f878
+    question: What is the minimum distance between ICT cables and discharge or neon lamps?
+    answers:
+      - text: 130 mm
+        correct: true
+      - 50 mm
+      - 100 mm
+      - 300 mm
+    hint: Look at Regulation 444.6.2, Equipment.
+    explanation: The minimum distance is **130 mm**. Low energy lamps (cfl) are treated as gas discharge sources for this purpose.
+    reference: BS 7671 Reg 444.6.2
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8438f39d
+    question: Where damage from a drop in voltage is unlikely to cause danger, which action is acceptable?
+    answers:
+      - text: Verify with the responsible person that the damage is an acceptable risk
+        correct: true
+      - Fit an overvoltage protective device
+      - Ignore the possibility of damage
+      - Install a residual current device
+    hint: Look at Regulation 445.1.1.
+    explanation: Either precautions against the damage are provided, or it is verified, **in consultation with the person responsible for the installation**, that the damage is an acceptable risk.
+    reference: BS 7671 Reg 445.1.1
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0b8ec76d
+    question: When may a time delay be incorporated in an undervoltage protective device?
+    answers:
+      - text: When a brief loss of voltage is safe for the equipment
+        correct: true
+      - When the equipment is a motor
+      - When the supply is TT
+      - When the device is a contactor
+    hint: Look at Regulation 445.1.2.
+    explanation: A suitable delay may be used if the equipment allows a **brief reduction or loss of voltage without danger**.
+    reference: BS 7671 Reg 445.1.2
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d5054df8
+    question: What must a contactor's delay in opening or closing again never prevent?
+    answers:
+      - text: Instantaneous disconnection by a control or protective device
+        correct: true
+      - Starting of the motor
+      - Operation of the undervoltage relay
+      - Reclosure after a fault
+    hint: Look at Regulation 445.1.3.
+    explanation: A contactor delay must not prevent **instantaneous disconnection** by a control or protective device.
+    reference: BS 7671 Reg 445.1.3
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-565ff18f
+    question: With what must the characteristics of an undervoltage protective device be compatible?
+    answers:
+      - text: The starting and use requirements of the protected equipment
+        correct: true
+      - The maximum prospective fault current
+      - The earthing arrangement of the supply
+      - The cable current-carrying capacity
+    hint: Look at Regulation 445.1.4.
+    explanation: They must suit the **starting and use requirements of the equipment** protected, as stated in the relevant British or Harmonized Standard.
+    reference: BS 7671 Reg 445.1.4
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-553f60e8
+    question: When must the reclosure of a protective device not be automatic?
+    answers:
+      - text: When reclosure is likely to cause danger
+        correct: true
+      - When the device is rated above 100 A
+      - When the supply is single-phase
+      - When the circuit supplies lighting
+    hint: Look at Regulation 445.1.5.
+    explanation: Where reclosure could cause danger it must **not be automatic**.
+    reference: BS 7671 Reg 445.1.5
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
