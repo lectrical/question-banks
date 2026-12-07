@@ -476,3 +476,255 @@ questions:
     difficulty: 3
     tags: [common-rules-identification]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b37cd052
+    question: Which marking is added at the terminations of an insulated PEN conductor that is green-and-yellow throughout its length?
+    answers:
+      - text: Blue
+        correct: true
+      - Grey
+      - Black
+      - Brown
+    hint: Look at Regulation 514.4.3, PEN conductor.
+    explanation: A PEN conductor can be green-and-yellow throughout with **blue** markings at its terminations, or blue throughout with green-and-yellow markings there. The other colours are not used for this marking.
+    reference: BS 7671 Reg 514.4.3
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a299356d
+    question: How may a bare conductor be identified where identification is necessary?
+    answers:
+      - text: With a sleeve of the colour from Table 51
+        correct: true
+      - With a numbered cable tie
+      - With an engraved label on the enclosure
+      - With a coloured cable gland
+    hint: Look at Regulation 514.4.6, bare conductors.
+    explanation: Where a bare conductor needs identifying, a tape, sleeve or disc of the colour given in Table 51, or paint of that colour, is applied to it. Labels and glands on the enclosure do not identify the conductor itself.
+    reference: BS 7671 Reg 514.4.6
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e6da8ea1
+    question: Which unattached numerals must be underlined when conductors are identified by numbers?
+    answers:
+      - text: 6 and 9
+        correct: true
+      - 1 and 7
+      - 3 and 8
+      - 0 and 8
+    hint: Look at Regulation 514.5.1, lettering and numbering systems.
+    explanation: The numerals **6 and 9** look alike when upside down, so an unattached 6 or 9 is underlined to avoid confusion.
+    reference: BS 7671 Reg 514.5.1
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-384483f7
+    question: A conductor with green-and-yellow identification may be numbered only for what purpose?
+    answers:
+      - text: Circuit identification
+        correct: true
+      - Phase sequence identification
+      - Polarity identification
+      - Function identification
+    hint: Look at Regulation 514.5.2, protective conductor.
+    explanation: Green-and-yellow conductors are not numbered, except to show which **circuit** they belong to.
+    reference: BS 7671 Reg 514.5.2
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-80ad0eaa
+    question: Which number is reserved for the neutral or midpoint conductor when conductors are numbered?
+    answers:
+      - text: "0"
+        correct: true
+      - "1"
+      - "2"
+      - "10"
+    hint: Look at Regulation 514.5.4, numeric identification.
+    explanation: When numbers are used, **0** is kept for the neutral or midpoint conductor.
+    reference: BS 7671 Reg 514.5.4
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c09414f6
+    question: Which of these needs no identification by colour or marking?
+    answers:
+      - text: Concentric conductors of cables
+        correct: true
+      - Insulated neutral conductors
+      - Insulated protective conductors
+      - Line conductors of three-phase circuits
+    hint: Look at Regulation 514.6.1, where identification is not required.
+    explanation: Concentric conductors of cables are in the list that needs no colour or marking. Insulated neutral, protective and line conductors are identified as set out in Table 51.
+    reference: BS 7671 Reg 514.6.1
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c5663b99
+    question: A protective device must be arranged and identified so that a person can easily recognise what?
+    answers:
+      - text: The circuit it protects
+        correct: true
+      - The rated current of the circuit
+      - The manufacturer of the device
+      - The breaking capacity of the device
+    hint: Look at Regulation 514.8.1, identification of protective devices.
+    explanation: The arrangement and labelling must make it easy to tell which **circuit** the device protects.
+    reference: BS 7671 Reg 514.8.1
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a20c51fd
+    question: Which of these must a diagram, chart or table for the installation indicate?
+    answers:
+      - text: The type and composition of each circuit
+        correct: true
+      - The measured insulation resistance of each circuit
+      - The date each circuit was installed
+      - The name of the contractor for each circuit
+    hint: Look at Regulation 514.9.1, diagrams and charts.
+    explanation: The information must show the type and composition of each circuit, such as the points served, the number and size of conductors and the wiring type. It also covers the devices for protection, isolation and switching. Test results and installation dates are not in the list.
+    reference: BS 7671 Reg 514.9.1
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7fcd1310
+    question: For which installation need the requirement for a diagram, chart or table not be applied?
+    answers:
+      - text: Domestic premises whose initial verification certificate was issued with the Appendix 6 guidance
+        correct: true
+      - Commercial premises with a single distribution board
+      - Domestic premises with a three-phase supply
+      - Any installation with fewer than six circuits
+    hint: Look at the last paragraph of Regulation 514.9.1.
+    explanation: Domestic and similar installations are exempt once the initial verification certificate, with its Appendix 6 guidance, has gone to whoever ordered the work.
+    reference: BS 7671 Reg 514.9.1
+    difficulty: 3
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1991fc8d
+    question: Above what nominal voltage to earth must a warning notice be visible before access to live parts, where such a voltage would not be expected?
+    answers:
+      - text: 230 V
+        correct: true
+      - 120 V
+      - 400 V
+      - 50 V
+    hint: Look at Regulation 514.10.1, warning of voltage.
+    explanation: The notice is needed where a nominal voltage **exceeding 230 V** to earth is present but would not normally be expected. It must warn of the maximum voltage to earth.
+    reference: BS 7671 Reg 514.10.1
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8c775628
+    question: When must a warning notice be fixed because of the isolation arrangements?
+    answers:
+      - text: Where live parts cannot be isolated by a single device
+        correct: true
+      - Where a main switch isolates every live part
+      - Where equipment is supplied through a fuse
+      - Where a distribution board has a spare way
+    hint: Look at Regulation 514.11.1, warning notice for isolation.
+    explanation: A durable notice is needed in each position where live parts cannot all be isolated by one device. Where one device isolates everything, this notice is not needed.
+    reference: BS 7671 Reg 514.11.1
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b3550017
+    question: Where must the notice about periodic inspection and testing be fixed?
+    answers:
+      - text: At or near the relevant distribution board
+        correct: true
+      - At the meter position
+      - At the main earthing terminal
+      - At the earth electrode
+    hint: Look at Regulation 514.12.1, periodic inspection notice.
+    explanation: The notice sits somewhere prominent, beside the distribution board concerned. It is durable and its lettering is indelible.
+    reference: BS 7671 Reg 514.12.1
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7b0c9a0a
+    question: At which point must a Safety Electrical Connection notice be fixed?
+    answers:
+      - text: The connection of a bonding conductor to an extraneous-conductive-part
+        correct: true
+      - The connection of a circuit protective conductor to a socket-outlet
+      - The terminals of the main switch
+      - The connection of a line conductor to a protective device
+    hint: Look at Regulation 514.13.1, notice for earthing and bonding connections.
+    explanation: Every point where a bonding conductor joins an extraneous-conductive-part needs the notice. So does each earth electrode connection, and a main earthing terminal kept apart from the switchgear.
+    reference: BS 7671 Reg 514.13.1
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0ada1eca
+    question: What must the notice say about protective bonding conductors in an earth-free location?
+    answers:
+      - text: They must not be connected to earth
+        correct: true
+      - They must be tested every year
+      - They must be connected to the main earthing terminal
+      - They must be doubled in size
+    hint: Look at Regulation 514.13.2, notice for earth-free bonding (see 418.2.5 and 418.3).
+    explanation: In such a location the bonding conductors must **not be connected to earth**. The notice also warns that equipment with earthed exposed-conductive-parts must not be brought in.
+    reference: BS 7671 Reg 514.13.2
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e1f34ad6
+    question: An installation has an additional source of supply. At which location must a warning notice be affixed?
+    answers:
+      - text: A remote meter position
+        correct: true
+      - Every socket-outlet
+      - The earth electrode
+      - Each lighting point
+    hint: Look at Regulation 514.15.1, alternative or additional sources of supply.
+    explanation: Notices go at the origin, at a meter position away from the origin, at the board the sources feed, and at every point of isolation.
+    reference: BS 7671 Reg 514.15.1
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bc3c674b
+    question: What must be shown by an information notice beside a distribution board?
+    answers:
+      - text: The presence of SPDs
+        correct: true
+      - The presence of RCDs
+      - The presence of AFDDs
+      - The presence of an alternative supply
+    hint: Look at Regulation 514.16.1, notice about SPDs.
+    explanation: The notice shows that **SPDs** are installed. Domestic and similar installations can do without it where the initial verification certificate records the information.
+    reference: BS 7671 Reg 514.16.1
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0d9edd42
+    question: Electrical equipment must be selected and erected to avoid harmful influence between the electrical installation and what?
+    answers:
+      - text: Any non-electrical installations envisaged
+        correct: true
+      - The distributor's network
+      - Other electrical installations nearby
+      - Extraneous-conductive-parts
+    hint: Look at Regulation 515.1, mutual detrimental influence.
+    explanation: The regulation is about harmful influence between the electrical installation and **non-electrical installations** that are envisaged.
+    reference: BS 7671 Reg 515.1
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a257d078
+    question: Equipment of different voltages shares one enclosure. What must be done where necessary?
+    answers:
+      - text: Equipment of each voltage is effectively segregated
+        correct: true
+      - Each voltage group is given a separate earth electrode
+      - A warning notice is fixed to each group
+      - All the equipment is supplied through one protective device
+    hint: Look at Regulation 515.2, equipment in a common assembly.
+    explanation: Within a shared switchboard, cubicle or control desk, each type of current or voltage is kept apart, or **segregated**, so that they do not interfere with each other.
+    reference: BS 7671 Reg 515.2
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
