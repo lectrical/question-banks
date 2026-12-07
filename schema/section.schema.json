@@ -4,44 +4,144 @@
   "title": "Lectrical Learn section file",
   "description": "One section's questions. Exactly one answer per question must be correct; the validator checks rules JSON Schema can't, such as unique ids and image files.",
   "type": "object",
-  "required": ["section", "questions"],
+  "required": [
+    "section",
+    "questions"
+  ],
   "additionalProperties": false,
   "properties": {
-    "section": { "$ref": "#/$defs/kebab" },
-    "questions": { "type": "array", "items": { "$ref": "#/$defs/question" } }
+    "section": {
+      "$ref": "#/$defs/kebab"
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/question"
+      }
+    }
   },
   "$defs": {
-    "kebab": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
-    "nonEmpty": { "type": "string", "pattern": "\\S" },
+    "kebab": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "nonEmpty": {
+      "type": "string",
+      "pattern": "\\S"
+    },
     "answer": {
       "oneOf": [
-        { "$ref": "#/$defs/nonEmpty", "description": "A wrong answer." },
+        {
+          "$ref": "#/$defs/nonEmpty",
+          "description": "A wrong answer."
+        },
         {
           "type": "object",
-          "required": ["text"],
+          "required": [
+            "text"
+          ],
           "additionalProperties": false,
           "properties": {
-            "text": { "$ref": "#/$defs/nonEmpty" },
-            "correct": { "type": "boolean" }
+            "text": {
+              "$ref": "#/$defs/nonEmpty"
+            },
+            "correct": {
+              "type": "boolean"
+            }
           }
         }
       ]
     },
     "question": {
       "type": "object",
-      "required": ["question", "answers"],
+      "required": [
+        "question",
+        "answers"
+      ],
       "additionalProperties": false,
       "properties": {
-        "id": { "type": "string", "pattern": "^q-[0-9a-f]{8}$", "description": "Never change or reuse. Leave out on new questions and run the validator with --fix-ids." },
-        "question": { "$ref": "#/$defs/nonEmpty" },
-        "image": { "type": "string", "pattern": "\\.(png|jpe?g|webp)$" },
-        "answers": { "type": "array", "minItems": 2, "maxItems": 6, "items": { "$ref": "#/$defs/answer" } },
-        "keep_order": { "type": "boolean" },
-        "hint": { "type": "string" },
-        "explanation": { "type": "string" },
-        "reference": { "type": "string" },
-        "difficulty": { "enum": [1, 2, 3] },
-        "tags": { "type": "array", "items": { "type": "string" } }
+        "id": {
+          "type": "string",
+          "pattern": "^q-[0-9a-f]{8}$",
+          "description": "Never change or reuse. Leave out on new questions and run the validator with --fix-ids."
+        },
+        "question": {
+          "$ref": "#/$defs/nonEmpty"
+        },
+        "image": {
+          "type": "string",
+          "pattern": "\\.(png|jpe?g|webp)$"
+        },
+        "answers": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 6,
+          "items": {
+            "$ref": "#/$defs/answer"
+          }
+        },
+        "keep_order": {
+          "type": "boolean"
+        },
+        "hint": {
+          "type": "string"
+        },
+        "explanation": {
+          "type": "string"
+        },
+        "reference": {
+          "type": "string"
+        },
+        "difficulty": {
+          "enum": [
+            1,
+            2,
+            3
+          ]
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Topic and skill ids from bank.yaml."
+        },
+        "labels": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "The author's own notes, never shown to learners, like claude-draft."
+        },
+        "further": {
+          "type": "array",
+          "description": "Further learning links, opened only if they are plain https.",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "title",
+              "url"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "video",
+                  "website"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https://"
+              }
+            }
+          }
+        }
       }
     }
   }

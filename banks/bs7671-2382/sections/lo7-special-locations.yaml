@@ -3,15 +3,16 @@ questions:
   - id: q-f03894b7
     question: In a bathroom, how far does zone 2 extend horizontally beyond the edge of zone 1?
     answers:
-      - text: '0.6 m'
+      - text: 0.6 m
         correct: true
-      - '1.2 m'
-      - '2.25 m'
-      - '3.0 m'
+      - 1.2 m
+      - 2.25 m
+      - 3.0 m
     hint: 2.25 m is a height, not a width.
     explanation: Zone 2 extends **0.6 m** horizontally from the boundary of zone 1.
     reference: BS 7671 Section 701
-    tags: [bathrooms, zones, paper-q46]
+    tags: [bathrooms]
+    labels: [bathrooms, zones, paper-q46]
   - id: q-c747ee4d
     question: On a construction site, what does ACS mean in relation to devices for isolation?
     answers:
@@ -23,31 +24,34 @@ questions:
     hint: It is the site distribution equipment.
     explanation: An **ACS (assembly for construction sites)** contains the devices for isolation and switching of the site supply.
     reference: BS 7671 Section 704
-    tags: [construction-sites, paper-q47]
+    tags: [construction-agricultural]
+    labels: [construction-sites, paper-q47]
   - id: q-d48fa8d4
     question: An SWA cable is buried directly in the ground under pitches on a caravan park. What is the usual minimum depth?
     answers:
-      - '0.3 m'
-      - '0.45 m'
-      - text: '0.6 m'
+      - 0.3 m
+      - 0.45 m
+      - text: 0.6 m
         correct: true
-      - '1.0 m'
+      - 1.0 m
     hint: Tent pegs and ground anchors go into pitches.
     explanation: Buried cables on caravan parks should be at least **0.6 m** deep. Cables that run under pitches also need extra protection, because of tent pegs and ground anchors.
     reference: BS 7671 Reg 708.521.7.2
-    tags: [caravan-parks, paper-q48]
+    tags: [other-special-locations]
+    labels: [caravan-parks, paper-q48]
   - id: q-51a3f735
     question: How far, horizontally, must a BS 1363 socket-outlet be from the boundary of zone 1 in a bathroom?
     answers:
-      - '0.6 m'
-      - '1.5 m'
-      - text: '2.5 m'
+      - 0.6 m
+      - 1.5 m
+      - text: 2.5 m
         correct: true
-      - '3.0 m'
+      - 3.0 m
     hint: The 18th Edition reduced this from 3 m.
     explanation: Socket-outlets other than shaver supply units must be **at least 2.5 m** horizontally from the boundary of zone 1.
     reference: BS 7671 Reg 701.512.3
-    tags: [bathrooms, socket-outlets, paper-q49]
+    tags: [bathrooms]
+    labels: [bathrooms, socket-outlets, paper-q49]
   - id: q-6fdc1a33
     question: Which statutory regulations forbid using a PME earthing terminal to supply a caravan?
     answers:
@@ -59,7 +63,8 @@ questions:
     hint: These regulations govern the distributor.
     explanation: The **ESQCR** prohibit connecting a PME earthing facility to a caravan or boat.
     reference: ESQCR 2002 Reg 9(4); BS 7671 Section 708
-    tags: [caravans, pme, paper-q50]
+    tags: [other-special-locations]
+    labels: [caravans, pme, paper-q50]
   - id: q-37873cbd
     question: Which protective measure against electric shock may be used for final circuits on an exhibition stand?
     answers:
@@ -71,16 +76,18 @@ questions:
     hint: The measures for skilled-person-only locations are not allowed.
     explanation: Obstacles, placing out of reach, non-conducting locations and earth-free bonding are not permitted. **Automatic disconnection (Section 411)** is used.
     reference: BS 7671 Section 711
-    tags: [exhibitions, paper-q51]
+    tags: [other-special-locations]
+    labels: [exhibitions, paper-q51]
   - id: q-df41bdf9
     question: A street light column has a 4 mm² supply neutral connected straight to the distributor's PME network. What is the smallest earthing conductor allowed?
     answers:
-      - '2.5 mm²'
-      - '4.0 mm²'
-      - text: '6.0 mm²'
+      - 2.5 mm²
+      - 4.0 mm²
+      - text: 6.0 mm²
         correct: true
-      - '10.0 mm²'
+      - 10.0 mm²
     hint: There is a fixed minimum for supply neutrals up to 10 mm².
     explanation: On a PME supply the earthing conductor may carry neutral current if the supply neutral breaks. For supply neutrals up to **10 mm²**, it must be at least **6 mm²** copper. Larger neutrals use Table 54.8.
     reference: BS 7671 Reg 714.411.203
-    tags: [outdoor-lighting, pme, paper-q52]
+    tags: [other-special-locations]
+    labels: [outdoor-lighting, pme, paper-q52]

@@ -38,6 +38,40 @@ sections:                  # the order here is the display order
 
 A section that only groups other sections can leave out `file`.
 
+### Topics, skills and weights
+
+```yaml
+topics:                    # what questions are about
+  - id: rcd-protection
+    title: RCD protection
+    weight: 5              # optional, 1 to 5; leave out for 3
+    children:              # optional, one level only
+      - id: rcd-types
+        title: Types of RCD   # takes its parent's weight unless it has its own
+skills:                    # what a question asks the learner to do; no weight
+  - id: table-lookup
+    title: Finding a value in a table
+```
+
+- A question names topic and skill ids in `tags`. When a bank has topics or
+  skills, every tag must be one of them.
+- A question with a heavier topic comes up more often in practice and mock
+  tests. With several topics, the heaviest counts.
+
+### Section shares
+
+```yaml
+sections:
+  - id: lo4-protection-for-safety
+    title: LO4 Protection for safety
+    file: sections/lo4-protection-for-safety.yaml
+    share: 25              # optional: % of questions drawn from this section
+```
+
+Only top-level sections have a share. If any has one, they must add up to 100.
+Practice and mock tests then draw that share of their questions from each
+section, and the topic weights pick within it.
+
 ## Section files
 
 ```yaml
@@ -58,8 +92,22 @@ questions:
       Table 41.1 sets **0.4 s** for TN systems at 230 V.
     reference: Reg 411.3.2.2, Table 41.1   # optional
     difficulty: 2          # optional: 1 easy, 2 medium, 3 hard
-    tags: [ads, earthing]  # optional, lowercase-kebab
+    tags: [automatic-disconnection]   # optional: topic and skill ids
+    labels: [claude-draft]  # optional: the author's own notes, never shown to learners
+    further:               # optional further learning links, https only
+      - type: video        # video or website
+        title: Disconnection times explained
+        url: https://example.com/disconnection
 ```
+
+### Labels
+
+Labels are free text for the author. Two have a set meaning:
+
+- `claude-draft`: written by Claude and not yet checked by the owner. The app's
+  Author area lists these under "Unchecked drafts"; "Mark checked" removes it.
+- `source: A2:2022+A3:2024`: which edition of BS 7671 the question was
+  written from, so it can be found again when the next amendment comes.
 
 ## tests.yaml
 
@@ -82,6 +130,8 @@ tests:
 - Every image exists, is PNG, JPG or WebP, and is no bigger than 1 MB.
 - Every section file's `section:` matches its id in `bank.yaml`.
 - Every section named in `tests.yaml` exists.
+- Every tag is one of the bank's topics or skills, when it has any.
+- Weights are 1 to 5; section shares are 1 to 100 and add up to 100.
 
 ## IDs
 
@@ -120,7 +170,9 @@ runs the same check on every push.
 - The **hint nudges** towards where to look or how to think. It never gives the
   answer away.
 - Use UK spelling and SI units with a space before the unit (`0.4 s`, `1.0 MΩ`).
-- Cite the regulation or table in `reference`.
+- Cite the regulation or table in `reference`, as `BS 7671 Reg 411.3.2.2`,
+  `BS 7671 Table 41.1` or `BS 7671 Part 2 (Definitions): Earthing`. The app
+  reads these to show which regulations have questions, so keep to this form.
 
 ## Copyright
 

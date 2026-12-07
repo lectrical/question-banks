@@ -11,7 +11,8 @@ questions:
     hint: Most of the others are listed in Regulation 110.2 as excluded.
     explanation: The scope of BS 7671 includes the **support of fibre-optic cabling systems**. Ships, lightning protection and railway traction equipment are excluded and covered by their own standards.
     reference: BS 7671 Regs 110.1 and 110.2
-    tags: [scope, paper-q01]
+    tags: [scope-principles]
+    labels: [scope, paper-q01]
   - id: q-1d99450b
     question: Which of these installations is outside the scope of BS 7671?
     answers:
@@ -21,9 +22,10 @@ questions:
       - text: An offshore installation
         correct: true
     hint: It is a location at sea with its own standards.
-    explanation: '**Offshore installations** are excluded from BS 7671. Marinas, swimming pools and construction sites are special locations covered in Part 7.'
+    explanation: "**Offshore installations** are excluded from BS 7671. Marinas, swimming pools and construction sites are special locations covered in Part 7."
     reference: BS 7671 Reg 110.2
-    tags: [scope, paper-q02]
+    tags: [scope-principles]
+    labels: [scope, paper-q02]
   - id: q-c529f2e7
     question: Under its object and effects, BS 7671 aims to give an installation which two things?
     answers:
@@ -35,7 +37,8 @@ questions:
     hint: Chapter 12 covers the object and effects of BS 7671. Cost is not part of it.
     explanation: Chapter 12 (Object and effects) says the rules are there to give **safety and proper functioning** for the intended use.
     reference: BS 7671 Chapter 12
-    tags: [object-and-effects, paper-q03]
+    tags: [scope-principles]
+    labels: [object-and-effects, paper-q03]
   - id: q-6293e3f3
     question: When a designer works out the nature of demand for an installation, what should they take into account?
     answers:
@@ -47,4 +50,5 @@ questions:
     hint: Think about what each circuit will actually have to supply.
     explanation: The number and type of circuits are decided from things like the location of points of demand and the **loads to be expected on the various circuits**, including daily and yearly variation.
     reference: BS 7671 Reg 132.3
-    tags: [design, paper-q04]
+    tags: [scope-principles]
+    labels: [design, paper-q04]

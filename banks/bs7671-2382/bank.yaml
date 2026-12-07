@@ -5,28 +5,114 @@ colour: "#2F6FDE"
 icon: bolt
 authors: [lectrical]
 licence: CC-BY-4.0
+topics:
+  - id: rcd-protection
+    title: RCD protection
+    weight: 5
+  - id: automatic-disconnection
+    title: Automatic disconnection and earth fault loop impedance
+    weight: 5
+  - id: protective-bonding
+    title: Protective bonding
+    weight: 5
+  - id: bathrooms
+    title: Bathrooms and shower rooms
+    weight: 5
+  - id: ev-charging
+    title: Electric vehicle charging
+    weight: 5
+  - id: testing
+    title: Testing
+    weight: 5
+  - id: inspection-certification
+    title: Inspection, certification and periodic inspection
+    weight: 4
+  - id: earthing-arrangements
+    title: Earthing arrangements and protective conductors
+    weight: 4
+  - id: cable-ratings
+    title: Current-carrying capacity and cable sizes
+    weight: 4
+  - id: voltage-drop
+    title: Voltage drop
+    weight: 4
+  - id: overcurrent-protection
+    title: Overcurrent protection
+    weight: 4
+  - id: isolation-switching
+    title: Isolation and switching
+    weight: 4
+  - id: surge-protection
+    title: Surge protection
+    weight: 4
+  - id: fire-protection
+    title: Protection against fire and burns, and AFDDs
+    weight: 4
+  - id: other-shock-protection
+    title: SELV, PELV, double insulation and other shock protection
+  - id: wiring-systems
+    title: Wiring systems
+  - id: other-equipment
+    title: Generators, accessories, heaters, luminaires and other equipment
+  - id: scope-principles
+    title: Scope, object and fundamental principles
+  - id: supplies-assessment
+    title: Assessment of general characteristics
+  - id: definitions
+    title: Definitions
+  - id: swimming-pools-saunas
+    title: Swimming pools and saunas
+  - id: construction-agricultural
+    title: Construction sites and agricultural premises
+  - id: solar-pv
+    title: Solar photovoltaic systems
+  - id: prosumer-installations
+    title: Prosumer's installations
+  - id: common-rules-identification
+    title: Common rules, identification and notices
+    weight: 2
+  - id: safety-services
+    title: Safety services
+    weight: 2
+  - id: other-special-locations
+    title: Other special installations and locations
+    weight: 2
+  - id: voltage-disturbances-emc
+    title: Voltage disturbances and electromagnetic influences
+    weight: 1
+  - id: other-appendix-tables
+    title: Other appendix tables
+    weight: 1
 sections:
   - id: lo1-scope-principles
     title: 1. Understand the scope, object and fundamental principles of BS 7671
     file: sections/lo1-scope-principles.yaml
+    share: 7
   - id: lo2-definitions
     title: 2. Understand the definitions used within BS 7671
     file: sections/lo2-definitions.yaml
+    share: 3
   - id: lo3-general-characteristics
     title: 3. Understand how to assess the general characteristics of electrical installations
     file: sections/lo3-general-characteristics.yaml
+    share: 10
   - id: lo4-protection-for-safety
     title: 4. Understand requirements of protection for safety for electrical installations
     file: sections/lo4-protection-for-safety.yaml
+    share: 25
   - id: lo5-selection-erection
     title: 5. Understand the requirements for selection and erection of equipment for electrical installations
     file: sections/lo5-selection-erection.yaml
+    share: 23
   - id: lo6-inspection-testing
     title: 6. Understand the requirements of inspection and testing of electrical installations
     file: sections/lo6-inspection-testing.yaml
+    share: 7
   - id: lo7-special-locations
     title: 7. Understand the requirements of special installations or locations as identified in BS 7671
     file: sections/lo7-special-locations.yaml
+    share: 12
   - id: lo8-part-8-appendices
     title: 8. Understand the information contained within Part 8 and the appendices of BS 7671
     file: sections/lo8-part-8-appendices.yaml
+    share: 13

@@ -9,33 +9,36 @@ questions:
         correct: true
       - Earthing of exposed-conductive-parts
     hint: Basic protection stops you touching live parts in normal use.
-    explanation: '**Barriers or enclosures** (and basic insulation) give basic protection. Earthing, bonding and automatic disconnection give fault protection.'
+    explanation: "**Barriers or enclosures** (and basic insulation) give basic protection. Earthing, bonding and automatic disconnection give fault protection."
     reference: BS 7671 Reg 416.2
-    tags: [electric-shock, paper-q13]
+    tags: [other-shock-protection]
+    labels: [electric-shock, paper-q13]
   - id: q-8f91e8e2
     question: A 20 A circuit supplies mobile equipment used outdoors. What is the highest rated residual operating current allowed for the RCD giving additional protection?
     answers:
-      - text: '30 mA'
+      - text: 30 mA
         correct: true
-      - '100 mA'
-      - '300 mA'
-      - '500 mA'
+      - 100 mA
+      - 300 mA
+      - 500 mA
     hint: Additional protection always uses the same RCD sensitivity.
     explanation: Mobile equipment used outdoors with a rated current up to 32 A needs additional protection by an RCD with IΔn **not exceeding 30 mA**.
     reference: BS 7671 Reg 411.3.3
-    tags: [rcd, additional-protection, paper-q14]
+    tags: [rcd-protection]
+    labels: [rcd, additional-protection, paper-q14]
   - id: q-2d564b45
     question: What is the highest temperature allowed for an accessible metal surface of equipment that is meant to be held in the hand?
     answers:
-      - '80 °C'
-      - '70 °C'
-      - '65 °C'
-      - text: '55 °C'
+      - 80 °C
+      - 70 °C
+      - 65 °C
+      - text: 55 °C
         correct: true
     hint: Hand-held parts have the lowest limit in Table 42.1.
     explanation: Table 42.1 limits hand-held metallic parts to **55 °C** (65 °C for non-metallic).
     reference: BS 7671 Table 42.1
-    tags: [thermal-effects, paper-q15]
+    tags: [fire-protection]
+    labels: [thermal-effects, paper-q15]
   - id: q-2457ea39
     question: Supplementary protective equipotential bonding is used as additional protection in an a.c. system. Which condition must its resistance R meet?
     answers:
@@ -45,9 +48,10 @@ questions:
       - R ≤ 230 V ÷ Ia
       - R ≥ 120 V ÷ Ia
     hint: Touch voltage must stay at or below 50 V a.c.
-    explanation: 'For a.c. systems, **R ≤ 50 V ÷ Ia**, where Ia is the current that operates the protective device. (For d.c. it is 120 V ÷ Ia.)'
+    explanation: For a.c. systems, **R ≤ 50 V ÷ Ia**, where Ia is the current that operates the protective device. (For d.c. it is 120 V ÷ Ia.)
     reference: BS 7671 Reg 415.2.2
-    tags: [bonding, paper-q16]
+    tags: [protective-bonding]
+    labels: [bonding, paper-q16]
   - id: q-018861dc
     question: A single-phase domestic installation has a main switch at the origin. Which conductors must it break when switched off?
     answers:
@@ -59,7 +63,8 @@ questions:
     hint: Ordinary people use it, so it must isolate all live conductors.
     explanation: In a single-phase installation for use by ordinary persons, the main switch must disconnect **both live conductors, line and neutral**. The protective conductor is never switched.
     reference: BS 7671 Chapter 46 and Section 537
-    tags: [isolation, paper-q17]
+    tags: [isolation-switching]
+    labels: [isolation, paper-q17]
   - id: q-06d50489
     question: Gas comes into a house through a plastic service pipe, then copper pipework runs to the cooker. What bonding does the copper pipework need?
     answers:
@@ -71,43 +76,47 @@ questions:
     hint: Ask whether the pipework can bring in a potential, usually earth potential.
     explanation: Bonding is only needed for **extraneous-conductive-parts**. Metallic pipes with an insulating section where they enter the building need not be bonded.
     reference: BS 7671 Reg 411.3.1.2
-    tags: [bonding, paper-q18]
+    tags: [protective-bonding]
+    labels: [bonding, paper-q18]
   - id: q-e5b9933f
     question: In a TT system, a 20 A final circuit is protected by an overcurrent device and all extraneous-conductive-parts are bonded to Regulation 411.3.1.2. What is the longest disconnection time allowed?
     answers:
-      - '0.2 s'
-      - text: '0.4 s'
+      - 0.2 s
+      - text: 0.4 s
         correct: true
-      - '1 s'
-      - '5 s'
+      - 1 s
+      - 5 s
     hint: With full bonding and an overcurrent device, TT may use the TN times.
     explanation: Normally TT 230 V final circuits need 0.2 s, but where disconnection is by an overcurrent device and main bonding is complete, the **TN time of 0.4 s** may be used.
     reference: BS 7671 Table 41.1 (note) and Reg 411.5
-    tags: [ads, disconnection-times, tt, paper-q19]
+    tags: [automatic-disconnection]
+    labels: [ads, disconnection-times, tt, paper-q19]
   - id: q-4c6f7836
     question: A distribution circuit in a TN system is protected by a 20 A BS 88-2 fuse. What is its maximum earth fault loop impedance?
     answers:
-      - '1.44 Ω'
-      - '1.93 Ω'
-      - text: '2.80 Ω'
+      - 1.44 Ω
+      - 1.93 Ω
+      - text: 2.80 Ω
         correct: true
-      - '4.65 Ω'
+      - 4.65 Ω
     hint: Distribution circuits in TN systems may take up to 5 s to disconnect.
     explanation: A distribution circuit may disconnect in **5 s**, so use the 5 s table for BS 88-2 fuses, giving **2.80 Ω** for 20 A.
     reference: BS 7671 Reg 411.3.2.3 and Table 41.4
-    tags: [ads, zs, paper-q20]
+    tags: [automatic-disconnection]
+    labels: [ads, zs, paper-q20]
   - id: q-888d5624
     question: For overload protection of a buried cable, using a ground temperature of 20 °C, what factor is applied to the cable's Iz for co-ordination?
     answers:
-      - '0.725'
-      - '0.8'
-      - text: '0.9'
+      - "0.725"
+      - "0.8"
+      - text: "0.9"
         correct: true
-      - '1.45'
+      - "1.45"
     hint: Buried cable ratings assume 20 °C ground. The usual overload rule assumes 30 °C air.
     explanation: The usual 1.45 overload rule is based on cables in **30 °C air**. Buried cable ratings are based on **20 °C ground**, so an overload could make the cable too hot. Using **0.9 × Iz** allows for this.
     reference: BS 7671 Section 433
-    tags: [overload, paper-q21]
+    tags: [overcurrent-protection]
+    labels: [overload, paper-q21]
   - id: q-3462ff09
     question: Which a.c. final circuit must always have an AFDD to BS EN 62606?
     answers:
@@ -119,7 +128,8 @@ questions:
     hint: Amendment 2 made AFDDs a "shall" for certain premises.
     explanation: AFDDs **shall** be fitted to socket-outlet final circuits rated up to 32 A in **HMOs** (and some other premises such as higher-risk residential buildings).
     reference: BS 7671 Reg 421.1.7
-    tags: [afdd, fire, paper-q22]
+    tags: [fire-protection]
+    labels: [afdd, fire, paper-q22]
   - id: q-6752473b
     question: Cables are to be run in a building of national significance. Which method may be used to protect against thermal effects?
     answers:
@@ -131,43 +141,47 @@ questions:
     hint: The aim is to keep fire away from irreplaceable property.
     explanation: In locations of national significance, measures include mineral insulated or fire-resistant cables, and installing cables **in non-combustible solid walls, ceilings or floors**.
     reference: BS 7671 Reg 422.6
-    tags: [fire, thermal-effects, paper-q23]
+    tags: [fire-protection]
+    labels: [fire, thermal-effects, paper-q23]
   - id: q-cdc03b65
     question: A ring final circuit to BS 1363 socket-outlets is protected by a 32 A RCBO. What is the lowest current-carrying capacity (Iz) allowed for its conductors?
     answers:
-      - '16 A'
-      - text: '20 A'
+      - 16 A
+      - text: 20 A
         correct: true
-      - '26 A'
-      - '32 A'
+      - 26 A
+      - 32 A
     hint: The current divides around the ring.
     explanation: For a ring final circuit with a 30 or 32 A device, the conductors need an Iz of **at least 20 A**.
     reference: BS 7671 Reg 433.1.204
-    tags: [ring-final, overload, paper-q24]
+    tags: [overcurrent-protection]
+    labels: [ring-final, overload, paper-q24]
   - id: q-bc0a0574
     question: A circuit wired in 6 mm² copper with 70 °C thermoplastic insulation carries a short-circuit current of 290 A. About how long until the insulation reaches its limiting temperature?
     answers:
-      - '1.95 s'
-      - '3.08 s'
-      - text: '5.66 s'
+      - 1.95 s
+      - 3.08 s
+      - text: 5.66 s
         correct: true
-      - '9.42 s'
+      - 9.42 s
     hint: Use t = k²S² ÷ I², with k = 115.
-    explanation: 't = k²S² ÷ I² = (115² × 6²) ÷ 290² = 476 100 ÷ 84 100 ≈ **5.66 s**.'
+    explanation: t = k²S² ÷ I² = (115² × 6²) ÷ 290² = 476 100 ÷ 84 100 ≈ **5.66 s**.
     reference: BS 7671 Reg 434.5.2 and Table 43.1
-    tags: [fault-current, adiabatic, calculation, paper-q25]
+    tags: [overcurrent-protection]
+    labels: [fault-current, adiabatic, calculation, paper-q25]
   - id: q-60782c16
     question: A main earthing busbar is chosen for functional earthing of an ICT installation, with a 250 A per phase supply. Considering electromagnetic interference, what is its smallest copper csa?
     answers:
-      - '10 mm²'
-      - '25 mm²'
-      - text: '50 mm²'
+      - 10 mm²
+      - 25 mm²
+      - text: 50 mm²
         correct: true
-      - '95 mm²'
+      - 95 mm²
     hint: It is larger than most bonding conductors.
     explanation: The size depends on the supply. For ICT installations supplied at **200 A or more per phase**, the copper earthing busbar must be at least **50 mm²**. This supply is 250 A, so that applies.
     reference: BS 7671 Section 444
-    tags: [emc, earthing, paper-q26, check]
+    tags: [voltage-disturbances-emc]
+    labels: [emc, earthing, paper-q26, check]
   - id: q-ee2511ec
     question: An isolator is used to switch off machinery for mechanical maintenance. If the person doing the work can't watch it all the time, what must the isolator allow?
     answers:
@@ -179,4 +193,5 @@ questions:
     hint: Stop someone switching it back on by mistake.
     explanation: Where the device is not under the continuous supervision of the person doing the work, it must be capable of being **secured in the open (off) position**, for example by a padlock.
     reference: BS 7671 Section 537
-    tags: [isolation, switching, paper-q27]
+    tags: [isolation-switching]
+    labels: [isolation, switching, paper-q27]

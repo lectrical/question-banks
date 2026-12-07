@@ -11,7 +11,8 @@ questions:
     hint: The person responsible for the design takes this on.
     explanation: The **designer** (or person responsible) must verify that any differences from the British or Harmonized Standard do **not result in a lesser degree of safety**.
     reference: BS 7671 Section 133
-    tags: [equipment-standards, paper-q28]
+    tags: [scope-principles]
+    labels: [equipment-standards, paper-q28]
   - id: q-92f270b7
     question: In a two-wire d.c. circuit, what colour identifies the positive (L+) conductor?
     answers:
@@ -23,7 +24,8 @@ questions:
     hint: Think of the usual colour for positive.
     explanation: The positive (**L+**) conductor of a two-wire d.c. circuit is identified by **red**.
     reference: BS 7671 Table 51
-    tags: [identification, dc, paper-q29]
+    tags: [common-rules-identification]
+    labels: [identification, dc, paper-q29]
   - id: q-194ac6c5
     question: A label is fitted next to an RCD in a factory. How often should it say the test button is pressed?
     answers:
@@ -35,7 +37,8 @@ questions:
     hint: The 18th Edition (2018) changed this from quarterly.
     explanation: The RCD notice tells users to test it by pressing the test button **every six months**.
     reference: BS 7671 Reg 514.12.2
-    tags: [rcd, notices, paper-q30]
+    tags: [common-rules-identification]
+    labels: [rcd, notices, paper-q30]
   - id: q-4783a6f3
     question: In which case may identification by colour or marking be left off?
     answers:
@@ -47,7 +50,8 @@ questions:
     hint: Its job is obvious from what it is.
     explanation: Identification is not needed for things like **metal sheaths or armour used as protective conductors**, concentric conductors and bare conductors where identification isn't practicable.
     reference: BS 7671 Section 514
-    tags: [identification, paper-q31]
+    tags: [common-rules-identification]
+    labels: [identification, paper-q31]
   - id: q-aef41836
     question: Trunking holds non-sheathed 230 V cables. What is the lowest degree of protection it must give?
     answers:
@@ -59,7 +63,8 @@ questions:
     hint: Non-sheathed cables need protection against a wire getting in.
     explanation: Non-sheathed cables must be enclosed in conduit, ducting or trunking giving at least **IP4X or IPXXD**, or IP2X/IPXXB where the cover needs a tool to remove.
     reference: BS 7671 Reg 521.10.1
-    tags: [wiring-systems, ip-rating, paper-q32]
+    tags: [wiring-systems]
+    labels: [wiring-systems, ip-rating, paper-q32]
   - id: q-83fb41f4
     question: A junction box will be fixed where it can't be reached later. What mark must it carry?
     answers:
@@ -71,19 +76,21 @@ questions:
     hint: MF stands for maintenance-free.
     explanation: Joints not accessible for inspection must be in a **maintenance-free** accessory to BS 5733, marked with the **MF symbol (MF in a circle)**.
     reference: BS 7671 Reg 526.3
-    tags: [connections, paper-q33]
+    tags: [wiring-systems]
+    labels: [connections, paper-q33]
   - id: q-e4ee5406
     question: A non-armoured cable is buried less than 50 mm deep in a wall, in a prescribed zone along the top of the wall. Up to what distance from the top may it run?
     answers:
-      - text: '150 mm'
+      - text: 150 mm
         correct: true
-      - '100 mm'
-      - '200 mm'
-      - '300 mm'
+      - 100 mm
+      - 200 mm
+      - 300 mm
     hint: The same distance applies to corners.
     explanation: The prescribed zone runs **within 150 mm of the top of the wall** (or of an angle between walls).
     reference: BS 7671 Reg 522.6.202
-    tags: [concealed-cables, paper-q34]
+    tags: [rcd-protection]
+    labels: [concealed-cables, paper-q34]
   - id: q-179e5066
     question: Where should an AFDD to BS EN 62606 be fitted to protect a circuit against fire?
     answers:
@@ -95,7 +102,8 @@ questions:
     hint: It must see arcs anywhere along the circuit.
     explanation: The AFDD should be placed **at the origin of the circuit** it protects.
     reference: BS 7671 Reg 532.6
-    tags: [afdd, fire, paper-q35]
+    tags: [fire-protection]
+    labels: [afdd, fire, paper-q35]
   - id: q-45734a8e
     question: When may a Type AC RCD be used?
     answers:
@@ -107,64 +115,70 @@ questions:
     hint: Type AC only responds to sinusoidal a.c.
     explanation: Type AC RCDs may only be used for **fixed equipment known not to contain d.c. components**.
     reference: BS 7671 Reg 531.3.3
-    tags: [rcd, paper-q36]
+    tags: [rcd-protection]
+    labels: [rcd, paper-q36]
   - id: q-b97e3b56
     question: The steel armour of a 90 °C thermosetting SWA cable is used as the circuit protective conductor. What k value is used to check its csa against fault current?
     answers:
-      - '51'
-      - text: '46'
+      - "51"
+      - text: "46"
         correct: true
-      - '115'
-      - '143'
+      - "115"
+      - "143"
     hint: Armour runs hotter in a 90 °C cable, so k is lower than for 70 °C.
     explanation: Table 54.4 gives k = **46** for steel armour of 90 °C thermosetting cables (51 for 70 °C thermoplastic).
     reference: BS 7671 Table 54.4
-    tags: [protective-conductors, paper-q37]
+    tags: [earthing-arrangements]
+    labels: [protective-conductors, paper-q37]
   - id: q-5deacb2c
     question: In a PME (TN-C-S) supply with a 70 mm² PEN conductor, what is the smallest main protective bonding conductor allowed?
     answers:
-      - '10 mm²'
-      - '16 mm²'
-      - text: '25 mm²'
+      - 10 mm²
+      - 16 mm²
+      - text: 25 mm²
         correct: true
-      - '35 mm²'
+      - 35 mm²
     hint: Size comes from the PEN conductor, not the line conductor.
     explanation: For a PEN conductor over 50 mm² up to 95 mm², Table 54.8 requires **25 mm²** copper.
     reference: BS 7671 Table 54.8
-    tags: [bonding, pme, paper-q38]
+    tags: [earthing-arrangements]
+    labels: [bonding, pme, paper-q38]
   - id: q-7afd657f
     question: A supply is chosen for a d.c. auxiliary control circuit. What is the highest voltage it should preferably use?
     answers:
-      - '110 V'
-      - text: '220 V'
+      - 110 V
+      - text: 220 V
         correct: true
-      - '400 V'
-      - '1000 V'
+      - 400 V
+      - 1000 V
     hint: The a.c. figure is 230 V.
     explanation: For d.c. auxiliary circuits, the nominal voltage should preferably **not exceed 220 V**.
     reference: BS 7671 Section 557
-    tags: [auxiliary-circuits, paper-q39]
+    tags: [other-equipment]
+    labels: [auxiliary-circuits, paper-q39]
   - id: q-aa3b5e03
     question: A lighting circuit has E14 lampholders. What is the highest protective device rating allowed?
     answers:
-      - text: '16 A'
+      - text: 16 A
         correct: true
-      - '10 A'
-      - '6 A'
-      - '32 A'
+      - 10 A
+      - 6 A
+      - 32 A
     hint: The same limit covers B15, B22, E14, E27 and E40 lampholders.
     explanation: A lighting circuit with B15, B22, E14, E27 or E40 lampholders may be protected by a device rated at no more than **16 A**.
     reference: BS 7671 Section 559
-    tags: [lighting, paper-q40]
+    tags: [other-equipment]
+    labels: [lighting, paper-q40]
   - id: q-a39feadc
     question: A safety service supply is classed as "short break". What is the longest changeover time allowed?
     answers:
-      - '0.15 s'
-      - text: '0.5 s'
+      - 0.15 s
+      - text: 0.5 s
         correct: true
-      - '5 s'
-      - '15 s'
+      - 5 s
+      - 15 s
     hint: Very short break is 0.15 s, medium break is 15 s.
     explanation: Short break means the supply is available within **0.5 s**.
     reference: BS 7671 Reg 560.4.1
-    tags: [safety-services, paper-q41]
+    tags: [safety-services]
+    labels: [safety-services, paper-q41]

@@ -11,7 +11,8 @@ questions:
     hint: The "C" means combined.
     explanation: In a **TN-C-S** system the neutral and protective functions are combined in a PEN conductor in part of the supply (PME).
     reference: BS 7671 Reg 312.2 (system figures)
-    tags: [earthing-systems, paper-q07]
+    tags: [earthing-arrangements]
+    labels: [earthing-systems, paper-q07]
   - id: q-a4eccedb
     question: Which characteristic of a public supply can only be found out by asking the distributor?
     answers:
@@ -23,7 +24,8 @@ questions:
     hint: The others can be measured or calculated.
     explanation: Ze and prospective fault current can be **measured**, and maximum demand is **assessed by calculation**. The **nominal voltage** is a declared value, so it is found by enquiry.
     reference: BS 7671 Reg 313.1
-    tags: [supply-characteristics, paper-q08]
+    tags: [supplies-assessment]
+    labels: [supply-characteristics, paper-q08]
   - id: q-8d9c8d1d
     question: An installation has several final circuits. How must it be divided to meet BS 7671?
     answers:
@@ -35,7 +37,8 @@ questions:
     hint: Think about being able to isolate and protect each circuit on its own.
     explanation: Each final circuit shall be **connected to a separate way in a distribution board**, and wiring of each circuit kept electrically separate.
     reference: BS 7671 Reg 314.4
-    tags: [division-of-installation, paper-q09]
+    tags: [supplies-assessment]
+    labels: [division-of-installation, paper-q09]
   - id: q-37ee4601
     question: Which of these is NOT one of the general categories of external influence in BS 7671?
     answers:
@@ -45,9 +48,10 @@ questions:
       - text: Contamination
         correct: true
     hint: The categories are coded A, B and C.
-    explanation: 'The three categories are **A – Environment**, **B – Utilisation** and **C – Construction of buildings**. Contamination is not a category.'
+    explanation: The three categories are **A – Environment**, **B – Utilisation** and **C – Construction of buildings**. Contamination is not a category.
     reference: BS 7671 Appendix 5
-    tags: [external-influences, paper-q10]
+    tags: [other-appendix-tables]
+    labels: [external-influences, paper-q10]
   - id: q-2dddd660
     question: When assessing the compatibility of characteristics, what should be considered?
     answers:
@@ -59,7 +63,8 @@ questions:
     hint: Equipment can upset other equipment through interference.
     explanation: Compatibility includes harmful effects between equipment, including **electromagnetic compatibility (EMC)**.
     reference: BS 7671 Chapter 33
-    tags: [compatibility, paper-q11]
+    tags: [supplies-assessment]
+    labels: [compatibility, paper-q11]
   - id: q-f790f7ca
     question: Which of these is an example of a safety service?
     answers:
@@ -69,6 +74,7 @@ questions:
         correct: true
       - Standby lighting
     hint: Safety services protect people in an emergency. Standby supplies are not safety services.
-    explanation: '**Smoke and heat extraction** is listed as a safety service, along with emergency lighting and fire alarms. Standby systems are not safety services.'
+    explanation: "**Smoke and heat extraction** is listed as a safety service, along with emergency lighting and fire alarms. Standby systems are not safety services."
     reference: BS 7671 Chapter 56
-    tags: [safety-services, paper-q12]
+    tags: [safety-services]
+    labels: [safety-services, paper-q12]

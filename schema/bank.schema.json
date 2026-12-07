@@ -3,29 +3,167 @@
   "$id": "https://github.com/lectrical/question-banks/schema/bank.schema.json",
   "title": "Lectrical Learn bank.yaml",
   "type": "object",
-  "required": ["id", "title"],
+  "required": [
+    "id",
+    "title"
+  ],
   "additionalProperties": false,
   "properties": {
-    "id": { "$ref": "#/$defs/kebab", "description": "Never change it once published." },
-    "title": { "type": "string", "minLength": 1 },
-    "description": { "type": "string" },
-    "colour": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
-    "icon": { "type": "string", "description": "A Material icon name, e.g. menu_book." },
-    "authors": { "type": "array", "items": { "type": "string" } },
-    "licence": { "type": "string" },
-    "sections": { "type": "array", "items": { "$ref": "#/$defs/section" } }
+    "id": {
+      "$ref": "#/$defs/kebab",
+      "description": "Never change it once published."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string"
+    },
+    "colour": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "icon": {
+      "type": "string",
+      "description": "A Material icon name, e.g. menu_book."
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "licence": {
+      "type": "string"
+    },
+    "topics": {
+      "type": "array",
+      "description": "What questions are about. Questions name these ids in tags.",
+      "items": {
+        "$ref": "#/$defs/topic"
+      }
+    },
+    "skills": {
+      "type": "array",
+      "description": "What a question asks the learner to do, like finding a value in a table.",
+      "items": {
+        "$ref": "#/$defs/skill"
+      }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/section"
+      }
+    }
   },
   "$defs": {
-    "kebab": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "kebab": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
     "section": {
       "type": "object",
-      "required": ["id", "title"],
+      "required": [
+        "id",
+        "title"
+      ],
       "additionalProperties": false,
       "properties": {
-        "id": { "$ref": "#/$defs/kebab" },
-        "title": { "type": "string", "minLength": 1 },
-        "file": { "type": "string", "pattern": "\\.yaml$" },
-        "children": { "type": "array", "items": { "$ref": "#/$defs/section" } }
+        "id": {
+          "$ref": "#/$defs/kebab"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "file": {
+          "type": "string",
+          "pattern": "\\.yaml$"
+        },
+        "share": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "description": "Top-level sections only: the percentage of practice and mock questions drawn from it. When any section has one, they must add up to 100."
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/section"
+          }
+        }
+      }
+    },
+    "weight": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "How often its questions come up, 1 to 5. Leave out for 3."
+    },
+    "topic": {
+      "type": "object",
+      "required": [
+        "id",
+        "title"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/kebab"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "weight": {
+          "$ref": "#/$defs/weight"
+        },
+        "children": {
+          "type": "array",
+          "description": "Smaller topics: one level only. Each takes its parent's weight unless it has its own.",
+          "items": {
+            "$ref": "#/$defs/smallTopic"
+          }
+        }
+      }
+    },
+    "smallTopic": {
+      "type": "object",
+      "required": [
+        "id",
+        "title"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/kebab"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "weight": {
+          "$ref": "#/$defs/weight"
+        }
+      }
+    },
+    "skill": {
+      "type": "object",
+      "required": [
+        "id",
+        "title"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/kebab"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        }
       }
     }
   }
