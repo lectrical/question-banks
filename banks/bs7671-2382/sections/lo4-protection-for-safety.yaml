@@ -475,3 +475,325 @@ questions:
     difficulty: 2
     tags: [automatic-disconnection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-370a6bed
+    question: What is the maximum Zs for a 32 A BS 88-2 gG fuse giving a 0.4 s disconnection time at 230 V?
+    answers:
+      - text: 0.99 Ω
+        correct: true
+      - 1.29 Ω
+      - 0.75 Ω
+      - 1.37 Ω
+    hint: Look at the fuse table that goes with Reg 411.4.201.
+    explanation: The 32 A column of the BS 88-2 part of Table 41.2 gives **0.99 Ω**. 1.29 Ω is the 25 A fuse, 0.75 Ω is the 40 A fuse, and 1.37 Ω belongs to a 32 A Type B circuit-breaker in Table 41.3.
+    reference: BS 7671 Reg 411.4.201
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-64d47520
+    question: What is the maximum Zs for a 32 A Type C circuit-breaker to BS EN 60898 at 230 V?
+    answers:
+      - text: 0.68 Ω
+        correct: true
+      - 0.87 Ω
+      - 1.37 Ω
+      - 0.34 Ω
+    hint: Look at the circuit-breaker table that goes with Reg 411.4.202, and read the Type C part.
+    explanation: The Type C part of Table 41.3 gives **0.68 Ω** for 32 A. 0.87 Ω is the 25 A Type C value, 1.37 Ω is the Type B value for 32 A, and 0.34 Ω is the Type D value for 32 A at 0.4 s.
+    reference: BS 7671 Reg 411.4.202
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-85dfc1c5
+    question: What is the maximum Zs for a 32 A BS 88-2 gG fuse giving a 5 s disconnection time at 230 V?
+    answers:
+      - text: 1.7 Ω
+        correct: true
+      - 0.99 Ω
+      - 2.2 Ω
+      - 1.3 Ω
+    hint: Look at the fuse table for 5 s that goes with Reg 411.4.203, not the 0.4 s one.
+    explanation: Table 41.4 gives **1.7 Ω** for a 32 A BS 88-2 fuse. 0.99 Ω is the lower 0.4 s value from Table 41.2, 2.2 Ω is the 25 A fuse, and 1.3 Ω is the 40 A fuse.
+    reference: BS 7671 Reg 411.4.203
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-079313d3
+    question: Where an RCD is used to meet the disconnection requirements, which Chapter covers the overload and fault current protection that an overcurrent device must also give?
+    answers:
+      - text: Chapter 43
+        correct: true
+      - Chapter 41
+      - Chapter 42
+      - Chapter 53
+    hint: Look at the regulation that allows Table 41.5 to be used for non-delayed RCDs.
+    explanation: Where Table 41.5 values are used for an RCD, an overcurrent protective device must still protect against overload and fault current as set out in **Chapter 43**.
+    reference: BS 7671 Reg 411.4.204
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9917f736
+    question: In an IT system with no neutral point or midpoint, which conductor can be earthed via a high impedance?
+    answers:
+      - text: A line conductor
+        correct: true
+      - The protective conductor
+      - The main bonding conductor
+      - An exposed-conductive-part
+    hint: Look at the start of the IT system rules in Section 411.
+    explanation: An IT system keeps its live parts isolated from Earth, or ties them to it only via a high impedance. With no neutral point or midpoint available, it is **a line conductor** that can be earthed in that way.
+    reference: BS 7671 Reg 411.6.1
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dec9fdbd
+    question: In an AC IT system, what is the limit for RA x Id, which limits the touch voltage?
+    answers:
+      - text: 50 V
+        correct: true
+      - 25 V
+      - 120 V
+      - 230 V
+    hint: Look at the earthing of exposed-conductive-parts in the IT system rules.
+    explanation: RA x Id must not exceed **50 V** in AC IT systems, where RA is the earth electrode plus protective conductor resistance and Id is the first-fault current.
+    reference: BS 7671 Reg 411.6.2
+    difficulty: 1
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-266f4079
+    question: Which of these may be used as a monitoring or protective device in an IT system?
+    answers:
+      - text: A residual current monitoring device
+        correct: true
+      - An arc fault detection device
+      - A surge protective device
+      - An under-voltage release
+    hint: Look at the list of devices given in the IT system rules.
+    explanation: The list for IT systems includes insulation monitoring devices, **residual current monitoring devices**, insulation fault location systems, overcurrent protective devices and RCDs. The other three devices are not in that list.
+    reference: BS 7671 Reg 411.6.3
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b433acb5
+    question: Which device may indicate a first fault in an IT system designed not to disconnect?
+    answers:
+      - text: An insulation monitoring device
+        correct: true
+      - An overcurrent protective device
+      - A residual current device
+      - A surge protective device
+    hint: Look at how a first fault must be signalled in the IT system rules.
+    explanation: A first fault is indicated by an **insulation monitoring device** (which may be combined with fault location) or by a residual current monitor. An RCD or overcurrent device would disconnect rather than indicate.
+    reference: BS 7671 Reg 411.6.4
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5bc14c6d
+    question: In the Zs condition for a second fault in an IT system with a non-distributed neutral, which voltage is used?
+    answers:
+      - text: Nominal voltage between line conductors
+        correct: true
+      - Nominal voltage between line and neutral
+      - The 50 V touch voltage limit
+      - The nominal supply voltage to Earth
+    hint: Look at the conditions after the first fault, for exposed-conductive-parts that are collectively earthed.
+    explanation: Where the neutral is not distributed, the formula uses U, the **nominal voltage between line conductors**. Uo, the line to neutral voltage, is used only where the neutral or midpoint conductor is distributed.
+    reference: BS 7671 Reg 411.6.5
+    difficulty: 3
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-71ad4508
+    question: What are the nominal voltage limits of a circuit for which FELV may be used?
+    answers:
+      - text: 50 V AC or 120 V DC
+        correct: true
+      - 25 V AC or 60 V DC
+      - 50 V AC or 60 V DC
+      - 110 V AC or 120 V DC
+    hint: Look at the general rule for FELV at the start of the FELV regulations.
+    explanation: FELV applies where the nominal voltage does not exceed **50 V AC or 120 V DC** but not all the SELV or PELV requirements are met. 110 V is the limit for reduced low voltage, which is a different system.
+    reference: BS 7671 Reg 411.7.1
+    difficulty: 1
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a11823f2
+    question: Basic insulation providing basic protection in an FELV system must suit which voltage?
+    answers:
+      - text: The nominal voltage of the source's primary circuit
+        correct: true
+      - The nominal voltage of the FELV circuit
+      - The maximum voltage of a reduced low voltage system
+      - The open-circuit voltage of the source
+    hint: Look at the basic protection requirements for FELV.
+    explanation: The insulation is rated for the **primary side of the source**, not the lower voltage of the FELV circuit itself. Barriers or enclosures to Reg 416.2 are the alternative.
+    reference: BS 7671 Reg 411.7.2
+    difficulty: 3
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-32882f91
+    question: To what must the exposed-conductive-parts of FELV circuit equipment be connected?
+    answers:
+      - text: The protective conductor of the primary circuit
+        correct: true
+      - A separate earth electrode for the FELV circuit
+      - The live conductors of the FELV circuit
+      - The neutral of the secondary winding
+    hint: Look at the fault protection requirements for FELV.
+    explanation: They are joined to the **primary circuit's protective conductor**, provided the primary side is itself protected by automatic disconnection.
+    reference: BS 7671 Reg 411.7.3
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b0ce9727
+    question: Which of these may be the source of an FELV system?
+    answers:
+      - text: A transformer with at least simple separation
+        correct: true
+      - An autotransformer
+      - A potentiometer
+      - A semiconductor device
+    hint: Look at the rules on sources for FELV.
+    explanation: The allowed choice is a **transformer giving at least simple separation** of its windings. An autotransformer, potentiometer or semiconductor device gives no such separation, so its output is treated as an extension of the input circuit.
+    reference: BS 7671 Reg 411.7.4
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8d802dae
+    question: Which requirement applies to plugs and socket-outlets of an FELV system?
+    answers:
+      - text: A protective conductor contact, not interchangeable with other systems on the premises
+        correct: true
+      - No protective conductor contact, not interchangeable with other systems on the premises
+      - A protective conductor contact, interchangeable with SELV systems on the premises
+      - No protective conductor contact, interchangeable with SELV systems on the premises
+    hint: Look at the plugs and socket-outlets requirement for FELV.
+    explanation: FELV plugs and socket-outlets need **a protective conductor contact** and must not fit those of any other system used in the same premises.
+    reference: BS 7671 Reg 411.7.5
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3e0a18fe
+    question: When may a reduced low voltage system be used?
+    answers:
+      - text: When extra-low voltage is impracticable and SELV or PELV is not required
+        correct: true
+      - When SELV or PELV is required but costs more
+      - When an RCD cannot be fitted to the circuit
+      - When the supply is from a generator
+    hint: Look at the general rule that opens the reduced low voltage regulations.
+    explanation: Reduced low voltage is for cases where, for functional reasons, **extra-low voltage is impracticable** and SELV or PELV is not required.
+    reference: BS 7671 Reg 411.8.1.1
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-435cc319
+    question: What is the maximum nominal voltage between lines of a reduced low voltage circuit?
+    answers:
+      - text: 110 V AC rms
+        correct: true
+      - 63.5 V AC rms
+      - 55 V AC rms
+      - 50 V AC rms
+    hint: Look at the voltage limit in the reduced low voltage regulations.
+    explanation: The limit is **110 V AC rms between lines**. 63.5 V and 55 V are the three-phase and single-phase values to an earthed neutral or midpoint, and 50 V is the AC limit for FELV.
+    reference: BS 7671 Reg 411.8.1.2
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-02413fc3
+    question: Besides basic insulation, what may provide basic protection in a reduced low voltage system?
+    answers:
+      - text: Barriers or enclosures
+        correct: true
+      - Obstacles
+      - Placing out of reach
+      - Supplementary insulation
+    hint: Look at the basic protection requirements for reduced low voltage.
+    explanation: Basic protection is by basic insulation for the maximum voltage of the system, or by **barriers or enclosures** to Reg 416.2. The other measures are not offered here.
+    reference: BS 7671 Reg 411.8.2
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cf72c93a
+    question: What is the maximum Zs for a 20 A Type B circuit-breaker in a single-phase reduced low voltage system at 55 V?
+    answers:
+      - text: 0.52 Ω
+        correct: true
+      - 0.60 Ω
+      - 0.26 Ω
+      - 0.67 Ω
+    hint: Look at the table of Zs values for reduced low voltage, and read the 55 V column for Type B.
+    explanation: Table 41.6 gives **0.52 Ω** for a 20 A Type B device at 55 V. 0.60 Ω is the same device at 63.5 V, 0.26 Ω is the Type C or D value at 55 V, and 0.67 Ω is the 20 A fuse value at 55 V.
+    reference: BS 7671 Reg 411.8.3
+    difficulty: 3
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e61ec4d8
+    question: Which of these may supply a reduced low voltage circuit?
+    answers:
+      - text: A double-wound isolating transformer
+        correct: true
+      - An autotransformer
+      - A potentiometer
+      - A semiconductor device
+    hint: Look at the list of sources for reduced low voltage.
+    explanation: The permitted sources are a **double-wound isolating transformer**, a motor-generator set with equivalent isolation, or a source independent of other supplies. Devices giving no separation are not on the list.
+    reference: BS 7671 Reg 411.8.4.1
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5c7a0e15
+    question: What must be connected to Earth on the secondary of a three-phase transformer supplying a reduced low voltage system?
+    answers:
+      - text: The neutral (star) point
+        correct: true
+      - One line conductor
+      - The primary winding neutral
+      - The transformer core only
+    hint: Look at the source requirements for reduced low voltage.
+    explanation: It is the **star point** on the secondary side that is earthed. For a single-phase source, the secondary midpoint is earthed instead.
+    reference: BS 7671 Reg 411.8.4.2
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cdde64c5
+    question: Which contact must every plug and socket-outlet of a reduced low voltage system have?
+    answers:
+      - text: A protective conductor contact
+        correct: true
+      - A neutral contact
+      - A shuttered contact
+      - A bonding contact
+    hint: Look at the circuit requirements for reduced low voltage.
+    explanation: Each one needs **a protective conductor contact**, and it must not fit the plugs and sockets of any other system used in the same premises.
+    reference: BS 7671 Reg 411.8.5
+    difficulty: 1
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d63029a8
+    question: Which type of insulation alone provides both basic and fault protection between live parts and accessible parts?
+    answers:
+      - text: Reinforced insulation
+        correct: true
+      - Basic insulation
+      - Supplementary insulation
+      - Functional insulation
+    hint: Look at how the double or reinforced insulation measure is defined.
+    explanation: "**Reinforced insulation** gives both. In the other arrangement, basic insulation gives basic protection and supplementary insulation gives fault protection."
+    reference: BS 7671 Reg 412.1.1
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d62eb8e4
+    question: What must be verified before double insulation is used as the sole protective measure for a circuit?
+    answers:
+      - text: Supervision stops changes that would weaken it
+        correct: true
+      - A main protective bonding conductor is installed
+      - An RCD of 30 mA protects every circuit
+      - The earth fault loop impedance is within limits
+    hint: Look at the conditions for using double or reinforced insulation on its own.
+    explanation: As a sole measure it depends on **effective measures such as supervision** so nothing can be changed to reduce its effect. The other options are not conditions of this measure.
+    reference: BS 7671 Reg 412.1.2
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
