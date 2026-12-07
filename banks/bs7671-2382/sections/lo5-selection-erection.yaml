@@ -3080,3 +3080,283 @@ questions:
     difficulty: 2
     tags: [surge-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-64bf6ef3
+    question: In which supply system may an SPD with connection Type CT1 be used only downstream of an RCD?
+    answers:
+      - text: TT system
+        correct: true
+      - TN system
+      - IT system with neutral
+      - IT system without neutral
+    hint: Look in Section 534, at the table of SPD connection types against supply system.
+    explanation: The table of connection types allows CT1 in a **TT system** only when the SPD is on the load side of the RCD. In TN systems and both kinds of IT system, CT1 has no such restriction.
+    reference: BS 7671 Reg 534.4.6
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-df716ad7
+    question: What is the least surge current immunity of an RCD on the load side of an SPD?
+    answers:
+      - text: 3 kA 8/20
+        correct: true
+      - 1 kA 8/20
+      - 5 kA 8/20
+      - 10 kA 8/20
+    hint: Look in Section 534, at the regulation on SPDs installed with RCDs.
+    explanation: The RCD on the load side of an SPD needs a surge rating of **3 kA 8/20** or more, or it may trip when the SPD conducts. A Type S RCD meets this.
+    reference: BS 7671 Reg 534.4.7
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2cd11a9f
+    question: What total wiring length between the connection points of an SPD assembly must in no case be exceeded?
+    answers:
+      - text: 1.0 m
+        correct: true
+      - 0.25 m
+      - 0.5 m
+      - 2.0 m
+    hint: Look in Section 534, at the regulation on connection of SPDs and Figure 534.8.
+    explanation: The preferred total length is 0.5 m, but it must **never exceed 1.0 m**. Above 0.5 m, one of the listed measures has to be taken, such as a lower voltage protection level.
+    reference: BS 7671 Reg 534.4.8
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4de4e0bb
+    question: What is the smallest copper cross-sectional area for the conductor from a Type 1 SPD at the origin to the main earthing terminal?
+    answers:
+      - text: 16 mm²
+        correct: true
+      - 4 mm²
+      - 6 mm²
+      - 10 mm²
+    hint: Look in Section 534, at the regulation on connecting conductors of SPDs.
+    explanation: A Type 1 SPD at or near the origin needs at least **16 mm²** copper to earth. 6 mm² is the figure for a Type 2 SPD, and the live-conductor sizes are smaller again.
+    reference: BS 7671 Reg 534.4.10
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fbc3901d
+    question: Which of these devices is one of those whose coordination is covered by Section 536?
+    answers:
+      - text: A contactor
+        correct: true
+      - An insulation monitoring device
+      - A surge protective device
+      - An arc fault detection device
+    hint: Look at the general regulation at the start of Section 536, which lists the devices.
+    explanation: Section 536 lists overcurrent protective devices, control and protective switching devices, RCDs, contactors and starters, and switches and disconnectors. Coordination of monitoring devices is still under consideration, and SPDs are dealt with in Section 534.
+    reference: BS 7671 Reg 536.1
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-80b9e727
+    question: Which of these is an aspect of coordination between electrical devices?
+    answers:
+      - text: Selectivity
+        correct: true
+      - Voltage drop
+      - Earth fault loop impedance
+      - Insulation resistance
+    hint: Look in Section 536, at the coordination requirements.
+    explanation: Coordination looks at **selectivity**, short-circuit protection and overload protection. The other answers are installation values checked elsewhere, not aspects of coordination.
+    reference: BS 7671 Reg 536.3
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e7340656
+    question: What must be taken into account when time/current characteristics are used in a desk study to verify selectivity between OCPDs?
+    answers:
+      - text: The reference ambient temperature of the curves
+        correct: true
+      - The voltage the curves apply to
+      - The length of the cable between the devices
+      - The frequency of the supply
+    hint: Look in Section 536, at the general requirements for selectivity between OCPDs.
+    explanation: Tripping curves are drawn for a reference ambient temperature, and the load before the overcurrent also matters. The voltage matters instead for energy limitation curves, which are used for short-circuit selectivity.
+    reference: BS 7671 Reg 536.4.1.2.1
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c0e834cf
+    question: What must be taken into account when energy limitation curves are used in a desk study to verify short-circuit selectivity?
+    answers:
+      - text: The voltage the curves apply to
+        correct: true
+      - The reference ambient temperature of the curves
+      - The load conditions before the overcurrent
+      - The length of the cable between the devices
+    hint: Look in Section 536, at the general requirements for selectivity under short-circuit conditions.
+    explanation: Energy limitation curves depend on the **voltage** they were given for. Ambient temperature and prior load are the points for time/current curves, which are used for overload selectivity.
+    reference: BS 7671 Reg 536.4.1.3.1
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f45a2441
+    question: What is the least ratio of rated residual operating current, upstream RCD to downstream RCD, for selectivity?
+    answers:
+      - text: "3:1"
+        correct: true
+      - "2:1"
+      - "5:1"
+      - "10:1"
+    hint: Look in Section 536, at selectivity between RCDs.
+    explanation: Selectivity needs an upstream RCD of the selective type and a ratio of at least **3:1** between the two rated residual operating currents.
+    reference: BS 7671 Reg 536.4.1.4
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-44f9bff4
+    question: Which device must be used where selectivity is required between an RCD and an upstream OCPD?
+    answers:
+      - text: An RCBO
+        correct: true
+      - An RCCB
+      - A time-delayed RCCB
+      - A switch-disconnector
+    hint: Look in Section 536, at selectivity between RCDs and an upstream OCPD.
+    explanation: An earth fault current can be high enough to trip the upstream OCPD instantly, so an **RCBO** is needed. With RCCBs, selectivity cannot be guaranteed.
+    reference: BS 7671 Reg 536.4.1.5.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-abc27da7
+    question: Which downstream device must be used for selectivity with an upstream RCD, where earth fault current may be below an OCPD's instantaneous tripping current?
+    answers:
+      - text: An RCBO
+        correct: true
+      - A miniature circuit-breaker
+      - A fuse
+      - A type S RCCB
+    hint: Look in Section 536, at selectivity between RCDs and downstream OCPDs.
+    explanation: When the earth fault current is too low to trip the downstream OCPD at once, the upstream RCD trips first. Using **RCBOs** downstream avoids this.
+    reference: BS 7671 Reg 536.4.1.6
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f1a8c1a4
+    question: Two OCPDs in series are to give combined short-circuit protection. Whose instructions must be consulted?
+    answers:
+      - text: The manufacturer of the downstream OCPD
+        correct: true
+      - The manufacturer of the upstream OCPD
+      - The manufacturer of the assembly
+      - The manufacturer of the cable
+    hint: Look in Section 536, at combined short-circuit protection of OCPDs.
+    explanation: What the **downstream** OCPD's maker says governs the pairing, since they come from tests on the combination. Without such information, combined protection is not used.
+    reference: BS 7671 Reg 536.4.2.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eb1d76ea
+    question: What must the rated conditional short-circuit current of a contactor be higher than?
+    answers:
+      - text: The prospective short-circuit current at its point of installation
+        correct: true
+      - The rated operational current of the contactor
+      - The breaking capacity of the upstream OCPD
+      - The design current of the circuit
+    hint: Look in Section 536, at back-up protection of contactors.
+    explanation: A contactor does not protect itself against short-circuit, so it is chosen with an OCPD declared by the manufacturer. Its rated conditional short-circuit current must exceed the **prospective short-circuit current** where it is installed.
+    reference: BS 7671 Reg 536.4.2.2
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9dc96983
+    question: Which of these needs no upstream OCPD for short-circuit protection, because the manufacturer declares its capability?
+    answers:
+      - text: A fuse combination unit to BS EN 60947-3
+        correct: true
+      - A switch to BS EN 60947-3
+      - A transfer switching equipment to BS EN 60947-6-1
+      - An impulse relay to BS EN 60669-2-2
+    hint: Look in Section 536, at back-up protection of switches, TSE and impulse relays.
+    explanation: Switches, TSE and impulse relays give no short-circuit protection and need an OCPD. A **fuse combination unit** has its own fuses and a declared capability.
+    reference: BS 7671 Reg 536.4.2.3
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ed12922e
+    question: Where does the rated conditional short-circuit current of an RCCB with its OCPD come from?
+    answers:
+      - text: The manufacturer's test results
+        correct: true
+      - A calculation by the designer from the cable data
+      - A measurement of prospective fault current on site
+      - The rated residual operating current of the RCCB
+    hint: Look in Section 536, at back-up protection of RCCBs.
+    explanation: The rating for an RCCB with its OCPD comes from the **manufacturer's test results**. The designer then makes sure it is above the prospective short-circuit current where it is installed.
+    reference: BS 7671 Reg 536.4.2.4
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-13b501f6
+    question: How is the rated current of an OCPD protecting a contactor against overload selected?
+    answers:
+      - text: According to the manufacturers' information
+        correct: true
+      - Equal to the current-carrying capacity of the cable
+      - Equal to the rated current of the contactor
+      - By applying diversity factors to the load
+    hint: Look in Section 536, at overload protection of contactors.
+    explanation: Overload devices are normally chosen to protect cables, but for a contactor the OCPD rating follows the **manufacturers' information**.
+    reference: BS 7671 Reg 536.4.3.1
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e5df2e84
+    question: Which device, used instead of an RCCB, needs no further consideration of its own overload protection?
+    answers:
+      - text: An RCBO
+        correct: true
+      - A switch
+      - An impulse relay
+      - A transfer switching equipment
+    hint: Look in Section 536, at overload protection of RCCBs and switches.
+    explanation: RCCBs, switches, impulse relays and TSE give no overload protection and need an OCPD. An **RCBO** includes its own overload protection.
+    reference: BS 7671 Reg 536.4.3.2
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5aa9c98b
+    question: To keep selectivity, what must the operation of an undervoltage relay be time-delayed according to?
+    answers:
+      - text: The longest time a short-circuit or earth fault takes to clear
+        correct: true
+      - The rated current of the upstream OCPD
+      - The time taken for the supply to be restored
+      - The lower value of the relay's operating voltage
+    hint: Look in Section 536, at selectivity between OCPDs with undervoltage relays.
+    explanation: A fault can cause a voltage drop that trips the relay. The delay is set to the **maximum clearance time** of the fault, so selectivity between the devices is not spoilt.
+    reference: BS 7671 Reg 536.4.4
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5fc6366a
+    question: Who declares the characteristics of an assembly conforming to the BS EN 61439 series?
+    answers:
+      - text: The assembly manufacturer
+        correct: true
+      - The installation designer
+      - The installer
+      - The distribution network operator
+    hint: Look in Section 536, at low voltage assemblies.
+    explanation: The **manufacturer** declares the assembly's characteristics. They must be compatible with the circuits it connects to and the installation conditions.
+    reference: BS 7671 Reg 536.4.5
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-63687876
+    question: What conditional short-circuit test rating must a consumer unit for a 230 V single-phase supply up to 100 A, under ordinary persons' control, include?
+    answers:
+      - text: 16 kA
+        correct: true
+      - 6 kA
+      - 10 kA
+      - 19.6 kA
+    hint: Look in Section 536, at fault current ratings of assemblies, in the part for ordinary persons.
+    explanation: Such a consumer unit must include the **16 kA** conditional short-circuit test of BS EN 61439-3. The 19.6 kA figure in the note is a supply value, not the test rating.
+    reference: BS 7671 Reg 536.4.201
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
