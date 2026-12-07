@@ -3640,3 +3640,297 @@ questions:
     difficulty: 1
     tags: [isolation-switching]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-492eed39
+    question: How must a device for switching off for mechanical maintenance be identified for its purpose?
+    answers:
+      - text: By its position or a durable marking
+        correct: true
+      - By a red operating handle
+      - By a label at the origin of the installation
+      - By a flashing indicator lamp
+    hint: Look in Section 537, at switching off for mechanical maintenance.
+    explanation: Such a device must be recognisable for what it does, either from where it is fitted or from a lasting marking. A red handle belongs to emergency switching, which is a different duty.
+    reference: BS 7671 Reg 537.3.2.4
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e296c684
+    question: Emergency switching off is meant to remove the supply where there is a risk of what?
+    answers:
+      - text: Electric shock or another electrical danger
+        correct: true
+      - Overload of a final circuit
+      - Loss of continuity of supply
+      - Excessive voltage drop
+    hint: Look in Section 537, at the note on emergency switching off.
+    explanation: It is an emergency action that cuts off electrical energy, to the whole installation or a part, when there is a risk of **electric shock or another danger of electrical origin**. It is not a way of protecting a circuit against overload.
+    reference: BS 7671 Reg 537.3.3
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f8091dee
+    question: What must a device for emergency switching off be able to break?
+    answers:
+      - text: The full load current, allowing for stalled motors
+        correct: true
+      - The prospective fault current at its position
+      - The no-load current of the connected motors
+      - The rated current of the upstream protective device
+    hint: Look in Section 537, at the rules for emergency switching off.
+    explanation: The device must break the **full load current** of the parts it serves. Where motors are involved, their stalled currents are taken into account. It is not sized from the fault current or from the upstream protective device.
+    reference: BS 7671 Reg 537.3.3.2
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9d28885f
+    question: Which of these must not be provided as a means for emergency switching off?
+    answers:
+      - text: A plug and socket-outlet
+        correct: true
+      - A single switching device that cuts off the supply directly
+      - Several devices operated together by one action
+      - A hand-operated switch in the main circuit
+    hint: Look in Section 537, at the means that may be used for emergency switching off.
+    explanation: Emergency switching off can use one device that cuts off the supply directly, or several devices operated by a single action. A **plug and socket-outlet** must not be provided for this purpose.
+    reference: BS 7671 Reg 537.3.3.3
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-05a538e1
+    question: Which type of device is to be selected for emergency switching off where practicable?
+    answers:
+      - text: A hand-operated device in the main circuit
+        correct: true
+      - A remotely operated contactor
+      - A semiconductor switching device
+      - A device opened by an energised coil
+    hint: Look in Section 537, at emergency switching off of the main circuit.
+    explanation: Where practicable, a **hand-operated** device that directly interrupts the main circuit is chosen. Where remote switching is used, the device opens by de-energising its coil or an equivalent failure-to-safety method, so an energised coil is the wrong way round.
+    reference: BS 7671 Reg 537.3.3.4
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7c8264d0
+    question: If a colour identifies the means of operating an emergency switching off device, which colour must it be?
+    answers:
+      - text: Red
+        correct: true
+      - Yellow
+      - Green
+      - Orange
+    hint: Look in Section 537, at how emergency switching off devices are identified.
+    explanation: The operating means is **red**, set against a contrasting background such as yellow. Yellow is therefore the background colour, not the colour of the operating means.
+    reference: BS 7671 Reg 537.3.3.5
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-84b3a92f
+    question: Where must the means of operating emergency switching off be readily accessible?
+    answers:
+      - text: Where a danger might occur
+        correct: true
+      - At the distribution board serving the area
+      - At the origin of the installation
+      - At the point of entry of the supply
+    hint: Look in Section 537, at the position of emergency switching devices.
+    explanation: The operating means must be within easy reach **where a danger might occur**, and at any extra remote position from which the danger can be removed. Being at the origin or at a distribution board is not enough on its own.
+    reference: BS 7671 Reg 537.3.3.6
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ed557f4c
+    question: When need the means of operation of an emergency switching device not latch in the OFF position?
+    answers:
+      - text: When one person controls both emergency switching and re-energising
+        correct: true
+      - When the device is operated remotely
+      - When the device serves a single motor
+      - When the device is fitted in a plant room
+    hint: Look in Section 537, at the operation of emergency switching devices.
+    explanation: Latching is required unless the same person controls both the emergency switching off and the re-energising. Remote operation does not remove the need, and the release of a remote device must not re-energise the circuit.
+    reference: BS 7671 Reg 537.3.3.7
+    difficulty: 3
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c8cce2cb
+    question: With which standard may a firefighter's switch comply?
+    answers:
+      - text: BS EN 60947-3
+        correct: true
+      - BS EN 60947-2
+      - BS EN 61557-8
+      - BS EN 60898-1
+    hint: Look in Section 537, at the start of the firefighter's switch regulations.
+    explanation: The two permitted standards are **BS EN 60947-3** and BS EN 60669-2-6. The other standards listed cover different equipment, such as insulation monitoring devices.
+    reference: BS 7671 Reg 537.4.1
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-947ec3f5
+    question: A firefighter's switch is required in the low voltage circuit supplying which of these?
+    answers:
+      - text: An indoor discharge lighting installation operating above low voltage
+        correct: true
+      - An outdoor lighting installation operating at low voltage
+      - A portable discharge lighting luminaire
+      - A 60 W sign fed from an accessible socket-outlet
+    hint: Look in Section 537, at where a firefighter's switch is needed.
+    explanation: The switch is needed for outdoor lighting, and for indoor discharge lighting, where either operates at a voltage **exceeding low voltage**. A portable discharge luminaire, or a sign of 100 W or less fed from an accessible socket-outlet, is excluded.
+    reference: BS 7671 Reg 537.4.2
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9ef118d4
+    question: How should the outdoor and internal installations on one premises be controlled by firefighter's switches?
+    answers:
+      - text: By separate switches, one for each
+        correct: true
+      - By one switch common to both
+      - By one switch for each lighting circuit
+      - By a switch for outdoor and the main isolator for internal
+    hint: Look in Section 537, at the number of firefighter's switches for a premises.
+    explanation: Each outdoor installation should wherever practicable have a single switch, and the internal installation a single switch that is **independent** of the outdoor one. One common switch does not meet this.
+    reference: BS 7671 Reg 537.4.2.1
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-083efef5
+    question: What is the greatest height above the ground or standing at which a firefighter's switch should be placed?
+    answers:
+      - text: 2.75 m
+        correct: true
+      - 2.0 m
+      - 2.5 m
+      - 3.0 m
+    hint: Look in Section 537, at the position of a firefighter's switch.
+    explanation: The switch is placed where it is easy to see and reach for firefighters, with its height limited to **2.75 m** above the ground or the standing.
+    reference: BS 7671 Reg 537.4.2.2
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2b17128d
+    question: What must a firefighter's switch be marked to show?
+    answers:
+      - text: The installation or part of it that it controls
+        correct: true
+      - The rated breaking capacity of the switch
+      - The voltage of the lighting it supplies
+      - The date on which it was installed
+    hint: Look in Section 537, at the visibility and marking of a firefighter's switch.
+    explanation: As well as being easily seen and reached, the switch is marked to show the **installation, or part of the installation, that it controls**, so firefighters know what it will switch off.
+    reference: BS 7671 Reg 537.4.3
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0799fe0c
+    question: What is the minimum height of the letters marking the ON and OFF positions of a firefighter's switch?
+    answers:
+      - text: 10 mm
+        correct: true
+      - 5 mm
+      - 15 mm
+      - 20 mm
+    hint: Look in Section 537, at the marking of a firefighter's switch.
+    explanation: The ON and OFF letters, and the words identifying the firefighter's switch, must be at least **10 mm** high and visible from the ground without opening the enclosure.
+    reference: BS 7671 Reg 537.4.4
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7ed3c5cb
+    question: Where must an insulation monitoring device (IMD) be installed in relation to the part of the installation it monitors?
+    answers:
+      - text: As close as practicable to its origin
+        correct: true
+      - At the most distant load
+      - At the centre of the monitored part
+      - At the main earthing terminal
+    hint: Look in Section 538, at general requirements for insulation monitoring devices.
+    explanation: The IMD is fitted **near the origin**, as close as practicable, of the part it watches, so that it sees the insulation of the whole of that part.
+    reference: BS 7671 Reg 538.1.1
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bc5ff7b0
+    question: In a polyphase system, an IMD has its line terminal on a single line conductor. What voltage must it at least withstand against earth?
+    answers:
+      - text: The line-to-line voltage
+        correct: true
+      - The line-to-neutral voltage
+      - The line-to-earth voltage
+      - Twice the line-to-neutral voltage
+    hint: Look in Section 538, at the installation of insulation monitoring devices.
+    explanation: A single insulation fault on another line puts the **line-to-line voltage** across the IMD's line and earth terminals, so it must withstand at least that.
+    reference: BS 7671 Reg 538.1.2
+    difficulty: 3
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8c297793
+    question: What is the example setting for an IMD pre-warning, in ohms per volt of rated system voltage?
+    answers:
+      - text: 300 Ω/V
+        correct: true
+      - 100 Ω/V
+      - 500 Ω/V
+      - 1000 Ω/V
+    hint: Look in Section 538, at the setting of the insulation monitoring device.
+    explanation: The note gives **300 Ω/V** as a typical pre-warning value. The 100 Ω/V figure is the typical value for the main setting, so it is the tempting wrong choice.
+    reference: BS 7671 Reg 538.1.3
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e2ba72b9
+    question: Which standard covers equipment that locates insulation faults in an IT system?
+    answers:
+      - text: BS EN 61557-9
+        correct: true
+      - BS EN 61557-8
+      - BS EN 62020
+      - BS EN 60947-3
+    hint: Look in Section 538, at equipment for insulation fault location.
+    explanation: Fault location equipment follows **BS EN 61557-9**. BS EN 61557-8 is the standard for the IMD itself, and BS EN 62020 is for residual current monitors.
+    reference: BS 7671 Reg 538.2
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6604cf78
+    question: Off-line insulation measurement is made with the equipment disconnected. The alarm level should be set higher than what value?
+    answers:
+      - text: 300 kΩ
+        correct: true
+      - 30 kΩ
+      - 100 kΩ
+      - 1 MΩ
+    hint: Look in Section 538, at monitoring of off-line circuits.
+    explanation: With the equipment disconnected, insulation levels measured are generally very high, so the alarm should be set to a level over **300 kΩ**.
+    reference: BS 7671 Reg 538.3
+    difficulty: 3
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-12d1190d
+    question: An RCD is installed upstream of an RCM. To what is the RCM's residual actuating current recommended to be no higher?
+    answers:
+      - text: Half the RCD's rated residual operating current
+        correct: true
+      - The RCD's full rated residual operating current
+      - One third of the RCD's rated residual operating current
+      - Two thirds of the RCD's rated residual operating current
+    hint: Look in Section 538, at general requirements for residual current monitors.
+    explanation: Setting the RCM to no more than **half** of the RCD's rated residual operating current means it signals before the RCD would operate. An RCM does not give protection against electric shock.
+    reference: BS 7671 Reg 538.4.1
+    difficulty: 3
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e24b6f18
+    question: Which kind of RCM is recommended in an IT system where high leakage capacitances may exist downstream?
+    answers:
+      - text: Directionally discriminating
+        correct: true
+      - Time-delayed
+      - Frequency-selective
+      - Surge-proof
+    hint: Look in Section 538, at RCMs installed in IT systems.
+    explanation: A **directionally discriminating** RCM avoids unwanted signals caused by leakage current through high capacitances downstream of the RCM.
+    reference: BS 7671 Reg 538.4.2
+    difficulty: 3
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
