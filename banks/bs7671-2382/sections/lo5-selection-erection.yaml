@@ -2240,3 +2240,283 @@ questions:
     difficulty: 1
     tags: [wiring-systems]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-db724a49
+    question: In Chapter 53, what does a reference to short-circuit include where relevant?
+    answers:
+      - text: Earth fault
+        correct: true
+      - Overload
+      - Overvoltage
+      - Undervoltage
+    hint: Look at the note under the scope of Chapter 53.
+    explanation: The note to the scope says that, where relevant, short-circuit in this chapter includes **earth fault**. Overload, overvoltage and undervoltage are separate matters.
+    reference: BS 7671 Reg 530.1
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-74c11b8c
+    question: In a multipole switching device, which contact may close before and open after the others?
+    answers:
+      - text: The one marked for the neutral or midpoint
+        correct: true
+      - The one marked for line 1
+      - The one marked for the last line conductor
+      - The one marked for the protective conductor
+    hint: Look in Section 530, at the regulations on switching devices.
+    explanation: Only the moving contact marked for connection of the **neutral or midpoint** is allowed to make first and break last. The line contacts must not do this.
+    reference: BS 7671 Reg 530.3.2
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5922b408
+    question: In which conductor must a switching device not be inserted on its own?
+    answers:
+      - text: The neutral conductor
+        correct: true
+      - The line conductor
+      - The protective conductor
+      - The earthing conductor
+    hint: Look in Section 530, at the general requirements for switching devices.
+    explanation: A switching device must not be placed in the **neutral conductor alone**. A device in the neutral only would leave the line conductors live when it is open.
+    reference: BS 7671 Reg 530.3.3
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8cc2622f
+    question: What must equipment intended for protection only not be used for?
+    answers:
+      - text: Functional switching of circuits
+        correct: true
+      - Detecting earth faults
+      - Limiting short-circuit current
+      - Isolating a circuit for maintenance
+    hint: Look in Section 530, at the regulation that follows the one on multi-function devices.
+    explanation: A device provided only for protection must not also be used for **functional switching**. A note refers to the guidance table on selecting protective, isolation and switching devices.
+    reference: BS 7671 Reg 530.3.5
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2236bca6
+    question: Which marking on a protective device shows that it is unidirectional?
+    answers:
+      - text: Line and load
+        correct: true
+      - Supply and demand
+      - Phase and neutral
+      - Live and earth
+    hint: Look in Section 530, at the regulation on unidirectional and bidirectional devices.
+    explanation: Product standards require some protective devices to be marked to show direction, for example **line and load**, in and out, or arrows. The designer must take the device's direction into account when selecting and erecting it.
+    reference: BS 7671 Reg 530.3.201
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ce3ed4b5
+    question: What must erecting equipment avoid putting on the connections between the wiring and the equipment?
+    answers:
+      - text: Undue stress or strain from normal use
+        correct: true
+      - Heat from the wiring in normal use
+      - Moisture from the surrounding wall
+      - Vibration from fault currents
+    hint: Look in Section 530, at the regulations on erection of equipment.
+    explanation: Equipment must be erected, following the manufacturer's instructions where there are any, so that the connections do not suffer **undue stress or strain from normal use**.
+    reference: BS 7671 Reg 530.4.1
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b29c0787
+    question: Which standard applies to the mounting box that a socket-outlet is fitted to?
+    answers:
+      - text: BS 4662
+        correct: true
+      - BS 7288
+      - BS 1363
+      - BS EN 61008
+    hint: Look in Section 530, at the regulation on mounting boxes and enclosures.
+    explanation: Socket-outlets, connection units and plate switches are fitted to a mounting box that complies with **BS 4662** (or BS 5733), alongside BS EN 60670. BS 7288 is for RCD socket-outlets and BS EN 61008 is for RCCBs.
+    reference: BS 7671 Reg 530.4.2
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-406ccc03
+    question: Where equipment is fixed on cable trunking, what must it not be fixed to?
+    answers:
+      - text: A cover that could be removed inadvertently
+        correct: true
+      - A trunking base
+      - A bracket supporting the trunking
+      - A partition inside the trunking
+    hint: Look in Section 530, at the regulation on equipment installed on trunking.
+    explanation: Equipment on or in trunking, skirting trunking or mouldings must not be fixed to **covers that can be removed inadvertently**, as it would then come away with the cover.
+    reference: BS 7671 Reg 530.4.3
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6844b52b
+    question: Automatic reclosing devices may be installed only where access is restricted to which persons?
+    answers:
+      - text: Instructed persons or skilled persons
+        correct: true
+      - Ordinary persons or instructed persons
+      - Skilled persons only
+      - Ordinary persons only
+    hint: Look in Section 531, at the opening general regulation.
+    explanation: Automatic reclosing belongs only where entry is limited to **instructed persons or skilled persons**. A warning notice must also be displayed near the point of access.
+    reference: BS 7671 Reg 531.1.1
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5e239d82
+    question: In a TN-S system, which conductor need not be disconnected if it can be considered reliably at earth potential?
+    answers:
+      - text: The neutral
+        correct: true
+      - A line conductor
+      - The protective conductor
+      - The cable armour
+    hint: Look in Section 531, at the regulation on overcurrent devices in TN systems.
+    explanation: The **neutral** of a TN-S system may stay connected when the supply makes it dependably sit at earth potential. The PEN conductor of a TN-C system must not be disconnected.
+    reference: BS 7671 Reg 531.2.2
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0f66be67
+    question: Outside special locations, in which systems is there no requirement to disconnect the neutral under overcurrent conditions?
+    answers:
+      - text: TT and TN
+        correct: true
+      - TT and IT
+      - TN and IT
+      - IT only
+    hint: Look in Section 531, at the regulation numbered 201 after the TN system one.
+    explanation: Except in certain special installations or locations in Part 7, the neutral need not be disconnected or switched for overcurrent in **TT or TN** systems. IT systems differ, as the neutral may have to be disconnected in the event of a second fault.
+    reference: BS 7671 Reg 531.2.2.201
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-23bb32e3
+    question: What must be permanently and reliably assured for an overcurrent device to give fault protection in a TT system?
+    answers:
+      - text: A suitably low earth fault loop impedance
+        correct: true
+      - A suitably high earth electrode resistance
+      - A suitably high insulation resistance
+      - A suitably low prospective short-circuit current
+    hint: Look in Section 531, at the regulation on TT systems.
+    explanation: Overcurrent devices may give fault protection in TT systems only when a suitably **low Zs** is permanently and reliably assured, so that disconnection occurs within the required times.
+    reference: BS 7671 Reg 531.2.3
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-14ba3e56
+    question: In an IT system, what must provide fault protection if an overcurrent device cannot disconnect on a second earth fault?
+    answers:
+      - text: One or more RCDs
+        correct: true
+      - An insulation monitoring device
+      - A residual current monitor
+      - Equipment for insulation fault location
+    hint: Look in Section 531, at the regulation on IT systems.
+    explanation: Where the overcurrent device cannot achieve the required disconnection, **one or more RCDs** must provide the fault protection. Monitoring devices only detect insulation faults and do not disconnect.
+    reference: BS 7671 Reg 531.2.4
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-19eb3599
+    question: In general, what must an RCD disconnect?
+    answers:
+      - text: All live conductors of the circuit it protects
+        correct: true
+      - The line conductors of the circuit it protects
+      - The line and protective conductors of the circuit
+      - The conductor in which the fault current flows
+    hint: Look in Section 531, at the general requirements for RCDs.
+    explanation: Unless the exception for TT and TN systems applies, an RCD must disconnect **all live conductors** of the circuit it protects.
+    reference: BS 7671 Reg 531.3.1
+    difficulty: 1
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-78d81108
+    question: In which systems need an RCD giving protection against electric shock not disconnect the neutral?
+    answers:
+      - text: TT and TN
+        correct: true
+      - IT and TN
+      - IT and TT
+      - IT only
+    hint: Look in Section 531, at the regulation numbered 201 under general RCD requirements.
+    explanation: Where the RCD is giving shock protection, the neutral need not be switched in **TT or TN** installations. Otherwise an RCD disconnects all live conductors.
+    reference: BS 7671 Reg 531.3.1.201
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-91d1f10c
+    question: Which of these is permitted with an RCD?
+    answers:
+      - text: An RCD with a functional earth connection
+        correct: true
+      - A link from a line conductor to earth to cause tripping
+      - A neutral-to-earth connection downstream to cause tripping
+      - A connection to an extraneous-conductive-part to create leakage
+    hint: Look in Section 531, at the regulation numbered 202 under general RCD requirements.
+    explanation: An external connection made to deliberately create a residual current and trip an RCD is not permissible. This does not rule out an **RCD with a functional earth connection**, or the use of a test instrument as in Part 6.
+    reference: BS 7671 Reg 531.3.1.202
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2aab11a6
+    question: What is the greatest accumulated earth leakage current downstream of an RCD, as a proportion of its rated residual operating current, to avoid unwanted tripping?
+    answers:
+      - text: 30 %
+        correct: true
+      - 10 %
+      - 50 %
+      - 70 %
+    hint: Look in Section 531, at the regulation on unwanted tripping.
+    explanation: "Currents in protective conductors and leakage downstream should add up to **30 %** or less of the rated figure. The 50 % in the note is a different matter: the level above which an RCD may operate."
+    reference: BS 7671 Reg 531.3.2
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-69ed95dc
+    question: Which of these may be served by a Type AC RCD?
+    answers:
+      - text: Fixed electric heating with no electronic components
+        correct: true
+      - A fixed inverter-fed motor
+      - A socket-outlet circuit for portable equipment
+      - A fixed LED lighting circuit with electronic drivers
+    hint: Look in Section 531, at the regulation on types of RCD, near its end.
+    explanation: Type AC may serve only fixed equipment whose load current is known to contain no DC components, such as **heating without electronics** or simple filament lighting. Inverters, electronic drivers and portable equipment on sockets can produce DC components.
+    reference: BS 7671 Reg 531.3.3
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1d4c60af
+    question: Which standard applies to a fused connection unit incorporating an RCD that ordinary persons may operate?
+    answers:
+      - text: BS 7288
+        correct: true
+      - BS EN 61008
+      - BS EN 61009
+      - BS EN 62423
+    hint: Look in Section 531, at the regulation on RCDs operated by ordinary persons.
+    explanation: A fused connection unit with an RCD, or a socket-outlet with one, comes under **BS 7288**, which gives additional protection only. BS EN 61008 is for RCCBs, BS EN 61009 for RCBOs and BS EN 62423 for Types F and B.
+    reference: BS 7671 Reg 531.3.4.1
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e161932d
+    question: Which standard applies to a CBR or MRCD used by instructed or skilled persons?
+    answers:
+      - text: BS EN 60947-2
+        correct: true
+      - BS EN 61008
+      - BS EN 61009
+      - BS 7288
+    hint: Look in Section 531, at the regulation on RCDs operated by instructed or skilled persons.
+    explanation: The list for instructed or skilled persons adds **BS EN 60947-2**, which covers CBRs and MRCDs. BS EN 61008 is for RCCBs, BS EN 61009 for RCBOs and BS 7288 for SRCDs and FCURCDs.
+    reference: BS 7671 Reg 531.3.4.2
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
