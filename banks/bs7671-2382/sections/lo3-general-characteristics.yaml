@@ -31,11 +31,11 @@ questions:
     answers:
       - All circuits may share one protective device
       - Lighting and power circuits must be on separate RCDs
-      - text: Each circuit must be connected to a separate way in a distribution board
+      - text: Each circuit needs its own separate way on a distribution board
         correct: true
       - Every circuit must have its own main switch
     hint: Think about being able to isolate and protect each circuit on its own.
-    explanation: Each final circuit shall be **connected to a separate way in a distribution board**, and wiring of each circuit kept electrically separate.
+    explanation: Every final circuit needs **its own way on a distribution board**. The wiring of one circuit must also stay electrically apart from the others, so a circuit that has been isolated cannot become live through another.
     reference: BS 7671 Reg 314.4
     tags: [supplies-assessment]
     labels: [division-of-installation, paper-q09]

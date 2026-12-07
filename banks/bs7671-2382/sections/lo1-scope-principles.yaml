@@ -48,7 +48,292 @@ questions:
       - The colour and style of the accessories
       - The make of the consumer unit
     hint: Think about what each circuit will actually have to supply.
-    explanation: The number and type of circuits are decided from things like the location of points of demand and the **loads to be expected on the various circuits**, including daily and yearly variation.
+    explanation: How many circuits are needed, and of what kind, depends on where power is wanted and on **what load each circuit will carry**. Changes in demand through the day and across the year also count.
     reference: BS 7671 Reg 132.3
     tags: [scope-principles]
     labels: [design, paper-q04]
+  - id: q-dc8e2697
+    question: For which aspect of electrical equipment do the Regulations set requirements?
+    answers:
+      - text: Selection and application in an installation
+        correct: true
+      - Construction of factory-built assemblies
+      - Type testing before sale
+      - Design of internal components
+    hint: Look at Chapter 11, where the Regulations say what they apply to.
+    explanation: |
+      The Regulations deal with how equipment is **selected and applied** in the installation. Building assemblies of equipment is left to the product standards.
+    reference: BS 7671 Reg 113.1
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ea2b97cf
+    question: What is the legal status of BS 7671?
+    answers:
+      - text: Non-statutory, but usable in court as evidence
+        correct: true
+      - Statutory, as an Act of Parliament
+      - Statutory, as an approved code of practice
+      - Non-statutory, and not usable in court
+    hint: Look at the regulation on the relationship with statutory regulations, in Chapter 11.
+    explanation: |
+      BS 7671 is **non-statutory**, but a court may accept compliance with it as evidence that a statutory requirement has been met. Appendix 2 lists the statutory provisions.
+    reference: BS 7671 Reg 114.1
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-beb469f8
+    question: For premises under statutory licensing control, whose requirements must also be met?
+    answers:
+      - text: The licensing authority's
+        correct: true
+      - The distributor's
+      - The insurer's
+      - The equipment manufacturer's
+    hint: Look at the regulation on premises subject to licensing, in Chapter 11.
+    explanation: |
+      Where an authority has statutory control over the premises, its requirements must be found out and met in both the design and the execution of the work.
+    reference: BS 7671 Reg 115.1
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-715d9958
+    question: Which activities do the requirements of BS 7671 cover?
+    answers:
+      - text: Design, erection and verification
+        correct: true
+      - Design, manufacture and verification
+      - Erection, maintenance and demolition
+      - Design, erection and decommissioning
+    hint: Look at the first regulation of Chapter 12, on object and effects.
+    explanation: |
+      BS 7671 covers the **design, erection and verification** of installations, so that they are safe and function properly for the intended use.
+    reference: BS 7671 Reg 120.1
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-69dea2d7
+    question: What does Chapter 13 of BS 7671 contain?
+    answers:
+      - text: The fundamental principles
+        correct: true
+      - The detailed technical requirements
+      - The requirements for special locations
+      - The inspection and testing procedures
+    hint: Look at Regulation 120.2 and the heading of Chapter 13.
+    explanation: |
+      Chapter 13 sets out the **fundamental principles** only. The detailed requirements, which may change with technology, are in the later Parts.
+    reference: BS 7671 Reg 120.2
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-55a5eacb
+    question: Where must an intended departure from the technical Parts be recorded?
+    answers:
+      - text: On the electrical certification required by Part 6
+        correct: true
+      - On the installation's schematic drawing
+      - In the distributor's connection agreement
+      - In the operation and maintenance manual
+    hint: Look at the end of Regulation 120.3.
+    explanation: |
+      A departure needs special consideration by the designer and must be recorded on the certification that Part 6 specifies. The safety achieved must be no less than by compliance.
+    reference: BS 7671 Reg 120.3
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e8e61628
+    question: Which of these is listed as a way an installation can cause injury?
+    answers:
+      - text: Arcing that causes blinding effects
+        correct: true
+      - Corrosion of buried metalwork
+      - Vibration from rotating machines
+      - Fumes from cable insulation
+    hint: Look at the list of risks in Regulation 131.1.
+    explanation: |
+      Regulation 131.1 lists shock currents, excessive temperatures, explosive atmospheres, voltage disturbances, mechanical movement, supply interruption, and **arcing or burning** that causes blinding, pressure or toxic gases.
+    reference: BS 7671 Reg 131.1
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-aeff85c8
+    question: Basic protection guards against danger from contact with which of these?
+    answers:
+      - text: Live parts
+        correct: true
+      - Exposed-conductive-parts
+      - Extraneous-conductive-parts
+      - Protective conductors
+    hint: Look at the headings in Regulation 131.2.
+    explanation: |
+      Basic protection concerns **live parts**. Exposed-conductive-parts during a fault are the concern of fault protection.
+    reference: BS 7671 Reg 131.2.1
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d3e34c62
+    question: Which of these is described as an important principle in connection with fault protection?
+    answers:
+      - text: Protective equipotential bonding
+        correct: true
+      - Double insulation
+      - Electrical separation
+      - Non-conducting location
+    hint: Look at the end of Regulation 131.2.2.
+    explanation: |
+      Regulation 131.2.2 names **protective equipotential bonding** as an important principle. The others are protective measures, not the principle named there.
+    reference: BS 7671 Reg 131.2.2
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0f1722d6
+    question: During normal operation of equipment, which risk to persons and livestock must be minimal?
+    answers:
+      - text: Burns
+        correct: true
+      - Exposure to fumes
+      - Exposure to noise
+      - Exposure to vibration
+    hint: Look at the regulation on protection against thermal effects in Chapter 13.
+    explanation: |
+      The installation must be arranged so that there is only a **minimal risk of burns** in normal operation, as well as little risk of fire from heat or arcing.
+    reference: BS 7671 Reg 131.3.1
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dca20161
+    question: Which of these harmful effects of heat on adjacent materials must be prevented?
+    answers:
+      - text: Degradation of the materials
+        correct: true
+      - Corrosion of the materials
+      - Staining of the materials
+      - Condensation on the materials
+    hint: Look at the list in Regulation 131.3.2.
+    explanation: |
+      Nearby materials must be protected from combustion, ignition and **degradation**, and equipment must not be a fire hazard to them.
+    reference: BS 7671 Reg 131.3.2
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8ea20f8f
+    question: Overcurrent protection aims to prevent injury and damage from which pair of effects?
+    answers:
+      - text: Excessive temperature and electromechanical stress
+        correct: true
+      - Excessive temperature and electrolytic corrosion
+      - Voltage drop and electromechanical stress
+      - Overvoltage and excessive temperature
+    hint: Look at Regulation 131.4, on protection against overcurrent.
+    explanation: |
+      Overcurrents in live conductors cause **excessive temperature** and **electromechanical stress**. Protection can limit their value, their duration, or both.
+    reference: BS 7671 Reg 131.4
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8df2f4c4
+    question: Which conductors must be able to carry a fault current without reaching an excessive temperature?
+    answers:
+      - text: Those that are not live conductors
+        correct: true
+      - Line conductors
+      - Neutral conductors
+      - Live conductors of all circuits
+    hint: Look at Regulation 131.5, on protection against fault current.
+    explanation: |
+      Conductors that are **not live conductors**, and any other parts meant to carry fault current, must cope with it without overheating.
+    reference: BS 7671 Reg 131.5
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-362345bc
+    question: When must suitable provision be made for interruption of the supply?
+    answers:
+      - text: Where an interruption would cause danger or damage
+        correct: true
+      - Where a safety services supply is specified
+      - Where the distributor requires it
+      - Where the premises are open to the public
+    hint: Look at Regulation 131.7, on power supply interruption.
+    explanation: |
+      Provision is needed **where danger or damage is expected** from loss of supply. A safety services supply is the subject of Regulation 132.4.
+    reference: BS 7671 Reg 131.7
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-073e5bb6
+    question: Who must design an electrical installation?
+    answers:
+      - text: One or more skilled persons
+        correct: true
+      - One or more instructed persons
+      - One or more ordinary persons
+      - One or more competent persons
+    hint: Look at the first regulation of Section 132, on design.
+    explanation: |
+      The design must be carried out by **skilled persons**, a defined term, so that it protects persons, livestock and property and works properly.
+    reference: BS 7671 Reg 132.1
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4c023d42
+    question: Which of these is a supply characteristic that must be determined for the design?
+    answers:
+      - text: The external earth fault loop impedance
+        correct: true
+      - The maximum demand of the largest final circuit
+      - The number of final circuits
+      - The size of the main protective bonding conductors
+    hint: Look at the list of characteristics in Regulation 132.2.
+    explanation: |
+      Supply characteristics include the nature of current, conductors, voltage and frequency, prospective fault current and **external earth fault loop impedance**. The others are decisions made within the installation.
+    reference: BS 7671 Reg 132.2
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-528b0b6e
+    question: Which two things must be determined where a safety services supply is specified?
+    answers:
+      - text: Supply characteristics and circuits to be fed
+        correct: true
+      - Supply characteristics and maintenance interval
+      - Supply cost and circuits to be fed
+      - Fuel type and generator rating
+    hint: Look at Regulation 132.4, on supplies for safety services and standby.
+    explanation: |
+      The designer determines the **characteristics** of the supply and **which circuits** the safety source will feed.
+    reference: BS 7671 Reg 132.4
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e39d8471
+    question: Which of these must the design of the installation take into account?
+    answers:
+      - text: The environmental conditions
+        correct: true
+      - The occupant's working hours
+      - The age of the building
+      - The cost of the supply
+    hint: Look at the first regulation on environment in Section 132, Design.
+    explanation: |
+      The designer must allow for the **environmental conditions** the installation will be subjected to, which affect the equipment and protection chosen.
+    reference: BS 7671 Reg 132.5.1
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fc779760
+    question: Equipment in surroundings with a risk of fire or explosion must be which of these?
+    answers:
+      - text: Constructed or protected to prevent danger
+        correct: true
+      - Supplied from an SELV source
+      - Fitted with additional RCD protection
+      - Mounted outside the area
+    hint: Look at Regulation 132.5.2, on fire and explosion risk.
+    explanation: |
+      Equipment must be **constructed or protected**, with other special precautions as needed, so that no danger arises.
+    reference: BS 7671 Reg 132.5.2
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]

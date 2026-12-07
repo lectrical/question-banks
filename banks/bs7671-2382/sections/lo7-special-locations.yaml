@@ -48,7 +48,7 @@ questions:
         correct: true
       - 3.0 m
     hint: The 18th Edition reduced this from 3 m.
-    explanation: Socket-outlets other than shaver supply units must be **at least 2.5 m** horizontally from the boundary of zone 1.
+    explanation: Apart from shaver supply units and SELV sockets, no socket-outlet may be nearer than **2.5 m** to zone 1, measured along the horizontal.
     reference: BS 7671 Reg 701.512.3
     tags: [bathrooms]
     labels: [bathrooms, socket-outlets, paper-q49]
