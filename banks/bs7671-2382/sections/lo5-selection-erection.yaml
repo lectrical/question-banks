@@ -994,3 +994,325 @@ questions:
     difficulty: 1
     tags: [wiring-systems]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8b81c4b8
+    question: What must be true of the cable parts inside a luminaire, unless extra insulation is added?
+    answers:
+      - text: They can withstand the heat expected around them
+        correct: true
+      - They are rated for twice the circuit current
+      - They are sheathed in a flame-retardant material
+      - They are no longer than the luminaire body
+    hint: Look at Regulation 522.2.201, cable parts inside accessories, appliances and luminaires.
+    explanation: Cable parts inside an accessory, appliance or luminaire must cope with the **heat expected** there, as assessed under Regulation 522.1.1. The alternative is to fit additional insulation suitable for those temperatures.
+    reference: BS 7671 Reg 522.2.201
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9ecc7df8
+    question: What must the completed wiring system comply with for its particular location, to deal with water?
+    answers:
+      - text: The relevant IP degree of protection
+        correct: true
+      - The relevant fault-current rating
+      - The relevant touch-voltage limit
+      - The relevant cable-current rating
+    hint: Look at Regulation 522.3.1, external influences from water.
+    explanation: The completed wiring system must meet the **IP degree of protection** relevant to the location. The selection and erection must also avoid damage from condensation or water ingress during installation, use and maintenance.
+    reference: BS 7671 Reg 522.3.1
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b82220c0
+    question: If a wiring system could trap water or let condensation build up, what must be provided?
+    answers:
+      - text: A way for it to escape
+        correct: true
+      - A second sheath over the cable
+      - A larger conductor size
+      - A protective device at that point
+    hint: Look at Regulation 522.3.2, water and condensation.
+    explanation: Provision must be made for the water to **escape** from the wiring system, so it does not collect and cause damage.
+    reference: BS 7671 Reg 522.3.2
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1064e5c6
+    question: A wiring system is exposed to waves (AD6). How is it protected against mechanical damage?
+    answers:
+      - text: By one or more of the methods for impact, shock and vibration
+        correct: true
+      - By fitting an RCD to the circuit
+      - By increasing the conductor cross-sectional area
+      - By using only a flexible cable
+    hint: Look at Regulation 522.3.3, waves, and the mechanical stress regulations it refers to.
+    explanation: With waves (AD6) expected, protection against mechanical damage must come from one or more of the **mechanical protection methods** in Regulations 522.6 to 522.8. Electrical measures such as an RCD or conductor size do not address mechanical damage.
+    reference: BS 7671 Reg 522.3.3
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4b56fb02
+    question: What must the completed wiring system comply with for its location, to limit danger from solid foreign bodies?
+    answers:
+      - text: The relevant IP degree of protection
+        correct: true
+      - The relevant fault-current rating
+      - The relevant touch-voltage limit
+      - The relevant cable-current rating
+    hint: Look at Regulation 522.4.1, external influences from solid foreign bodies.
+    explanation: The wiring system must be selected and erected to minimise danger from solid foreign bodies, and the completed system must meet the **IP degree of protection** relevant to the location.
+    reference: BS 7671 Reg 522.4.1
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c370fe8a
+    question: Where dust is present in significant quantity (AE4), what extra precaution must be taken for the wiring system?
+    answers:
+      - text: Prevent dust building up enough to harm heat dissipation
+        correct: true
+      - Fit an RCD with a lower rated residual current
+      - Use cables with a larger conductor size
+      - Increase the spacing between supports
+    hint: Look at Regulation 522.4.2, dust, and its note.
+    explanation: In a dusty location (AE4), precautions must stop dust or other substances **accumulating in quantities that harm heat dissipation** from the wiring system. A system that makes dust removal easy may be needed.
+    reference: BS 7671 Reg 522.4.2
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b7ebe3f0
+    question: Which of these must be done where corrosive or polluting substances are likely to cause deterioration?
+    answers:
+      - text: Protect the affected parts or use a resistant material
+        correct: true
+      - Increase the conductor size of the affected parts
+      - Fit a protective device with a lower rating
+      - Shorten the cable runs through the area
+    hint: Look at Regulation 522.5.1, corrosive or polluting substances.
+    explanation: Parts likely to be affected must be **suitably protected, or made from a material resistant** to the substances. Protection applied during erection may include tapes, paints or grease.
+    reference: BS 7671 Reg 522.5.1
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-27cdcbfb
+    question: Which of these may touch each other only if special arrangements deal with the consequences?
+    answers:
+      - text: Dissimilar metals liable to cause electrolytic action
+        correct: true
+      - Cables of different colours
+      - Conductors of different sizes
+      - Cables of different voltage bands
+    hint: Look at Regulation 522.5.2, corrosion and metals.
+    explanation: "**Dissimilar metals** in contact can start electrolytic action, so they must be kept apart unless special arrangements avoid the consequences."
+    reference: BS 7671 Reg 522.5.2
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-671ac130
+    question: Which pair of materials must be kept apart in a wiring system?
+    answers:
+      - text: Materials that damage each other or break each other down
+        correct: true
+      - Materials of different colours
+      - Conductors of different lengths
+      - Cables from different manufacturers
+    hint: Look at Regulation 522.5.3, harmful contact between materials.
+    explanation: Materials that **harm each other**, or break down dangerously, must not touch. Colour, length or manufacturer alone is not the concern.
+    reference: BS 7671 Reg 522.5.3
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c824d12c
+    question: What is a wiring system chosen and installed to keep to a minimum, where impact or abrasion is possible?
+    answers:
+      - text: Damage from mechanical stress
+        correct: true
+      - Voltage drop in the conductors
+      - Heat from the circuit current
+      - Electromagnetic interference
+    hint: Look at Regulation 522.6.1, mechanical stress.
+    explanation: Wiring systems must minimise the **damage arising from mechanical stress**, from knocks, rubbing, being pierced, pulling or squashing, whether during the installation, in service or when maintained.
+    reference: BS 7671 Reg 522.6.1
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-db92b162
+    question: Medium or high impact severity (AG2 or AG3) can occur in a fixed installation. Which gives protection?
+    answers:
+      - text: Choosing a location where impacts are less likely
+        correct: true
+      - Increasing the rating of the protective device
+      - Fitting an RCD to the circuit
+      - Using a larger conductor size
+    hint: Look at Regulation 522.6.2, impact severity AG2 and AG3.
+    explanation: Protection can come from the mechanical characteristics of the system, the **location selected**, additional local or general mechanical protection, or any combination. Electrical measures do not protect against impact.
+    reference: BS 7671 Reg 522.6.2
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c1ac65c1
+    question: What must be maintained after the cables and conductors have been installed in electrical equipment?
+    answers:
+      - text: The equipment's degree of protection
+        correct: true
+      - The equipment's rated frequency
+      - The equipment's earth fault loop impedance
+      - The equipment's insulation resistance value
+    hint: Look at Regulation 522.6.4, mechanical stress.
+    explanation: The **degree of protection** of the equipment must be maintained once cables and conductors are installed, for example by sealing cable entries properly.
+    reference: BS 7671 Reg 522.6.4
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9fa822ad
+    question: A cable passes through a joist under floorboards. What is the minimum distance from the top of the joist, measured vertically, if no other measure is used?
+    answers:
+      - text: 50 mm
+        correct: true
+      - 25 mm
+      - 30 mm
+      - 75 mm
+    hint: Look at Regulation 522.6.201, cables under floors and above ceilings.
+    explanation: The cable must be at least **50 mm** from the top or bottom of the joist, measured vertically, unless it meets the protection options in Regulation 522.6.204.
+    reference: BS 7671 Reg 522.6.201
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-086f07eb
+    question: Which of these gives a cable concealed in a wall containing metallic parts additional protection, unless Regulation 522.6.204 is met?
+    answers:
+      - text: An RCD with the characteristics in Regulation 415.1.1
+        correct: true
+      - A protective device with a lower rating
+      - A larger protective conductor
+      - Equipotential bonding of the metallic parts
+    hint: Look at Regulation 522.6.203, cables in walls and partitions with metallic parts.
+    explanation: Irrespective of depth, such a cable needs additional protection by an **RCD** with the characteristics in Regulation 415.1.1, or must comply with Regulation 522.6.204. Metallic fixings such as nails and screws are not counted as metallic parts.
+    reference: BS 7671 Reg 522.6.203
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0b2a72b0
+    question: Which of these is an accepted way of protecting a cable where an RCD is not relied on?
+    answers:
+      - text: Installing it in earthed conduit that serves as a protective conductor
+        correct: true
+      - Installing it in plastic clips at 300 mm intervals
+      - Burying it at a depth of 100 mm
+      - Using a cable with a larger conductor size
+    hint: Look at Regulation 522.6.204, ways of meeting 522.6.201, 522.6.202 and 522.6.203.
+    explanation: The options include a cable with an earthed metallic covering, **earthed conduit** or earthed trunking or ducting that meets protective conductor requirements, mechanical protection against nails and screws, or a SELV or PELV circuit.
+    reference: BS 7671 Reg 522.6.204
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cdbc4670
+    question: A wiring system is fixed to a structure subject to vibration of medium or high severity (AH2 or AH3). What must it be suitable for?
+    answers:
+      - text: Those vibration conditions, especially cables and connections
+        correct: true
+      - Those conditions, for cables only
+      - Those conditions, for supports only
+      - Those conditions, for the protective device
+    hint: Look at Regulation 522.7.1, vibration.
+    explanation: The wiring system must suit the vibration, with particular attention to **cables and cable connections**.
+    reference: BS 7671 Reg 522.7.1
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0b71772e
+    question: How is a fixed, suspended luminaire normally connected?
+    answers:
+      - text: By a cable with flexible cores
+        correct: true
+      - By a cable with solid cores
+      - By a cable with a bare protective conductor
+      - By a cable with a metallic sheath
+    hint: Look at Regulation 522.7.2, suspended equipment and vibration.
+    explanation: Suspended equipment is connected by cable with **flexible cores**. Cable with non-flexible cores is acceptable if the equipment will not vibrate or move.
+    reference: BS 7671 Reg 522.7.2
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9e13156f
+    question: Which of these is not permitted during installation of a wiring system?
+    answers:
+      - text: Lubricants that could harm the cable or system
+        correct: true
+      - Cable ties on a cable
+      - Cable clips on a cable
+      - Draw-in cord in conduit
+    hint: Look at Regulation 522.8.1, installation damage to cables and terminations.
+    explanation: Lubricants that could **harm** the cable or system are banned. The system must also avoid damage to cable sheaths, insulation and terminations.
+    reference: BS 7671 Reg 522.8.1
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d95dce91
+    question: Conduit is buried in the structure. When must it be fully erected between access points?
+    answers:
+      - text: Before any cable is drawn in
+        correct: true
+      - After the first cable is drawn in
+      - After all the cables are drawn in
+      - Before the building is plastered
+    hint: Look at Regulation 522.8.2, erection of buried conduit and ducting.
+    explanation: Buried conduit or ducting must be fully erected from one access point to the next **before drawing in any cable**. A pre-wired conduit assembly designed for the installation is the exception.
+    reference: BS 7671 Reg 522.8.2
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d22e6373
+    question: What must a bend radius in a wiring system be large enough to achieve?
+    answers:
+      - text: Cables stay undamaged and terminations are not strained
+        correct: true
+      - Cables carry their full current-carrying capacity
+      - Terminations are made without tools
+      - Cables can be drawn in at any speed
+    hint: Look at Regulation 522.8.3, bends in wiring systems.
+    explanation: Bends must be gentle enough that the cables **come to no harm** and the terminations are **not put under strain**.
+    reference: BS 7671 Reg 522.8.3
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-36bf3027
+    question: Cables are not continuously supported. How must they be supported?
+    answers:
+      - text: At appropriate intervals so their own weight does not damage them
+        correct: true
+      - At equal intervals of 300 mm
+      - At intervals chosen by the cable colour
+      - At each termination only
+    hint: Look at Regulation 522.8.4, support of cables.
+    explanation: Suitable supports must be fitted at **appropriate intervals**, so the weight of the cable itself cannot harm it. No fixed spacing is given in this regulation.
+    reference: BS 7671 Reg 522.8.4
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f0116a8f
+    question: Which of these is included in the requirements for supporting cables so they are not under undue strain?
+    answers:
+      - text: Consumer unit meter tails
+        correct: true
+      - Earth electrodes
+      - Overhead line conductors
+      - Bare busbars inside the unit
+    hint: Look at Regulation 522.8.5, support of cables and its note.
+    explanation: The note says that **consumer unit meter tails** are included, so they must be supported without appreciable strain on their terminations, taking the weight of the cable into account.
+    reference: BS 7671 Reg 522.8.5
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-947063da
+    question: What must a wiring system intended for drawing in or out of cables have?
+    answers:
+      - text: Adequate means of access for the operation
+        correct: true
+      - A protective conductor in every enclosure
+      - A fire barrier at every access point
+      - A separate circuit for each cable
+    hint: Look at Regulation 522.8.6, access for drawing in and out.
+    explanation: The system must have **adequate means of access** so that cables can be drawn in or out. Without access the operation cannot be done without damage.
+    reference: BS 7671 Reg 522.8.6
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
