@@ -4788,3 +4788,283 @@ questions:
     difficulty: 2
     tags: [protective-bonding]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d473008f
+    question: For a generating set above what output, in parallel with the public supply, should the distributor's requirements be found out before connecting?
+    answers:
+      - text: 16 A
+        correct: true
+      - 10 A
+      - 32 A
+      - 63 A
+    hint: Look at the note under the scope of Section 551.
+    explanation: The note separates sets up to **16 A**, which follow the notification procedures, from larger sets, where the distributor's own requirements should be ascertained before the set is connected.
+    reference: BS 7671 Reg 551.1
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-aaa918b7
+    question: Which of these is named as a power source for the generating sets considered in Section 551?
+    answers:
+      - text: Photovoltaic cells
+        correct: true
+      - Fuel cells
+      - Wave generators
+      - Flywheel stores
+    hint: Look at the list of power sources near the start of Section 551.
+    explanation: Photovoltaic cells appear in the list of power sources considered. The other options are not named in it.
+    reference: BS 7671 Reg 551.1.1
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7b566dde
+    question: Which of these electrical characteristics of generating set is named in Section 551?
+    answers:
+      - text: Self-excited asynchronous generators
+        correct: true
+      - Self-excited synchronous generators
+      - Separately excited asynchronous generators
+      - Line-commutated rotary convertors
+    hint: Look at the list of electrical characteristics near the start of Section 551.
+    explanation: Asynchronous generators are listed as mains-excited or self-excited, and synchronous generators as mains-excited or separately excited. So self-excited asynchronous is listed, but self-excited synchronous and separately excited asynchronous are not.
+    reference: BS 7671 Reg 551.1.2
+    difficulty: 3
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-66e90213
+    question: Which of these uses of generating sets is considered in Section 551?
+    answers:
+      - text: Supply to temporary installations
+        correct: true
+      - Supply to the public distribution network
+      - Supply to a distributor's substation
+      - Supply to a transmission network
+    hint: Look at the list of purposes near the start of Section 551.
+    explanation: The uses listed are supplies to permanent and temporary installations and to mobile equipment or mobile units. Feeding a distributor's or transmission network is not one of them.
+    reference: BS 7671 Reg 551.1.3
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-27170ad5
+    question: What must a generating set's operation not impair?
+    answers:
+      - text: The safety and functioning of other sources of supply
+        correct: true
+      - The earth electrode resistance of the installation
+      - The maximum demand of the installation
+      - The insulation resistance of the final circuits
+    hint: Look at the first requirements for generating sets in Section 551.
+    explanation: The set must suit its intended use, and it must not harm how safely and correctly **the other supply sources** work.
+    reference: BS 7671 Reg 551.2.1
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0135409d
+    question: What must the designer assess for every independent source, or group of sources working together?
+    answers:
+      - text: Prospective short-circuit and earth fault currents
+        correct: true
+      - Voltage drop at the furthest point
+      - Maximum demand of the largest circuit
+      - Total harmonic distortion of the supply
+    hint: Look at the general requirements for generating sets in Section 551.
+    explanation: The designer assesses the **short-circuit and earth fault currents** that could flow, so no protective device is asked to handle more than its short-circuit rating in any planned mode of running.
+    reference: BS 7671 Reg 551.2.2
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f369c844
+    question: A generating set supplies an installation not connected to the public system. What must happen if the capacity of the set is exceeded?
+    answers:
+      - text: Parts of the installation are disconnected automatically
+        correct: true
+      - An audible alarm is sounded for the user
+      - A second generating set is started automatically
+      - The supply voltage is reduced to the load
+    hint: Look at the requirements for sets supplying an installation separate from the public system.
+    explanation: Means must be provided to **disconnect automatically** the parts of the installation that need to be shed, so that deviation of voltage or frequency does not cause danger or damage.
+    reference: BS 7671 Reg 551.2.3
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f9fdd4df
+    question: For which sources must provision for isolation be made in an installation with a generating set?
+    answers:
+      - text: Each source or combination of sources
+        correct: true
+      - The public supply source
+      - The generating set nearest the origin
+      - The source with the largest capacity
+    hint: Look at the general requirements for generating sets in Section 551, which refer on to Chapter 46.
+    explanation: Isolation is needed for **every source, and every combination of sources**, not just one of them.
+    reference: BS 7671 Reg 551.2.4
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-575f601b
+    question: A SELV system is fed from several sources and one source does not meet the source requirements for SELV and PELV. How is the system treated?
+    answers:
+      - text: As a FELV system
+        correct: true
+      - As a PELV system
+      - As a SELV system
+      - As an electrically separated system
+    hint: Look at the additional requirements for SELV and PELV with more than one source.
+    explanation: If any source fails the requirements, the whole system is treated as **FELV**. PELV rules apply only where one or more of the sources that do comply is earthed.
+    reference: BS 7671 Reg 551.3.1
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-acf8ac29
+    question: An extra-low voltage system must keep its supply after the loss of a source. What must each independently operating source be able to supply?
+    answers:
+      - text: The load the extra-low voltage system is meant to carry
+        correct: true
+      - The full load of the low voltage installation
+      - The load of the largest final circuit
+      - The load of the safety services
+    hint: Look at the additional requirements for extra-low voltage supplied from several sources.
+    explanation: Each source, or combination able to run independently, must be able to carry **the load the extra-low voltage system was designed for**.
+    reference: BS 7671 Reg 551.3.2
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1773d9c0
+    question: Parts of an installation use different earthing arrangements depending on the active source. What might be needed to avoid one affecting the other?
+    answers:
+      - text: A transformer giving electrical separation
+        correct: true
+      - An extra earth electrode at each part
+      - A surge protective device at the origin
+      - A residual current monitor on each part
+    hint: Look at the fault protection requirements for generating sets, including the note.
+    explanation: The note gives an isolating transformer as an example, providing **electrical separation** between parts that use different earthing systems.
+    reference: BS 7671 Reg 551.4.1
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b22510e0
+    question: For which sources must the RCD protection in an installation with a generating set stay effective?
+    answers:
+      - text: Every intended combination of sources
+        correct: true
+      - The generating set on its own
+      - The public supply on its own
+      - The source with the highest rating
+    hint: Look at the fault protection requirements for generating sets.
+    explanation: The connection of the set must leave RCD protection working in **every planned combination of sources**. The note warns that a live part of the generator connected to Earth could upset the protective measure.
+    reference: BS 7671 Reg 551.4.2
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-58e9bc5b
+    question: A generator is a switched alternative to a TN public supply. What must automatic disconnection not rely upon?
+    answers:
+      - text: The earthed point of the public system
+        correct: true
+      - The generator's own earth electrode
+      - The main earthing terminal
+      - Supplementary bonding
+    hint: Look at the requirements for standby systems under automatic disconnection.
+    explanation: When running as a switched alternative, protection must not depend on the **earthed point of the public system**, so a suitable means of earthing has to be provided.
+    reference: BS 7671 Reg 551.4.3.2.1
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5c4ca788
+    question: What is the condition for the resistance R of supplementary bonding on the load side of a static convertor relying on its bypass switch?
+    answers:
+      - text: R ≤ 50/Ia
+        correct: true
+      - R ≤ 25/Ia
+      - R ≤ 50/IΔn
+      - R ≤ 230/Ia
+    hint: Look at the requirements for static convertors under automatic disconnection.
+    explanation: The limit is **R ≤ 50/Ia**, with Ia being the largest earth fault current the convertor can deliver while its bypass switch is closed.
+    reference: BS 7671 Reg 551.4.3.3.1
+    difficulty: 3
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-edbf7194
+    question: What must not be impaired by DC currents or filters associated with a static convertor?
+    answers:
+      - text: The operation of protective devices
+        correct: true
+      - The insulation resistance of cables
+      - The earth electrode resistance
+      - The voltage drop in final circuits
+    hint: Look at the requirements for static convertors under automatic disconnection.
+    explanation: Equipment must be chosen, or precautions taken, so that DC from the convertor or the presence of filters cannot stop **protective devices working correctly**.
+    reference: BS 7671 Reg 551.4.3.3.2
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-04bcc5bc
+    question: A means of isolation is needed on both sides of a static convertor. Where is it not required?
+    answers:
+      - text: Source side, if the convertor is in the source's enclosure
+        correct: true
+      - Load side, if the convertor is in the load's enclosure
+      - Either side, if the convertor has a bypass switch
+      - Source side, if the convertor is rated below 16 A
+    hint: Look at the requirements for static convertors under automatic disconnection.
+    explanation: The exception covers the **power source side** of a convertor built into the same housing as the source. The load side always needs isolation.
+    reference: BS 7671 Reg 551.4.3.3.3
+    difficulty: 3
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-098e5e13
+    question: To which generating sets do the extra requirements for automatic disconnection apply?
+    answers:
+      - text: Portable sets moved to temporary locations
+        correct: true
+      - Sets fixed in a plant room
+      - Standby sets feeding a fixed installation
+      - Sets running in parallel with the public supply
+    hint: Look at the heading and scope of the regulation on installations that are not permanently fixed.
+    explanation: They apply to **portable sets**, and sets moved to unspecified locations for temporary use. They do not apply to permanent fixed installations.
+    reference: BS 7671 Reg 551.4.4
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5b5b7ef4
+    question: How must protective conductors between separate items of equipment be provided for a portable generating set?
+    answers:
+      - text: As part of a suitable cable
+        correct: true
+      - As a bare conductor on the ground
+      - Through the metal frames of the equipment
+      - As a separate conductor in trunking
+    hint: Look at the requirements for installations that are not permanently fixed.
+    explanation: The conductors must be **part of a suitable cable** and meet the requirements of Chapter 54 for protective conductors.
+    reference: BS 7671 Reg 551.4.4.1
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f24883dc
+    question: What additional protection must every final circuit have where the installation and generating set are not permanently fixed?
+    answers:
+      - text: An RCD
+        correct: true
+      - A surge protective device
+      - An arc fault detection device
+      - An insulation monitoring device
+    hint: Look at the requirements for installations that are not permanently fixed.
+    explanation: Whether the system is TN, TT or IT, each final circuit needs additional protection from an **RCD**. The note adds that in an IT system the device may not trip unless the fault is upstream of it.
+    reference: BS 7671 Reg 551.4.4.2
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fccdfd8a
+    question: Where a generating set needs overcurrent protection, where is it placed?
+    answers:
+      - text: Close to the generator terminals
+        correct: true
+      - At the origin of the installation
+      - At the main distribution board
+      - At the first final circuit
+    hint: Look at the overcurrent protection requirements in Section 551.
+    explanation: It goes **close to the generator terminals**, as far as practicable. The note adds that a set's contribution to short-circuit current can vary with time and be far less than the public supply's.
+    reference: BS 7671 Reg 551.5.1
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
