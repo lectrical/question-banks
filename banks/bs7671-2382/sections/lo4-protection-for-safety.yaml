@@ -1651,3 +1651,297 @@ questions:
     difficulty: 2
     tags: [other-shock-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2ecabcab
+    question: Which of these is covered by another chapter rather than by Chapter 42?
+    answers:
+      - text: Protection against overcurrent
+        correct: true
+      - Flames and smoke spreading between fire compartments
+      - Heat radiated by electrical equipment
+      - Safety services cut off by equipment failure
+    hint: Look at the notes to the scope of Chapter 42.
+    explanation: Chapter 42 deals with heat, ignition, flame and smoke spread, and loss of safety services. A note in the scope sends overcurrent protection to **Chapter 43**, so it is not dealt with here.
+    reference: BS 7671 Reg 420.1
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1d2581d4
+    question: Which of these must be taken into account as well as the requirements of BS 7671 when protecting against heat and fire?
+    answers:
+      - text: The manufacturer's instructions
+        correct: true
+      - The insurer's recommendations
+      - The previous inspection report
+      - The client's preferred layout
+    hint: Look at the start of Section 421.
+    explanation: The opening regulation of Section 421 says the **manufacturer's instructions** apply in addition to the Regulations. The other options may be useful, but they are not named there.
+    reference: BS 7671 Reg 421.1.1
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-090f6202
+    question: Fixed equipment may reach a surface temperature that endangers nearby materials. Which of these is an accepted installation method?
+    answers:
+      - text: Mounting it on a support of low thermal conductance
+        correct: true
+      - Mounting it on a support of high thermal conductance
+      - Fixing it directly against the nearby material
+      - Screening it with material of high thermal conductance
+    hint: Look at the list of installation methods in Regulation 421.1.2.
+    explanation: A support or screen of **low thermal conductance** limits how much heat reaches adjacent material. Equipment may also be placed at a safe distance with room for heat to disperse. Placing it against the material, or using high-conductance material, passes the heat on.
+    reference: BS 7671 Reg 421.1.2
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-18f6590b
+    question: Which of these is one way to deal with fixed equipment that gives off arcs or sparks in normal service?
+    answers:
+      - text: Totally enclosing it in arc-resistant material
+        correct: true
+      - Fitting a temperature cut-out with manual reset
+      - Placing it over a retention pit
+      - Mounting it on a support of low thermal conductance
+    hint: Look at the options listed in Regulation 421.1.3.
+    explanation: Totally enclosing the equipment in **arc-resistant material** is one of the listed options, as is screening or spacing it, or complying with its own standard. The other answers belong to neighbouring regulations dealing with other hazards.
+    reference: BS 7671 Reg 421.1.3
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-82dbd2d3
+    question: What must be done with fixed equipment that concentrates and focuses heat?
+    answers:
+      - text: Keep it well away from fixed objects and building elements
+        correct: true
+      - Fit it with a temperature cut-out with manual reset
+      - Enclose it in a cabinet of non-combustible material
+      - Mount it over a retention pit
+    hint: Look at Regulation 421.1.4.
+    explanation: Heat that is focused can bring a dangerous temperature to what it falls on, so the equipment must be placed a **safe distance** from fixed objects and parts of the building in normal conditions.
+    reference: BS 7671 Reg 421.1.4
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fe3e1dd4
+    question: From what quantity of flammable liquid in equipment in one location do the precautions normally apply?
+    answers:
+      - text: 25 litres
+        correct: true
+      - 5 litres
+      - 10 litres
+      - 50 litres
+    hint: Look at the notes under Regulation 421.1.5.
+    explanation: The notes put the usual threshold at **25 litres**. Below that, it is enough to stop the liquid escaping.
+    reference: BS 7671 Reg 421.1.5
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a6a57bdf
+    question: Where no product standard exists, what must the materials of an equipment enclosure withstand?
+    answers:
+      - text: The highest temperature the equipment is likely to produce in normal use
+        correct: true
+      - The highest temperature the equipment is likely to produce in a fault
+      - The highest ambient temperature of the location
+      - The temperature rating of the connected cables
+    hint: Look at the second paragraph of Regulation 421.1.6.
+    explanation: With no product standard to follow, the enclosure material must cope with the **highest temperature likely in normal use**. Fault temperatures are not the measure here.
+    reference: BS 7671 Reg 421.1.6
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-24777a2c
+    question: What minimum light transmittance is given for cables needing improved fire performance, where Regulations 422.2 to 422.6 do not cover them?
+    answers:
+      - text: 60 %
+        correct: true
+      - 40 %
+      - 50 %
+      - 80 %
+    hint: Look at the last paragraph of Regulation 422.1.
+    explanation: Such cables are tested to BS EN 61034-2 and must reach at least **60 %** light transmittance, as well as limiting flame propagation.
+    reference: BS 7671 Reg 422.1
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1472ee59
+    question: Which wiring systems are excused from the rule restricting equipment to that needed for the use of a location with a fire risk?
+    answers:
+      - text: Those meeting Regulation 422.3.5
+        correct: true
+      - Those meeting Regulation 422.3.4
+      - Those meeting Regulation 422.2.1
+      - Those meeting Regulation 421.1.6
+    hint: Look at the opening words of Regulation 422.1.1.
+    explanation: The exception is for wiring systems that meet **Regulation 422.3.5**, which covers wiring that passes through the location without supplying it. Regulation 422.3.4 is a different requirement for cables in such locations.
+    reference: BS 7671 Reg 422.1.1
+    difficulty: 3
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-71080812
+    question: When are special measures against temperature rise not necessary for equipment?
+    answers:
+      - text: Where surface temperatures are unlikely to cause combustion of nearby substances
+        correct: true
+      - Where the equipment is supplied at extra-low voltage
+      - Where the equipment is protected by a 30 mA RCD
+      - Where the equipment is installed in a ventilated enclosure
+    hint: Look at the second paragraph of Regulation 422.1.2.
+    explanation: Special measures can be left out where the surface temperature is **unlikely to set nearby substances alight**. The voltage, an RCD or an enclosure do not decide the matter.
+    reference: BS 7671 Reg 422.1.2
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-06d15477
+    question: How must a temperature cut-out device be reset?
+    answers:
+      - text: Manually
+        correct: true
+      - Automatically once it has cooled
+      - Automatically after a set delay
+      - Either manually or automatically
+    hint: Look at Regulation 422.1.3.
+    explanation: A temperature cut-out must be **manual reset**. If it reset itself, the equipment could heat up again without anyone knowing.
+    reference: BS 7671 Reg 422.1.3
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-40d65ec7
+    question: Which of these may be installed in a protected escape route?
+    answers:
+      - text: A socket-outlet for cleaning equipment
+        correct: true
+      - A socket-outlet for a vending machine
+      - A cable for a general power circuit
+      - A cable supplying a fixed heater
+    hint: Look at the list of permitted items in Regulation 422.2.
+    explanation: Socket-outlets provided for **cleaning or maintenance** are allowed, together with essential fire safety systems and general needs lighting. Other power equipment is not.
+    reference: BS 7671 Reg 422.2
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6d7413ca
+    question: Where no regulation or standard sets a time, what resistance to fire rating must cables supplying safety circuits in protected escape routes have?
+    answers:
+      - text: 1 hour
+        correct: true
+      - 30 minutes
+      - 2 hours
+      - 3 hours
+    hint: Look at the last paragraph of Regulation 422.2.1.
+    explanation: The rating is the time set by regulations or British Standards for the circuit, or **one hour** where there is none.
+    reference: BS 7671 Reg 422.2.1
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b727892d
+    question: Which of these is exempt from the rules on access and enclosure for switchgear in an escape route?
+    answers:
+      - text: A fire alarm call point
+        correct: true
+      - A consumer unit
+      - A motor starter
+      - A distribution board
+    hint: Look at the paragraph after Regulation 422.2.2.
+    explanation: Items installed to help people leave, such as a **fire alarm call point**, are exempt. Other switchgear in an escape route must be limited to authorized persons and enclosed.
+    reference: BS 7671 Reg 422.2.2
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-284db052
+    question: Which of these is not caught by the ban on equipment containing flammable liquid in protected escape routes?
+    answers:
+      - text: A capacitor in a discharge luminaire
+        correct: true
+      - An oil-filled transformer
+      - A liquid-filled heater
+      - A liquid-filled switch unit
+    hint: Look at the paragraph after Regulation 422.2.3.
+    explanation: The ban does not apply to individual **capacitors built into equipment**, such as in a discharge luminaire or motor starter. Equipment that is itself filled with flammable liquid is not permitted.
+    reference: BS 7671 Reg 422.2.3
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-96aea483
+    question: Which of these is given as an example of a location with BE2 conditions?
+    answers:
+      - text: A barn
+        correct: true
+      - A cold store
+      - A school classroom
+      - A bathroom
+    hint: Look at the notes to Regulation 422.3.
+    explanation: A **barn** is listed, because dust and fibres build up there. Others given include woodworking facilities, paper mills and textile factories.
+    reference: BS 7671 Reg 422.3
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-932ff307
+    question: Unless the manufacturer says otherwise, what is the minimum distance from combustible materials for a 250 W small spotlight?
+    answers:
+      - text: 0.8 m
+        correct: true
+      - 0.5 m
+      - 1.0 m
+      - 0.3 m
+    hint: Look at the list of ratings in Regulation 422.3.1.
+    explanation: A rating over 100 W and up to 300 W needs at least **0.8 m**. The 0.5 m figure is for ratings up to 100 W and the 1.0 m figure for ratings over 300 W up to 500 W.
+    reference: BS 7671 Reg 422.3.1
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-27c31847
+    question: What is the maximum temperature for the enclosure of equipment such as a heater in a BE2 location under fault conditions?
+    answers:
+      - text: 115 °C
+        correct: true
+      - 90 °C
+      - 70 °C
+      - 130 °C
+    hint: Look at the list of temperatures in Regulation 422.3.2.
+    explanation: The limit is **115 °C** under fault conditions. The lower figure, 90 °C, is for normal conditions.
+    reference: BS 7671 Reg 422.3.2
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e38f960b
+    question: What is the minimum degree of protection for an enclosure of switchgear in a BE2 location where the dust is electrically conductive?
+    answers:
+      - text: IP6X
+        correct: true
+      - IP4X
+      - IP5X
+      - IP2X
+    hint: Look at the second item of Regulation 422.3.3.
+    explanation: Conductive dust calls for **IP6X**. IP4X applies generally and IP5X where there is dust that is not conductive.
+    reference: BS 7671 Reg 422.3.3
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4d9ed252
+    question: Which of these is a situation where the risk of flame propagation along cables can be high?
+    answers:
+      - text: Cables installed in long vertical runs
+        correct: true
+      - A single cable clipped direct
+      - Cables fully embedded in plaster
+      - Cables in a short horizontal run
+    hint: Look at the notes to Regulation 422.3.4.
+    explanation: A note names **bunched cables and long vertical runs** as cases of high risk. Cables fully embedded in non-combustible material are in fact excused from the basic test.
+    reference: BS 7671 Reg 422.3.4
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-586895ec
+    question: Which of these must a wiring system passing through a BE2 location without supplying it not have within the location, unless suitably enclosed?
+    answers:
+      - text: A connection or joint
+        correct: true
+      - A change of direction
+      - A support or clip
+      - A cable of more than one core
+    hint: Look at the list in Regulation 422.3.5.
+    explanation: Such a wiring system must have no **connection or joint** in the location, unless it is in an enclosure that does not worsen flame propagation. It must also avoid bare live conductors.
+    reference: BS 7671 Reg 422.3.5
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
