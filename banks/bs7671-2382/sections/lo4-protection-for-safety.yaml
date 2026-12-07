@@ -1399,3 +1399,255 @@ questions:
     difficulty: 2
     tags: [other-shock-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-aaab4497
+    question: When may protection by earth-free local equipotential bonding be used?
+    answers:
+      - text: In special circumstances
+        correct: true
+      - In general use for socket-outlet circuits
+      - In general use in dry locations
+      - In general use where a PME supply is available
+    hint: Look at the opening regulation of the earth-free local equipotential bonding section in Section 418.
+    explanation: This measure is kept for **special circumstances**. It is not a general-purpose choice for ordinary circuits or locations.
+    reference: BS 7671 Reg 418.2
+    difficulty: 1
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b86a131f
+    question: Equipment in an earth-free equipotential location must meet one of the basic protection provisions in which Section?
+    answers:
+      - text: Section 416
+        correct: true
+      - Section 411
+      - Section 413
+      - Section 415
+    hint: Look at the first numbered regulation under earth-free local equipotential bonding in Section 418.
+    explanation: Basic protection for the equipment is dealt with in **Section 416**. The other sections cover fault protection or other measures.
+    reference: BS 7671 Reg 418.2.1
+    difficulty: 1
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-808b5240
+    question: In an earth-free equipotential location, what must the protective bonding conductors interconnect?
+    answers:
+      - text: Every exposed-conductive-part and extraneous-conductive-part that can be touched simultaneously
+        correct: true
+      - Every exposed-conductive-part in the building
+      - The main earthing terminal and each extraneous-conductive-part
+      - Each live conductor and the circuit protective conductor
+    hint: Look at Regulation 418.2.2.
+    explanation: The bonding must tie together all the exposed and extraneous conductive parts a person could touch at the same time, so no dangerous voltage can appear between them.
+    reference: BS 7671 Reg 418.2.2
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-747d91d3
+    question: Where the earth-free requirement for local bonding conductors cannot be met, which protective measure applies?
+    answers:
+      - text: Automatic disconnection of supply
+        correct: true
+      - Supplementary protective equipotential bonding
+      - Electrical separation
+      - Placing out of reach
+    hint: Look at the note under Regulation 418.2.3, which points to another Section.
+    explanation: If the bonding conductors cannot be kept free of contact with Earth, the note directs you to **automatic disconnection of supply** under Section 411.
+    reference: BS 7671 Reg 418.2.3
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-29c22747
+    question: What must precautions at the entrance to an earth-free equipotential location protect persons from?
+    answers:
+      - text: A dangerous potential difference
+        correct: true
+      - An overvoltage from the supply
+      - A dangerous leakage current to Earth
+      - An excessive voltage drop
+    hint: Look at Regulation 418.2.4, which mentions the floor.
+    explanation: A person stepping in could meet a **dangerous potential difference**, for example a conductive floor that is isolated from Earth but joined to the bonding conductors.
+    reference: BS 7671 Reg 418.2.4
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-03c6bd8c
+    question: Where must the warning notice for an earth-free equipotential location be fixed?
+    answers:
+      - text: Adjacent to every point of access
+        correct: true
+      - At the origin of the installation
+      - Next to the main earthing terminal
+      - At each bonding conductor connection
+    hint: Look at the last regulation under earth-free local equipotential bonding in Section 418.
+    explanation: The notice must be in a prominent position beside **every point of access** to the location, so anyone entering sees it.
+    reference: BS 7671 Reg 418.2.5
+    difficulty: 1
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-32049f9a
+    question: When is a warning notice required at the access points of a location using electrical separation?
+    answers:
+      - text: When two or more items of equipment are supplied from one source
+        correct: true
+      - When one item of equipment is supplied from its own source
+      - When the separated circuit has a socket-outlet
+      - When the source is a safety isolating transformer
+    hint: Look at the opening regulation of the electrical separation section in Section 418.
+    explanation: The notice is needed where the measure feeds **more than one item** of equipment from a single source.
+    reference: BS 7671 Reg 418.3
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-48e84a91
+    question: Equipment in a separated circuit supplying more than one item must meet one of the basic protection provisions in which Section?
+    answers:
+      - text: Section 416
+        correct: true
+      - Section 413
+      - Section 414
+      - Section 415
+    hint: Look at the first numbered regulation under electrical separation for more than one item in Section 418.
+    explanation: Basic protection is covered by **Section 416**. Section 413 is the fault protection measure of electrical separation itself.
+    reference: BS 7671 Reg 418.3.1
+    difficulty: 1
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d482a484
+    question: Electrical separation for more than one item of equipment must meet Section 413 except which regulation?
+    answers:
+      - text: Regulation 413.1.2
+        correct: true
+      - Regulation 413.1.1
+      - Regulation 413.1.3
+      - Regulation 413.2
+    hint: Look at Regulation 418.3.2, which also lists the 418.3 requirements that apply.
+    explanation: Everything in Section 413 applies **except 413.1.2**, and 418.3.3 to 418.3.8 are added.
+    reference: BS 7671 Reg 418.3.2
+    difficulty: 3
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e240cb7c
+    question: What must precautions for a separated circuit protect it from?
+    answers:
+      - text: Damage and insulation failure
+        correct: true
+      - Overvoltage and undervoltage
+      - Moisture and corrosion
+      - Fire and explosion
+    hint: Look at Regulation 418.3.3.
+    explanation: The separated circuit has to be protected against **damage and insulation failure**, since its protection depends on staying isolated.
+    reference: BS 7671 Reg 418.3.3
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-03e47027
+    question: How must the exposed-conductive-parts of a separated circuit be connected together?
+    answers:
+      - text: By insulated, non-earthed protective bonding conductors
+        correct: true
+      - By bonding conductors joined to the main earthing terminal
+      - By the protective conductor of the supplying circuit
+      - By bare bonding conductors joined to extraneous-conductive-parts
+    hint: Look at Regulation 418.3.4 and its note.
+    explanation: The bonding conductors are **insulated and not earthed**, and they must not link to the protective conductor or exposed parts of other circuits, or to extraneous-conductive-parts.
+    reference: BS 7671 Reg 418.3.4
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2a34c980
+    question: In a separated circuit, to what must the protective conductor contact of each socket-outlet be connected?
+    answers:
+      - text: The equipotential bonding system of the separated circuit
+        correct: true
+      - The main earthing terminal
+      - The earthed neutral of the source
+      - The nearest extraneous-conductive-part
+    hint: Look at Regulation 418.3.5, which refers back to 418.3.4.
+    explanation: Each socket-outlet has a protective conductor contact joined to the **bonding system of the separated circuit**, not to Earth.
+    reference: BS 7671 Reg 418.3.5
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f616c518
+    question: In a separated circuit, which flexible cable need not include a protective conductor for bonding?
+    answers:
+      - text: One supplying equipment with double or reinforced insulation
+        correct: true
+      - One supplying equipment fitted with a protective conductor contact
+      - One supplying portable equipment
+      - One connected to a socket-outlet
+    hint: Look at Regulation 418.3.6 for the exception.
+    explanation: Flexible cables must carry a protective conductor used for bonding, but equipment with **double or reinforced insulation** is the exception.
+    reference: BS 7671 Reg 418.3.6
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7c3a019b
+    question: In a separated circuit, two faults affect exposed-conductive-parts fed by conductors of different polarity. Disconnection must meet the times in which table?
+    answers:
+      - text: Table 41.1
+        correct: true
+      - Table 41.2
+      - Table 41.3
+      - Table 54.7
+    hint: Look at Regulation 418.3.7 for the table it names.
+    explanation: A protective device must disconnect the supply within a time conforming with **Table 41.1**.
+    reference: BS 7671 Reg 418.3.7
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b6c76343
+    question: What is the maximum product of nominal voltage and wiring length for a separated circuit supplying more than one item?
+    answers:
+      - text: 100 000 Vm
+        correct: true
+      - 50 000 Vm
+      - 10 000 Vm
+      - 500 000 Vm
+    hint: Look at Regulation 418.3.8.
+    explanation: The voltage in volts multiplied by the length in metres must not exceed **100 000 Vm**. The wiring length itself also has a separate limit of 500 m, which is not the product limit.
+    reference: BS 7671 Reg 418.3.8
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-43c1c47b
+    question: Regulations 419.2 and 419.3 apply where automatic disconnection is not feasible because of which circumstance?
+    answers:
+      - text: Electronic equipment whose short-circuit current is restricted is installed
+        correct: true
+      - The supply is a PME system
+      - The earth electrode resistance is high
+      - The circuit is a lighting final circuit
+    hint: Look at Regulation 419.1, which gives two circumstances.
+    explanation: One of the two circumstances is electronic equipment whose **short-circuit current is limited**. The other is where a protective device cannot achieve the required disconnection times.
+    reference: BS 7671 Reg 419.1
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2346b8e5
+    question: Where automatic disconnection is not feasible, to what must a power electronic convertor reduce its output voltage on a fault to Earth?
+    answers:
+      - text: At most 50 V AC or 120 V DC
+        correct: true
+      - At most 25 V AC or 60 V DC
+      - At most 120 V AC or 50 V DC
+      - At most 50 V AC or 75 V DC
+    hint: Look at Regulation 419.2.
+    explanation: The output must fall to a ceiling of **50 V AC or 120 V DC** within the time that applies from Regulations 411.3.2.2 to 411.3.2.4. Do not swap the AC and DC figures.
+    reference: BS 7671 Reg 419.2
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fcc050f7
+    question: Where automatic disconnection cannot be achieved in time and 419.2 does not apply, what must be provided?
+    answers:
+      - text: Supplementary protective equipotential bonding
+        correct: true
+      - A 30 mA RCD
+      - A larger main protective bonding conductor
+      - A separate earth electrode
+    hint: Look at Regulation 419.3, which refers to Regulation 415.2.
+    explanation: "**Supplementary protective equipotential bonding** under 415.2 is needed, and the voltage between simultaneously accessible parts must stay at or below 50 V AC or 120 V DC."
+    reference: BS 7671 Reg 419.3
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
