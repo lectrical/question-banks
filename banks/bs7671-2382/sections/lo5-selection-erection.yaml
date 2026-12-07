@@ -1932,3 +1932,311 @@ questions:
     difficulty: 2
     tags: [wiring-systems]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1e71ced3
+    question: Where are tinned ends on fine wire conductors not permitted?
+    answers:
+      - text: At a connection where the soldered and unsoldered parts can move relative to each other
+        correct: true
+      - At a connection in a distribution board
+      - At a connection inside a junction box
+      - At a connection made in a luminaire
+    hint: Look in Section 526, at the regulation on soldered ends of fine wire conductors.
+    explanation: Tinned ends are not allowed where, in service, the soldered part of the conductor can move against the part that is not soldered. Where a connection is made says nothing about this; the movement is what matters.
+    reference: BS 7671 Reg 526.9.3
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-20a826c1
+    question: How does the note to the first regulation of Section 527 describe a fire-segregated compartment?
+    answers:
+      - text: A space closed off from its neighbours by building elements of stated fire resistance
+        correct: true
+      - A room fitted with automatic fire detection
+      - A space where only non-combustible cables are installed
+      - An escape route with a protected lighting circuit
+    hint: Look at the start of Section 527, under the first regulation and its note.
+    explanation: The note describes a fire-segregated compartment as an enclosed space, which may be divided further, separated from the spaces next to it in the building by construction with a specified fire resistance. Detection, cable type and lighting do not define it.
+    reference: BS 7671 Reg 527.1.1
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f3e8bb24
+    question: Which of these must not be reduced by the way a wiring system is installed?
+    answers:
+      - text: The fire safety of the building
+        correct: true
+      - The insulation resistance of the cables
+      - The current-carrying capacity of the circuit
+      - The voltage drop margin of the circuit
+    hint: Look in Section 527, at the general requirements.
+    explanation: A wiring system must be installed so that the general structural performance of the building and its **fire safety** are not reduced. The other three are electrical properties, not the building's performance.
+    reference: BS 7671 Reg 527.1.2
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-da1bb727
+    question: Which standard must cables meet where the fire-segregated compartment is a means of evacuation in an emergency?
+    answers:
+      - text: BS EN 60332-3 series
+        correct: true
+      - BS EN 60332-1-2
+      - BS EN 61386 series
+      - BS EN 60529
+    hint: Look in Section 527, at the regulation on cables installed without special precautions.
+    explanation: Cables meeting at least BS EN 60332-1-2 can be installed without special precautions, but where the compartment is a means of evacuation they must meet the appropriate part of the **BS EN 60332-3** series. BS EN 61386 covers conduit systems and BS EN 60529 covers IP codes.
+    reference: BS 7671 Reg 527.1.3
+    difficulty: 3
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1e6afe95
+    question: To what use are cables that do not meet the flame requirements of Reg 527.1.3 limited?
+    answers:
+      - text: Short lengths connecting appliances to the permanent wiring
+        correct: true
+      - Final circuits not exceeding 16 A
+      - Wiring inside a single room
+      - Temporary installations
+    hint: Look in Section 527, at the regulation after the one on cables installed without special precautions.
+    explanation: Such cables are limited to **short lengths connecting appliances** to the permanent wiring, and must not cross from one fire-segregated compartment into the next. Current rating and room size do not decide it.
+    reference: BS 7671 Reg 527.1.4
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7d8ea3e6
+    question: Which of these may be installed without special precautions because it has the necessary resistance to flame propagation?
+    answers:
+      - text: A conduit system to the BS EN 61386 series
+        correct: true
+      - A circuit-breaker to BS EN 60898
+      - A luminaire to BS EN 60598
+      - A socket-outlet to BS 1363
+    hint: Look in Section 527, at the regulation on products other than cables and their standards.
+    explanation: A conduit system to the **BS EN 61386** series is one of the listed products. The other three are real products but are not among those named for flame propagation in this regulation.
+    reference: BS 7671 Reg 527.1.5
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f6a5d9fb
+    question: A non-cable part of a wiring system does not meet the flame propagation requirements but meets its product standard in other respects. What must be done if it is used?
+    answers:
+      - text: Fully surround it with suitable non-combustible building material
+        correct: true
+      - Limit it to short lengths between fire barriers
+      - Fit intumescent sealing at each end
+      - Enclose it in metal conduit
+    hint: Look in Section 527, at the regulation on parts of wiring systems other than cables.
+    explanation: Such parts must be **fully surrounded by suitable non-combustible building material**. Short lengths apply to cables not meeting Reg 527.1.3, and metal conduit or end sealing is not what this regulation asks for.
+    reference: BS 7671 Reg 527.1.6
+    difficulty: 3
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ab524e73
+    question: A wiring system passes through a fire-resisting wall. To what degree must the remaining opening be sealed?
+    answers:
+      - text: The fire resistance the wall had before the penetration
+        correct: true
+      - The fire resistance of the cable sheath
+      - The IP rating of the wiring system
+      - The highest fire resistance in the building
+    hint: Look in Section 527, at the regulation on penetration of building elements.
+    explanation: The opening is sealed to the fire resistance **prescribed for the element before it was penetrated**. The cable's own properties or the rest of the building do not set the level.
+    reference: BS 7671 Reg 527.2.1
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b2820f3d
+    question: When must temporary sealing arrangements be provided as appropriate?
+    answers:
+      - text: During erection of the wiring system
+        correct: true
+      - During testing of the installation
+      - During alteration work only
+      - During periodic inspection
+    hint: Look in Section 527, at the sub-regulations under the one on sealing openings.
+    explanation: Temporary sealing is provided **during erection** of the wiring system, as appropriate. Reinstating disturbed sealing is a separate requirement for alteration work.
+    reference: BS 7671 Reg 527.2.1.1
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d98114c5
+    question: Sealing has been disturbed during alteration work. When must it be reinstated?
+    answers:
+      - text: As soon as practicable
+        correct: true
+      - At the next periodic inspection
+      - When the whole contract is finished
+      - When the work is certified
+    hint: Look in Section 527, at the sub-regulations under the one on sealing openings.
+    explanation: Disturbed sealing must be reinstated **as soon as practicable**, not left until a later inspection or the end of the contract.
+    reference: BS 7671 Reg 527.2.1.2
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-823b5b32
+    question: In addition to external sealing, how must a trunking system be sealed where it passes through a fire-resisting wall?
+    answers:
+      - text: Internally, to the fire resistance of the wall
+        correct: true
+      - Externally with a second seal on the far side
+      - Internally, to IP33
+      - With a cable cleat within 750 mm of the seal
+    hint: Look in Section 527, at the regulation on conduit, trunking and ducting that penetrate building elements.
+    explanation: Such a system must be sealed **internally** to the fire resistance of the element, as well as externally. IP33 and cleat spacing belong to other requirements in this section.
+    reference: BS 7671 Reg 527.2.2
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-31e06c6b
+    question: What is the largest internal cross-sectional area of a non-flame-propagating conduit that need not be internally sealed, if the other conditions are met?
+    answers:
+      - text: 710 mm²
+        correct: true
+      - 310 mm²
+      - 510 mm²
+      - 1 000 mm²
+    hint: Look in Section 527, at the regulation allowing internal sealing to be left out.
+    explanation: A non-flame-propagating system of up to **710 mm²** internal area need not be sealed internally, provided it and its terminations satisfy the IP33 test.
+    reference: BS 7671 Reg 527.2.3
+    difficulty: 3
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-de5bdd41
+    question: Which of these must a sealing arrangement achieve?
+    answers:
+      - text: Allow thermal movement of the wiring without losing seal quality
+        correct: true
+      - Stop all movement of the wiring system
+      - Withstand combustion products better than the penetrated element
+      - Give a higher IP rating than the building element
+    hint: Look in Section 527, at the list of requirements for sealing arrangements.
+    explanation: The seal must **permit thermal movement** of the wiring without reducing its sealing quality. It need only match the element for combustion products and water protection, not exceed it.
+    reference: BS 7671 Reg 527.2.4
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-89d4014b
+    question: Band I and Band II circuits are to share a trunking system. Which arrangement is acceptable?
+    answers:
+      - text: Cables insulated for their system voltage in separate compartments
+        correct: true
+      - Both in one compartment with the Band I cables sleeved
+      - Both in one compartment with the Band I circuit on an RCD
+      - Both in one compartment at least 50 mm apart
+    hint: Look in Section 528, at the regulation on proximity to electrical services.
+    explanation: One accepted method is cables insulated for their system voltage installed in **separate compartments** of the trunking. Sleeving, RCD protection or spacing inside one compartment is not on the list.
+    reference: BS 7671 Reg 528.1
+    difficulty: 3
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d6b65fc3
+    question: What is the minimum clearance between underground telecommunication cables and underground power cables that cross or run close, if no other precaution is taken?
+    answers:
+      - text: 100 mm
+        correct: true
+      - 50 mm
+      - 150 mm
+      - 200 mm
+    hint: Look in Section 528, at the regulation on communications cables.
+    explanation: A clearance of **100 mm** is the minimum, unless a fire-retardant partition or, for crossings, mechanical protection is provided.
+    reference: BS 7671 Reg 528.2
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ced659a4
+    question: Shielding protects a wiring system from nearby services producing heat. What must the shielding not affect?
+    answers:
+      - text: The dissipation of heat from the wiring
+        correct: true
+      - The mechanical protection of the wiring
+      - The colour identification of the cores
+      - The support spacing of the wiring
+    hint: Look in Section 528, at the regulation on heat, smoke and fumes from other services.
+    explanation: The shielding must be arranged so that it does not affect how heat is **dissipated from the wiring**. Otherwise the shield would trap heat and cause the harm it is meant to prevent.
+    reference: BS 7671 Reg 528.3.1
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-45f3de0f
+    question: Wiring is routed below which of these services, which is liable to cause condensation, so that precautions are needed?
+    answers:
+      - text: A steam service
+        correct: true
+      - A fire alarm cable
+      - A data cable
+      - A lightning protection conductor
+    hint: Look in Section 528, at the regulation on condensation.
+    explanation: Services liable to cause condensation include water, **steam** and gas. The other three are electrical or conductor services that do not produce condensation.
+    reference: BS 7671 Reg 528.3.2
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2c96fcc9
+    question: Which of these is a way of ensuring work on a non-electrical service cannot damage a nearby electrical service?
+    answers:
+      - text: Mechanical or thermal shielding between them
+        correct: true
+      - Bonding the other service to the main earthing terminal
+      - Fitting overcurrent protection at the origin
+      - Increasing the cable size
+    hint: Look in Section 528, at the note to the regulation on proximity to non-electrical services.
+    explanation: The note suggests suitable spacing or **mechanical or thermal shielding**. Bonding, overcurrent protection and cable size do not guard against damage from work on the other service.
+    reference: BS 7671 Reg 528.3.3
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ff32b450
+    question: An electrical service is in close proximity to a non-electrical service. Which protection must also be afforded in line with Section 411?
+    answers:
+      - text: Fault protection
+        correct: true
+      - Additional protection by RCD
+      - Surge protection
+      - Undervoltage protection
+    hint: Look in Section 528, at the two conditions for services in close proximity.
+    explanation: One of the two conditions is that **fault protection** is provided in line with Section 411; the other is protection of the wiring against hazards from the other service.
+    reference: BS 7671 Reg 528.3.4
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ed5882ba
+    question: Which cable may be run in a lift well?
+    answers:
+      - text: One that forms part of the lift installation
+        correct: true
+      - A steel-wire armoured cable
+      - A fire-resistant cable
+      - A cable enclosed in steel conduit
+    hint: Look in Section 528, at the last regulation on non-electrical services.
+    explanation: A lift or hoist well may contain only a cable forming **part of the lift installation**. Armouring, fire resistance or conduit does not change that.
+    reference: BS 7671 Reg 528.3.5
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bbab954e
+    question: A protective measure has to be removed for maintenance. What must be provided?
+    answers:
+      - text: A means of reinstating it to the original degree of protection
+        correct: true
+      - A temporary equivalent measure at the same place
+      - A second inspection after reinstatement
+      - A record in the installation certificate
+    hint: Look in Section 529, at the regulation on removing protective measures.
+    explanation: Provision must be made so the measure can be **reinstated without reducing the degree of protection** originally intended.
+    reference: BS 7671 Reg 529.2
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-980c073e
+    question: What must be provided for all parts of a wiring system that may need maintenance?
+    answers:
+      - text: Safe and adequate access
+        correct: true
+      - A spare way in the distribution board
+      - Duplicate protective devices
+      - A permanent label at each joint
+    hint: Look in Section 529, at the regulation on access.
+    explanation: "**Safe and adequate access** must be provided to all parts that may need maintenance, which in some situations means permanent ladders or walkways."
+    reference: BS 7671 Reg 529.3
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
