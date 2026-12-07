@@ -728,3 +728,269 @@ questions:
     difficulty: 2
     tags: [common-rules-identification]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f3d55d1a
+    question: Which of these is an item the designer must consider against the fundamental principles for a wiring system?
+    answers:
+      - text: The supports or suspensions of the cables
+        correct: true
+      - The rating of the main switch
+      - The location of the earth electrode
+      - The number of socket-outlets
+    hint: Look at the general regulation at the start of Chapter 52.
+    explanation: Cables and conductors, their connections and joints, their **supports or suspensions** and their enclosure or protection against external influences are all considered against the fundamental principles. The other options are parts of the installation, but not on that list.
+    reference: BS 7671 Reg 520.4
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6a7364e2
+    question: A cable installation method is not shown in Table 4A2. What is the position?
+    answers:
+      - text: It is permitted if it meets the requirements of the chapter
+        correct: true
+      - It is permitted only with the approval of the distributor
+      - It is permitted only after a type test of the cable
+      - It is not permitted
+    hint: Look at Regulation 521.2, installation methods and situations.
+    explanation: Table 4A2 is a guide to installation methods for particular situations, but other methods are **permitted** if they fulfil the requirements of Chapter 52.
+    reference: BS 7671 Reg 521.2
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a93f3cd1
+    question: What does Table 4A2 give for the methods of installing cables?
+    answers:
+      - text: Examples, including a reference method for current-carrying capacity
+        correct: true
+      - A list of the only methods allowed
+      - The maximum length of each run of cable
+      - The colours for identifying each conductor
+    hint: Look at Regulation 521.3, examples of wiring systems.
+    explanation: The table is a set of **examples** with a reference method for finding current-carrying capacity. It does not make those methods compulsory or rule out others.
+    reference: BS 7671 Reg 521.3
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e57a01fc
+    question: Which standard must a busbar trunking system comply with?
+    answers:
+      - text: BS EN 61439-6
+        correct: true
+      - BS EN 61534
+      - BS EN 61386
+      - BS EN 61537
+    hint: Look at Regulation 521.4, busbar trunking and powertrack systems.
+    explanation: A busbar trunking system must comply with **BS EN 61439-6**. A powertrack system is different and follows the BS EN 61534 series. Both are installed following the manufacturer's instructions.
+    reference: BS 7671 Reg 521.4
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a7fda192
+    question: A circuit is installed in a steel conduit. Which conductors must be in the same conduit?
+    answers:
+      - text: All line conductors, any neutral and the protective conductor
+        correct: true
+      - All line conductors and any neutral only
+      - The line conductors and the protective conductor only
+      - Each line conductor in its own conduit with its neutral
+    hint: Look at Regulation 521.5.1, ferromagnetic enclosures.
+    explanation: For an AC circuit, all the line conductors, any neutral and the appropriate **protective conductor** go together in the enclosure, so that electromagnetic effects are avoided. Leaving one out is not allowed.
+    reference: BS 7671 Reg 521.5.1
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-390af097
+    question: Which cable must not be used for an AC circuit?
+    answers:
+      - text: Single-core cable armoured with steel wire
+        correct: true
+      - Multicore cable armoured with steel wire
+      - Single-core cable armoured with aluminium
+      - Multicore cable with a steel tape screen
+    hint: Look at Regulation 521.5.2, cables and ferromagnetic enclosures.
+    explanation: The steel armour of a **single-core** cable counts as a ferromagnetic enclosure, so the cable is not used for AC. Aluminium armour may be considered instead.
+    reference: BS 7671 Reg 521.5.2
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9e5acec4
+    question: What must every conductor or cable be able to withstand when carrying current?
+    answers:
+      - text: The electromechanical forces, including those of fault current
+        correct: true
+      - The heat of the surrounding thermal insulation
+      - The voltage drop at the end of the circuit
+      - The harmonic currents of the load
+    hint: Look at Regulation 521.5.201, electromechanical stresses.
+    explanation: Current produces mechanical forces in and between conductors, and these are greatest at **fault current**. Cables must be strong enough and fixed well enough to withstand them.
+    reference: BS 7671 Reg 521.5.201
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-739edeaf
+    question: Which standard series must cable trunking or ducting comply with?
+    answers:
+      - text: BS EN 50085
+        correct: true
+      - BS EN 61386
+      - BS EN 61537
+      - BS EN 61534
+    hint: Look at Regulation 521.6, conduit, ducting, trunking, tray and ladder systems.
+    explanation: Trunking and ducting follow **BS EN 50085**. Conduit follows the BS EN 61386 series, and tray and ladder systems follow BS EN 61537.
+    reference: BS 7671 Reg 521.6
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4ca29043
+    question: Which arrangement is acceptable for the conductors of one circuit?
+    answers:
+      - text: Parallel multicore cables each holding one conductor of every line
+        correct: true
+      - Line conductors in one cable and the neutral in another
+      - Each line conductor in a separate conduit
+      - Two line conductors in one trunking and the third in another
+    hint: Look at Regulation 521.8.1, parts of a circuit and multicore cables.
+    explanation: The conductors of a circuit are normally kept together. The exception is cables in parallel, where each cable must contain **one conductor of each line**.
+    reference: BS 7671 Reg 521.8.1
+    difficulty: 3
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-42d01d99
+    question: Why must the line and neutral conductors of one final circuit be electrically separate from those of another?
+    answers:
+      - text: To prevent a circuit that has been isolated being energized indirectly
+        correct: true
+      - To limit the voltage drop in each circuit
+      - To keep the earth fault loop impedance low
+      - To allow each circuit its own protective conductor
+    hint: Look at Regulation 521.8.2, final circuits.
+    explanation: If circuits shared line or neutral conductors, a circuit that had been isolated for work could be made live through the other. Keeping them **separate** prevents this.
+    reference: BS 7671 Reg 521.8.2
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b12d75a1
+    question: Which standard must a junction box meet if two or more circuits terminate in it?
+    answers:
+      - text: BS EN 60670-22
+        correct: true
+      - BS EN 61439-6
+      - BS EN 61535
+      - BS EN 50565-1
+    hint: Look at Regulation 521.8.3, junction boxes.
+    explanation: A junction box terminating several circuits must comply with **BS EN 60670-22**. BS EN 61535 relates to installation couplers.
+    reference: BS 7671 Reg 521.8.3
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-25145fe2
+    question: Which type of flexible cable is used for fixed wiring unless the risk of mechanical damage is low or has been dealt with?
+    answers:
+      - text: Heavy duty
+        correct: true
+      - Ordinary duty
+      - Light duty
+      - Medium duty
+    hint: Look at Regulation 521.9.1, flexible cables for fixed wiring.
+    explanation: Flexible cables used for fixed wiring must be the **heavy duty** type, unless damage from impact or other stress is unlikely, has been minimised, or protection is provided.
+    reference: BS 7671 Reg 521.9.1
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a60cc2ef
+    question: How must equipment that is designed to be moved while in use be connected, other than equipment fed from contact rails?
+    answers:
+      - text: By flexible cable
+        correct: true
+      - By non-sheathed cable in conduit
+      - By mineral insulated cable
+      - By single-core armoured cable
+    hint: Look at Regulation 521.9.2, equipment that moves in use.
+    explanation: Equipment designed to move in use needs **flexible cables**. The one exception is equipment fed from contact rails.
+    reference: BS 7671 Reg 521.9.2
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4465803c
+    question: A cooker is moved temporarily for cleaning. When may non-flexible cable connect it?
+    answers:
+      - text: When no vibration affects it
+        correct: true
+      - When it is on a dedicated circuit
+      - When it is protected by an RCD
+      - When it is fixed to a solid wall
+    hint: Look at Regulation 521.9.3, stationary equipment moved temporarily.
+    explanation: Such equipment is normally connected with flexible cable. Non-flexible cable is acceptable where **no vibration** affects the equipment.
+    reference: BS 7671 Reg 521.9.3
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a3add4d0
+    question: How must a bare live conductor be installed?
+    answers:
+      - text: On insulators
+        correct: true
+      - In flexible conduit
+      - Within a metal sheath
+      - On a cable tray
+    hint: Look at Regulation 521.10.201, bare live conductors.
+    explanation: A bare live conductor has no insulation of its own, so it is installed on **insulators**.
+    reference: BS 7671 Reg 521.10.201
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-84561c90
+    question: Which support for cables clipped to a surface fails the requirement about early collapse in a fire?
+    answers:
+      - text: Non-metallic cable clips as the only support
+        correct: true
+      - Steel saddles
+      - Copper clips
+      - Steel ties
+    hint: Look at Regulation 521.10.202 and its notes, support in a fire.
+    explanation: Wiring must not fall early in a fire. Plastic clips or ties used as the **sole support** could fail, while well-spaced steel or copper fixings are acceptable.
+    reference: BS 7671 Reg 521.10.202
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ca27556f
+    question: A wiring system must suit which local temperatures?
+    answers:
+      - text: The highest and lowest ambient temperatures
+        correct: true
+      - The average ambient temperature only
+      - The highest ambient temperature only
+      - The temperature at the time of installation
+    hint: Look at Regulation 522.1.1, ambient temperature.
+    explanation: Both extremes matter, the **highest and lowest** local ambient temperatures. The limiting temperatures in normal operation and in a fault must also not be exceeded.
+    reference: BS 7671 Reg 522.1.1
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eebb2dde
+    question: What limits the temperatures at which cables and wiring accessories may be installed or handled?
+    answers:
+      - text: The product specification or the manufacturer
+        correct: true
+      - The rated current of the circuit
+      - The design of the protective device
+      - The type of earthing system
+    hint: Look at Regulation 522.1.2, installing and handling temperatures.
+    explanation: Components must only be installed or handled within the temperature limits in the **product specification** or given by the manufacturer.
+    reference: BS 7671 Reg 522.1.2
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-04abcca3
+    question: Which of these protects a wiring system from the effects of heat from external sources?
+    answers:
+      - text: Placing it a sufficient distance from the source of heat
+        correct: true
+      - Increasing the size of the protective conductor
+      - Fitting an RCD to the circuit
+      - Using a lower rated protective device
+    hint: Look at Regulation 522.2.1, external heat sources.
+    explanation: The methods are shielding, **distance** from the heat, selecting a system that allows for the extra temperature rise, or local reinforcement or substitution of the insulation.
+    reference: BS 7671 Reg 522.2.1
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
