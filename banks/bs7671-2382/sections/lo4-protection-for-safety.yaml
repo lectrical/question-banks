@@ -3177,3 +3177,269 @@ questions:
     difficulty: 2
     tags: [voltage-disturbances-emc]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9dd53492
+    question: In which type of conductor must isolation or switching not be provided in a TN-C system?
+    answers:
+      - text: PEN conductor
+        correct: true
+      - Neutral conductor
+      - Line conductor
+      - Protective conductor
+    hint: Look in Section 461, the general requirements for isolation and switching.
+    explanation: In a TN-C or TN-C-S system the **PEN conductor** does the job of both neutral and protective conductor, so it must never be isolated or switched. A device in it could leave exposed-conductive-parts without their earth connection.
+    reference: BS 7671 Reg 461.2
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-445019b5
+    question: What must a main switch for ordinary persons in a single-phase household installation interrupt?
+    answers:
+      - text: Both live conductors
+        correct: true
+      - The line conductor only
+      - The neutral conductor only
+      - The line and protective conductors
+    hint: Look in Section 462 for the main switch requirement at the origin.
+    explanation: A main switch operated by ordinary persons in a household or similar single-phase installation must break **both live conductors**, which are the line and the neutral.
+    reference: BS 7671 Reg 462.1.201
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cf85558d
+    question: Which circuits must have a means of isolation for all live conductors?
+    answers:
+      - text: Every circuit
+        correct: true
+      - Only circuits above 32 A
+      - Only circuits in special locations
+      - Only the final circuits
+    hint: Look in Section 462, the requirements for isolation of circuits.
+    explanation: "**Every circuit** needs isolation of all its live conductors, apart from the case dealt with in Regulation 461.2. A group of circuits may share one isolating device where service conditions allow."
+    reference: BS 7671 Reg 462.2
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b8fd8f1c
+    question: Which of these is given as a precaution against unintentional closure of an isolating device?
+    answers:
+      - text: Padlocking
+        correct: true
+      - Fitting a warning label alone
+      - Using a time-delay relay
+      - Fitting a surge protective device
+    hint: Look at the examples listed under the isolation requirements in Section 462.
+    explanation: "**Padlocking** is one of the listed precautions, along with a lockable space or enclosure and placing the device next to the equipment it isolates. A label does not physically prevent closure."
+    reference: BS 7671 Reg 462.3
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f7902b44
+    question: What must be provided where residual electrical energy may be present after isolation?
+    answers:
+      - text: Suitable means of discharge
+        correct: true
+      - A second isolating device
+      - A residual current device
+      - Earth electrodes at each outlet
+    hint: Look at the last regulation of Section 462.
+    explanation: Where energy may remain, a way of **discharging it** must be provided. Where relevant, a label should give the discharge time needed before the enclosure is opened.
+    reference: BS 7671 Reg 462.4
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-369e1088
+    question: For which parts of a circuit must functional switching be provided?
+    answers:
+      - text: Parts that may need independent control
+        correct: true
+      - Parts above 16 A only
+      - Parts supplying socket-outlets
+      - Parts fed from the main switch
+    hint: Look in Section 463, the first regulation on functional switching.
+    explanation: Functional switching goes wherever part of a circuit may need to be **controlled independently** of the rest of the installation.
+    reference: BS 7671 Reg 463.1.1
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6f39d38f
+    question: Where may a single-pole functional switching device be placed in the neutral conductor?
+    answers:
+      - text: For connecting the control device in a lighting circuit
+        correct: true
+      - In any socket-outlet circuit
+      - In a circuit supplying a motor
+      - In the supply to a distribution board
+    hint: Look at Regulation 463.1.2 and the figure that goes with it.
+    explanation: "A single-pole device must not be in the neutral, with one exception: the **connection of the control device in a lighting circuit**, as shown in Figure 46.1. Regulation 530.3.3 also applies to neutral switching."
+    reference: BS 7671 Reg 463.1.2
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d2085d77
+    question: How is current-using equipment that needs control normally controlled?
+    answers:
+      - text: By an appropriate functional switching device
+        correct: true
+      - By the main protective device
+      - By the isolating device at the origin
+      - By a residual current device
+    hint: Look in Section 463 on functional switching.
+    explanation: In general such equipment is controlled by a **functional switching device** suited to it. One device may control several items that operate together.
+    reference: BS 7671 Reg 463.1.3
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-645cf49b
+    question: What must a changeover device between alternative supply sources do to the live conductors?
+    answers:
+      - text: Switch off all of them
+        correct: true
+      - Switch off the line conductors only
+      - Leave the neutral connected
+      - Bond them together
+    hint: Look in Section 463 for changeover between sources.
+    explanation: A changeover device **switches off all live conductors** and must not be able to put the sources in parallel unless the installation was designed for that.
+    reference: BS 7671 Reg 463.1.4
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ed630ba3
+    question: What must the design of auxiliary circuits keep to a minimum?
+    answers:
+      - text: Danger from a fault in the auxiliary circuit
+        correct: true
+      - Voltage drop in the main circuit
+      - Harmonic currents in the neutral
+      - Heat from the controlled apparatus
+    hint: Look at the regulation on auxiliary circuits in Section 463; it points to Section 557.
+    explanation: The layout and protection of auxiliary circuits must keep the **risk from faults** low, including insulation faults to other conductive parts that could make the controlled apparatus misbehave.
+    reference: BS 7671 Reg 463.2
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b33d8c64
+    question: What must a motor control circuit stop a motor doing once the supply voltage has dropped or failed, where this is hazardous?
+    answers:
+      - text: Automatic restarting
+        correct: true
+      - Starting by hand
+      - Stopping of the motor
+      - Reversal of the supply
+    hint: Look in Section 463 for the requirements on motors.
+    explanation: Where it could be hazardous, the circuit must stop the motor **starting again by itself** after a voltage dip or failure. Earth faults in the control circuit should not cause unintended starting either.
+    reference: BS 7671 Reg 463.3.1
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e02b39db
+    question: What must be avoided at the end of reverse-current braking of a motor if it could cause danger?
+    answers:
+      - text: Reversal of the direction of rotation
+        correct: true
+      - Loss of one phase
+      - Overheating of the starter
+      - Automatic restarting
+    hint: Look in Section 463 under the requirements for motors.
+    explanation: With reverse-current braking, provision must be made to prevent the motor **running in reverse** once it has stopped, where that could be dangerous.
+    reference: BS 7671 Reg 463.3.2
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3f0e2853
+    question: What must the design guard against for a motor whose safe use relies on turning one way?
+    answers:
+      - text: Reverse operation from a reversal of phases
+        correct: true
+      - Operation on a single-phase supply
+      - Starting under load
+      - Operation above rated speed
+    hint: Look in Section 463 under the requirements for motors.
+    explanation: If safety relies on turning one way, the motor must not **run backwards because the phases are swapped**. A note also warns of the danger from loss of one phase.
+    reference: BS 7671 Reg 463.3.3
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-54cb72c5
+    question: What is required for equipment where maintenance of moving parts could injure someone?
+    answers:
+      - text: Means for switching off
+        correct: true
+      - A residual current device
+      - Additional protective bonding
+      - A warning label only
+    hint: Look in Section 464, switching off for mechanical maintenance.
+    explanation: Means for **switching off** must be provided. It must disconnect all live conductors, other than as allowed by Regulation 461.2, using a device suitable for isolation.
+    reference: BS 7671 Reg 464.1
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cb606773
+    question: What is needed to stop equipment reactivating during maintenance, unless the switch stays under the control of the person doing the work?
+    answers:
+      - text: Suitable means to prevent reactivation
+        correct: true
+      - A second person at the switch
+      - A time-delay on the supply
+      - A residual current device
+    hint: Look in Section 464 after the switching off requirement.
+    explanation: "**Suitable means** must prevent equipment starting again unintentionally while maintenance is under way, unless the switching off device remains continuously under the control of the person doing the work."
+    reference: BS 7671 Reg 464.2
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a2c3d4d9
+    question: For which parts of an installation must emergency switching off be provided?
+    answers:
+      - text: Any part where supply may need to be controlled to remove danger
+        correct: true
+      - Only at the origin of the installation
+      - Only on circuits supplying motors
+      - Only on circuits above 100 A
+    hint: Look in Section 465, emergency switching off.
+    explanation: Emergency switching off is needed for **any part of the installation** whose supply might have to be cut quickly because of a sudden hazard.
+    reference: BS 7671 Reg 465.1
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6e451561
+    question: What must emergency switching off disconnect where there is a risk of electric shock?
+    answers:
+      - text: All live conductors
+        correct: true
+      - The line conductors only
+      - The neutral conductor only
+      - The protective conductor
+    hint: Look in Section 465, after the general requirement for emergency switching.
+    explanation: Where shock or another electrical risk is involved, emergency switching must disconnect **all live conductors** (with the exception in Regulation 461.2) using a device suitable for isolation.
+    reference: BS 7671 Reg 465.2
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4f11c1cc
+    question: How many actions should it take to interrupt the supply by emergency switching off?
+    answers:
+      - text: One
+        correct: true
+      - Two
+      - Three
+      - One per live conductor
+    hint: Look in Section 465 for how directly the switching must act.
+    explanation: The arrangement must be such that **one single action** interrupts the supply, and the means must act as directly as possible on the supply conductors.
+    reference: BS 7671 Reg 465.3
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d32d6295
+    question: What must operating an emergency switching device avoid?
+    answers:
+      - text: Introduce a further danger
+        correct: true
+      - Re-energize the circuit
+      - Disconnect all live conductors
+      - Act directly on the supply conductors
+    hint: Look at the end of Section 465.
+    explanation: Using the emergency switching must not **create another hazard** or get in the way of the action needed to end the danger. It must also not impair protective devices or other safety functions.
+    reference: BS 7671 Reg 465.4
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
