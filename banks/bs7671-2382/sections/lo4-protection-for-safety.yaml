@@ -195,3 +195,283 @@ questions:
     reference: BS 7671 Section 537
     tags: [isolation-switching]
     labels: [isolation, switching, paper-q27]
+  - id: q-da81cc4e
+    question: In BS 7671, what is the largest rms ripple voltage, as a percentage of the DC component, that still counts as ripple-free DC?
+    answers:
+      - 5 %
+      - text: 10 %
+        correct: true
+      - 15 %
+      - 20 %
+    hint: Look at the voltage specification at the start of Chapter 41.
+    explanation: BS 7671 takes AC values as rms and DC values as smooth. Smooth DC is taken to have an rms ripple of at most **10 %** of the DC part.
+    reference: BS 7671 Reg 410.3.1
+    difficulty: 1
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cb8224f0
+    question: Which of these is an example of an enhanced protective provision, giving both basic and fault protection?
+    answers:
+      - Basic insulation
+      - text: Reinforced insulation
+        correct: true
+      - A 30 mA RCD
+      - Protective earthing
+    hint: Look at the notes under the regulation that defines what a protective measure consists of.
+    explanation: A protective measure is either a basic provision plus an independent fault provision, or one enhanced provision doing both jobs. **Reinforced insulation** is the example given. Basic insulation gives only basic protection, and earthing and RCDs belong to fault or additional protection.
+    reference: BS 7671 Reg 410.3.2
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9e4dbba9
+    question: Which of these protective measures is generally permitted for any part of an installation?
+    answers:
+      - Obstacles
+      - Placing out of reach
+      - Non-conducting location
+      - text: Extra-low voltage (SELV and PELV)
+        correct: true
+    hint: Compare the general list in Chapter 41 with the measures kept for special cases.
+    explanation: The generally permitted measures are automatic disconnection, double or reinforced insulation, electrical separation for one item of equipment, and **extra-low voltage (SELV and PELV)**. Obstacles, placing out of reach and non-conducting location are restricted measures, usable only where the installation is supervised.
+    reference: BS 7671 Reg 410.3.3
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e3056f1e
+    question: Obstacles and placing out of reach may be used as the protective measure only in installations restricted to which persons?
+    answers:
+      - text: Skilled persons, or instructed persons under their supervision
+        correct: true
+      - Instructed persons, or ordinary persons under their supervision
+      - Ordinary persons under supervision
+      - Skilled persons and ordinary persons
+    hint: Look at the restricted protective measures near the start of Chapter 41.
+    explanation: These measures from Section 417 depend on who has access, so they are limited to **skilled persons, or instructed persons supervised by skilled persons**. Ordinary persons must not have access.
+    reference: BS 7671 Reg 410.3.5
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d2e77aae
+    question: Which of these protective measures may be applied only where skilled or instructed persons supervise the installation?
+    answers:
+      - Automatic disconnection of supply
+      - Double or reinforced insulation
+      - text: Non-conducting location
+        correct: true
+      - SELV
+    hint: Look at the regulations on special installations in Chapter 41.
+    explanation: A **non-conducting location** is one of the Section 418 measures, along with earth-free local equipotential bonding and electrical separation for more than one item of equipment. They need supervision so that nobody can make unauthorised changes. The other three are generally permitted measures.
+    reference: BS 7671 Reg 410.3.6
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-79e91372
+    question: A protective measure cannot meet one of its conditions. What must be applied so the safety level is the same?
+    answers:
+      - text: Supplementary provisions
+        correct: true
+      - A second, different protective measure instead
+      - A longer disconnection time
+      - A 30 mA RCD in every case
+    hint: Look at the general requirements for protective measures in Chapter 41.
+    explanation: Where a condition cannot be met, **supplementary provisions** are added so that together the protective provisions give the same degree of safety. FELV in Regulation 411.7 is the example.
+    reference: BS 7671 Reg 410.3.7
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e034b28b
+    question: Two protective measures are used in one installation. What must be true of them?
+    answers:
+      - text: Failure of one must not impair another
+        correct: true
+      - All must use the same earthing system
+      - All must be switched by one device
+      - Each must have its own earth electrode
+    hint: Look at the general requirements for protective measures in Chapter 41.
+    explanation: Measures used side by side must be independent, so that **a failure in one cannot weaken another**. Nothing requires them to share an earthing system, a switching device or an electrode.
+    reference: BS 7671 Reg 410.3.8
+    difficulty: 3
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-34e38fbe
+    question: Fault protection may be omitted for small exposed-conductive-parts that cannot be gripped. What is the approximate maximum size?
+    answers:
+      - 25 mm x 25 mm
+      - text: 50 mm x 50 mm
+        correct: true
+      - 75 mm x 75 mm
+      - 100 mm x 100 mm
+    hint: Look at the list of equipment exempt from fault protection in Chapter 41.
+    explanation: The exemption covers parts of approximately **50 mm x 50 mm** at most, for example bolts, rivets, nameplates and cable clips, provided a protective conductor connection would be difficult or unreliable.
+    reference: BS 7671 Reg 410.3.9
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bdb28cf2
+    question: Where additional protection is called for, what is the largest rated trip current of the RCD that provides it?
+    answers:
+      - 10 mA
+      - text: 30 mA
+        correct: true
+      - 100 mA
+      - 300 mA
+    hint: Look at the general description of the protective measure in Section 411.
+    explanation: Additional protection is given by an RCD rated at **30 mA or less**. 100 mA and 300 mA are used for other purposes, such as fire protection or discrimination, not additional protection.
+    reference: BS 7671 Reg 411.1
+    difficulty: 1
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1141beb0
+    question: Equipment under automatic disconnection must meet Section 416 for basic protection or, where appropriate, which Section?
+    answers:
+      - Section 414
+      - Section 415
+      - text: Section 417
+        correct: true
+      - Section 418
+    hint: Look at the requirements for basic protection at the start of Section 411.
+    explanation: Basic protection comes from Section 416 or, where appropriate, **Section 417** (obstacles and placing out of reach). Section 415 deals with additional protection and 418 with other special measures.
+    reference: BS 7671 Reg 411.2
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-abf064b8
+    question: A circuit protective conductor is run to every point and accessory. Which of these is the exception?
+    answers:
+      - A ceiling rose
+      - A switch with an insulating plate
+      - text: A lampholder with no exposed-conductive-parts, suspended from the point
+        correct: true
+      - A fused connection unit
+    hint: Look at the protective earthing requirements at the start of the fault protection rules.
+    explanation: The only exception is a **lampholder with no exposed-conductive-parts that hangs from the point**. Ceiling roses, switches and connection units still need the circuit protective conductor terminated at them.
+    reference: BS 7671 Reg 411.3.1.1
+    difficulty: 3
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6fcc3359
+    question: For automatic disconnection, a protective device must be suitable for isolating at least which conductor?
+    answers:
+      - text: The line conductor
+        correct: true
+      - The neutral conductor
+      - The line and neutral conductors
+      - The protective conductor
+    hint: Look at the automatic disconnection requirements in Section 411.
+    explanation: The device must interrupt the supply to the **line conductor** on a fault of negligible impedance, and must be suitable for isolating at least that conductor.
+    reference: BS 7671 Reg 411.3.2.1
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dcdcdeec
+    question: What is the maximum disconnection time for a 32 A final circuit in a TT system with Uo of 230 V AC?
+    answers:
+      - 0.07 s
+      - text: 0.2 s
+        correct: true
+      - 0.4 s
+      - 0.8 s
+    hint: Use Table 41.1, matching the system and the voltage band.
+    explanation: In Table 41.1, TT at 120 V < Uo <= 230 V AC gives **0.2 s**. 0.4 s is the TN value in the same band, 0.07 s is the TT value in the next band up, and 0.8 s is the TN value in the 50 V to 120 V band.
+    reference: BS 7671 Reg 411.3.2.2, Table 41.1
+    difficulty: 3
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-65329856
+    question: What is the longest disconnection time allowed for a distribution circuit in a TT system?
+    answers:
+      - 0.2 s
+      - 0.4 s
+      - text: 1 s
+        correct: true
+      - 5 s
+    hint: Look at the disconnection time rules for circuits outside the Table 41.1 group.
+    explanation: A TT distribution circuit, or any circuit outside the Regulation 411.3.2.2 group, is allowed up to **1 s**. 5 s is the TN allowance, and 0.2 s and 0.4 s are Table 41.1 values for final circuits.
+    reference: BS 7671 Reg 411.3.2.4
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ae006e68
+    question: In a dwelling, what is the largest rating of the RCD that must protect AC lighting final circuits?
+    answers:
+      - text: 30 mA
+        correct: true
+      - 100 mA
+      - 300 mA
+      - 500 mA
+    hint: Look at the additional requirements for luminaire circuits in Section 411.
+    explanation: Domestic AC lighting final circuits need additional protection from an RCD rated at **30 mA or less**. The higher ratings are for fire protection or discrimination, not additional protection against shock.
+    reference: BS 7671 Reg 411.3.4
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-44d3f370
+    question: In a TN system supplied from a public network, who is responsible for the conditions of the earthing that lie outside the installation?
+    answers:
+      - The installer
+      - text: The distributor
+        correct: true
+      - The designer
+      - The owner
+    hint: Look at the opening regulation for TN systems in Section 411.
+    explanation: The earthing integrity depends on the PEN or PE connection to Earth. When the supply is public, the external conditions are the **distributor's** responsibility.
+    reference: BS 7671 Reg 411.4.1
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f71419ab
+    question: In a TN supply, what is earthed if neither a neutral point nor a midpoint is available?
+    answers:
+      - text: A line conductor
+        correct: true
+      - The transformer enclosure
+      - The main earthing terminal
+      - An extraneous-conductive-part
+    hint: Look at the TN system earthing rules in Section 411.
+    explanation: The neutral point or midpoint is normally earthed. If neither is available or accessible, **a line conductor** is earthed instead.
+    reference: BS 7671 Reg 411.4.2
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8baf58c6
+    question: What must not be inserted in a PEN conductor of a fixed installation?
+    answers:
+      - text: A switching or isolating device
+        correct: true
+      - A terminal block
+      - A bonding connection
+      - A connection to the earth electrode
+    hint: Look at the TN system rules on combined protective and neutral conductors.
+    explanation: A PEN conductor must meet Regulation 543.4, and **no switching or isolating device** may be inserted in it. The note adds that the Electricity Safety, Quality and Continuity Regulations prohibit PEN conductors in consumers' installations.
+    reference: BS 7671 Reg 411.4.3
+    difficulty: 3
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d14f1041
+    question: What value is given to Cmin for a public low voltage supply that complies with the ESQCR?
+    answers:
+      - "0.8"
+      - "0.9"
+      - text: "0.95"
+        correct: true
+      - "1.0"
+    hint: Look at the Zs and Ia condition in the TN system rules.
+    explanation: In Zs x Ia <= Uo x Cmin, Cmin allows for voltage variation. For a public supply complying with the ESQCR it is **0.95**.
+    reference: BS 7671 Reg 411.4.4
+    difficulty: 3
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7933f4b2
+    question: Which TN system must never have an RCD providing fault protection?
+    answers:
+      - text: TN-C
+        correct: true
+      - TN-S
+      - TN-C-S
+      - TN-S with a separate earth electrode
+    hint: Look at the protective devices permitted for fault protection in TN systems.
+    explanation: The **TN-C** system rules out an RCD. In TN-C-S it can be used if no PEN conductor is on the load side and the protective conductor joins the PEN on the source side of the RCD.
+    reference: BS 7671 Reg 411.4.5
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
