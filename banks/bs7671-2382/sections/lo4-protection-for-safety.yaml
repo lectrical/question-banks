@@ -1945,3 +1945,409 @@ questions:
     difficulty: 2
     tags: [fire-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-af4ed1e9
+    question: Which CA code describes a building built largely from wood or similar burnable material?
+    answers:
+      - text: CA2
+        correct: true
+      - CA1
+      - CB2
+      - BE2
+    hint: Look at the note to Regulation 422.4, and at Appendix 5 for the codes.
+    explanation: The extra requirements of 422.4 apply where **CA2** conditions exist, meaning a building built largely from wood or similar burnable material. CB2 is about the spread of fire and is dealt with by Regulation 422.5.
+    reference: BS 7671 Reg 422.4
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c560af32
+    question: What is the minimum degree of protection for boxes and enclosures in a prefabricated hollow wall that is liable to be drilled during erection?
+    answers:
+      - text: IP3X
+        correct: true
+      - IP2X
+      - IP4X
+      - IP5X
+    hint: Look at Regulation 422.4.1, in the group on fire precautions.
+    explanation: Boxes and enclosures with a pre-installed wiring system in such a wall need at least **IP3X**. The higher figures are not what this regulation asks for.
+    reference: BS 7671 Reg 422.4.1
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-968f36d4
+    question: What is the minimum distance from combustible materials for a 250 W small spotlight, unless the manufacturer recommends otherwise?
+    answers:
+      - text: 0.8 m
+        correct: true
+      - 0.5 m
+      - 1.0 m
+      - 0.3 m
+    hint: Look at the list of ratings in Regulation 422.4.2.
+    explanation: A rating over 100 W and up to 300 W falls in the middle band, which needs **0.8 m**. Up to 100 W needs less, and over 300 W up to 500 W needs more.
+    reference: BS 7671 Reg 422.4.2
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-084527ac
+    question: Equipment such as a distribution board on or in a combustible wall must comply with the relevant standard for which of these?
+    answers:
+      - text: Enclosure temperature rise
+        correct: true
+      - Ingress protection rating
+      - Impact resistance
+      - Short-circuit withstand
+    hint: Look at Regulation 422.4.201.
+    explanation: Equipment installed on or in a combustible wall must meet the relevant standard for **enclosure temperature rise**, so that the wall is not heated enough to ignite.
+    reference: BS 7671 Reg 422.4.201
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-627d2023
+    question: Equipment that fails the enclosure temperature rise requirement is enclosed in non-flammable material. What must be taken into account?
+    answers:
+      - text: The effect on heat dissipation from the equipment
+        correct: true
+      - The effect on the ingress protection of the equipment
+      - The effect on the fault current withstand of the equipment
+      - The effect on the weight carried by the wall
+    hint: Look at Regulation 422.4.202, just after the one about enclosure temperature rise.
+    explanation: The non-flammable enclosure can trap heat, so the designer must allow for its effect on **heat dissipation** from the equipment.
+    reference: BS 7671 Reg 422.4.202
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b0abb5bf
+    question: Which standard must cables comply with in a location where CA2 conditions exist?
+    answers:
+      - text: BS EN 60332-1-2
+        correct: true
+      - BS EN 60332-3
+      - BS EN 61386-1
+      - BS EN 50085-1
+    hint: Look at Regulation 422.4.203.
+    explanation: Cables must comply with **BS EN 60332-1-2**. The BS EN 60332-3 series is called for in Regulation 422.5 where the risk of flame propagation is high. The other two relate to conduit and trunking.
+    reference: BS 7671 Reg 422.4.203
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0788eabd
+    question: Which standard must conduit systems be in accordance with where CA2 conditions exist?
+    answers:
+      - text: BS EN 61386-1
+        correct: true
+      - BS EN 50085-1
+      - BS EN 60332-1-2
+      - BS EN 60670-1
+    hint: Look at Regulation 422.4.204.
+    explanation: Conduit systems follow **BS EN 61386-1**, and trunking follows BS EN 50085-1. BS EN 60332-1-2 is the cable standard of the previous regulation.
+    reference: BS 7671 Reg 422.4.204
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-897d6bf6
+    question: Which standard must a cable meet in a CB2 location when flame spread is a high risk?
+    answers:
+      - text: The BS EN 60332-3 series
+        correct: true
+      - BS EN 60332-1-2
+      - BS EN 61386-1
+      - BS EN 60670-1
+    hint: Look at Regulation 422.5, in the group on fire precautions.
+    explanation: In CB2 locations, where the building shape or ventilation helps fire to spread, a cable at high risk of flame propagation must meet the **BS EN 60332-3 series**. BS EN 60332-1-2 is the cable standard for CA2 locations.
+    reference: BS 7671 Reg 422.5
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-059d7e32
+    question: Which of these structures needs precautions so that the installation does not help to spread a fire?
+    answers:
+      - text: A high-rise building with a chimney effect
+        correct: true
+      - A timber-framed building
+      - A building with prefabricated hollow walls
+      - A building with spotlights near combustible surfaces
+    hint: Look at Regulation 422.5.1, and the note to Regulation 422.5.
+    explanation: A structure whose shape and size help fire to spread, for example by a chimney effect, needs precautions so that the installation does not **propagate fire**. The other three are covered by the CA2 regulations in 422.4.
+    reference: BS 7671 Reg 422.5.1
+    difficulty: 3
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ae4aac7d
+    question: What is the maximum temperature under normal load for an accessible non-metallic hand-held part within arm's reach?
+    answers:
+      - text: 65 °C
+        correct: true
+      - 55 °C
+      - 70 °C
+      - 80 °C
+    hint: Look at Table 42.1.
+    explanation: Table 42.1 gives **65 °C** for a non-metallic hand-held part. Metallic hand-held parts are limited to 55 °C, and parts that are touched but not held have higher limits.
+    reference: BS 7671 Reg 423.1
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-78b4c90d
+    question: In Chapter 43, disconnection does not necessarily mean which of these?
+    answers:
+      - text: Isolation
+        correct: true
+      - Emergency switching
+      - Functional switching
+      - Switching off for mechanical maintenance
+    hint: Look at the notes to Regulation 430.1.
+    explanation: A note to the scope says that disconnection in this chapter does not necessarily mean **isolation**.
+    reference: BS 7671 Reg 430.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-32560d5e
+    question: The protection against overload current and fault current must be coordinated in accordance with which Section?
+    answers:
+      - text: Section 435
+        correct: true
+      - Section 433
+      - Section 434
+      - Section 436
+    hint: Look at Regulation 430.3, and at the list of sections in Chapter 43.
+    explanation: Coordination of the two kinds of protection is the subject of **Section 435**. Section 433 covers overload, Section 434 covers fault current and Section 436 covers limiting overcurrent by the supply.
+    reference: BS 7671 Reg 430.3
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-be40692d
+    question: When overcurrent is detected in one line conductor, what must the detection cause as a minimum?
+    answers:
+      - text: Disconnection of that line conductor
+        correct: true
+      - Disconnection of all the line conductors
+      - Disconnection of the neutral conductor
+      - Disconnection of all the live conductors
+    hint: Look at Regulation 431.1.1.
+    explanation: Detection must disconnect the line conductor in which the overcurrent is found. The others need not be disconnected unless disconnecting just one could cause damage or danger, as with a three-phase motor.
+    reference: BS 7671 Reg 431.1.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4b133d3d
+    question: In a TN or TT circuit between line conductors with no distributed neutral, overcurrent detection may be left out of one line conductor if what is provided?
+    answers:
+      - text: Differential protection that disconnects all the line conductors
+        correct: true
+      - An RCD of 30 mA on each line conductor
+      - Overcurrent detection in the neutral conductor
+      - An isolating switch in each line conductor
+    hint: Look at the two conditions in Regulation 431.1.2.
+    explanation: "One condition is differential protection, in the circuit or on the supply side, that detects unbalanced loads and disconnects **all the line conductors**. The other concerns the neutral: none may be taken from an artificial neutral point on the load side of that device."
+    reference: BS 7671 Reg 431.1.2
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2adf920b
+    question: In a TN or TT system, when need overcurrent detection not be provided for the neutral conductor?
+    answers:
+      - text: Neutral at least as large as the lines, current no greater
+        correct: true
+      - Neutral at least as large as the lines, current expected to be greater
+      - Neutral smaller than the lines, current expected to be less
+      - Neutral smaller than the lines, current expected to be greater
+    hint: Look at the second item of Regulation 431.2.1.
+    explanation: Detection can be left out when the neutral is **at least as large as the line conductors** and its current is not expected to exceed theirs. A smaller neutral needs its own detection, and a neutral expected to carry more current is dealt with by Regulation 431.2.3.
+    reference: BS 7671 Reg 431.2.1
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7f7fb95e
+    question: In an IT system, an RCD protecting a circuit with a distributed neutral must have a rated residual operating current not exceeding what multiple of the neutral's current-carrying capacity?
+    answers:
+      - text: 0.2 times
+        correct: true
+      - 0.1 times
+      - 0.5 times
+      - 0.9 times
+    hint: Look at the third option in Regulation 431.2.2.
+    explanation: The limit on the RCD's rated residual operating current is **0.2 times** the neutral's capacity. It must also disconnect all the live conductors of that circuit, including the neutral.
+    reference: BS 7671 Reg 431.2.2
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-49c73505
+    question: Which of these means overcurrent detection must be provided for the neutral conductor of a polyphase circuit?
+    answers:
+      - text: Harmonic content that may take the neutral current above its capacity
+        correct: true
+      - Evenly balanced single-phase loads on the line conductors
+      - A neutral conductor larger than the line conductors
+      - A circuit that supplies only three-phase motors
+    hint: Look at Regulation 431.2.3, headed with a kind of current.
+    explanation: Where **harmonic currents** could push the neutral current above the neutral's current-carrying capacity, detection is needed. The line conductors must be disconnected; the neutral need not be.
+    reference: BS 7671 Reg 431.2.3
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ca81e117
+    question: When a switch in the neutral conductor reconnects the circuit, when must the neutral be made?
+    answers:
+      - text: Together with the line conductors, or earlier
+        correct: true
+      - Together with the line conductors, or later
+      - After all of the line conductors
+      - Ahead of the line conductors, not together with them
+    hint: Look at Regulation 431.3.
+    explanation: On reconnection the neutral must make **together with, or ahead of,** the line conductors. On disconnection it must not break before them.
+    reference: BS 7671 Reg 431.3
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8ba299be
+    question: A device giving both overload and fault protection must be able to break, and for a circuit-breaker make, up to which current?
+    answers:
+      - text: The maximum prospective fault current at its location
+        correct: true
+      - The design current of the circuit
+      - The current-carrying capacity of the cable
+      - The rated current of the device
+    hint: Look at Regulation 432.1.
+    explanation: The device must handle any overcurrent up to the **maximum prospective fault current wherever it is installed**, apart from the case allowed by Regulation 434.5.1.
+    reference: BS 7671 Reg 432.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a32f7484
+    question: What type of characteristic does a device giving overload protection only generally have?
+    answers:
+      - text: Inverse time-lag
+        correct: true
+      - Instantaneous
+      - Definite time
+      - Short-circuit release
+    hint: Look at Regulation 432.2.
+    explanation: Such a device is generally **inverse time-lag**, and its breaking capacity for short-circuits can be lower than the maximum prospective fault current there. A short-circuit release is a fault-current device (Regulation 432.3).
+    reference: BS 7671 Reg 432.2
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-42e223bf
+    question: Which of these may be used as a device giving protection against fault current only?
+    answers:
+      - text: A breaker fitted with a short-circuit release trip
+        correct: true
+      - A thermal overload relay
+      - A motor starter overload release
+      - An RCD with no overcurrent protection
+    hint: Look at the note to Regulation 432.3.
+    explanation: The note lists a breaker having a **short-circuit release trip**, and a fuse. An overload relay protects against overload, not fault current.
+    reference: BS 7671 Reg 432.3
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-082269d9
+    question: Which of these standards applies to how overcurrent devices respond over time?
+    answers:
+      - text: BS EN 60898
+        correct: true
+      - BS EN 60332-1-2
+      - BS EN 61386-1
+      - BS EN 60670-1
+    hint: Look at Regulation 432.4.
+    explanation: "**BS EN 60898** is among the standards named. The other three relate to cables, conduit and boxes, not to protective devices."
+    reference: BS 7671 Reg 432.4
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ecbf90f0
+    question: Which of these must a circuit be designed so as to make unlikely?
+    answers:
+      - text: A small overload of long duration
+        correct: true
+      - A large overload of short duration
+      - A short-circuit of short duration
+      - A small leakage current of long duration
+    hint: Look at Regulation 433.1.
+    explanation: The design must make a prolonged **small overload** improbable. Such overloads are the kind that a protective device may be slow to detect.
+    reference: BS 7671 Reg 433.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7acb0853
+    question: What is the highest multiple of the lowest Iz that the current I2 causing effective operation of an overload device may reach?
+    answers:
+      - text: 1.45 times
+        correct: true
+      - 1.0 times
+      - 1.25 times
+      - 1.6 times
+    hint: Look at the third condition in Regulation 433.1.1.
+    explanation: I2 must not exceed **1.45 times** the lowest current-carrying capacity of any conductor in the circuit. The rated current In is separately limited to no more than Iz.
+    reference: BS 7671 Reg 433.1.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-062e3ca4
+    question: Meeting conditions (i) and (ii) of Regulation 433.1.1 also meets condition (iii) for which of these devices?
+    answers:
+      - text: A circuit-breaker to BS EN 60898
+        correct: true
+      - A semi-enclosed fuse to BS 3036
+      - A fuse to BS 1361
+      - A fuse to BS 1362
+    hint: Look at Regulation 433.1.201.
+    explanation: The list includes circuit-breakers to **BS EN 60898**. A semi-enclosed fuse to BS 3036 is not on it and has its own rule in Regulation 433.1.202.
+    reference: BS 7671 Reg 433.1.201
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4e5647cc
+    question: For a semi-enclosed fuse to BS 3036, the rated current must not exceed what multiple of the lowest Iz?
+    answers:
+      - text: 0.725 times
+        correct: true
+      - 0.9 times
+      - 1.0 times
+      - 1.45 times
+    hint: Look at Regulation 433.1.202.
+    explanation: For this fuse the rated current must not exceed **0.725 times** Iz of the lowest rated conductor. The 0.9 factor belongs to a different situation, in Regulation 433.1.203.
+    reference: BS 7671 Reg 433.1.202
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-467c9cf5
+    question: For a direct buried cable with tabulated capacity based on 20 °C, the rated current of the device must not exceed what multiple of Iz?
+    answers:
+      - text: 0.9 times
+        correct: true
+      - 0.725 times
+      - 0.8 times
+      - 1.0 times
+    hint: Look at Regulation 433.1.203.
+    explanation: For buried cables on a 20 °C basis the limit is **0.9 times** Iz of the lowest rated conductor. The 0.725 factor is for semi-enclosed fuses to BS 3036.
+    reference: BS 7671 Reg 433.1.203
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-877e0b14
+    question: Where must a device for overload protection normally be installed?
+    answers:
+      - text: Where the current-carrying capacity of the conductors reduces
+        correct: true
+      - Where the design current of the circuit is calculated
+      - Where the circuit divides into branch circuits
+      - Where the cable enters the equipment it supplies
+    hint: Look at Regulation 433.2.1 and its note.
+    explanation: The device goes where there is a **reduction in current-carrying capacity**, for example from a change in cross-sectional area, installation method, cable type or environment.
+    reference: BS 7671 Reg 433.2.1
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2360f511
+    question: Where a conductor is not protected against fault current, what is the greatest length allowed between the change in capacity and the overload device?
+    answers:
+      - text: 3 m
+        correct: true
+      - 1 m
+      - 5 m
+      - 10 m
+    hint: Look at the second condition in Regulation 433.2.2.
+    explanation: The run may be up to **3 m**, with no branch circuits or outlets, and installed to keep the risk of fault, fire and danger to a minimum.
+    reference: BS 7671 Reg 433.2.2
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
