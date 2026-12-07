@@ -3934,3 +3934,269 @@ questions:
     difficulty: 3
     tags: [common-rules-identification]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2aaa900e
+    question: What must be true of each part when an installation's earthing system is subdivided?
+    answers:
+      - text: It must comply with Chapter 54 itself
+        correct: true
+      - It need only comply if it supplies a special location
+      - It must be connected to a separate earth electrode
+      - It must have its own main protective bonding conductors
+    hint: Look at the general requirements at the start of Chapter 54.
+    explanation: "Subdividing the earthing system does not relax anything: every part created is treated as an earthing system in its own right and must meet the chapter's requirements. Nothing in the text demands a separate electrode or separate bonding for each part."
+    reference: BS 7671 Reg 541.2
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c0d74807
+    question: Which standard is referred to where an installation also has a lightning protection system?
+    answers:
+      - text: BS EN 62305
+        correct: true
+      - BS 7430
+      - BS EN 61140
+      - BS 7909
+    hint: Look at the general requirements at the start of Chapter 54.
+    explanation: The regulation sends the designer to **BS EN 62305** for lightning protection systems. BS 7430 is mentioned in this chapter for further information on earth electrodes, not for lightning protection.
+    reference: BS 7671 Reg 541.3
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b4a12b49
+    question: For what purposes may the earthing arrangements of an installation be used?
+    answers:
+      - text: Protective and functional, jointly or separately
+        correct: true
+      - Protective purposes only
+      - Functional purposes only
+      - Protective purposes, with functional earthing kept separate
+    hint: Look at the start of Section 542, on general earthing arrangements.
+    explanation: The arrangements may serve both protective and functional purposes, together or apart, as the installation requires. They are not restricted to protection against shock.
+    reference: BS 7671 Reg 542.1.1
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5a158361
+    question: In a TN-S system, where does the installation's main earthing terminal connect to the supply?
+    answers:
+      - text: The source's earthed point
+        correct: true
+      - The neutral of the source by the distributor
+      - An earth electrode through an earthing conductor
+      - The nearest metallic water pipe
+    hint: Look in Section 542, at connection with Earth for each type of system.
+    explanation: In a TN-S system the main earthing terminal joins the **source's earthed point**, and the distributor's lines and equipment may form part of that connection. Connection to the neutral is the TN-C-S arrangement, and an electrode is for TT and IT.
+    reference: BS 7671 Reg 542.1.2.1
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-afa3bdf3
+    question: In a TN-C-S system with protective multiple earthing, who connects the installation's main earthing terminal to the neutral of the source?
+    answers:
+      - text: The distributor
+        correct: true
+      - The installation designer
+      - The electrical contractor
+      - The local authority
+    hint: Look in Section 542, at connection with Earth for each type of system.
+    explanation: With protective multiple earthing, the means of connecting the main earthing terminal to the source neutral is provided **by the distributor**, not by the installation.
+    reference: BS 7671 Reg 542.1.2.2
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2e982cdf
+    question: To what is the main earthing terminal connected in a TT system?
+    answers:
+      - text: An earth electrode, by an earthing conductor
+        correct: true
+      - The earthed point of the source
+      - The neutral of the source, by the distributor
+      - The distributor's sheath or armour
+    hint: Look in Section 542, at connection with Earth for each type of system.
+    explanation: TT and IT systems rely on an **earth electrode** joined to the main earthing terminal by an earthing conductor. The other options are the TN-S and TN-C-S arrangements.
+    reference: BS 7671 Reg 542.1.2.3
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d34f872d
+    question: Which of these must the earthing arrangements be able to do?
+    answers:
+      - text: Carry earth fault currents without thermal, thermomechanical or electromechanical danger
+        correct: true
+      - Keep every exposed-conductive-part at zero volts
+      - Limit earth fault current to 30 mA
+      - Disconnect the supply within 0.4 s
+    hint: Look in Section 542, at the conditions the earthing arrangements must satisfy.
+    explanation: The arrangements must carry earth fault and protective conductor currents without danger from thermal, thermomechanical and electromechanical stresses. They are not required to limit the fault current to a set figure, and disconnection time belongs to protective devices.
+    reference: BS 7671 Reg 542.1.3.1
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-36b845fe
+    question: What risk must be guarded against in respect of other metallic parts when earthing arrangements are provided?
+    answers:
+      - text: Damage through electrolysis
+        correct: true
+      - Damage through induced voltage
+      - Damage through overheating
+      - Damage through vibration
+    hint: Look in Section 542, at the conditions the earthing arrangements must satisfy.
+    explanation: Earthing arrangements must not cause damage to other metalwork through **electrolysis**, so precautions are needed where dissimilar metals or buried parts are involved.
+    reference: BS 7671 Reg 542.1.3.2
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-54fb57f1
+    question: Several installations have separate earthing arrangements and share a protective conductor. What is one acceptable arrangement?
+    answers:
+      - text: The conductor is earthed at a single installation and insulated from the other earths
+        correct: true
+      - The conductor is earthed at every installation it serves
+      - The conductor is earthed at its midpoint
+      - The conductor is replaced by a bonding conductor
+    hint: Look in Section 542, at installations with separate earthing arrangements.
+    explanation: The common conductor must either carry the maximum fault current that could flow through it, or be earthed at a single installation with insulation from the other earths. Earthing it at each installation would let fault current flow between their earths.
+    reference: BS 7671 Reg 542.1.3.3
+    difficulty: 3
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f406c813
+    question: What must the design and construction of an earth electrode allow for?
+    answers:
+      - text: Possible increase in resistance due to corrosion
+        correct: true
+      - Possible increase in resistance due to lightning
+      - Possible fall in resistance due to rain
+      - Possible damage by rodents
+    hint: Look in Section 542, at earth electrodes.
+    explanation: The electrode must withstand damage and allow for resistance rising as it **corrodes**. Nothing in the text asks the designer to allow for lightning or rodents.
+    reference: BS 7671 Reg 542.2.1
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cfd4b787
+    question: Which of these is a recognised type of earth electrode?
+    answers:
+      - text: Welded metal reinforcement of concrete, not pre-stressed, in the ground
+        correct: true
+      - Pre-stressed concrete reinforcement in the ground
+      - A gas pipe buried in the ground
+      - A metal object immersed in water
+    hint: Look in Section 542, at the list of recognised earth electrodes.
+    explanation: Welded reinforcement of ordinary concrete embedded in the ground is on the list, but pre-stressed concrete is excluded. Gas pipes and objects immersed in water are not allowed as electrodes.
+    reference: BS 7671 Reg 542.2.2
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f8502f1e
+    question: What must the materials and dimensions of foundation earth electrodes be selected to provide?
+    answers:
+      - text: Resistance to corrosion and adequate mechanical strength
+        correct: true
+      - Resistance to fire and a low impedance
+      - Resistance to frost and a low cost
+      - Resistance to vibration and adequate flexibility
+    hint: Look in Section 542, at earth electrodes.
+    explanation: Foundation electrodes are chosen so that they withstand **corrosion** and have adequate **mechanical strength**.
+    reference: BS 7671 Reg 542.2.3
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-20a6650a
+    question: What must the type and depth of an earth electrode prevent from raising its resistance too far?
+    answers:
+      - text: Soil drying and freezing
+        correct: true
+      - Soil flooding and compaction
+      - Soil acidity and chemical attack
+      - Soil movement and settlement
+    hint: Look in Section 542, at earth electrodes.
+    explanation: The type and depth must be such that **drying** and **freezing** of the soil will not push the resistance above the required value.
+    reference: BS 7671 Reg 542.2.4
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f1e9911b
+    question: Which of these is a condition for using the lead sheath of a cable as an earth electrode?
+    answers:
+      - text: The cable owner's consent is obtained
+        correct: true
+      - The cable is above ground
+      - The cable carries no load current
+      - The sheath is bonded to a gas pipe
+    hint: Look in Section 542, at the conditions for cable sheaths used as electrodes.
+    explanation: The owner of the cable must consent, the sheath must be in effective contact with Earth, corrosion must be prevented, and the installation owner must be warned of any change to the cable that could affect it. The other options are not conditions in the text.
+    reference: BS 7671 Reg 542.2.5
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e5fcf6ef
+    question: Which of these may be used as an earth electrode if precautions are taken against its removal and its use has been considered?
+    answers:
+      - text: Other metallic water supply pipework
+        correct: true
+      - A metallic pipe for flammable liquids
+      - A metallic pipe for gas
+      - A water utility's own supply pipe
+    hint: Look in Section 542, at metal pipes and earth electrodes.
+    explanation: Metallic pipes for gas or flammable liquids and the water utility's own supply pipe are barred outright. Other metallic water pipework may be used only if it cannot be removed unnoticed and its use has been considered.
+    reference: BS 7671 Reg 542.2.6
+    difficulty: 3
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c449e1bf
+    question: Which of these must an earth electrode not consist of?
+    answers:
+      - text: A metal object immersed in water
+        correct: true
+      - An earth plate
+      - An earth tape
+      - An earth rod
+    hint: Look in Section 542, at earth electrodes.
+    explanation: A **metal object immersed in water** is ruled out as an electrode. Plates, tapes and rods are all recognised types.
+    reference: BS 7671 Reg 542.2.7
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-55a7770a
+    question: Which of these is an acceptable way to join the parts of an earth electrode?
+    answers:
+      - text: Pressure connectors
+        correct: true
+      - Twisting the conductors together
+      - Soft solder alone
+      - Adhesive tape
+    hint: Look in Section 542, at earth electrodes.
+    explanation: Joints may be welded, made with **pressure connectors**, clamped, or made with another suitable mechanical connector. Twisting, soft solder alone or tape do not give a sound mechanical and electrical joint.
+    reference: BS 7671 Reg 542.2.8
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-17885396
+    question: What is the minimum cross-sectional area of a buried copper earthing conductor with a protective sheath but no protection against mechanical damage?
+    answers:
+      - text: 16 mm²
+        correct: true
+      - 2.5 mm²
+      - 10 mm²
+      - 25 mm²
+    hint: Look at Table 54.1, cited in the earthing conductor regulation in Section 542.
+    explanation: The table gives **16 mm²** for copper with a sheath but no mechanical protection. 2.5 mm² applies when it is also mechanically protected, and 25 mm² when it has no sheath.
+    reference: BS 7671 Reg 542.3.1
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-03e477a8
+    question: What is required of the joint between an earthing conductor and an earth electrode?
+    answers:
+      - text: It is protected against corrosion
+        correct: true
+      - It is left uninsulated and open to view
+      - It is made only by welding
+      - It is concealed in the ground
+    hint: Look in Section 542, at earthing conductors.
+    explanation: The connection must be sound, electrically and mechanically satisfactory, labelled, and **protected against corrosion**. Welding is one acceptable method of joining, not the only one.
+    reference: BS 7671 Reg 542.3.2
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
