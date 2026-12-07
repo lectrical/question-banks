@@ -4494,3 +4494,297 @@ questions:
     difficulty: 1
     tags: [earthing-arrangements]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3464d30e
+    question: When may the later PEN conductor rules in Section 543 be applied?
+    answers:
+      - text: A supply from a private generating plant
+        correct: true
+      - A supply through a transformer with a metallic link to the distributor's network
+      - An installation where every circuit is protected by an RCD
+      - An installation where the PEN conductor is at least 10 mm²
+    hint: Look at the start of the PEN conductor regulations in Section 543, at the conditions for using them.
+    explanation: The later PEN rules apply only with the right authorisation, with a private transformer or convertor that has no metallic connection to the distributor's network apart from the earthing connection, or with a **private generating plant**. A metallic link to the distributor's network or an RCD does not qualify, and nor does the size of the conductor.
+    reference: BS 7671 Reg 543.4.2
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-620874bc
+    question: Once neutral and earth are carried on separate conductors, what must not be done further along the circuit?
+    answers:
+      - text: Join the two conductors together again
+        correct: true
+      - Fit separate terminals for each conductor
+      - Take the PEN conductor to the protective earthing bar
+      - Use a link or bar of the specified conductance
+    hint: Look at the PEN conductor regulations in Section 543, on the point where the two functions split.
+    explanation: Once the neutral and protective functions are carried by separate conductors they must **not be reconnected** further on. At the split, separate terminals or bars are provided, and the PEN conductor lands on the bar serving both the earthing conductor and the neutral. The other options are things the regulation asks for.
+    reference: BS 7671 Reg 543.4.3
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5a426942
+    question: How many circuits may share one concentric cable's outer conductor?
+    answers:
+      - text: One
+        correct: true
+      - Two
+      - Three
+      - Any number on the same distribution board
+    hint: Look at the PEN conductor regulations in Section 543, on concentric cables.
+    explanation: "Sharing the outer conductor between circuits is not allowed: the limit is **one circuit**. A twin or multicore cable may still serve several points, provided they are all in one final circuit."
+    reference: BS 7671 Reg 543.4.4
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0c93aeed
+    question: A multicore cable serves several points of one final circuit. What must the outer conductor's conductance at least match?
+    answers:
+      - text: The internal conductors connected in parallel
+        correct: true
+      - The largest single internal conductor
+      - Half of the internal conductors in parallel
+      - The line conductor alone
+    hint: Look in Section 543, among the PEN conductor rules for concentric cables.
+    explanation: With this kind of multicore cable, the outer conductor must be at least as conductive (at 20 °C) as the **internal conductors connected in parallel**. For a single-core cable it is the internal conductor that is the comparison.
+    reference: BS 7671 Reg 543.4.5
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b93ea880
+    question: What must back up the continuity of a concentric cable's outer conductor at a joint, besides sealing and clamping?
+    answers:
+      - text: An additional conductor
+        correct: true
+      - A conductive sealing compound
+      - A second clamping ring
+      - A bonding strap sized at half the outer conductor
+    hint: Look at the PEN conductor regulations in Section 543, on joints and terminations of concentric cables.
+    explanation: At each joint and termination the continuity must be backed up by an **additional conductor**, whose conductance is not less than that required for the outer conductor. Sealing and clamping do not count towards it.
+    reference: BS 7671 Reg 543.4.6
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-24072ce6
+    question: Which of these must not be fitted in a concentric cable's outer conductor?
+    answers:
+      - text: A means of isolation or switching
+        correct: true
+      - A joint with an additional conductor
+      - A termination with an additional conductor
+      - A clamp at a termination
+    hint: Look at the PEN conductor regulations in Section 543, on concentric cables.
+    explanation: No means of **isolation or switching** may be put in the outer conductor. Joints and terminations are allowed if they are supplemented by an additional conductor.
+    reference: BS 7671 Reg 543.4.7
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bc276ac4
+    question: Which cable type is excused from insulating its PEN conductor, when installed as the maker directs?
+    answers:
+      - text: A cable to BS EN 60702-1
+        correct: true
+      - A cable to BS 5467
+      - A cable to BS 6004
+      - A cable to BS 7211
+    hint: Look at the PEN conductor regulations in Section 543, at the exception to the insulation requirement.
+    explanation: A PEN conductor must be insulated for the highest voltage it may meet. The exception is a **BS EN 60702-1** cable fitted to the manufacturer's instructions.
+    reference: BS 7671 Reg 543.4.8
+    difficulty: 3
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b9050133
+    question: What is the smallest copper conductor allowed as a PEN conductor in a fixed installation, in a cable not subject to flexing and not supplied through an RCD?
+    answers:
+      - text: 10 mm²
+        correct: true
+      - 4 mm²
+      - 6 mm²
+      - 16 mm²
+    hint: Look at the PEN conductor regulations in Section 543, on conductors in fixed installations.
+    explanation: A cable conductor not subject to flexing may serve as a PEN conductor in a fixed installation if it is at least **10 mm²** in copper (16 mm² in aluminium) and the part concerned is not supplied through an RCD. 16 mm² is the aluminium figure.
+    reference: BS 7671 Reg 543.4.201
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a887b2ee
+    question: Where earthing is needed for both protective and functional purposes, which requirements take precedence?
+    answers:
+      - text: Those of the protective measures
+        correct: true
+      - Those of the functional use
+      - Those of whichever needs the larger conductor
+      - Those in the equipment maker's instructions
+    hint: Look at the end of Section 543, on earthing for combined purposes.
+    explanation: "Safety comes first: the requirements for **protective measures** take precedence over the functional ones."
+    reference: BS 7671 Reg 543.5.1
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-90d3d39d
+    question: Fault protection is by overcurrent device. Where must the protective conductor be?
+    answers:
+      - text: Within the live conductors' wiring system, or right next to it
+        correct: true
+      - Separately from the live conductors, by the shortest route
+      - In the earth electrode trench
+      - At least 50 mm from the live conductors
+    hint: Look at the regulation on the protective conductor and overcurrent devices in Section 543.
+    explanation: When fault protection depends on an overcurrent device, the protective conductor must travel **with the live conductors, in their wiring system or right beside it**, so the fault current path stays low in impedance.
+    reference: BS 7671 Reg 543.6.1
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-26bc9e62
+    question: Equipment has a protective conductor current above 10 mA. What is the smallest protective conductor in the flexible cable of a BS EN 60309-2 plug rated above 16 A?
+    answers:
+      - text: 4 mm²
+        correct: true
+      - 1.5 mm²
+      - 2.5 mm²
+      - 6 mm²
+    hint: Look at the regulation on connecting high protective conductor current equipment, in Section 543.
+    explanation: For plugs rated above 16 A the flexible cable's protective conductor must be at least **4 mm²**. The 2.5 mm² figure is the one for plugs rated at 16 A.
+    reference: BS 7671 Reg 543.7.1.202
+    difficulty: 3
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8adf1d0d
+    question: For a high integrity protective connection, what is the smallest single copper protective conductor when it is enclosed against mechanical damage?
+    answers:
+      - text: 4 mm²
+        correct: true
+      - 2.5 mm²
+      - 6 mm²
+      - 10 mm²
+    hint: Look at the regulation on high integrity protective connections in Section 543.
+    explanation: A single copper protective conductor of **4 mm²** is acceptable if it is enclosed to protect against mechanical damage, for example in flexible conduit. Without that enclosure, a single conductor must be at least 10 mm².
+    reference: BS 7671 Reg 543.7.1.203
+    difficulty: 3
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ab5abf8f
+    question: Where must information on circuits with a high protective conductor current be provided?
+    answers:
+      - text: At the distribution board
+        correct: true
+      - At the main earthing terminal
+      - At the supply intake
+      - At the equipment terminal box
+    hint: Look at the regulations on high protective conductor current in Section 543.
+    explanation: The information goes **at the distribution board**, placed so that anyone modifying or extending a circuit will see it.
+    reference: BS 7671 Reg 543.7.1.205
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dc9a554e
+    question: Which of these is an acceptable arrangement for a final circuit of socket-outlets with a total protective conductor current above 10 mA?
+    answers:
+      - text: A radial circuit with its protective conductor connected as a ring
+        correct: true
+      - A radial circuit with one protective conductor and no other connection
+      - A ring circuit with spurs using ordinary protective connections
+      - A ring circuit with its protective conductor run radially
+    hint: Look at the regulation on final circuits with several socket-outlets in Section 543.
+    explanation: A radial circuit may be accepted if its protective conductor is **connected as a ring** (or if a separate protective conductor is provided at the final socket-outlet). A ring circuit needs a ring protective conductor, and any spurs need high integrity protective connections.
+    reference: BS 7671 Reg 543.7.2.201
+    difficulty: 3
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a4d2ddab
+    question: Where PME conditions apply and the supply PEN conductor is 50 mm² copper equivalent, what is the smallest main protective bonding conductor?
+    answers:
+      - text: 16 mm²
+        correct: true
+      - 10 mm²
+      - 25 mm²
+      - 35 mm²
+    hint: Look at the table for main protective bonding conductors in Section 544.
+    explanation: Table 54.8 gives **16 mm²** for a PEN conductor over 35 mm² up to and including 50 mm². 10 mm² is the figure for 35 mm² or less, and 25 mm² is for PEN conductors over 50 mm² up to 95 mm².
+    reference: BS 7671 Reg 544.1.1
+    difficulty: 2
+    tags: [protective-bonding]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-46908c17
+    question: How close to the meter outlet union should a main bonding connection to the pipework be, where practicable?
+    answers:
+      - text: 600 mm
+        correct: true
+      - 150 mm
+      - 300 mm
+      - 1000 mm
+    hint: Look at the regulation on where main bonding connections are made, in Section 544.
+    explanation: The connection should be as near as practicable to where the pipe enters, and, where practicable, within **600 mm** of the meter's outlet union, on the consumer's hard metal pipe before any branch.
+    reference: BS 7671 Reg 544.1.2
+    difficulty: 2
+    tags: [protective-bonding]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c6b538c2
+    question: What is the smallest size of unprotected supplementary bonding conductor linking two exposed-conductive-parts?
+    answers:
+      - text: 4 mm²
+        correct: true
+      - 1.5 mm²
+      - 2.5 mm²
+      - 6 mm²
+    hint: Look at the regulations on supplementary bonding conductors in Section 544.
+    explanation: Without sheathing or other mechanical protection the conductor must be at least **4 mm²**. With protection, it only needs to match the conductance of the lesser of the protective conductors involved.
+    reference: BS 7671 Reg 544.2.1
+    difficulty: 2
+    tags: [protective-bonding]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b62d2870
+    question: A protected supplementary bonding conductor links an exposed part and an extraneous part. What fraction of the exposed part's protective conductor conductance must it have at least?
+    answers:
+      - text: Half
+        correct: true
+      - The whole
+      - A quarter
+      - Double
+    hint: Look at the regulations on supplementary bonding conductors in Section 544.
+    explanation: Between an exposed and an extraneous part a protected conductor needs **half** the conductance of the protective conductor to the exposed part. The full conductance applies between two exposed parts.
+    reference: BS 7671 Reg 544.2.2
+    difficulty: 2
+    tags: [protective-bonding]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-38719520
+    question: What is the smallest cross-sectional area of a sheathed supplementary bonding conductor between two extraneous-conductive-parts, where neither is bonded to an exposed part?
+    answers:
+      - text: 2.5 mm²
+        correct: true
+      - 1.5 mm²
+      - 4 mm²
+      - 6 mm²
+    hint: Look at the regulations on supplementary bonding conductors in Section 544.
+    explanation: A conductor between two extraneous parts that has sheathing or mechanical protection can be **2.5 mm²**. Without protection it must be 4 mm².
+    reference: BS 7671 Reg 544.2.3
+    difficulty: 2
+    tags: [protective-bonding]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bfaf10bd
+    question: Which of these can supply supplementary bonding instead of a bonding conductor?
+    answers:
+      - text: A conductive part that is permanent and reliable
+        correct: true
+      - A temporary jumper lead
+      - A flexible metal hose
+      - A spare core of the neutral
+    hint: Look at the regulations on supplementary bonding in Section 544.
+    explanation: Supplementary bonding may be made by a supplementary conductor, by a **permanent, reliable conductive part**, or by both together.
+    reference: BS 7671 Reg 544.2.4
+    difficulty: 2
+    tags: [protective-bonding]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fdbf1ff4
+    question: A fixed appliance has a short flex from a nearby connection unit with a flex outlet. What counts as its supplementary bonding?
+    answers:
+      - text: The circuit protective conductor in the flex
+        correct: true
+      - A separate 4 mm² conductor
+      - The metal casing of the appliance
+      - The metal box of the connection unit
+    hint: Look at the end of the regulations on supplementary bonding in Section 544.
+    explanation: For such an appliance the **circuit protective conductor in the flexible cable** counts as the supplementary bonding to its exposed-conductive-parts, starting at the connection unit's earth terminal.
+    reference: BS 7671 Reg 544.2.5
+    difficulty: 2
+    tags: [protective-bonding]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
