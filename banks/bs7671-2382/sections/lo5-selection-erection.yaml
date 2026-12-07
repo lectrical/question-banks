@@ -1316,3 +1316,297 @@ questions:
     difficulty: 1
     tags: [wiring-systems]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-66b28f14
+    question: What must a wiring system buried in a floor be protected against?
+    answers:
+      - text: Damage from the way the floor is used
+        correct: true
+      - Damage from rising damp
+      - Damage from underfloor heating
+      - Damage from vermin
+    hint: Look in Section 522, mechanical stresses, at the regulation on floors.
+    explanation: The cable or other wiring must be protected so that the **normal use of the floor** cannot damage it.
+    reference: BS 7671 Reg 522.8.7
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1654a300
+    question: Which cable may be buried directly in the ground without a conduit or duct?
+    answers:
+      - text: Armoured cable with an earthed armour
+        correct: true
+      - Flat twin and earth thermoplastic cable
+      - Non-sheathed single-core cable
+      - Flexible cable with a sheath
+    hint: Look in Section 522, mechanical stresses, at the regulation on buried cables.
+    explanation: Without a conduit or duct giving equal protection, a buried cable needs an **earthed armour or metal sheath** that can serve as a protective conductor. The other cables have no such armour or sheath.
+    reference: BS 7671 Reg 522.8.10
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e6e046bf
+    question: Which feature must cable supports and enclosures not have?
+    answers:
+      - text: Edges that could damage the wiring system
+        correct: true
+      - Fixings that are visible
+      - Holes for drainage
+      - A metallic finish
+    hint: Look in Section 522, mechanical stresses, at the regulation on supports and enclosures.
+    explanation: Supports and enclosures must not have **sharp edges** that could cut into or wear the wiring system.
+    reference: BS 7671 Reg 522.8.11
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2ced4f42
+    question: What must be true of the means used to fix a cable?
+    answers:
+      - text: It does not damage the cable or conductors
+        correct: true
+      - It is made of metal
+      - It is visible for inspection
+      - It is spaced equally along the run
+    hint: Look in Section 522, mechanical stresses, at the regulation on fixings.
+    explanation: A fixing such as a clip or staple must be chosen and fitted so the cable or its conductors are **not damaged** by it. The regulation gives no requirement for material, visibility or spacing.
+    reference: BS 7671 Reg 522.8.12
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dba99b29
+    question: What must be allowed for where a cable passes across an expansion joint?
+    answers:
+      - text: Expected movement of the joint
+        correct: true
+      - Rise in ambient temperature
+      - Voltage drop across the joint
+      - Extra fault current
+    hint: Look in Section 522, mechanical stresses, at the regulation on expansion joints.
+    explanation: The cable, busbar or other conductor must be chosen or installed so that the **movement expected** at the joint cannot damage the electrical equipment.
+    reference: BS 7671 Reg 522.8.13
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0c59c9a2
+    question: What must be assured where a wiring system passes through a load-bearing part of a building?
+    answers:
+      - text: The strength of the part afterwards
+        correct: true
+      - The fire resistance of the cable
+      - The continuity of the protective conductor
+      - The insulation resistance of the cable
+    hint: Look in Section 522, mechanical stresses, at the regulation on building construction.
+    explanation: A wiring system may go through a load-bearing element only if its **integrity can still be assured** after the hole is made.
+    reference: BS 7671 Reg 522.8.14
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ee00fe23
+    question: Which of these is a possible preventive measure where a wiring system faces the AK2 hazard?
+    answers:
+      - text: Keeping the wiring system away from plants
+        correct: true
+      - Using a larger conductor cross-sectional area
+      - Fitting an additional RCD
+      - Mounting the wiring system higher
+    hint: Look in Section 522, at the regulation on the AK2 hazard and its notes.
+    explanation: The notes list closed installation methods, **keeping distance from plants** and regular cleaning as possible measures. A larger conductor, an extra RCD or a higher mounting height are not among them.
+    reference: BS 7671 Reg 522.9.1
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d8e8b5ae
+    question: Which of these is a way of dealing with the AL2 hazard?
+    answers:
+      - text: Choosing a different location
+        correct: true
+      - Increasing the conductor size
+      - Using a lower operating voltage
+      - Shortening the disconnection time
+    hint: Look in Section 522, at the regulation on the AL2 hazard.
+    explanation: The wiring system can deal with the hazard by its **mechanical strength**, its **location**, extra protection against knocks (local or general), or a mix of these. The other choices do not address it.
+    reference: BS 7671 Reg 522.10.1
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-aa212744
+    question: Where significant solar radiation (AN2) is expected, which action may be taken if the wiring system is not suitable as it stands?
+    answers:
+      - text: Provide adequate shielding
+        correct: true
+      - Reduce the length of the circuit
+      - Fit a lower-rated protective device
+      - Add extra support brackets
+    hint: Look in Section 522, at the regulation on solar and ultraviolet radiation.
+    explanation: Either a wiring system **suitable for the conditions** is chosen and erected, or **adequate shielding** is provided.
+    reference: BS 7671 Reg 522.11.1
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3cd43bca
+    question: Which hazard of the location must be considered when choosing and installing a wiring system?
+    answers:
+      - text: Seismic hazards
+        correct: true
+      - Flooding
+      - Corrosive atmospheres
+      - Wind loading
+    hint: Look in Section 522, at the regulation on seismic hazards (AP).
+    explanation: Seismic hazards at the location must be taken into account in choosing and erecting the wiring system.
+    reference: BS 7671 Reg 522.12.1
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2c9f594a
+    question: Which of these needs particular attention where seismic hazards are of low severity (AP2) or higher?
+    answers:
+      - text: The fixing of the wiring system to the building structure
+        correct: true
+      - The colour identification of conductors
+      - The length of each cable run
+      - The rating of the overcurrent protective devices
+    hint: Look in Section 522, at the regulation on seismic hazards (AP2).
+    explanation: Particular attention goes to **how the wiring system is fixed to the structure**, and to flexible connections between fixed wiring and essential equipment such as safety services.
+    reference: BS 7671 Reg 522.12.2
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7081f6a5
+    question: Where structural movement risks (CB3) exist, what must the cable support and protection system permit?
+    answers:
+      - text: Relative movement
+        correct: true
+      - Free circulation of air
+      - Easy removal of cables
+      - Additional circuits
+    hint: Look in Section 522, at the regulation on structural movement.
+    explanation: The system must allow **relative movement**, so conductors and cables are not put under excessive mechanical stress.
+    reference: BS 7671 Reg 522.15.1
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6b9be83e
+    question: Which wiring system is required for a structure intended to move (CB4)?
+    answers:
+      - text: A flexible wiring system
+        correct: true
+      - Rigid steel conduit
+      - Metal trunking
+      - Buried armoured cable
+    hint: Look in Section 522, at the regulation on flexible or moving structures (CB4).
+    explanation: A structure designed to move needs a **flexible wiring system**. Rigid conduit, trunking and buried armoured cable cannot follow the movement.
+    reference: BS 7671 Reg 522.15.2
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-19790b25
+    question: What conductor temperature limit applies to a thermosetting insulated cable?
+    answers:
+      - text: 90 °C
+        correct: true
+      - 70 °C
+      - 105 °C
+      - 85 °C
+    hint: Look at the insulation temperature table that Regulation 523.1 refers to.
+    explanation: The table in 523.1 gives **90 °C** at the conductor for thermosetting insulation. 70 °C is the figure for thermoplastic, and 105 °C applies to the sheath of a bare mineral cable not exposed to touch.
+    reference: BS 7671 Reg 523.1
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-341d9deb
+    question: How are the current-carrying capacities in the Appendix 4 tables described?
+    answers:
+      - text: As guidance, with some tolerance
+        correct: true
+      - As exact limits with no tolerance
+      - As values for buried cables only
+      - As values for sheathed cables only
+    hint: Look at the regulation and its note on using the Appendix 4 tables in Section 523.
+    explanation: The note says the tabulated values are **guidance**, and allows for some tolerance because of the environmental conditions and the exact construction of the cable. They cover non-sheathed and sheathed cables alike.
+    reference: BS 7671 Reg 523.2
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-231a5f06
+    question: When calculating the capacity of a buried cable, which property of the soil matters?
+    answers:
+      - text: The effective thermal resistance of the soil
+        correct: true
+      - The electrical resistivity of the soil
+      - The acidity of the soil
+      - The depth of the water table
+    hint: Look in Section 523, at the regulation on other ways of determining current-carrying capacity.
+    explanation: Where a cable is buried, how well the soil resists heat flow (its **thermal resistance**) is a factor. Electrical resistivity matters for earthing, not for the heat a cable can lose to the ground.
+    reference: BS 7671 Reg 523.3
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-13bffe88
+    question: When is the ambient temperature of a cable taken?
+    answers:
+      - text: When the cable is not loaded
+        correct: true
+      - When the cable carries its rated current
+      - When the cable carries half its rated current
+      - When the cable has reached its operating temperature
+    hint: Look in Section 523, at the regulation on ambient temperature.
+    explanation: Ambient temperature is that of the **surrounding medium when the cable is not loaded**, not when it is carrying current and heating up.
+    reference: BS 7671 Reg 523.4
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-789543d4
+    question: A cable in a group is expected to carry no more than what percentage of its grouped current-carrying capacity, so that it may be ignored when finding the rating factor for the rest?
+    answers:
+      - text: 30 %
+        correct: true
+      - 10 %
+      - 20 %
+      - 50 %
+    hint: Look in Section 523, at the regulation on groups containing more than one circuit.
+    explanation: A cable expected to carry no more than **30 %** of its grouped capacity may be left out when working out the group rating factor for the other cables.
+    reference: BS 7671 Reg 523.5
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d0af386c
+    question: Where polyphase currents are balanced, a four-core cable is rated like which cable of equal line conductor size?
+    answers:
+      - text: A three-core cable
+        correct: true
+      - A two-core cable
+      - A single-core cable
+      - A five-core cable
+    hint: Look in Section 523, at the regulation on the number of conductors to be considered.
+    explanation: With balanced line currents the neutral is left out of the count, so the four-core cable is rated as a **three-core cable** of equal line conductor size.
+    reference: BS 7671 Reg 523.6.1
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-53c01b90
+    question: A multicore cable has a neutral current caused by imbalance in the line currents. On what is the conductor size chosen?
+    answers:
+      - text: The highest line current
+        correct: true
+      - The neutral current
+      - The sum of the line currents
+      - The average of the line currents
+    hint: Look in Section 523, at the regulation on neutral current due to imbalance.
+    explanation: The neutral heating is offset by reduced heating in the line conductors, so the size is chosen from the **highest line current**. The neutral must still be adequate under Regulation 523.1.
+    reference: BS 7671 Reg 523.6.2
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b0079eab
+    question: How must the neutral compare with the line conductors if third harmonic distortion exceeds 15 % of line current?
+    answers:
+      - text: Not smaller than the line conductors
+        correct: true
+      - Half the size of the line conductors
+      - One size smaller than the line conductors
+      - The same size as the protective conductor
+    hint: Look in Section 523, at the regulation on a neutral carrying current with no matching reduction in line load.
+    explanation: Past that level of distortion the neutral must be **at least as big as the line conductors**, because its current is not offset by reduced line current.
+    reference: BS 7671 Reg 523.6.3
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
