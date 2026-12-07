@@ -3360,3 +3360,283 @@ questions:
     difficulty: 3
     tags: [overcurrent-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-38d0a1b9
+    question: Which of these can be higher than the current rating of a circuit within an assembly?
+    answers:
+      - text: The rated current of the device fitted in it, to its own standard
+        correct: true
+      - The design current of the circuit it supplies
+      - The rated current of the whole assembly
+      - The current-carrying capacity of the outgoing cable
+    hint: Look in Section 536, at current ratings of assemblies.
+    explanation: Once a device is fitted inside an assembly its usable rating can fall below the rating given in the device's own standard, because of how devices are arranged and used together. The designer therefore follows the **assembly manufacturer's ratings and instructions**, not just the device rating.
+    reference: BS 7671 Reg 536.4.202
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b12c3c05
+    question: Which components may be built into a consumer unit?
+    answers:
+      - text: Those the assembly manufacturer's literature declares suitable
+        correct: true
+      - Those that comply with their own product standard
+      - Those that have the same rated current as the busbar
+      - Those that the installer judges compatible
+    hint: Look in Section 536, at integration of devices and components in assemblies.
+    explanation: Components in a low voltage assembly must be those declared suitable by the **assembly manufacturer**. Meeting a component's own product standard does not show it is compatible with the other parts of the assembly.
+    reference: BS 7671 Reg 536.4.203
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8fb72f9a
+    question: To which document must the device coordination information be added when the initial verification is made?
+    answers:
+      - text: The design documentation
+        correct: true
+      - The schedule of test results
+      - The operating instructions for the user
+      - The assembly's rating plate
+    hint: Look at the end of Section 536, under documentation.
+    explanation: Coordination information may come from manufacturers' catalogues, instruction sheets or software. At initial verification the documentation on device selection is added to the **design documentation**.
+    reference: BS 7671 Reg 536.5
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fadcc2ba
+    question: Which of these does Section 537 give requirements for?
+    answers:
+      - text: Functional switching and control
+        correct: true
+      - Automatic disconnection of supply on an earth fault
+      - Overcurrent protection of cables
+      - Earthing of exposed-conductive-parts
+    hint: Look at the opening regulation of Section 537.
+    explanation: Section 537 covers non-automatic isolation and switching, local and remote, together with **functional switching and control**. Automatic disconnection, cable protection and earthing are dealt with elsewhere.
+    reference: BS 7671 Reg 537.1
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0689df25
+    question: Which of these devices in Table 537.4 provides functional switching but not isolation?
+    answers:
+      - text: A switching device to BS EN 60669-1
+        correct: true
+      - A fuse to BS 88, by removing the fuse link
+      - A plug and socket-outlet of 32 A or more to BS EN 60309
+      - A cooker control unit switch to BS 4177
+    hint: Look in Table 537.4, comparing the isolation and functional switching columns.
+    explanation: In Table 537.4 a switching device to **BS EN 60669-1** is marked as providing functional switching only. A fuse and a 32 A or larger plug and socket-outlet give isolation but not functional switching, and a cooker control unit switch provides isolation as well.
+    reference: BS 7671 Reg 537.1.1
+    difficulty: 3
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ae7b3679
+    question: What must be fitted to an enclosure with live parts fed from several supplies, if no interlock isolates every circuit?
+    answers:
+      - text: A durable warning notice
+        correct: true
+      - A voltage-indicating device
+      - A residual current device
+      - A lockable cover
+    hint: Look in Section 537, at general requirements for isolation and switching.
+    explanation: A person must be warned, before reaching live parts, that they have to isolate them from each of the supplies. A **durable warning notice** does this unless an interlock isolates every circuit concerned.
+    reference: BS 7671 Reg 537.1.2
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c972b1eb
+    question: How is the isolation function provided by a plug and socket-outlet?
+    answers:
+      - text: By withdrawing the plug from the socket-outlet
+        correct: true
+      - By operating the switch on the socket-outlet
+      - By removing the fuse from the plug
+      - By switching off an RCD supplying the socket-outlet
+    hint: Look in Section 537, at plugs and socket-outlets used for isolation and switching.
+    explanation: Isolation and switching come from **disconnecting the plug** from the outlet. The switch on a switched socket-outlet is not needed to be suitable for isolation, since withdrawing the plug achieves it.
+    reference: BS 7671 Reg 537.1.3
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-82850ddd
+    question: Which arrangement is acceptable for switching the earthing conductor of one source of a multiple-source installation?
+    answers:
+      - text: A multipole linked switching device that operates on the earthing conductor and live conductors together
+        correct: true
+      - A single-pole switch that opens the earthing conductor before the live conductors
+      - A switching device that restores the earth after the live conductors are reconnected
+      - A fuse placed in series with the earthing conductor
+    hint: Look in Section 537, at installations with more than one source of energy.
+    explanation: The device must either be a **multipole linked switching device** acting on the earthing conductor at substantially the same time as the live conductors, or an interlocked device that never breaks the earth before the live conductors open. Earth must be back no later than the live conductors.
+    reference: BS 7671 Reg 537.1.5
+    difficulty: 3
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ec494756
+    question: What must be true of a device used for isolation?
+    answers:
+      - text: Its isolation function is recognised by its product standard or by Table 537.4
+        correct: true
+      - Its breaking capacity is not less than the prospective fault current
+      - It is rated at no less than the circuit's design current
+      - It operates automatically on an overcurrent
+    hint: Look in Section 537, at the selection of devices for isolation.
+    explanation: A device may be used for **isolation** only if its product standard explicitly recognises that function, or Table 537.4 identifies it as suitable. Breaking capacity and rating matter, but do not make a device an isolator.
+    reference: BS 7671 Reg 537.2.1
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2331549c
+    question: Which type of device must not be used as an isolating device?
+    answers:
+      - text: A semiconductor device
+        correct: true
+      - A circuit-breaker to BS EN 60898
+      - A contactor marked for isolation
+      - A fuse with the fuse link removed
+    hint: Look in Section 537, at devices for isolation.
+    explanation: "**Semiconductor devices** must not be used for isolation. A circuit-breaker, a suitably marked contactor and the removal of a fuse link can provide isolation, as Table 537.4 shows."
+    reference: BS 7671 Reg 537.2.2
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-84b5f445
+    question: For which overvoltage categories must devices for isolation be designed, apart from one particular kind of plug?
+    answers:
+      - text: Category III or IV
+        correct: true
+      - Category II or III
+      - Category I or II
+      - Category I or IV
+    hint: Look in Section 537, at the selection of devices for isolation.
+    explanation: Devices for isolation are selected for **overvoltage category III or IV**. The exception is a plug that Table 537.4 marks as able to isolate.
+    reference: BS 7671 Reg 537.2.3
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9b4ca0f2
+    question: Which of these helps prevent unwanted closure of a device for isolation?
+    answers:
+      - text: Locating it in a lockable enclosure
+        correct: true
+      - Fixing a warning label beside it
+      - Mounting it out of normal reach
+      - Fitting a pilot lamp that shows its state
+    hint: Look in Section 537, at devices for isolation.
+    explanation: Unintentional closure is prevented by a **lockable enclosure or space**, padlocking or other suitable means. A label or a lamp only gives information and does not stop the device being closed.
+    reference: BS 7671 Reg 537.2.4
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-519261ce
+    question: Which of these may secure an off-load isolating device against unwanted opening?
+    answers:
+      - text: Interlocking it with a load-breaking device
+        correct: true
+      - Backing it up with a semiconductor switch
+      - Fixing a warning notice to it
+      - Connecting a fuse in series with it
+    hint: Look in Section 537, at off-load isolating devices.
+    explanation: An off-load device must not open under load. It can be secured by a lockable enclosure, padlocking, or by **interlocking with a load-breaking device**, so the load is broken first.
+    reference: BS 7671 Reg 537.2.5
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b919f55e
+    question: What is the preferred means of isolation?
+    answers:
+      - text: A multipole switching device disconnecting all applicable poles
+        correct: true
+      - A single-pole device in the line conductor
+      - A removable link in the neutral conductor
+      - A control switch on the load side
+    hint: Look in Section 537, at devices for isolation.
+    explanation: A **multipole switching device** that disconnects all the applicable poles of the supply is preferred. Single-pole devices placed next to each other are not excluded.
+    reference: BS 7671 Reg 537.2.6
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d806c90a
+    question: How must each device used for isolation show which circuit it isolates?
+    answers:
+      - text: By its position or a durable marking
+        correct: true
+      - By the colour of its handle
+      - By a tag fitted when work begins
+      - By an entry in the schedule of test results
+    hint: Look in Section 537, at devices for isolation.
+    explanation: Each isolating device is identified by its **position or durable marking**, so that the installation or circuit it isolates is clear without relying on temporary tags or records elsewhere.
+    reference: BS 7671 Reg 537.2.7
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f6e48f01
+    question: Who may have access to a link in the neutral conductor used for isolating purposes?
+    answers:
+      - text: Skilled persons
+        correct: true
+      - Instructed persons
+      - Ordinary persons
+      - Authorised persons
+    hint: Look in Section 537, at neutral links used for isolation.
+    explanation: Such a link must be removable only with a tool and accessible to **skilled persons** alone. Instructed and ordinary persons are not given access.
+    reference: BS 7671 Reg 537.2.8
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-33853f72
+    question: What must a functional switching device be suitable for?
+    answers:
+      - text: The most onerous duty it is intended to perform
+        correct: true
+      - The prospective fault current at its position
+      - The normal duty of the circuit
+      - The current-carrying capacity of the cable
+    hint: Look in Section 537, at functional switching and control.
+    explanation: A functional switching device is chosen for the **most onerous duty**, taking account of the load's characteristics such as its utilisation category, not just normal running.
+    reference: BS 7671 Reg 537.3.1.2
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2490d3a6
+    question: Which of these can switch a circuit's current without separating its poles?
+    answers:
+      - text: A semiconductor switching device
+        correct: true
+      - A switch-disconnector
+      - A plug and socket-outlet
+      - A circuit-breaker
+    hint: Look in Section 537, at functional switching and control.
+    explanation: A functional switching device need not separate the poles to control current. A **semiconductor switching device** is an example, which is why it cannot serve as an isolator.
+    reference: BS 7671 Reg 537.3.1.3
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d60db2f4
+    question: What must a switch for mechanical maintenance be capable of cutting off?
+    answers:
+      - text: The complete load current of the part of the installation it serves
+        correct: true
+      - The prospective fault current at its position
+      - The rated current of the upstream protective device
+      - The starting current of the largest motor
+    hint: Look in Section 537, at switching off for mechanical maintenance.
+    explanation: Such a switch goes in the main supply circuit and must cut off the **full load current** of the part it serves, not the fault current.
+    reference: BS 7671 Reg 537.3.2.2
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-42419c5e
+    question: What kind of operation must a device for switching off for mechanical maintenance, or its control switch, require?
+    answers:
+      - text: Manual operation
+        correct: true
+      - Automatic operation
+      - Time-delayed operation
+      - Programmed operation
+    hint: Look in Section 537, at switching off for mechanical maintenance.
+    explanation: "**Manual operation** is needed for the device or its control switch. Its contacts must also show clearly when they are open, either by being visible or by a reliable indication."
+    reference: BS 7671 Reg 537.3.2.3
+    difficulty: 1
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
