@@ -1077,3 +1077,325 @@ questions:
     difficulty: 1
     tags: [other-shock-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fb4cf566
+    question: In certain cases Part 7 sets the extra-low voltage lower than which AC value?
+    answers:
+      - text: 50 V AC
+        correct: true
+      - 25 V AC
+      - 12 V AC
+      - 75 V AC
+    hint: Look at the note under Regulation 414.1.2.
+    explanation: SELV and PELV count as a protective measure in all situations, but Part 7 can lower the voltage limit in certain cases. The ordinary AC limit it can fall below is **50 V**. The 25 V and 12 V figures belong to the basic protection rules in 414.4.5.
+    reference: BS 7671 Reg 414.1.2
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-45f3569f
+    question: What is the highest charging voltage allowed for a DC system with batteries, according to the notes?
+    answers:
+      - text: 150 V DC
+        correct: true
+      - 120 V DC
+      - 75 V DC
+      - 60 V DC
+    hint: Look at the third note under Regulation 414.2.
+    explanation: Battery charging and floating voltages exceed the nominal battery voltage. The note says the charging voltage should not go above **150 V DC** (or 75 V AC), and no extra provisions are needed for this. 120 V DC is the Band I limit, not the charging limit.
+    reference: BS 7671 Reg 414.2
+    difficulty: 3
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0fa13417
+    question: Which of these may be used as a source for a SELV system?
+    answers:
+      - text: A battery
+        correct: true
+      - An autotransformer
+      - A resistive voltage divider
+      - A rectifier fed directly from the mains
+    hint: Look at the list of sources in Regulation 414.3.
+    explanation: Sources must be independent of a higher voltage circuit. A **battery** (an electrochemical source) qualifies, as does a safety isolating transformer. An autotransformer, a divider or a rectifier fed directly from the mains gives no such separation.
+    reference: BS 7671 Reg 414.3
+    difficulty: 1
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-251ab584
+    question: What is required between the live parts of a SELV circuit and Earth?
+    answers:
+      - text: Basic insulation
+        correct: true
+      - A link to the main earthing terminal
+      - An earthed metallic screen
+      - A residual current device
+    hint: Look at the requirements for SELV and PELV circuits in Regulation 414.4.1.
+    explanation: SELV circuits need **basic insulation** between live parts and Earth. A PELV circuit, by contrast, may be earthed, so a link to Earth suits PELV but not SELV.
+    reference: BS 7671 Reg 414.4.1
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2c1b720d
+    question: Which of these gives protective separation of SELV wiring from the live parts of other circuits?
+    answers:
+      - text: An enclosure of insulating material over the basic insulation
+        correct: true
+      - Basic insulation, bundled with the other circuit's conductors
+      - An unearthed metallic screen between the circuits
+      - Common metal trunking shared with the other circuit
+    hint: Look at the list of permitted arrangements in Regulation 414.4.2.
+    explanation: One accepted arrangement is to fit the SELV or PELV conductors with a casing of **insulating material** over their basic insulation. A metallic screen only counts when it is earthed, and sharing a bundle needs insulation for the highest voltage present.
+    reference: BS 7671 Reg 414.4.2
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fd1aaed3
+    question: Which of these applies to a socket-outlet in a SELV or PELV system?
+    answers:
+      - text: Its plug fits no socket-outlet of any other system in the premises
+        correct: true
+      - Its plug also fits the socket-outlets of other systems in the premises
+      - Its plug must have a protective conductor pin in a SELV system
+      - Its plug must be fitted with a fuse
+    hint: Look at the rule on plugs and socket-outlets in Regulation 414.4.3.
+    explanation: The plug must not be dimensionally compatible with plugs of any other system in the same premises, which stops it being used in the wrong system. In a SELV system the plug and socket-outlet also have **no protective conductor contact**.
+    reference: BS 7671 Reg 414.4.3
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6202dc81
+    question: The exposed-conductive-parts of which circuits must not be connected to Earth?
+    answers:
+      - text: SELV circuits
+        correct: true
+      - PELV circuits
+      - FELV circuits
+      - Separated circuits
+    hint: Look at Regulation 414.4.4 and compare it with 414.4.1.
+    explanation: Exposed-conductive-parts of **SELV** circuits must not be connected to Earth, to protective conductors, or to the exposed-conductive-parts of another circuit. PELV circuits may be earthed.
+    reference: BS 7671 Reg 414.4.4
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8e9114d9
+    question: Up to which AC voltage do SELV circuits in ordinary dry surroundings usually need no basic protection?
+    answers:
+      - text: 25 V AC
+        correct: true
+      - 12 V AC
+      - 50 V AC
+      - 60 V AC
+    hint: Look at the list of exceptions in Regulation 414.4.5.
+    explanation: A SELV circuit up to **25 V AC** (or 60 V DC) in ordinary dry surroundings usually needs no basic protection. The 12 V AC figure applies to the other cases, and 50 V AC is the Band I limit.
+    reference: BS 7671 Reg 414.4.5
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eafbcdd8
+    question: What is the highest rated residual operating current of an RCD recognised as additional protection in AC systems?
+    answers:
+      - text: 30 mA
+        correct: true
+      - 10 mA
+      - 100 mA
+      - 300 mA
+    hint: Look at Section 415, which deals with additional protection.
+    explanation: An RCD with a rated residual operating current not above **30 mA** is recognised as additional protection against failure of basic or fault protection, or user carelessness. 100 mA and 300 mA are too high for this purpose.
+    reference: BS 7671 Reg 415.1.1
+    difficulty: 1
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-51ac343d
+    question: Which statement about RCDs and the protective measures in Sections 411 to 414 is correct?
+    answers:
+      - text: An RCD cannot take the place of one of those measures
+        correct: true
+      - A 30 mA RCD may take the place of one of those measures
+      - An RCD may take the place of those measures in a TT system
+      - An RCD may take the place of those measures for socket-outlets
+    hint: Look at the second regulation in Section 415.
+    explanation: RCDs are not recognised as a sole means of protection. One of the protective measures in Sections 411 to 414 must still be applied, and the **RCD adds to it**.
+    reference: BS 7671 Reg 415.1.2
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bf0f8be0
+    question: Supplementary protective equipotential bonding is considered an addition to which kind of protection?
+    answers:
+      - text: Fault protection
+        correct: true
+      - Basic protection
+      - Overcurrent protection
+      - Protection against thermal effects
+    hint: Look at the notes under the supplementary bonding heading in Section 415.
+    explanation: The first note describes supplementary bonding as an addition to **fault protection**. The second note adds that disconnection may still be needed for other reasons, such as fire or thermal stress.
+    reference: BS 7671 Reg 415.2
+    difficulty: 2
+    tags: [protective-bonding]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6aafde00
+    question: Supplementary protective equipotential bonding must be connected to the protective conductors of which equipment?
+    answers:
+      - text: All equipment, including socket-outlets
+        correct: true
+      - Fixed equipment, excluding socket-outlets
+      - Class I fixed equipment
+      - Equipment supplied through an RCD
+    hint: Look at Regulation 415.2.1 on what the bonding must include and connect to.
+    explanation: The bonding system must connect to the protective conductors of **all equipment, socket-outlets included**. It must also take in the fixed equipment's exposed-conductive-parts and the extraneous-conductive-parts that a person could touch together.
+    reference: BS 7671 Reg 415.2.1
+    difficulty: 2
+    tags: [protective-bonding]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e2470e03
+    question: Which of these is accepted as basic insulation of live parts?
+    answers:
+      - text: A covering that can be removed only by destroying it
+        correct: true
+      - A coat of paint
+      - Tape that can be unwound with a tool
+      - A coat of varnish
+    hint: Look at Regulation 416.1 and its note.
+    explanation: Basic insulation must cover live parts completely and be removable only by **destruction**. Paint, varnish and lacquer are generally not considered adequate for basic protection in normal service.
+    reference: BS 7671 Reg 416.1
+    difficulty: 1
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b85fe994
+    question: Obstacles and placing out of reach are for installations controlled or supervised by which persons?
+    answers:
+      - text: Skilled persons
+        correct: true
+      - Skilled or instructed persons
+      - Ordinary persons
+      - Instructed persons
+    hint: Look at the application of Section 417, then compare it with Section 418.
+    explanation: These measures give basic protection only and suit installations controlled or supervised by **skilled persons**. Section 418, by contrast, refers to skilled or instructed persons.
+    reference: BS 7671 Reg 417.1
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-38ef4c6d
+    question: Which kind of contact is an obstacle not intended to prevent?
+    answers:
+      - text: Intentional contact by deliberate circumvention
+        correct: true
+      - Accidental contact with live parts
+      - Accidental bodily approach to live parts
+      - Accidental contact during normal operation of live equipment
+    hint: Look at the note under the obstacles heading in Section 417.
+    explanation: Obstacles guard against unintentional contact only. A person who **deliberately gets round** the obstacle is not covered by it.
+    reference: BS 7671 Reg 417.2
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-01bce2d4
+    question: Which of these must an obstacle prevent?
+    answers:
+      - text: Unintentional bodily approach to live parts
+        correct: true
+      - Deliberate circumvention of the obstacle
+      - Contact with live parts after basic insulation fails
+      - Removal of the obstacle without a key or tool
+    hint: Look at the requirements for obstacles in Regulation 417.2.1.
+    explanation: An obstacle must prevent **unintentional bodily approach** to live parts, and unintentional contact with them while live equipment is operated in normal service. It is not designed to stop deliberate circumvention.
+    reference: BS 7671 Reg 417.2.1
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-21437d1a
+    question: Which of these applies to removing an obstacle?
+    answers:
+      - text: It may be removed without a key or tool but must resist unintentional removal
+        correct: true
+      - It needs a key to remove it
+      - It needs a tool to remove it
+      - It needs no securing because it can be removed freely
+    hint: Look at Regulation 417.2.2.
+    explanation: An obstacle **may be removed without a key or tool**, but it must be secured so that it cannot be removed unintentionally.
+    reference: BS 7671 Reg 417.2.2
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4720e2cb
+    question: Which regulations set the standard for a bare overhead line between buildings?
+    answers:
+      - text: Electricity Safety, Quality and Continuity Regulations
+        correct: true
+      - Electricity at Work Regulations
+      - Building Regulations
+      - Health and Safety at Work etc. Act
+    hint: Look at the text under the placing out of reach heading in Section 417.
+    explanation: An overhead line, bare or insulated, for distribution between buildings and structures must be installed to the standard of the **Electricity Safety, Quality and Continuity Regulations**.
+    reference: BS 7671 Reg 417.3
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ff68dd90
+    question: Parts that are no further apart than what distance count as simultaneously accessible?
+    answers:
+      - text: 2.50 m
+        correct: true
+      - 1.25 m
+      - 0.75 m
+      - 3.00 m
+    hint: Look at the note under Regulation 417.3.1 and at Figure 417.
+    explanation: Parts **2.50 m** apart or closer count as simultaneously accessible. The 1.25 m and 0.75 m figures also appear on Figure 417 but are other dimensions of arm's reach.
+    reference: BS 7671 Reg 417.3.1
+    difficulty: 1
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6698b601
+    question: A handrail with less protection than IP2X restricts a position horizontally. From where does arm's reach extend?
+    answers:
+      - text: From that obstacle
+        correct: true
+      - From the surface the person stands on
+      - From the nearest live part
+      - From the centre of the occupied position
+    hint: Look at Regulation 417.3.2 and Figure 417.
+    explanation: Where an obstacle giving less than IPXXB or IP2X restricts a normally occupied position, arm's reach extends **from that obstacle** rather than from the person.
+    reference: BS 7671 Reg 417.3.2
+    difficulty: 3
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-72d09e19
+    question: How are the arm's reach distances changed in places where large conductive objects are routinely carried?
+    answers:
+      - text: They are increased to allow for the objects' size
+        correct: true
+      - They are the same as in 417.3.1 and 417.3.2
+      - They are reduced to suit the space
+      - They are doubled
+    hint: Look at the last regulation under placing out of reach in Section 417.
+    explanation: In such places the distances in 417.3.1 and 417.3.2 must be made **greater**, allowing for how big the objects are. No fixed multiple is given.
+    reference: BS 7671 Reg 417.3.3
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b6b36ebc
+    question: How is a non-conducting location treated as a protective measure?
+    answers:
+      - text: It is not recognised for general application
+        correct: true
+      - It is recognised for general application
+      - It is recognised wherever an RCD is fitted
+      - It is recognised in all dry locations
+    hint: Look at the first regulation in Section 418.
+    explanation: A non-conducting location is **not recognised for general application**. Its aim is to stop a person touching parts at different potentials at the same time after basic insulation fails.
+    reference: BS 7671 Reg 418.1
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bb418bed
+    question: Equipment in a non-conducting location must comply with one of the basic protection provisions in which Section?
+    answers:
+      - text: Section 416
+        correct: true
+      - Section 411
+      - Section 412
+      - Section 417
+    hint: Look at Section 418 and the section it points to.
+    explanation: Every item of equipment there must meet one of the basic protection provisions set out in **Section 416**.
+    reference: BS 7671 Reg 418.1.1
+    difficulty: 2
+    tags: [other-shock-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
