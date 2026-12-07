@@ -182,3 +182,297 @@ questions:
     reference: BS 7671 Reg 560.4.1
     tags: [safety-services]
     labels: [safety-services, paper-q41]
+  - id: q-077dc3f7
+    question: Which of these must be taken into account when selecting and erecting every item of equipment?
+    answers:
+      - text: The manufacturer's instructions
+        correct: true
+      - The cost of the installation
+      - The age of the building
+      - The wishes of the end user
+    hint: Look at Section 510, general requirements for selection and erection.
+    explanation: Equipment has to be chosen and put in place so that this chapter and the other relevant parts of BS 7671 are met, and the **manufacturer's instructions** must be considered as well. Cost, building age and preferences are not named.
+    reference: BS 7671 Reg 510.3
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-98d25d0a
+    question: Which standards must equipment comply with, appropriate to its intended use?
+    answers:
+      - text: The applicable British or Harmonized Standard
+        correct: true
+      - Any national standard of the country of manufacture
+      - The manufacturer's own specification
+      - Any IEC Standard, whatever its edition
+    hint: Look at Section 511, compliance with standards.
+    explanation: Equipment should meet the relevant **British or Harmonized Standard**, in its current edition with amendments agreed between the parties to the contract. A foreign standard based on an IEC Standard is only an alternative once the designer has verified it gives no lesser safety.
+    reference: BS 7671 Reg 511.1
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1024da4b
+    question: Where equipment is outside the scope of its standard, who must confirm it gives at least the same degree of safety?
+    answers:
+      - text: The designer or person specifying the installation
+        correct: true
+      - The equipment manufacturer
+      - The distribution network operator
+      - The person carrying out the first verification
+    hint: Look at Section 511, after the rule on equipment standards.
+    explanation: The **specifier of the installation design** must confirm the equipment offers at least the same degree of safety, and the use is recorded on the appropriate Part 6 certification. The manufacturer cannot do this for equipment used outside its standard.
+    reference: BS 7671 Reg 511.2
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2b8aeb24
+    question: In an IT system, for what voltage must equipment be insulated?
+    answers:
+      - text: The nominal voltage between lines
+        correct: true
+      - The nominal voltage to earth
+      - The highest voltage to earth likely in a fault
+      - The nominal voltage of the neutral
+    hint: Look at Regulation 512.1.1, voltage, in Section 512.
+    explanation: Equipment must suit the nominal voltage Uo of the installation. For an IT system the insulation must be suitable for the **nominal voltage between lines**, not just the voltage to earth.
+    reference: BS 7671 Reg 512.1.1
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dcbdc5be
+    question: Besides the design current, equipment must suit which other current?
+    answers:
+      - text: The fault or overload current that may flow
+        correct: true
+      - The maximum prospective short-circuit current at the origin
+      - The rated current of the supply fuse
+      - The earth leakage current
+    hint: Look at Regulation 512.1.2, current, in Section 512.
+    explanation: Besides the design current (allowing for capacitive and inductive effects), the equipment must cope with the **fault or overload current that may flow**, for the time the protective devices take to act.
+    reference: BS 7671 Reg 512.1.2
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-90f38002
+    question: When must the rated frequency of equipment match the nominal supply frequency?
+    answers:
+      - text: When frequency affects how it behaves
+        correct: true
+      - When it is connected to a three-phase supply
+      - When it is installed outdoors
+      - When it is rated above 16 A
+    hint: Look at Regulation 512.1.3, frequency, in Section 512.
+    explanation: The rated frequency has to correspond to the nominal supply frequency **when frequency affects how the equipment behaves**. It is not tied to phase count, location or current rating.
+    reference: BS 7671 Reg 512.1.3
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f9ed69db
+    question: Equipment selected on its power characteristics must be suitable for which of these?
+    answers:
+      - text: The duty demanded of it
+        correct: true
+      - The ambient temperature of the room
+      - The size of the protective conductor
+      - The type of earthing system
+    hint: Look at Regulation 512.1.4, power, in Section 512.
+    explanation: Where equipment is chosen for its power characteristics it must suit **the duty demanded of it**. The other options are covered by different regulations.
+    reference: BS 7671 Reg 512.1.4
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a0b6d59c
+    question: At what conductor temperature must equipment be suitable for connection, unless the manufacturer confirms otherwise?
+    answers:
+      - text: 70 °C
+        correct: true
+      - 60 °C
+      - 85 °C
+      - 90 °C
+    hint: Look at Regulation 512.1.5, compatibility, in Section 512.
+    explanation: Switchgear, protective devices and accessories are not to be connected to conductors operating above **70 °C** at the equipment, unless the manufacturer confirms they are suitable. The limit is met when the conductor size is chosen from the 70 °C current rating.
+    reference: BS 7671 Reg 512.1.5
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-55477055
+    question: Equipment must have an impulse withstand voltage at least equal to the minimum required for what?
+    answers:
+      - text: The overvoltage category where it is installed
+        correct: true
+      - The nominal voltage of the supply
+      - The type of protective device installed
+      - The earthing arrangement of the installation
+    hint: Look at Regulation 512.1.6, which points to Section 443.
+    explanation: The impulse withstand voltage is chosen from the **overvoltage category where it is installed**, which Section 443 defines.
+    reference: BS 7671 Reg 512.1.6
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4f47f9c3
+    question: Equipment must suit its situation, or the way it is installed must allow for what?
+    answers:
+      - text: The conditions likely to be encountered
+        correct: true
+      - The date it was manufactured
+      - The number of circuits it serves
+      - The skill of the person operating it
+    hint: Look at Regulation 512.2.1, external influences, in Section 512.
+    explanation: Either the design suits where it is used or the way it is installed allows for **the conditions likely to be encountered** there.
+    reference: BS 7671 Reg 512.2.1
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f196d82a
+    question: Equipment lacks the right characteristics for its location's external influences. On what condition may it still be used?
+    answers:
+      - text: Appropriate additional protection is provided when erecting it
+        correct: true
+      - The manufacturer is told in writing
+      - It is inspected every year
+      - It is limited to a lower rated current
+    hint: Look at Regulation 512.2.2, external influences, in Section 512.
+    explanation: It may still be used if **appropriate additional protection** is provided during erection, and that protection must not harm the equipment's operation.
+    reference: BS 7671 Reg 512.2.2
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-32051acd
+    question: When different external influences occur at the same time, how may they act?
+    answers:
+      - text: With independent or mutual effects
+        correct: true
+      - With independent effects only
+      - With mutual effects only
+      - With cancelling effects
+    hint: Look at Regulation 512.2.3, external influences, in Section 512.
+    explanation: Simultaneous influences may have **independent or mutual effects**, so the degree of protection must be provided to suit both possibilities.
+    reference: BS 7671 Reg 512.2.3
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9c6334f7
+    question: Which of these is conventionally regarded as a normal class of external influence for ambient temperature?
+    answers:
+      - text: AA4
+        correct: true
+      - AA1
+      - AA6
+      - AA8
+    hint: Look at the note to Regulation 512.2.4.
+    explanation: The note lists **AA4** as the normal class for ambient temperature (and AB4 for atmospheric humidity). Protection built into equipment is only valid for the conditions it was tested in.
+    reference: BS 7671 Reg 512.2.4
+    difficulty: 3
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-97ef0864
+    question: Which of these must equipment be arranged to facilitate, including access to each connection?
+    answers:
+      - text: Operation, inspection and maintenance
+        correct: true
+      - Operation and replacement only
+      - Inspection and testing only
+      - Maintenance and upgrading
+    hint: Look at Section 513, accessibility.
+    explanation: Equipment must be arranged to ease **operation, inspection and maintenance**, with access to every connection, even when mounted in an enclosure or compartment. A cable joint may be inaccessible only where Section 526 permits.
+    reference: BS 7671 Reg 513.1
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-61219580
+    question: Where the operator cannot see the operation of switchgear and danger might result, what must be provided?
+    answers:
+      - text: An indicator fixed where the operator can see it
+        correct: true
+      - A warning notice on the enclosure
+      - A second operator
+      - A lockable cover
+    hint: Look at Regulation 514.1.1, identification of switchgear and controlgear.
+    explanation: Where the operator cannot observe the operation and danger could follow, a suitable **indicator in a position visible to the operator** must be fixed. Labels alone identify the purpose of each item.
+    reference: BS 7671 Reg 514.1.1
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9807d6a5
+    question: So far as is reasonably practicable, wiring must be arranged or marked so that it can be identified for which purposes?
+    answers:
+      - text: Inspection, testing, repair or alteration work
+        correct: true
+      - Inspection and testing only
+      - Repair and alteration only
+      - Initial verification only
+    hint: Look at Regulation 514.1.2, identification, in Section 514.
+    explanation: Wiring must be identifiable for **inspection, testing, repair or alteration work**, so far as is reasonably practicable.
+    reference: BS 7671 Reg 514.1.2
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7909c423
+    question: Where old and new cable colours meet in an installation, what must be provided unless confusion is impossible?
+    answers:
+      - text: Unambiguous marking at the interface
+        correct: true
+      - A separate distribution board
+      - A test certificate
+      - Sleeves on every conductor in the installation
+    hint: Look at Regulation 514.1.3, identification, in Section 514.
+    explanation: "**Unambiguous marking at the interface** between the old and new conductor identification is needed, unless confusion is not possible."
+    reference: BS 7671 Reg 514.1.3
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-de2233a8
+    question: Cable cores are identified by letters and numbers as required by which regulation?
+    answers:
+      - text: "514.5"
+        correct: true
+      - "514.4"
+      - "514.6"
+      - "514.2"
+    hint: Look at Regulation 514.3.1, which lists the two methods of core identification.
+    explanation: Cores are identified by colour under Regulation 514.4 and/or by letters and numbers under **Regulation 514.5**. Regulation 514.6 lists where identification is not required.
+    reference: BS 7671 Reg 514.3.1
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8ce9dba7
+    question: Where must every core of a cable be identifiable?
+    answers:
+      - text: At its terminations
+        correct: true
+      - At every metre of its length
+      - At the origin only
+      - At accessories only
+    hint: Look at Regulation 514.3.2, core identification, in Section 514.
+    explanation: Every core must be identifiable **at its terminations**, and preferably along its whole length. Identification binding and sleeves should comply with BS 3858 where appropriate.
+    reference: BS 7671 Reg 514.3.2
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-49921eef
+    question: What colour must be used where a neutral or midpoint conductor is identified by colour?
+    answers:
+      - text: Blue
+        correct: true
+      - Grey
+      - Black
+      - Green-and-yellow
+    hint: Look at Regulation 514.4.1, neutral or midpoint conductor.
+    explanation: A coloured neutral or midpoint conductor must be **blue**. Green-and-yellow is reserved for protective conductors.
+    reference: BS 7671 Reg 514.4.1
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-779a0852
+    question: What is the largest share of the surface that either colour may cover in green-and-yellow identification of a protective conductor?
+    answers:
+      - text: 70 %
+        correct: true
+      - 50 %
+      - 60 %
+      - 80 %
+    hint: Look at Regulation 514.4.2, protective conductor.
+    explanation: Neither colour may cover less than 30 % or more than **70 %** of the surface; the other colour takes the remainder. The combination must be used for nothing but protective conductors.
+    reference: BS 7671 Reg 514.4.2
+    difficulty: 3
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
