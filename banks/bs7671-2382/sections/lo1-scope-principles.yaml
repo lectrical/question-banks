@@ -65,7 +65,7 @@ questions:
     reference: BS 7671 Reg 113.1
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ea2b97cf
     question: What is the legal status of BS 7671?
     answers:
@@ -79,7 +79,7 @@ questions:
     reference: BS 7671 Reg 114.1
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-beb469f8
     question: For premises under statutory licensing control, whose requirements must also be met?
     answers:
@@ -93,7 +93,7 @@ questions:
     reference: BS 7671 Reg 115.1
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-715d9958
     question: Which activities do the requirements of BS 7671 cover?
     answers:
@@ -107,7 +107,7 @@ questions:
     reference: BS 7671 Reg 120.1
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-69dea2d7
     question: What does Chapter 13 of BS 7671 contain?
     answers:
@@ -121,7 +121,7 @@ questions:
     reference: BS 7671 Reg 120.2
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-55a5eacb
     question: Where must an intended departure from the technical Parts be recorded?
     answers:
@@ -135,7 +135,7 @@ questions:
     reference: BS 7671 Reg 120.3
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e8e61628
     question: Which of these is listed as a way an installation can cause injury?
     answers:
@@ -149,7 +149,7 @@ questions:
     reference: BS 7671 Reg 131.1
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-aeff85c8
     question: Basic protection guards against danger from contact with which of these?
     answers:
@@ -163,7 +163,7 @@ questions:
     reference: BS 7671 Reg 131.2.1
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d3e34c62
     question: Which of these is described as an important principle in connection with fault protection?
     answers:
@@ -177,7 +177,7 @@ questions:
     reference: BS 7671 Reg 131.2.2
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0f1722d6
     question: During normal operation of equipment, which risk to persons and livestock must be minimal?
     answers:
@@ -191,7 +191,7 @@ questions:
     reference: BS 7671 Reg 131.3.1
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-dca20161
     question: Which of these harmful effects of heat on adjacent materials must be prevented?
     answers:
@@ -205,7 +205,7 @@ questions:
     reference: BS 7671 Reg 131.3.2
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-8ea20f8f
     question: Overcurrent protection aims to prevent injury and damage from which pair of effects?
     answers:
@@ -219,7 +219,7 @@ questions:
     reference: BS 7671 Reg 131.4
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-8df2f4c4
     question: Which conductors must be able to carry a fault current without reaching an excessive temperature?
     answers:
@@ -233,7 +233,7 @@ questions:
     reference: BS 7671 Reg 131.5
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-362345bc
     question: When must suitable provision be made for interruption of the supply?
     answers:
@@ -247,7 +247,7 @@ questions:
     reference: BS 7671 Reg 131.7
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-073e5bb6
     question: Who must design an electrical installation?
     answers:
@@ -261,7 +261,7 @@ questions:
     reference: BS 7671 Reg 132.1
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-4c023d42
     question: Which of these is a supply characteristic that must be determined for the design?
     answers:
@@ -275,7 +275,7 @@ questions:
     reference: BS 7671 Reg 132.2
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-528b0b6e
     question: Which two things must be determined where a safety services supply is specified?
     answers:
@@ -289,7 +289,7 @@ questions:
     reference: BS 7671 Reg 132.4
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e39d8471
     question: Which of these must the design of the installation take into account?
     answers:
@@ -303,7 +303,7 @@ questions:
     reference: BS 7671 Reg 132.5.1
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-fc779760
     question: Equipment in surroundings with a risk of fire or explosion must be which of these?
     answers:
@@ -317,7 +317,7 @@ questions:
     reference: BS 7671 Reg 132.5.2
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-1aa8386e
     question: Which of these must be considered when working out a conductor's cross-sectional area?
     answers:
@@ -331,7 +331,7 @@ questions:
     reference: BS 7671 Reg 132.6
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-6f2025c9
     question: Which of these must be considered when choosing a wiring system and its method of installation?
     answers:
@@ -345,7 +345,7 @@ questions:
     reference: BS 7671 Reg 132.7
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-78e2e228
     question: Protective equipment must be chosen to protect against the effects of which of these?
     answers:
@@ -359,7 +359,7 @@ questions:
     reference: BS 7671 Reg 132.8
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-061ca61f
     question: In which situation must an interrupting device be easily recognised and rapidly operated?
     answers:
@@ -373,7 +373,7 @@ questions:
     reference: BS 7671 Reg 132.9
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-6ae3ed09
     question: Disconnecting devices are there so the installation can be switched off or isolated for which of these purposes?
     answers:
@@ -387,7 +387,7 @@ questions:
     reference: BS 7671 Reg 132.10
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-108ff751
     question: What must be taken into account to prevent mutual detrimental influence between electrical and non-electrical installations?
     answers:
@@ -401,7 +401,7 @@ questions:
     reference: BS 7671 Reg 132.11
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-208e99ad
     question: Electrical equipment must be arranged to give sufficient space for which of these?
     answers:
@@ -415,7 +415,7 @@ questions:
     reference: BS 7671 Reg 132.12
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-2d750a42
     question: A device that breaks only one pole must go in which conductor?
     answers:
@@ -429,7 +429,7 @@ questions:
     reference: BS 7671 Reg 132.14.1
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ca5968fa
     question: Which of these may be inserted in an earthed neutral conductor?
     answers:
@@ -443,7 +443,7 @@ questions:
     reference: BS 7671 Reg 132.14.2
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-a103c912
     question: Effective means of cutting off voltage must be suitably placed for which of these?
     answers:
@@ -457,7 +457,7 @@ questions:
     reference: BS 7671 Reg 132.15.201
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e939324c
     question: Which requirement applies to every fixed electric motor?
     answers:
@@ -471,7 +471,7 @@ questions:
     reference: BS 7671 Reg 132.15.202
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-49191ed8
     question: What must be ascertained before an addition is made to an existing installation?
     answers:
@@ -485,7 +485,7 @@ questions:
     reference: BS 7671 Reg 132.16
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-16044d13
     question: Which standard must equipment comply with in the first place?
     answers:
@@ -499,7 +499,7 @@ questions:
     reference: BS 7671 Reg 133.1.1
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-42c7a007
     question: If no standard covers an item, which two parties must agree on its selection?
     answers:
@@ -513,7 +513,7 @@ questions:
     reference: BS 7671 Reg 133.1.2
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-a3dd093b
     question: Where must the use of equipment outside its standard be recorded?
     answers:
@@ -527,7 +527,7 @@ questions:
     reference: BS 7671 Reg 133.1.3
     difficulty: 3
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-73d7532e
     question: For voltage, which of these must equipment be suitable for?
     answers:
@@ -541,7 +541,7 @@ questions:
     reference: BS 7671 Reg 133.2.1
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e1a0470d
     question: Which of these must be considered when selecting equipment for the current it will carry?
     answers:
@@ -555,7 +555,7 @@ questions:
     reference: BS 7671 Reg 133.2.2
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-4ae27c89
     question: Which characteristic of the circuit must equipment be suitable for under Regulation 133.2.3?
     answers:
@@ -569,7 +569,7 @@ questions:
     reference: BS 7671 Reg 133.2.3
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-5a20889c
     question: When equipment is selected on its power characteristics, what must be taken into account?
     answers:
@@ -583,7 +583,7 @@ questions:
     reference: BS 7671 Reg 133.2.4
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-40eabc68
     question: How may equipment that is not designed for the conditions at its location be used?
     answers:
@@ -597,7 +597,7 @@ questions:
     reference: BS 7671 Reg 133.3
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e8425bae
     question: Equipment must be selected so that it does not cause harmful effects on which of these?
     answers:
@@ -611,7 +611,7 @@ questions:
     reference: BS 7671 Reg 133.4
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-91cfea44
     question: Where is the use of a new material that departs from the Regulations required to be recorded?
     answers:
@@ -625,7 +625,7 @@ questions:
     reference: BS 7671 Reg 133.5
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-772f0ab5
     question: Which of these must be taken into account when installing electrical equipment?
     answers:
@@ -639,7 +639,7 @@ questions:
     reference: BS 7671 Reg 134.1.1
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c65ee0be
     question: The process of erection must not impair what, as determined under Section 133?
     answers:
@@ -653,7 +653,7 @@ questions:
     reference: BS 7671 Reg 134.1.2
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-95a6c392
     question: Every electrical joint and connection must be of proper construction as regards which of these?
     answers:
@@ -667,7 +667,7 @@ questions:
     reference: BS 7671 Reg 134.1.4
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-239c1c7d
     question: Equipment must be installed so that which of these is not exceeded?
     answers:
@@ -681,7 +681,7 @@ questions:
     reference: BS 7671 Reg 134.1.5
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0561e1c5
     question: Equipment likely to cause high temperatures or arcs must be placed or guarded to reduce the risk of what?
     answers:
@@ -695,7 +695,7 @@ questions:
     reference: BS 7671 Reg 134.1.6
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-429097d5
     question: Where necessary for safety, what must be provided?
     answers:
@@ -709,7 +709,7 @@ questions:
     reference: BS 7671 Reg 134.1.7
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-6c31849d
     question: Who must carry out initial verification of a new installation?
     answers:
@@ -723,7 +723,7 @@ questions:
     reference: BS 7671 Reg 134.2.1
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-93a22994
     question: Who must recommend when the first periodic inspection and test is due?
     answers:
@@ -737,7 +737,7 @@ questions:
     reference: BS 7671 Reg 134.2.2
     difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e0d3fec1
     question: Which of these is recommended for every electrical installation?
     answers:
@@ -751,4 +751,4 @@ questions:
     reference: BS 7671 Reg 135.1
     difficulty: 1
     tags: [scope-principles]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
