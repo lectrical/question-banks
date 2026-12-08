@@ -174,6 +174,15 @@ runs the same check on every push.
   `BS 7671 Table 41.1` or `BS 7671 Part 2 (Definitions): Earthing`. The app
   reads these to show which regulations have questions, so keep to this form.
 
+## Checking facts against BS 7671
+
+Before writing or changing a BS 7671 question, check the facts against the owner's checked
+text of the book, not memory. It is not in this repo: on the owner's PC it is in the
+`reference-materials/` folder of the app's repo (`C:\git\lectrical\learn`), and that repo's
+`AGENTS.md`, "Looking things up in BS 7671", says where to look. If you can't reach it, tell
+the owner the question is unchecked. A drafting brief that limits what you may read comes
+first.
+
 ## Copyright
 
 - Cite BS 7671 regulation numbers and table numbers, but **never copy text from
