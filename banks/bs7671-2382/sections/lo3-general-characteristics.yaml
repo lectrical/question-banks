@@ -91,7 +91,7 @@ questions:
     reference: BS 7671 Reg 301.1
     difficulty: 2
     tags: [supplies-assessment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e149bbae
     question: Which quantity must be determined so the design stays within thermal limits and admissible voltage drop?
     answers:
@@ -105,7 +105,7 @@ questions:
     reference: BS 7671 Reg 311.1
     difficulty: 1
     tags: [supplies-assessment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-81620f17
     question: In a three-phase 4-wire AC arrangement, which conductor is by definition not a live conductor but still carries operating current?
     answers:
@@ -119,7 +119,7 @@ questions:
     reference: BS 7671 Reg 312.1.1
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-cce90130
     question: How are PEL and PEM conductors in DC circuits regarded?
     answers:
@@ -133,7 +133,7 @@ questions:
     reference: BS 7671 Reg 312.1.2
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-11a4065c
     question: What do the Regulations require of standby systems, as opposed to safety services?
     answers:
@@ -147,7 +147,7 @@ questions:
     reference: BS 7671 Reg 313.2
     difficulty: 2
     tags: [supplies-assessment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-eba49d96
     question: Which of these is a reason for dividing an installation into circuits?
     answers:
@@ -161,7 +161,7 @@ questions:
     reference: BS 7671 Reg 314.1
     difficulty: 2
     tags: [supplies-assessment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-5fc3773a
     question: Parts of an installation needing separate control are given separate circuits. What else must be taken into account?
     answers:
@@ -175,7 +175,7 @@ questions:
     reference: BS 7671 Reg 314.2
     difficulty: 2
     tags: [supplies-assessment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-fac8a8cc
     question: The number of final circuits should help compliance with which chapter on current-carrying capacity of conductors?
     answers:
@@ -189,7 +189,7 @@ questions:
     reference: BS 7671 Reg 314.3
     difficulty: 2
     tags: [supplies-assessment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-3bca4d09
     question: Which of these characteristics of equipment must be assessed for harmful effects on other equipment or the supply?
     answers:
@@ -203,7 +203,7 @@ questions:
     reference: BS 7671 Reg 331.1
     difficulty: 2
     tags: [supplies-assessment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-9cbf85f3
     question: Which kind of requirement must all electrical equipment in an installation meet under Section 332?
     answers:
@@ -217,7 +217,7 @@ questions:
     reference: BS 7671 Reg 332.1
     difficulty: 1
     tags: [supplies-assessment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-807e7eed
     question: Which chapter gives measures to reduce induced voltage disturbances and electromagnetic interference?
     answers:
@@ -231,7 +231,7 @@ questions:
     reference: BS 7671 Reg 332.2
     difficulty: 2
     tags: [supplies-assessment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-524428f5
     question: Who must be consulted when assessing the frequency and quality of maintenance an installation will receive?
     answers:
@@ -245,7 +245,7 @@ questions:
     reference: BS 7671 Reg 341.1
     difficulty: 1
     tags: [supplies-assessment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-509fec9a
     question: Which of these is a recognised source for safety services?
     answers:
@@ -259,7 +259,7 @@ questions:
     reference: BS 7671 Reg 351.1
     difficulty: 2
     tags: [safety-services]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-3007296f
     question: Which of these must be considered when assessing the need for continuity of service for a circuit?
     answers:
@@ -273,4 +273,4 @@ questions:
     reference: BS 7671 Reg 361.1
     difficulty: 2
     tags: [supplies-assessment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]

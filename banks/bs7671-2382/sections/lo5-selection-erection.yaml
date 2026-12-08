@@ -195,7 +195,7 @@ questions:
     reference: BS 7671 Reg 510.3
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-98d25d0a
     question: Which standards must equipment comply with, appropriate to its intended use?
     answers:
@@ -209,7 +209,7 @@ questions:
     reference: BS 7671 Reg 511.1
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-1024da4b
     question: Where equipment is outside the scope of its standard, who must confirm it gives at least the same degree of safety?
     answers:
@@ -251,7 +251,7 @@ questions:
     reference: BS 7671 Reg 512.1.2
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-90f38002
     question: When must the rated frequency of equipment match the nominal supply frequency?
     answers:
@@ -321,7 +321,7 @@ questions:
     reference: BS 7671 Reg 512.2.1
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f196d82a
     question: Equipment lacks the right characteristics for its location's external influences. On what condition may it still be used?
     answers:
@@ -335,7 +335,7 @@ questions:
     reference: BS 7671 Reg 512.2.2
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-32051acd
     question: When different external influences occur at the same time, how may they act?
     answers:
@@ -349,7 +349,7 @@ questions:
     reference: BS 7671 Reg 512.2.3
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-9c6334f7
     question: Which of these is conventionally regarded as a normal class of external influence for ambient temperature?
     answers:
@@ -377,7 +377,7 @@ questions:
     reference: BS 7671 Reg 513.1
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-61219580
     question: Where the operator cannot see the operation of switchgear and danger might result, what must be provided?
     answers:
@@ -391,7 +391,7 @@ questions:
     reference: BS 7671 Reg 514.1.1
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-9807d6a5
     question: So far as is reasonably practicable, wiring must be arranged or marked so that it can be identified for which purposes?
     answers:
@@ -1791,7 +1791,7 @@ questions:
     reference: BS 7671 Reg 525.202
     difficulty: 2
     tags: [voltage-drop]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-11d8bbd5
     question: A greater voltage drop is accepted for a motor while starting. What must be verified?
     answers:
@@ -1833,7 +1833,7 @@ questions:
     reference: BS 7671 Reg 526.2
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-cd60bc8f
     question: A cable is connected to a bare busbar. Its insulation and sheath must be suitable for which of these?
     answers:
@@ -1875,7 +1875,7 @@ questions:
     reference: BS 7671 Reg 526.6
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-47497133
     question: A connection is made inside an enclosure. Besides adequate mechanical protection, what must the enclosure give?
     answers:
