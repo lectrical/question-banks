@@ -83,6 +83,271 @@ topics:
   - id: other-appendix-tables
     title: Other appendix tables
     weight: 1
+book:
+  - id: "1"
+    title: Scope, purpose and principles
+    children:
+      - id: "11"
+        title: What the regulations cover
+        children:
+          - id: "110"
+            title: What is covered
+          - id: "113"
+            title: How equipment is covered
+          - id: "114"
+            title: Link with the law
+          - id: "115"
+            title: Licensed premises
+      - id: "12"
+        title: Purpose and effect of the regulations
+        children:
+          - id: "120"
+            title: Purpose of the regulations
+      - id: "13"
+        title: Basic principles of safety
+        children:
+          - id: "131"
+            title: Principles of protection
+          - id: "132"
+            title: Design principles
+          - id: "133"
+            title: Choosing equipment
+          - id: "134"
+            title: Installing and first checks
+          - id: "135"
+            title: Regular inspection and testing
+  - id: "3"
+    title: Assessing the installation
+    children:
+      - id: "30"
+        title: About the assessment
+        children:
+          - id: "301"
+            title: What to assess
+      - id: "31"
+        title: Use, supply and layout
+        children:
+          - id: "311"
+            title: Demand and diversity
+          - id: "312"
+            title: Live conductors and earthing systems
+          - id: "313"
+            title: The supply and standby supplies
+          - id: "314"
+            title: Splitting into circuits
+      - id: "33"
+        title: Equipment compatibility
+        children:
+          - id: "331"
+            title: Characteristics that could interfere
+          - id: "332"
+            title: EMC
+      - id: "34"
+        title: Ease of maintenance
+        children:
+          - id: "341"
+            title: Planning for maintenance
+      - id: "35"
+        title: Emergency and safety services
+        children:
+          - id: "351"
+            title: "Safety services: general"
+      - id: "36"
+        title: Keeping the supply going
+        children:
+          - id: "361"
+            title: "Continuity: general"
+  - id: "4"
+    title: Keeping people and property safe
+    children:
+      - id: "41"
+        title: Electric shock protection
+        children:
+          - id: "410"
+            title: About shock protection
+          - id: "411"
+            title: Automatic disconnection (ADS)
+          - id: "412"
+            title: Double and reinforced insulation
+          - id: "413"
+            title: Electrical separation measure
+          - id: "414"
+            title: SELV and PELV
+          - id: "415"
+            title: RCDs and supplementary bonding
+          - id: "416"
+            title: Insulation, barriers and enclosures
+          - id: "417"
+            title: Obstacles and out of reach
+          - id: "418"
+            title: Measures for supervised installations
+          - id: "419"
+            title: When disconnection times can't be met
+      - id: "42"
+        title: Heat, fire and burns
+        children:
+          - id: "420"
+            title: About thermal protection
+          - id: "421"
+            title: Fire from equipment
+          - id: "422"
+            title: Locations with fire risks
+          - id: "423"
+            title: Hot surfaces and burns
+      - id: "43"
+        title: Overcurrent protection
+        children:
+          - id: "430"
+            title: About overcurrent protection
+          - id: "431"
+            title: Line and neutral conductors
+          - id: "432"
+            title: Kinds of protective device
+          - id: "433"
+            title: Overload
+          - id: "434"
+            title: Fault current
+          - id: "435"
+            title: Overload and fault together
+      - id: "44"
+        title: Voltage disturbances and interference
+        children:
+          - id: "440"
+            title: About voltage disturbances
+          - id: "442"
+            title: Overvoltages from HV earth faults
+          - id: "443"
+            title: Surges from lightning and switching
+          - id: "444"
+            title: Electromagnetic interference
+          - id: "445"
+            title: Voltage dips and loss
+      - id: "46"
+        title: "Isolating and switching: the rules"
+        children:
+          - id: "461"
+            title: "Isolating and switching: general"
+          - id: "462"
+            title: Isolating
+          - id: "463"
+            title: Switching for control
+          - id: "464"
+            title: Switching off for maintenance
+          - id: "465"
+            title: Emergency switching
+  - id: "5"
+    title: Choosing and installing equipment
+    children:
+      - id: "51"
+        title: Rules for all equipment
+        children:
+          - id: "510"
+            title: About the common rules
+          - id: "511"
+            title: Meeting standards
+          - id: "512"
+            title: Conditions of use and surroundings
+          - id: "513"
+            title: Access to equipment
+          - id: "514"
+            title: Labels, colours and notices
+          - id: "515"
+            title: Avoiding harmful interaction
+      - id: "52"
+        title: Wiring systems
+        children:
+          - id: "520"
+            title: About wiring systems
+          - id: "521"
+            title: Kinds of wiring system
+          - id: "522"
+            title: Wiring and its surroundings
+          - id: "523"
+            title: How much current cables carry
+          - id: "524"
+            title: Conductor sizes
+          - id: "525"
+            title: Voltage drop
+          - id: "526"
+            title: Connections
+          - id: "527"
+            title: Limiting fire spread
+          - id: "528"
+            title: Near other services
+          - id: "529"
+            title: Wiring kept maintainable
+      - id: "53"
+        title: Protective, switching and monitoring devices
+        children:
+          - id: "530"
+            title: About these devices
+          - id: "531"
+            title: Devices for automatic disconnection
+          - id: "532"
+            title: RCDs, monitors and AFDDs against fire
+          - id: "533"
+            title: Overcurrent devices
+          - id: "534"
+            title: Surge protective devices
+          - id: "536"
+            title: Devices working together
+          - id: "537"
+            title: Isolating and switching devices
+          - id: "538"
+            title: Insulation and current monitors
+      - id: "54"
+        title: Earthing and protective conductors
+        children:
+          - id: "541"
+            title: "Earthing: general"
+          - id: "542"
+            title: Electrodes, earthing conductors and MET
+          - id: "543"
+            title: CPC sizes, types and PEN
+          - id: "544"
+            title: Bonding conductors
+      - id: "55"
+        title: Generators, lighting and other equipment
+        children:
+          - id: "551"
+            title: Generators
+          - id: "557"
+            title: Auxiliary (control) circuits
+          - id: "559"
+            title: Lighting and luminaires
+      - id: "56"
+        title: Supplies for safety services
+        children:
+          - id: "560"
+            title: "Safety service supplies: general"
+  - id: "6"
+    title: Inspecting and testing
+    children:
+      - id: "64"
+        title: Checking a new installation
+        children:
+          - id: "643"
+            title: Tests at first verification
+      - id: "65"
+        title: Inspecting and testing in service
+  - id: "7"
+    title: Special locations and installations
+    children:
+      - id: "701"
+        title: Bathrooms and shower rooms
+      - id: "704"
+        title: Building and demolition sites
+      - id: "708"
+        title: Caravan and camping parks
+      - id: "711"
+        title: Exhibitions and show stands
+      - id: "714"
+        title: Outdoor lighting
+  - id: "8"
+    title: How installations must perform
+    children:
+      - id: "82"
+        title: Installations that make and use power
 sections:
   - id: lo1-scope-principles
     title: 1. Understand the scope, object and fundamental principles of BS 7671
