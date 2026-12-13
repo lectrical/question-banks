@@ -11,8 +11,14 @@ questions:
     hint: Basic protection stops you touching live parts in normal use.
     explanation: "**Barriers or enclosures** (and basic insulation) give basic protection. Earthing, bonding and automatic disconnection give fault protection."
     reference: BS 7671 Reg 416.2
+    find:
+      keys: [basic protection]
+      why: Section 416 deals with the provisions that give basic protection, so it is where the ways of keeping people away from live parts are set out.
+      not_here: "411"
+      not_here_why: Section 411 covers protection by automatic disconnection, which deals with faults rather than normal-use contact.
+      index: Basic protection, barriers or enclosures, requirements for
     tags: [other-shock-protection]
-    labels: [electric-shock, paper-q13]
+    labels: [claude-draft, electric-shock, paper-q13]
   - id: q-8f91e8e2
     question: A 20 A circuit supplies mobile equipment used outdoors. What is the highest rated residual operating current allowed for the RCD giving additional protection?
     answers:
@@ -24,8 +30,14 @@ questions:
     hint: Additional protection always uses the same RCD sensitivity.
     explanation: Mobile equipment used outdoors with a rated current up to 32 A needs additional protection by an RCD with IΔn **not exceeding 30 mA**.
     reference: BS 7671 Reg 411.3.3
+    find:
+      keys: [mobile equipment, outdoors, additional protection]
+      why: Section 411 sets out where additional protection is needed as part of protection by automatic disconnection, including for equipment used outside.
+      not_here: "531"
+      not_here_why: Section 531 is about choosing and fitting the RCD itself, not about which circuits must have one.
+      index: Automatic disconnection of supply, mobile equipment outdoors, RCD protection required
     tags: [rcd-protection]
-    labels: [rcd, additional-protection, paper-q14]
+    labels: [claude-draft, rcd, additional-protection, paper-q14]
   - id: q-2d564b45
     question: What is the highest temperature allowed for an accessible metal surface of equipment that is meant to be held in the hand?
     answers:
@@ -37,8 +49,13 @@ questions:
     hint: Hand-held parts have the lowest limit in Table 42.1.
     explanation: Table 42.1 limits hand-held metallic parts to **55 °C** (65 °C for non-metallic).
     reference: BS 7671 Table 42.1
+    find:
+      keys: [accessible metal surface, hand]
+      why: Chapter 42 protects against thermal effects, including burns from touching hot parts of equipment, and its table sets the surface limits.
+      not_here: "523"
+      not_here_why: Section 523 is about cable temperatures and how much current they can carry, not the surfaces people can touch.
     tags: [fire-protection]
-    labels: [thermal-effects, paper-q15]
+    labels: [claude-draft, thermal-effects, paper-q15]
   - id: q-2457ea39
     question: Supplementary protective equipotential bonding is used as additional protection in an a.c. system. Which condition must its resistance R meet?
     answers:
@@ -50,8 +67,14 @@ questions:
     hint: Touch voltage must stay at or below 50 V a.c.
     explanation: For a.c. systems, **R ≤ 50 V ÷ Ia**, where Ia is the current that operates the protective device. (For d.c. it is 120 V ÷ Ia.)
     reference: BS 7671 Reg 415.2.2
+    find:
+      keys: [supplementary protective equipotential bonding, additional protection]
+      why: Section 415 deals with additional protection, including supplementary bonding and the condition its resistance has to satisfy.
+      not_here: "544"
+      not_here_why: Section 544 covers the sizes and types of bonding conductors, not when the bonding is effective enough.
+      index: Bonding, additional protection
     tags: [protective-bonding]
-    labels: [bonding, paper-q16]
+    labels: [claude-draft, bonding, paper-q16]
   - id: q-018861dc
     question: A single-phase domestic installation has a main switch at the origin. Which conductors must it break when switched off?
     answers:
@@ -63,8 +86,14 @@ questions:
     hint: Ordinary people use it, so it must isolate all live conductors.
     explanation: In a single-phase installation for use by ordinary persons, the main switch must disconnect **both live conductors, line and neutral**. The protective conductor is never switched.
     reference: BS 7671 Chapter 46 and Section 537
+    find:
+      keys: [main switch, domestic installation]
+      why: Chapter 46 says where isolation and switching are needed, including a main switch at the origin of an installation and what it must do.
+      not_here: "537"
+      not_here_why: Section 537 covers which devices can do the switching and how they are installed, not what the main switch must open.
+      index: Switching, main switch for installation
     tags: [isolation-switching]
-    labels: [isolation, paper-q17]
+    labels: [claude-draft, isolation, paper-q17]
   - id: q-06d50489
     question: Gas comes into a house through a plastic service pipe, then copper pipework runs to the cooker. What bonding does the copper pipework need?
     answers:
@@ -76,8 +105,14 @@ questions:
     hint: Ask whether the pipework can bring in a potential, usually earth potential.
     explanation: Bonding is only needed for **extraneous-conductive-parts**. Metallic pipes with an insulating section where they enter the building need not be bonded.
     reference: BS 7671 Reg 411.3.1.2
+    find:
+      keys: [gas, copper pipework, bonding]
+      why: Section 411 says which conductive parts of an installation have to be connected to the main earthing terminal as part of protection by automatic disconnection.
+      not_here: "544"
+      not_here_why: Section 544 gives the sizes and types of bonding conductors, not which pipes need bonding at all.
+      index: Bonding, main, to extraneous-conductive-parts
     tags: [protective-bonding]
-    labels: [bonding, paper-q18]
+    labels: [claude-draft, bonding, paper-q18]
   - id: q-e5b9933f
     question: In a TT system, a 20 A final circuit is protected by an overcurrent device and all extraneous-conductive-parts are bonded to Regulation 411.3.1.2. What is the longest disconnection time allowed?
     answers:
@@ -89,8 +124,14 @@ questions:
     hint: With full bonding and an overcurrent device, TT may use the TN times.
     explanation: Normally TT 230 V final circuits need 0.2 s, but where disconnection is by an overcurrent device and main bonding is complete, the **TN time of 0.4 s** may be used.
     reference: BS 7671 Table 41.1 (note) and Reg 411.5
+    find:
+      keys: [TT system, overcurrent device, disconnection time]
+      why: Section 411 covers protection by automatic disconnection, and its table and TT rules set the times that apply to final circuits.
+      not_here: "531"
+      not_here_why: Section 531 is about selecting and fitting the disconnecting devices, not the times they must achieve.
+      index: Disconnection times, final circuits
     tags: [automatic-disconnection]
-    labels: [ads, disconnection-times, tt, paper-q19]
+    labels: [claude-draft, ads, disconnection-times, tt, paper-q19]
   - id: q-4c6f7836
     question: A distribution circuit in a TN system is protected by a 20 A BS 88-2 fuse. What is its maximum earth fault loop impedance?
     answers:
@@ -102,8 +143,14 @@ questions:
     hint: Distribution circuits in TN systems may take up to 5 s to disconnect.
     explanation: A distribution circuit may disconnect in **5 s**, so use the 5 s table for BS 88-2 fuses, giving **2.80 Ω** for 20 A.
     reference: BS 7671 Reg 411.3.2.3 and Table 41.4
+    find:
+      keys: [TN system, earth fault loop impedance]
+      why: Section 411 gives the disconnection times for distribution circuits and the tables of maximum loop impedance for common devices.
+      not_here: "531"
+      not_here_why: Section 531 deals with choosing and installing the protective devices, not the impedance limits for them.
+      index: Disconnection times, distribution circuits
     tags: [automatic-disconnection]
-    labels: [ads, zs, paper-q20]
+    labels: [claude-draft, ads, zs, paper-q20]
   - id: q-888d5624
     question: For overload protection of a buried cable, using a ground temperature of 20 °C, what factor is applied to the cable's Iz for co-ordination?
     answers:
@@ -115,8 +162,14 @@ questions:
     hint: Buried cable ratings assume 20 °C ground. The usual overload rule assumes 30 °C air.
     explanation: The usual 1.45 overload rule is based on cables in **30 °C air**. Buried cable ratings are based on **20 °C ground**, so an overload could make the cable too hot. Using **0.9 × Iz** allows for this.
     reference: BS 7671 Section 433
+    find:
+      keys: [buried cable, overload protection]
+      why: Section 433 deals with protection against overload, including how the protective device must relate to the cable's capacity in special installation conditions.
+      not_here: "523"
+      not_here_why: Section 523 gives the current a cable can carry in different installation methods, not the overload co-ordination rule.
+      index: Current-carrying capacity, buried cables
     tags: [overcurrent-protection]
-    labels: [overload, paper-q21]
+    labels: [claude-draft, overload, paper-q21]
   - id: q-3462ff09
     question: Which a.c. final circuit must always have an AFDD to BS EN 62606?
     answers:
@@ -128,8 +181,14 @@ questions:
     hint: Amendment 2 made AFDDs a "shall" for certain premises.
     explanation: AFDDs **shall** be fitted to socket-outlet final circuits rated up to 32 A in **HMOs** (and some other premises such as higher-risk residential buildings).
     reference: BS 7671 Reg 421.1.7
+    find:
+      keys: [AFDD, final circuit]
+      why: Section 421 deals with protection against fire caused by equipment, and it sets out where arc fault detection devices are called for.
+      not_here: "532"
+      not_here_why: Section 532 covers how to select and install the devices that protect against fire, not where they are required.
+      index: Arc fault detection devices (AFDD), recommendation for use
     tags: [fire-protection]
-    labels: [afdd, fire, paper-q22]
+    labels: [claude-draft, afdd, fire, paper-q22]
   - id: q-6752473b
     question: Cables are to be run in a building of national significance. Which method may be used to protect against thermal effects?
     answers:
@@ -141,8 +200,13 @@ questions:
     hint: The aim is to keep fire away from irreplaceable property.
     explanation: In locations of national significance, measures include mineral insulated or fire-resistant cables, and installing cables **in non-combustible solid walls, ceilings or floors**.
     reference: BS 7671 Reg 422.6
+    find:
+      keys: [national significance, thermal effects]
+      why: Section 422 deals with locations where there is a particular fire risk, including those holding irreplaceable property.
+      not_here: "527"
+      not_here_why: Section 527 is about stopping fire spreading through wiring, not the cable methods suited to such buildings.
     tags: [fire-protection]
-    labels: [fire, thermal-effects, paper-q23]
+    labels: [claude-draft, fire, thermal-effects, paper-q23]
   - id: q-cdc03b65
     question: A ring final circuit to BS 1363 socket-outlets is protected by a 32 A RCBO. What is the lowest current-carrying capacity (Iz) allowed for its conductors?
     answers:
@@ -154,8 +218,14 @@ questions:
     hint: The current divides around the ring.
     explanation: For a ring final circuit with a 30 or 32 A device, the conductors need an Iz of **at least 20 A**.
     reference: BS 7671 Reg 433.1.204
+    find:
+      keys: [ring final circuit, current-carrying capacity]
+      why: Section 433 deals with overload protection, and it has a special rule for how a ring final circuit's cable is treated against its device.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing the protective devices, not the cable capacity needed behind them.
+      index: Ring final circuit, overload protection of
     tags: [overcurrent-protection]
-    labels: [ring-final, overload, paper-q24]
+    labels: [claude-draft, ring-final, overload, paper-q24]
   - id: q-bc0a0574
     question: A circuit wired in 6 mm² copper with 70 °C thermoplastic insulation carries a short-circuit current of 290 A. About how long until the insulation reaches its limiting temperature?
     answers:
@@ -167,8 +237,14 @@ questions:
     hint: Use t = k²S² ÷ I², with k = 115.
     explanation: t = k²S² ÷ I² = (115² × 6²) ÷ 290² = 476 100 ÷ 84 100 ≈ **5.66 s**.
     reference: BS 7671 Reg 434.5.2 and Table 43.1
+    find:
+      keys: [short-circuit current, insulation]
+      why: Section 434 deals with fault current, including how long a conductor can carry it before its insulation is damaged by heat.
+      not_here: "533"
+      not_here_why: Section 533 covers choosing the protective devices, not the heating effect of fault current on the cable.
+      index: Thermal effects of fault current
     tags: [overcurrent-protection]
-    labels: [fault-current, adiabatic, calculation, paper-q25]
+    labels: [claude-draft, fault-current, adiabatic, calculation, paper-q25]
   - id: q-60782c16
     question: A main earthing busbar is chosen for functional earthing of an ICT installation, with a 250 A per phase supply. Considering electromagnetic interference, what is its smallest copper csa?
     answers:
@@ -180,8 +256,14 @@ questions:
     hint: It is larger than most bonding conductors.
     explanation: The size depends on the supply. For ICT installations supplied at **200 A or more per phase**, the copper earthing busbar must be at least **50 mm²**. This supply is 250 A, so that applies.
     reference: BS 7671 Section 444
+    find:
+      keys: [main earthing busbar, electromagnetic interference]
+      why: Section 444 covers measures against electromagnetic disturbances, including how earthing and bonding arrangements are made for information technology equipment.
+      not_here: "542"
+      not_here_why: Section 542 covers earth electrodes, earthing conductors and the main earthing terminal in general, not the extra steps taken against interference.
+      index: Electromagnetic disturbances, measures against
     tags: [voltage-disturbances-emc]
-    labels: [emc, earthing, paper-q26, check]
+    labels: [claude-draft, emc, earthing, paper-q26, check]
   - id: q-ee2511ec
     question: An isolator is used to switch off machinery for mechanical maintenance. If the person doing the work can't watch it all the time, what must the isolator allow?
     answers:
@@ -193,8 +275,14 @@ questions:
     hint: Stop someone switching it back on by mistake.
     explanation: Where the device is not under the continuous supervision of the person doing the work, it must be capable of being **secured in the open (off) position**, for example by a padlock.
     reference: BS 7671 Section 537
+    find:
+      keys: [isolator, mechanical maintenance]
+      why: Section 537 covers the devices used for isolating and switching, including those that switch off for mechanical maintenance and what they must allow.
+      not_here: "46"
+      not_here_why: Chapter 46 says where and why switching off is needed, not what the device itself must be capable of.
+      index: Mechanical maintenance switching, devices for
     tags: [isolation-switching]
-    labels: [isolation, switching, paper-q27]
+    labels: [claude-draft, isolation, switching, paper-q27]
   - id: q-da81cc4e
     question: In BS 7671, what is the largest rms ripple voltage, as a percentage of the DC component, that still counts as ripple-free DC?
     answers:
@@ -206,9 +294,15 @@ questions:
     hint: Look at the voltage specification at the start of Chapter 41.
     explanation: BS 7671 takes AC values as rms and DC values as smooth. Smooth DC is taken to have an rms ripple of at most **10 %** of the DC part.
     reference: BS 7671 Reg 410.3.1
+    find:
+      keys: [ripple voltage, DC]
+      why: Section 410 opens Chapter 41 with general requirements, including how the book specifies the voltages it talks about.
+      not_here: "411"
+      not_here_why: Section 411 is about automatic disconnection, which does not define the voltage terms.
+      index: Ripple-free voltage, definition
     difficulty: 1
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-cb8224f0
     question: Which of these is an example of an enhanced protective provision, giving both basic and fault protection?
     answers:
@@ -220,9 +314,15 @@ questions:
     hint: Look at the notes under the regulation that defines what a protective measure consists of.
     explanation: A protective measure is either a basic provision plus an independent fault provision, or one enhanced provision doing both jobs. **Reinforced insulation** is the example given. Basic insulation gives only basic protection, and earthing and RCDs belong to fault or additional protection.
     reference: BS 7671 Reg 410.3.2
+    find:
+      keys: [enhanced protective provision]
+      why: Section 410 gives the general requirements for protective measures, including what a measure is made up of.
+      not_here: "412"
+      not_here_why: Section 412 covers double and reinforced insulation as a measure, not the general make-up of every measure.
+      index: Basic protection and fault protection, enhanced protective provision providing
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9e4dbba9
     question: Which of these protective measures is generally permitted for any part of an installation?
     answers:
@@ -234,9 +334,15 @@ questions:
     hint: Compare the general list in Chapter 41 with the measures kept for special cases.
     explanation: The generally permitted measures are automatic disconnection, double or reinforced insulation, electrical separation for one item of equipment, and **extra-low voltage (SELV and PELV)**. Obstacles, placing out of reach and non-conducting location are restricted measures, usable only where the installation is supervised.
     reference: BS 7671 Reg 410.3.3
+    find:
+      keys: [protective measures, any part of an installation]
+      why: Section 410 opens Chapter 41 and lists which protective measures are for general use and which are kept for special cases.
+      not_here: "414"
+      not_here_why: Section 414 deals only with the details of extra-low voltage systems, not with which measures may be used where.
+      index: Protective measures, shock, for general application
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e3056f1e
     question: Obstacles and placing out of reach may be used as the protective measure only in installations restricted to which persons?
     answers:
@@ -248,9 +354,15 @@ questions:
     hint: Look at the restricted protective measures near the start of Chapter 41.
     explanation: These measures from Section 417 depend on who has access, so they are limited to **skilled persons, or instructed persons supervised by skilled persons**. Ordinary persons must not have access.
     reference: BS 7671 Reg 410.3.5
+    find:
+      keys: [Obstacles, placing out of reach]
+      why: Section 410 sets the general conditions on where these measures may be used, including who may have access to the installation.
+      not_here: "417"
+      not_here_why: Section 417 describes how obstacles and placing out of reach work, not who may be in the installation.
+      index: Restricted access, obstacles and placing out of reach
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d2e77aae
     question: Which of these protective measures may be applied only where skilled or instructed persons supervise the installation?
     answers:
@@ -262,9 +374,15 @@ questions:
     hint: Look at the regulations on special installations in Chapter 41.
     explanation: A **non-conducting location** is one of the Section 418 measures, along with earth-free local equipotential bonding and electrical separation for more than one item of equipment. They need supervision so that nobody can make unauthorised changes. The other three are generally permitted measures.
     reference: BS 7671 Reg 410.3.6
+    find:
+      keys: [protective measures, skilled or instructed persons]
+      why: Section 410 sets the general conditions on where each protective measure may be used, including those limited to supervised installations.
+      not_here: "417"
+      not_here_why: Section 417 describes only obstacles and placing out of reach, which are a different restricted pair of measures.
+      index: Protective measures, shock, non-conducting location
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-79e91372
     question: A protective measure cannot meet one of its conditions. What must be applied so the safety level is the same?
     answers:
