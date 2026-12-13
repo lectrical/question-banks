@@ -72,6 +72,28 @@ Only top-level sections have a share. If any has one, they must add up to 100.
 Practice and mock tests then draw that share of their questions from each
 section, and the topic weights pick within it.
 
+### Where to look in the book
+
+```yaml
+book:                      # optional: the book's outline, short titles in our own words
+  - id: "4"                # place ids are quoted: a Part, a chapter ("41"), a section ("411")
+    title: Keeping people and property safe
+    children:
+      - id: "41"
+        title: Electric shock protection
+        confused_with: ["43"]   # optional: places in the outline that get mixed up with this one
+        children:
+          - id: "411"
+            title: Automatic disconnection (ADS)
+guide:                     # optional: rules for telling places apart ("How the book is laid out")
+  - title: Chapter 41 or 43?
+    text: The rule, in your own words.
+    places: ["41", "43"]
+```
+
+A question's place comes from its `reference`. Part 7's sections ("701") stand as its
+chapters. Titles are our own short words, checked against the book: never copy its headings.
+
 ## Section files
 
 ```yaml
@@ -91,6 +113,13 @@ questions:
     explanation: |                     # optional but strongly encouraged; Markdown
       Table 41.1 sets **0.4 s** for TN systems at 230 V.
     reference: Reg 411.3.2.2, Table 41.1   # optional
+    find:                  # optional: how to find the answer, shown after answering
+      keys: [final circuit, 32 A]   # words in the question that say where to look
+      why: Why the answer is in that place, in your own words.
+      not_here: "43"       # optional: the tempting wrong place, quoted
+      not_here_why: Why the answer isn't there.
+      index: The index entry that leads there   # optional
+      place: "411"         # optional: only when the reference doesn't give the place
     difficulty: 2          # optional: 1 easy, 2 medium, 3 hard
     tags: [automatic-disconnection]   # optional: topic and skill ids
     labels: [claude-draft]  # optional: the author's own notes, never shown to learners
@@ -117,6 +146,8 @@ tests:
     title: Part 4 mock paper
     time_limit_minutes: 45     # 1–600
     pass_mark_percent: 60      # 1–100
+    order: exam                # optional: random (the default), or exam: the book's order
+    mix_from: part-4-ads       # with exam: the section from which questions are mixed
     sections:                  # questions are drawn from each section and its children
       - section: part-4-ads
         count: 10
@@ -132,6 +163,11 @@ tests:
 - Every section named in `tests.yaml` exists.
 - Every tag is one of the bank's topics or skills, when it has any.
 - Weights are 1 to 5; section shares are 1 to 100 and add up to 100.
+- Every `book` id is a place in the book and appears once; every `confused_with` is in
+  the outline; every guide `places` entry is a place in the book.
+- In `find`, every key word is in the question (no commas), and `not_here` and `place`
+  are places in the book.
+- A test with `order: exam` names one of its own sections in `mix_from`.
 
 ## IDs
 

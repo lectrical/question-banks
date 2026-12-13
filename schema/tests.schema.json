@@ -17,6 +17,14 @@
           "title": { "type": "string", "minLength": 1 },
           "time_limit_minutes": { "type": "integer", "minimum": 1, "maximum": 600 },
           "pass_mark_percent": { "type": "integer", "minimum": 1, "maximum": 100 },
+          "order": {
+            "enum": ["random", "exam"],
+            "description": "random (the default) mixes the questions; exam follows the book's order up to mix_from."
+          },
+          "mix_from": {
+            "type": "string",
+            "description": "With order: exam, the section (one of this test's) from which the questions are mixed, as the real paper does."
+          },
           "sections": {
             "type": "array",
             "items": {

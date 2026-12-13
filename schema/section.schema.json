@@ -113,6 +113,42 @@
           },
           "description": "The author's own notes, never shown to learners, like claude-draft."
         },
+        "find": {
+          "type": "object",
+          "description": "How to find the answer in the book, shown after answering.",
+          "additionalProperties": false,
+          "properties": {
+            "keys": {
+              "type": "array",
+              "description": "Words or phrases from the question that say where to look.",
+              "items": {
+                "type": "string"
+              }
+            },
+            "why": {
+              "type": "string",
+              "description": "Why the answer is in that place."
+            },
+            "not_here": {
+              "type": "string",
+              "pattern": "^[0-9]{1,3}$",
+              "description": "The tempting wrong place, quoted (\"43\")."
+            },
+            "not_here_why": {
+              "type": "string",
+              "description": "Why the answer isn't there."
+            },
+            "index": {
+              "type": "string",
+              "description": "An entry in the book's index that leads to the place."
+            },
+            "place": {
+              "type": "string",
+              "pattern": "^[0-9]{1,3}$",
+              "description": "The question's place, quoted, when its reference doesn't give it."
+            }
+          }
+        },
         "further": {
           "type": "array",
           "description": "Further learning links, opened only if they are plain https.",

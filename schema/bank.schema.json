@@ -51,6 +51,20 @@
         "$ref": "#/$defs/skill"
       }
     },
+    "book": {
+      "type": "array",
+      "description": "The book's outline, with short titles in our own words: Parts, then their chapters (Part 7's sections stand as its chapters), then their sections.",
+      "items": {
+        "$ref": "#/$defs/bookEntry"
+      }
+    },
+    "guide": {
+      "type": "array",
+      "description": "Rules for telling places apart, shown in How the book is laid out.",
+      "items": {
+        "$ref": "#/$defs/guideRule"
+      }
+    },
     "sections": {
       "type": "array",
       "items": {
@@ -62,6 +76,66 @@
     "kebab": {
       "type": "string",
       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "placeId": {
+      "type": "string",
+      "pattern": "^[0-9]{1,3}$",
+      "description": "A place in the book, quoted: a Part (\"4\"), a chapter (\"41\") or a section (\"411\"). Part 7's sections (\"701\") are its chapters."
+    },
+    "bookEntry": {
+      "type": "object",
+      "required": [
+        "id",
+        "title"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/placeId"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confused_with": {
+          "type": "array",
+          "description": "Places in the outline that get mixed up with this one.",
+          "items": {
+            "$ref": "#/$defs/placeId"
+          }
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/bookEntry"
+          }
+        }
+      }
+    },
+    "guideRule": {
+      "type": "object",
+      "required": [
+        "title",
+        "text"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "places": {
+          "type": "array",
+          "description": "The places the rule tells apart.",
+          "items": {
+            "$ref": "#/$defs/placeId"
+          }
+        }
+      }
     },
     "section": {
       "type": "object",
