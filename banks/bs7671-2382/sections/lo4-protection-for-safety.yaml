@@ -3179,9 +3179,15 @@ questions:
     hint: Look at the note to Regulation 432.3.
     explanation: The note lists a breaker having a **short-circuit release trip**, and a fuse. An overload relay protects against overload, not fault current.
     reference: BS 7671 Reg 432.3
+    find:
+      keys: [protection against fault current only]
+      why: Section 432 deals with the kinds of device that may give overcurrent protection, including which ones may cover only one of the two risks.
+      not_here: "533"
+      not_here_why: Section 533 is about selecting and installing the devices, not which kinds may serve a particular protective job.
+      index: Overcurrent protective devices, short-circuit protection only
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-082269d9
     question: Which of these standards applies to how overcurrent devices respond over time?
     answers:
@@ -3193,9 +3199,15 @@ questions:
     hint: Look at Regulation 432.4.
     explanation: "**BS EN 60898** is among the standards named. The other three relate to cables, conduit and boxes, not to protective devices."
     reference: BS 7671 Reg 432.4
+    find:
+      keys: [overcurrent devices, respond over time]
+      why: Section 432 covers the kinds of overcurrent device, and its last part points to the standards that set out how they behave against time and current.
+      not_here: "533"
+      not_here_why: Section 533 deals with choosing and fitting the devices, not the standards that define how they behave.
+      index: Overcurrent protective devices, time/current characteristics for
     difficulty: 1
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ecbf90f0
     question: Which of these must a circuit be designed so as to make unlikely?
     answers:
@@ -3207,9 +3219,15 @@ questions:
     hint: Look at Regulation 433.1.
     explanation: The design must make a prolonged **small overload** improbable. Such overloads are the kind that a protective device may be slow to detect.
     reference: BS 7671 Reg 433.1
+    find:
+      keys: [circuit, make unlikely]
+      why: Section 433 is about overload, and its opening part sets out how the circuit and its protective device must be matched to one another.
+      not_here: "523"
+      not_here_why: Section 523 gives the current-carrying capacity of cables, not the design aim for avoiding overloads.
+      index: Co-ordination, between conductor and overload protective device
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7acb0853
     question: What is the highest multiple of the lowest Iz that the current I2 causing effective operation of an overload device may reach?
     answers:
@@ -3221,9 +3239,15 @@ questions:
     hint: Look at the third condition in Regulation 433.1.1.
     explanation: I2 must not exceed **1.45 times** the lowest current-carrying capacity of any conductor in the circuit. The rated current In is separately limited to no more than Iz.
     reference: BS 7671 Reg 433.1.1
+    find:
+      keys: [overload device, lowest Iz]
+      why: Section 433 deals with overload, and 433.1.1 lists the conditions a device must meet to protect a conductor against it.
+      not_here: "523"
+      not_here_why: Section 523 is where the current-carrying capacities themselves come from, not how they relate to the device.
+      index: Co-ordination, between conductor and overload protective device
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-062e3ca4
     question: Meeting conditions (i) and (ii) of Regulation 433.1.1 also meets condition (iii) for which of these devices?
     answers:
@@ -3235,9 +3259,15 @@ questions:
     hint: Look at Regulation 433.1.201.
     explanation: The list includes circuit-breakers to **BS EN 60898**. A semi-enclosed fuse to BS 3036 is not on it and has its own rule in Regulation 433.1.202.
     reference: BS 7671 Reg 433.1.201
+    find:
+      keys: [conditions (i) and (ii)]
+      why: Section 433 covers overload, and the regulations straight after the main list of conditions give shortcuts for particular kinds of device.
+      not_here: "533"
+      not_here_why: Section 533 covers selecting and installing devices, not shortcuts for meeting the overload conditions.
+      index: Co-ordination, between conductor and overload protective device
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-4e5647cc
     question: For a semi-enclosed fuse to BS 3036, the rated current must not exceed what multiple of the lowest Iz?
     answers:
@@ -3249,9 +3279,15 @@ questions:
     hint: Look at Regulation 433.1.202.
     explanation: For this fuse the rated current must not exceed **0.725 times** Iz of the lowest rated conductor. The 0.9 factor belongs to a different situation, in Regulation 433.1.203.
     reference: BS 7671 Reg 433.1.202
+    find:
+      keys: [semi-enclosed fuse, rated current]
+      why: Section 433 deals with overload, and a numbered regulation after its main conditions gives the rule for this older type of fuse.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing and fitting fuses and breakers, not how their rating relates to the conductor.
+      index: Fuses, semi-enclosed
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-467c9cf5
     question: For a direct buried cable with tabulated capacity based on 20 °C, the rated current of the device must not exceed what multiple of Iz?
     answers:
@@ -3263,9 +3299,15 @@ questions:
     hint: Look at Regulation 433.1.203.
     explanation: For buried cables on a 20 °C basis the limit is **0.9 times** Iz of the lowest rated conductor. The 0.725 factor is for semi-enclosed fuses to BS 3036.
     reference: BS 7671 Reg 433.1.203
+    find:
+      keys: [direct buried cable, rated current]
+      why: Section 433 deals with overload, and one of the numbered regulations after its main conditions covers buried cables.
+      not_here: "523"
+      not_here_why: Section 523 deals with current-carrying capacity and installation methods, not how the device rating relates to it.
+      index: Co-ordination, between conductor and overload protective device
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-877e0b14
     question: Where must a device for overload protection normally be installed?
     answers:
@@ -3277,9 +3319,15 @@ questions:
     hint: Look at Regulation 433.2.1 and its note.
     explanation: The device goes where there is a **reduction in current-carrying capacity**, for example from a change in cross-sectional area, installation method, cable type or environment.
     reference: BS 7671 Reg 433.2.1
+    find:
+      keys: [overload protection, installed]
+      why: Section 433 deals with overload, and its second part says where along a circuit the protective device belongs.
+      not_here: "533"
+      not_here_why: Section 533 covers choosing and fitting devices, not where along the circuit they sit.
+      index: Overload, protection against, position of devices for
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2360f511
     question: Where a conductor is not protected against fault current, what is the greatest length allowed between the change in capacity and the overload device?
     answers:
@@ -3291,9 +3339,15 @@ questions:
     hint: Look at the second condition in Regulation 433.2.2.
     explanation: The run may be up to **3 m**, with no branch circuits or outlets, and installed to keep the risk of fault, fire and danger to a minimum.
     reference: BS 7671 Reg 433.2.2
+    find:
+      keys: [overload device, fault current]
+      why: Section 433 deals with overload, and the position rules in its second part allow the device to sit away from the point of change under set conditions.
+      not_here: "434"
+      not_here_why: Section 434 sets the position rules for fault current devices, not the overload device the question asks about.
+      index: Overload, protection against, position of devices for
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-960a0c13
     question: The omission of overload devices under Regulation 433.3 must not be applied to which of these?
     answers:
@@ -3305,9 +3359,15 @@ questions:
     hint: Look at Regulation 433.3.
     explanation: The omission rules are not applied in locations with a **fire hazard or explosive atmosphere**, or in special locations whose own rules differ. The other options are not excluded by this regulation.
     reference: BS 7671 Reg 433.3
+    find:
+      keys: [omission of overload devices]
+      why: Section 433 deals with overload, and its third part is about when the device may be left out and where that must not be done.
+      not_here: "533"
+      not_here_why: Section 533 deals with selecting devices, not with when they may be omitted.
+      index: Overload, protection against, omission of
     difficulty: 1
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-3c4e0810
     question: An overload device may be left out for a conductor unlikely to carry overload current, if it is protected against fault current under which Section?
     answers:
@@ -3319,9 +3379,15 @@ questions:
     hint: Look at the list in Regulation 433.3.1.
     explanation: Item (ii) of 433.3.1 allows the omission where the load or supply makes overload unlikely, provided the conductor is protected against fault current under **Section 434**.
     reference: BS 7671 Reg 433.3.1
+    find:
+      keys: [overload device, left out]
+      why: Section 433 deals with overload, and the general part of its omission rules lists the cases where the device may be left out.
+      not_here: "434"
+      not_here_why: Section 434 covers fault current protection itself, not when the overload device may be omitted.
+      index: Overload, protection against, omission of
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-114702fe
     question: In an IT system, which of these can protect a circuit that has no overload device?
     answers:
@@ -3333,9 +3399,15 @@ questions:
     hint: Look at the list in Regulation 433.3.2.1.
     explanation: Without overload protection, an IT system circuit needs an RCD that operates on the **second fault**, or the other means listed. An insulation monitoring device is allowed only where the system is permanently supervised, so not in any installation.
     reference: BS 7671 Reg 433.3.2.1
+    find:
+      keys: [IT system, overload device]
+      why: Section 433 deals with overload, and it has a separate part with extra conditions for IT systems when the device is moved or left out.
+      not_here: "411"
+      not_here_why: Section 411 covers how IT systems are protected against shock, not overload protection.
+      index: IT system, overload protection
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-72d94c25
     question: In an IT system with no neutral conductor, an overload device may be left out of how many line conductors if each circuit has an RCD?
     answers:
@@ -3347,9 +3419,15 @@ questions:
     hint: Look at Regulation 433.3.2.2.
     explanation: The device may be omitted in **one** line conductor when there is no neutral and each circuit has an RCD. The other options leave too much of the circuit without overload protection.
     reference: BS 7671 Reg 433.3.2.2
+    find:
+      keys: [IT system, overload device]
+      why: Section 433 deals with overload, and its part for IT systems has its own rule about leaving a device out of some conductors.
+      not_here: "411"
+      not_here_why: Section 411 covers how IT systems are protected against shock, not omitting overload devices.
+      index: IT system, overload protection
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e7a3eb31
     question: Which of these circuits may have its overload device omitted for safety reasons?
     answers:
@@ -3361,9 +3439,15 @@ questions:
     hint: Look at the examples in Regulation 433.3.3.
     explanation: Overload devices may be omitted where unexpected disconnection could cause danger or damage. The secondary circuit of a **current transformer** is one of the examples given; ordinary socket, cooker and lighting circuits are not.
     reference: BS 7671 Reg 433.3.3
+    find:
+      keys: [overload device, safety reasons]
+      why: Section 433 deals with overload, and its omission rules include a list of examples where leaving the device out is safer.
+      not_here: "533"
+      not_here_why: Section 533 covers choosing and fitting devices, not circuits where they may be omitted.
+      index: Current transformers, omission of overload protection
     difficulty: 1
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d124ab63
     question: What must not be fitted in conductors in parallel that are protected by one overload device?
     answers:
@@ -3375,9 +3459,15 @@ questions:
     hint: Look at Regulation 433.4.
     explanation: Branch circuits, and devices for isolation or switching, must not be in the parallel conductors. Ring final circuits, with or without spurs, are specifically not ruled out, so a spur is not the answer.
     reference: BS 7671 Reg 433.4
+    find:
+      keys: [conductors in parallel, overload device]
+      why: Section 433 deals with overload, and its last part covers conductors run in parallel and what may be done with them.
+      not_here: "523"
+      not_here_why: Section 523 covers how parallel cables are selected and installed, not the overload rules for them.
+      index: Parallel conductors, overload protection of
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e0da374f
     question: Where one device protects conductors in parallel that share current equally, what do you use as Iz?
     answers:
@@ -3389,9 +3479,15 @@ questions:
     hint: Look at Regulation 433.4.1.
     explanation: "With equal sharing, add together the capacities of every parallel conductor: that **total** is Iz. Measures for equal sharing are in Regulation 523.7."
     reference: BS 7671 Reg 433.4.1
+    find:
+      keys: [conductors in parallel, share current equally]
+      why: Section 433 deals with overload, and the parallel-conductor part has a sub-part for the case where the current is shared evenly.
+      not_here: "523"
+      not_here_why: Section 523 covers how to arrange parallel cables, not how the overload rule treats them.
+      index: Parallel conductors, overload protection of
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d4b05bd2
     question: Currents in parallel conductors are treated as unequal if they differ by more than what percentage of each conductor's design current?
     answers:
@@ -3403,9 +3499,15 @@ questions:
     hint: Look at the note to Regulation 433.4.2.
     explanation: The note treats a difference of more than **10 %** as unequal. In that case each conductor's design current and overload protection are considered individually.
     reference: BS 7671 Reg 433.4.2
+    find:
+      keys: [conductors, design current]
+      why: Section 433 deals with overload, and the parallel-conductor part has a sub-part for when the current is not shared evenly.
+      not_here: "523"
+      not_here_why: Section 523 covers how to arrange parallel cables, not how the overload rule treats uneven sharing.
+      index: Parallel conductors, overload protection of
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-34f8f375
     question: Which set of methods may be used to determine the prospective fault current?
     answers:
@@ -3417,9 +3519,15 @@ questions:
     hint: Look at Regulation 434.1.
     explanation: The prospective fault current is found at every relevant point by **calculation, measurement or enquiry**.
     reference: BS 7671 Reg 434.1
+    find:
+      keys: [prospective fault current]
+      why: Section 434 deals with fault current protection, and its first part is about finding out how large the fault current could be.
+      not_here: "643"
+      not_here_why: Chapter 64 covers testing an installation that is finished, not how the figure is established in design.
+      index: Prospective fault current, determination of
     difficulty: 1
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-397976b1
     question: Where must a fault current protective device normally be installed?
     answers:
@@ -3431,9 +3539,14 @@ questions:
     hint: Look at Regulation 434.2.
     explanation: The device goes where a smaller cross-section or other change **cuts the current-carrying capacity**, unless one of the three later regulations in Section 434 gives an exception.
     reference: BS 7671 Reg 434.2
+    find:
+      keys: [fault current protective device, installed]
+      why: Section 434 deals with fault current protection, and its second part says where along a circuit the device belongs.
+      not_here: "433"
+      not_here_why: Section 433 gives the position rules for overload devices, which differ from those for fault current devices.
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e0c3a3bc
     question: What must be absent from the conductor between a change in capacity and a fault current device installed further along?
     answers:
@@ -3445,9 +3558,14 @@ questions:
     hint: Look at the conditions in Regulation 434.2.1.
     explanation: The part of the conductor before the device must have **no branch circuits or socket-outlets**, and must also meet the length and risk conditions listed.
     reference: BS 7671 Reg 434.2.1
+    find:
+      keys: [fault current device, change in capacity]
+      why: Section 434 deals with fault current protection, and the position part allows the device to be placed further along under listed conditions.
+      not_here: "433"
+      not_here_why: Section 433 gives the equivalent position rules for overload devices, not fault current devices.
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-174f0599
     question: A fault current device may be on the supply side of a change in cable type if what is true?
     answers:
