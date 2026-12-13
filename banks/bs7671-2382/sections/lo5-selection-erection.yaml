@@ -223,7 +223,7 @@ questions:
     reference: BS 7671 Reg 511.2
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-2b8aeb24
     question: In an IT system, for what voltage must equipment be insulated?
     answers:
@@ -237,7 +237,7 @@ questions:
     reference: BS 7671 Reg 512.1.1
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-dcbdc5be
     question: Besides the design current, equipment must suit which other current?
     answers:
@@ -265,7 +265,7 @@ questions:
     reference: BS 7671 Reg 512.1.3
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f9ed69db
     question: Equipment selected on its power characteristics must be suitable for which of these?
     answers:
@@ -279,7 +279,7 @@ questions:
     reference: BS 7671 Reg 512.1.4
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-a0b6d59c
     question: At what conductor temperature must equipment be suitable for connection, unless the manufacturer confirms otherwise?
     answers:
@@ -293,7 +293,7 @@ questions:
     reference: BS 7671 Reg 512.1.5
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-55477055
     question: Equipment must have an impulse withstand voltage at least equal to the minimum required for what?
     answers:
@@ -307,7 +307,7 @@ questions:
     reference: BS 7671 Reg 512.1.6
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-4f47f9c3
     question: Equipment must suit its situation, or the way it is installed must allow for what?
     answers:
@@ -363,7 +363,7 @@ questions:
     reference: BS 7671 Reg 512.2.4
     difficulty: 3
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-97ef0864
     question: Which of these must equipment be arranged to facilitate, including access to each connection?
     answers:
@@ -405,7 +405,7 @@ questions:
     reference: BS 7671 Reg 514.1.2
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-7909c423
     question: Where old and new cable colours meet in an installation, what must be provided unless confusion is impossible?
     answers:
@@ -419,7 +419,7 @@ questions:
     reference: BS 7671 Reg 514.1.3
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-de2233a8
     question: Cable cores are identified by letters and numbers as required by which regulation?
     answers:
@@ -433,7 +433,7 @@ questions:
     reference: BS 7671 Reg 514.3.1
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-8ce9dba7
     question: Where must every core of a cable be identifiable?
     answers:
@@ -447,7 +447,7 @@ questions:
     reference: BS 7671 Reg 514.3.2
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-49921eef
     question: What colour must be used where a neutral or midpoint conductor is identified by colour?
     answers:
@@ -461,7 +461,7 @@ questions:
     reference: BS 7671 Reg 514.4.1
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-779a0852
     question: What is the largest share of the surface that either colour may cover in green-and-yellow identification of a protective conductor?
     answers:
@@ -475,7 +475,7 @@ questions:
     reference: BS 7671 Reg 514.4.2
     difficulty: 3
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b37cd052
     question: Which marking is added at the terminations of an insulated PEN conductor that is green-and-yellow throughout its length?
     answers:
@@ -489,7 +489,7 @@ questions:
     reference: BS 7671 Reg 514.4.3
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-a299356d
     question: How may a bare conductor be identified where identification is necessary?
     answers:
@@ -503,7 +503,7 @@ questions:
     reference: BS 7671 Reg 514.4.6
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e6da8ea1
     question: Which unattached numerals must be underlined when conductors are identified by numbers?
     answers:
@@ -517,7 +517,7 @@ questions:
     reference: BS 7671 Reg 514.5.1
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-384483f7
     question: A conductor with green-and-yellow identification may be numbered only for what purpose?
     answers:
@@ -531,7 +531,7 @@ questions:
     reference: BS 7671 Reg 514.5.2
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-80ad0eaa
     question: Which number is reserved for the neutral or midpoint conductor when conductors are numbered?
     answers:
@@ -545,7 +545,7 @@ questions:
     reference: BS 7671 Reg 514.5.4
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c09414f6
     question: Which of these needs no identification by colour or marking?
     answers:
@@ -559,7 +559,7 @@ questions:
     reference: BS 7671 Reg 514.6.1
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c5663b99
     question: A protective device must be arranged and identified so that a person can easily recognise what?
     answers:
@@ -573,7 +573,7 @@ questions:
     reference: BS 7671 Reg 514.8.1
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-a20c51fd
     question: Which of these must a diagram, chart or table for the installation indicate?
     answers:
@@ -587,7 +587,7 @@ questions:
     reference: BS 7671 Reg 514.9.1
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-7fcd1310
     question: For which installation need the requirement for a diagram, chart or table not be applied?
     answers:
@@ -601,7 +601,7 @@ questions:
     reference: BS 7671 Reg 514.9.1
     difficulty: 3
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-1991fc8d
     question: Above what nominal voltage to earth must a warning notice be visible before access to live parts, where such a voltage would not be expected?
     answers:
@@ -615,7 +615,7 @@ questions:
     reference: BS 7671 Reg 514.10.1
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-8c775628
     question: When must a warning notice be fixed because of the isolation arrangements?
     answers:
@@ -629,7 +629,7 @@ questions:
     reference: BS 7671 Reg 514.11.1
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b3550017
     question: Where must the notice about periodic inspection and testing be fixed?
     answers:
@@ -643,7 +643,7 @@ questions:
     reference: BS 7671 Reg 514.12.1
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-7b0c9a0a
     question: At which point must a Safety Electrical Connection notice be fixed?
     answers:
@@ -657,7 +657,7 @@ questions:
     reference: BS 7671 Reg 514.13.1
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0ada1eca
     question: What must the notice say about protective bonding conductors in an earth-free location?
     answers:
@@ -671,7 +671,7 @@ questions:
     reference: BS 7671 Reg 514.13.2
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e1f34ad6
     question: An installation has an additional source of supply. At which location must a warning notice be affixed?
     answers:
@@ -685,7 +685,7 @@ questions:
     reference: BS 7671 Reg 514.15.1
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-bc3c674b
     question: What must be shown by an information notice beside a distribution board?
     answers:
@@ -699,7 +699,7 @@ questions:
     reference: BS 7671 Reg 514.16.1
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0d9edd42
     question: Electrical equipment must be selected and erected to avoid harmful influence between the electrical installation and what?
     answers:
@@ -713,7 +713,7 @@ questions:
     reference: BS 7671 Reg 515.1
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-a257d078
     question: Equipment of different voltages shares one enclosure. What must be done where necessary?
     answers:
@@ -727,7 +727,7 @@ questions:
     reference: BS 7671 Reg 515.2
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f3d55d1a
     question: Which of these is an item the designer must consider against the fundamental principles for a wiring system?
     answers:
@@ -741,7 +741,7 @@ questions:
     reference: BS 7671 Reg 520.4
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-6a7364e2
     question: A cable installation method is not shown in Table 4A2. What is the position?
     answers:
@@ -755,7 +755,7 @@ questions:
     reference: BS 7671 Reg 521.2
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-a93f3cd1
     question: What does Table 4A2 give for the methods of installing cables?
     answers:
@@ -769,7 +769,7 @@ questions:
     reference: BS 7671 Reg 521.3
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e57a01fc
     question: Which standard must a busbar trunking system comply with?
     answers:
@@ -783,7 +783,7 @@ questions:
     reference: BS 7671 Reg 521.4
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-a7fda192
     question: A circuit is installed in a steel conduit. Which conductors must be in the same conduit?
     answers:
@@ -797,7 +797,7 @@ questions:
     reference: BS 7671 Reg 521.5.1
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-390af097
     question: Which cable must not be used for an AC circuit?
     answers:
@@ -811,7 +811,7 @@ questions:
     reference: BS 7671 Reg 521.5.2
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-9e5acec4
     question: What must every conductor or cable be able to withstand when carrying current?
     answers:
@@ -825,7 +825,7 @@ questions:
     reference: BS 7671 Reg 521.5.201
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-739edeaf
     question: Which standard series must cable trunking or ducting comply with?
     answers:
@@ -839,7 +839,7 @@ questions:
     reference: BS 7671 Reg 521.6
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-4ca29043
     question: Which arrangement is acceptable for the conductors of one circuit?
     answers:
@@ -853,7 +853,7 @@ questions:
     reference: BS 7671 Reg 521.8.1
     difficulty: 3
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-42d01d99
     question: Why must the line and neutral conductors of one final circuit be electrically separate from those of another?
     answers:
@@ -867,7 +867,7 @@ questions:
     reference: BS 7671 Reg 521.8.2
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b12d75a1
     question: Which standard must a junction box meet if two or more circuits terminate in it?
     answers:
@@ -881,7 +881,7 @@ questions:
     reference: BS 7671 Reg 521.8.3
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-25145fe2
     question: Which type of flexible cable is used for fixed wiring unless the risk of mechanical damage is low or has been dealt with?
     answers:
@@ -895,7 +895,7 @@ questions:
     reference: BS 7671 Reg 521.9.1
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-a60cc2ef
     question: How must equipment that is designed to be moved while in use be connected, other than equipment fed from contact rails?
     answers:
@@ -909,7 +909,7 @@ questions:
     reference: BS 7671 Reg 521.9.2
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-4465803c
     question: A cooker is moved temporarily for cleaning. When may non-flexible cable connect it?
     answers:
@@ -923,7 +923,7 @@ questions:
     reference: BS 7671 Reg 521.9.3
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-a3add4d0
     question: How must a bare live conductor be installed?
     answers:
@@ -937,7 +937,7 @@ questions:
     reference: BS 7671 Reg 521.10.201
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-84561c90
     question: Which support for cables clipped to a surface fails the requirement about early collapse in a fire?
     answers:
@@ -951,7 +951,7 @@ questions:
     reference: BS 7671 Reg 521.10.202
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ca27556f
     question: A wiring system must suit which local temperatures?
     answers:
@@ -965,7 +965,7 @@ questions:
     reference: BS 7671 Reg 522.1.1
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-eebb2dde
     question: What limits the temperatures at which cables and wiring accessories may be installed or handled?
     answers:
@@ -979,7 +979,7 @@ questions:
     reference: BS 7671 Reg 522.1.2
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-04abcca3
     question: Which of these protects a wiring system from the effects of heat from external sources?
     answers:
@@ -993,7 +993,7 @@ questions:
     reference: BS 7671 Reg 522.2.1
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-8b81c4b8
     question: What must be true of the cable parts inside a luminaire, unless extra insulation is added?
     answers:
@@ -1007,7 +1007,7 @@ questions:
     reference: BS 7671 Reg 522.2.201
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-9ecc7df8
     question: What must the completed wiring system comply with for its particular location, to deal with water?
     answers:
@@ -1021,7 +1021,7 @@ questions:
     reference: BS 7671 Reg 522.3.1
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b82220c0
     question: If a wiring system could trap water or let condensation build up, what must be provided?
     answers:
@@ -1035,7 +1035,7 @@ questions:
     reference: BS 7671 Reg 522.3.2
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-1064e5c6
     question: A wiring system is exposed to waves (AD6). How is it protected against mechanical damage?
     answers:
@@ -1049,7 +1049,7 @@ questions:
     reference: BS 7671 Reg 522.3.3
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-4b56fb02
     question: What must the completed wiring system comply with for its location, to limit danger from solid foreign bodies?
     answers:
@@ -1063,7 +1063,7 @@ questions:
     reference: BS 7671 Reg 522.4.1
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c370fe8a
     question: Where dust is present in significant quantity (AE4), what extra precaution must be taken for the wiring system?
     answers:
@@ -1077,7 +1077,7 @@ questions:
     reference: BS 7671 Reg 522.4.2
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b7ebe3f0
     question: Which of these must be done where corrosive or polluting substances are likely to cause deterioration?
     answers:
@@ -1091,7 +1091,7 @@ questions:
     reference: BS 7671 Reg 522.5.1
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-27cdcbfb
     question: Which of these may touch each other only if special arrangements deal with the consequences?
     answers:
@@ -1105,7 +1105,7 @@ questions:
     reference: BS 7671 Reg 522.5.2
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-671ac130
     question: Which pair of materials must be kept apart in a wiring system?
     answers:
@@ -1119,7 +1119,7 @@ questions:
     reference: BS 7671 Reg 522.5.3
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c824d12c
     question: What is a wiring system chosen and installed to keep to a minimum, where impact or abrasion is possible?
     answers:
@@ -1133,7 +1133,7 @@ questions:
     reference: BS 7671 Reg 522.6.1
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-db92b162
     question: Medium or high impact severity (AG2 or AG3) can occur in a fixed installation. Which gives protection?
     answers:
@@ -1147,7 +1147,7 @@ questions:
     reference: BS 7671 Reg 522.6.2
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c1ac65c1
     question: What must be maintained after the cables and conductors have been installed in electrical equipment?
     answers:
@@ -1161,7 +1161,7 @@ questions:
     reference: BS 7671 Reg 522.6.4
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-9fa822ad
     question: A cable passes through a joist under floorboards. What is the minimum distance from the top of the joist, measured vertically, if no other measure is used?
     answers:
@@ -1175,7 +1175,7 @@ questions:
     reference: BS 7671 Reg 522.6.201
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-086f07eb
     question: Which of these gives a cable concealed in a wall containing metallic parts additional protection, unless Regulation 522.6.204 is met?
     answers:
@@ -1189,7 +1189,7 @@ questions:
     reference: BS 7671 Reg 522.6.203
     difficulty: 2
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0b2a72b0
     question: Which of these is an accepted way of protecting a cable where an RCD is not relied on?
     answers:
@@ -1203,7 +1203,7 @@ questions:
     reference: BS 7671 Reg 522.6.204
     difficulty: 2
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-cdbc4670
     question: A wiring system is fixed to a structure subject to vibration of medium or high severity (AH2 or AH3). What must it be suitable for?
     answers:
@@ -1217,7 +1217,7 @@ questions:
     reference: BS 7671 Reg 522.7.1
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0b71772e
     question: How is a fixed, suspended luminaire normally connected?
     answers:
@@ -1231,7 +1231,7 @@ questions:
     reference: BS 7671 Reg 522.7.2
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-9e13156f
     question: Which of these is not permitted during installation of a wiring system?
     answers:
@@ -1245,7 +1245,7 @@ questions:
     reference: BS 7671 Reg 522.8.1
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d95dce91
     question: Conduit is buried in the structure. When must it be fully erected between access points?
     answers:
@@ -1259,7 +1259,7 @@ questions:
     reference: BS 7671 Reg 522.8.2
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d22e6373
     question: What must a bend radius in a wiring system be large enough to achieve?
     answers:
@@ -1273,7 +1273,7 @@ questions:
     reference: BS 7671 Reg 522.8.3
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-36bf3027
     question: Cables are not continuously supported. How must they be supported?
     answers:
@@ -1287,7 +1287,7 @@ questions:
     reference: BS 7671 Reg 522.8.4
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f0116a8f
     question: Which of these is included in the requirements for supporting cables so they are not under undue strain?
     answers:
@@ -1301,7 +1301,7 @@ questions:
     reference: BS 7671 Reg 522.8.5
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-947063da
     question: What must a wiring system intended for drawing in or out of cables have?
     answers:
@@ -1315,7 +1315,7 @@ questions:
     reference: BS 7671 Reg 522.8.6
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-66b28f14
     question: What must a wiring system buried in a floor be protected against?
     answers:
@@ -1329,7 +1329,7 @@ questions:
     reference: BS 7671 Reg 522.8.7
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-1654a300
     question: Which cable may be buried directly in the ground without a conduit or duct?
     answers:
@@ -1343,7 +1343,7 @@ questions:
     reference: BS 7671 Reg 522.8.10
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e6e046bf
     question: Which feature must cable supports and enclosures not have?
     answers:
@@ -1357,7 +1357,7 @@ questions:
     reference: BS 7671 Reg 522.8.11
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-2ced4f42
     question: What must be true of the means used to fix a cable?
     answers:
@@ -1371,7 +1371,7 @@ questions:
     reference: BS 7671 Reg 522.8.12
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-dba99b29
     question: What must be allowed for where a cable passes across an expansion joint?
     answers:
@@ -1385,7 +1385,7 @@ questions:
     reference: BS 7671 Reg 522.8.13
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0c59c9a2
     question: What must be assured where a wiring system passes through a load-bearing part of a building?
     answers:
@@ -1399,7 +1399,7 @@ questions:
     reference: BS 7671 Reg 522.8.14
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ee00fe23
     question: Which of these is a possible preventive measure where a wiring system faces the AK2 hazard?
     answers:
@@ -1413,7 +1413,7 @@ questions:
     reference: BS 7671 Reg 522.9.1
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d8e8b5ae
     question: Which of these is a way of dealing with the AL2 hazard?
     answers:
@@ -1427,7 +1427,7 @@ questions:
     reference: BS 7671 Reg 522.10.1
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-aa212744
     question: Where significant solar radiation (AN2) is expected, which action may be taken if the wiring system is not suitable as it stands?
     answers:
@@ -1441,7 +1441,7 @@ questions:
     reference: BS 7671 Reg 522.11.1
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-3cd43bca
     question: Which hazard of the location must be considered when choosing and installing a wiring system?
     answers:
@@ -1455,7 +1455,7 @@ questions:
     reference: BS 7671 Reg 522.12.1
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-2c9f594a
     question: Which of these needs particular attention where seismic hazards are of low severity (AP2) or higher?
     answers:
@@ -1469,7 +1469,7 @@ questions:
     reference: BS 7671 Reg 522.12.2
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-7081f6a5
     question: Where structural movement risks (CB3) exist, what must the cable support and protection system permit?
     answers:
@@ -1483,7 +1483,7 @@ questions:
     reference: BS 7671 Reg 522.15.1
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-6b9be83e
     question: Which wiring system is required for a structure intended to move (CB4)?
     answers:
@@ -1497,7 +1497,7 @@ questions:
     reference: BS 7671 Reg 522.15.2
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-19790b25
     question: What conductor temperature limit applies to a thermosetting insulated cable?
     answers:
@@ -1511,7 +1511,7 @@ questions:
     reference: BS 7671 Reg 523.1
     difficulty: 2
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-341d9deb
     question: How are the current-carrying capacities in the Appendix 4 tables described?
     answers:
@@ -1525,7 +1525,7 @@ questions:
     reference: BS 7671 Reg 523.2
     difficulty: 2
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-231a5f06
     question: When calculating the capacity of a buried cable, which property of the soil matters?
     answers:
@@ -1539,7 +1539,7 @@ questions:
     reference: BS 7671 Reg 523.3
     difficulty: 3
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-13bffe88
     question: When is the ambient temperature of a cable taken?
     answers:
@@ -1553,7 +1553,7 @@ questions:
     reference: BS 7671 Reg 523.4
     difficulty: 2
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-789543d4
     question: A cable in a group is expected to carry no more than what percentage of its grouped current-carrying capacity, so that it may be ignored when finding the rating factor for the rest?
     answers:
@@ -1567,7 +1567,7 @@ questions:
     reference: BS 7671 Reg 523.5
     difficulty: 3
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d0af386c
     question: Where polyphase currents are balanced, a four-core cable is rated like which cable of equal line conductor size?
     answers:
@@ -1581,7 +1581,7 @@ questions:
     reference: BS 7671 Reg 523.6.1
     difficulty: 2
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-53c01b90
     question: A multicore cable has a neutral current caused by imbalance in the line currents. On what is the conductor size chosen?
     answers:
@@ -1595,7 +1595,7 @@ questions:
     reference: BS 7671 Reg 523.6.2
     difficulty: 2
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b0079eab
     question: How must the neutral compare with the line conductors if third harmonic distortion exceeds 15 % of line current?
     answers:
@@ -1609,7 +1609,7 @@ questions:
     reference: BS 7671 Reg 523.6.3
     difficulty: 3
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-6cac9b7b
     question: Which conductor is counted in the same way as a neutral conductor when the number of loaded conductors is found?
     answers:
@@ -1623,7 +1623,7 @@ questions:
     reference: BS 7671 Reg 523.6.4
     difficulty: 1
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-1b94c8f6
     question: On which frequency content are the Appendix 4 rating tables based?
     answers:
@@ -1637,7 +1637,7 @@ questions:
     reference: BS 7671 Reg 523.6.201
     difficulty: 2
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-7b527fb7
     question: Non-twisted single-core copper cables run in parallel in trefoil need the special configuration when their cross-sectional area is greater than what?
     answers:
@@ -1651,7 +1651,7 @@ questions:
     reference: BS 7671 Reg 523.7
     difficulty: 3
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-9de682a3
     question: Where heat dissipation varies along a cable route, the current-carrying capacity must suit which conditions?
     answers:
@@ -1665,7 +1665,7 @@ questions:
     reference: BS 7671 Reg 523.8
     difficulty: 1
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-89cdf3e5
     question: In the absence of more precise information, what factor applies to the capacity of a cable surrounded by thermal insulation for 0.5 m or more, compared with Reference Method C?
     answers:
@@ -1679,7 +1679,7 @@ questions:
     reference: BS 7671 Reg 523.9
     difficulty: 3
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-6f0d766f
     question: Single-core armoured cables may be single-point bonded only when their conductors have a cross-sectional area exceeding what?
     answers:
@@ -1693,7 +1693,7 @@ questions:
     reference: BS 7671 Reg 523.201
     difficulty: 2
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-6f08a397
     question: What is the minimum cross-sectional area of a copper conductor in a sheathed cable for a lighting circuit?
     answers:
@@ -1707,7 +1707,7 @@ questions:
     reference: BS 7671 Reg 524.1
     difficulty: 1
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-abf91722
     question: In a polyphase circuit with copper line conductors, the neutral must be at least the size of the line conductors up to what line conductor size?
     answers:
@@ -1721,7 +1721,7 @@ questions:
     reference: BS 7671 Reg 524.2.1
     difficulty: 2
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d63071c9
     question: The neutral may need to be larger when triplen harmonics exceed what proportion of the fundamental line current?
     answers:
@@ -1735,7 +1735,7 @@ questions:
     reference: BS 7671 Reg 524.2.2
     difficulty: 3
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-583ff2ed
     question: A polyphase circuit has copper line conductors larger than 16 mm². What is the smallest size the reduced neutral may have?
     answers:
@@ -1749,7 +1749,7 @@ questions:
     reference: BS 7671 Reg 524.2.3
     difficulty: 3
     tags: [cable-ratings]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-91dbcd0f
     question: Under normal service, the voltage at fixed equipment must exceed a lower limit taken from which document?
     answers:
@@ -1763,7 +1763,7 @@ questions:
     reference: BS 7671 Reg 525.1
     difficulty: 2
     tags: [voltage-drop]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-381a9582
     question: Fixed equipment has no product standard. What must the voltage at its terminals not impair?
     answers:
@@ -1777,7 +1777,7 @@ questions:
     reference: BS 7671 Reg 525.201
     difficulty: 2
     tags: [voltage-drop]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-4c821b16
     question: The voltage drop limit in Appendix 4 is applied between the origin of the installation and which point?
     answers:
@@ -1805,7 +1805,7 @@ questions:
     reference: BS 7671 Reg 525.203
     difficulty: 3
     tags: [voltage-drop]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-3bd3dadb
     question: Which of these must every connection between conductors provide?
     answers:
@@ -1819,7 +1819,7 @@ questions:
     reference: BS 7671 Reg 526.1
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-83721c8b
     question: Which of these must be taken into account when the means of connection is selected?
     answers:
@@ -1847,7 +1847,7 @@ questions:
     reference: BS 7671 Reg 526.4
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-3a37ad33
     question: A termination or joint in a live conductor may be made within which of these?
     answers:
@@ -1861,7 +1861,7 @@ questions:
     reference: BS 7671 Reg 526.5
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-825ac9fe
     question: What must there be none of, to an appreciable extent, on the connections of conductors?
     answers:
@@ -1889,7 +1889,7 @@ questions:
     reference: BS 7671 Reg 526.7
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-1788f26a
     question: The sheath is removed from a cable's cores at the end of a trunking. How must the cores be dealt with?
     answers:
@@ -1903,7 +1903,7 @@ questions:
     reference: BS 7671 Reg 526.8
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b809f55d
     question: Which of these helps avoid the wires of a fine wire conductor separating at a connection?
     answers:
@@ -1917,7 +1917,7 @@ questions:
     reference: BS 7671 Reg 526.9.1
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b5ee2a1b
     question: With which type of terminal is tinning the whole end of a fine wire conductor not permitted?
     answers:
@@ -1931,7 +1931,7 @@ questions:
     reference: BS 7671 Reg 526.9.2
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-1e71ced3
     question: Where are tinned ends on fine wire conductors not permitted?
     answers:
@@ -1945,7 +1945,7 @@ questions:
     reference: BS 7671 Reg 526.9.3
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-20a826c1
     question: How does the note to the first regulation of Section 527 describe a fire-segregated compartment?
     answers:
@@ -1959,7 +1959,7 @@ questions:
     reference: BS 7671 Reg 527.1.1
     difficulty: 2
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f3e8bb24
     question: Which of these must not be reduced by the way a wiring system is installed?
     answers:
@@ -1973,7 +1973,7 @@ questions:
     reference: BS 7671 Reg 527.1.2
     difficulty: 1
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-da1bb727
     question: Which standard must cables meet where the fire-segregated compartment is a means of evacuation in an emergency?
     answers:
@@ -1987,7 +1987,7 @@ questions:
     reference: BS 7671 Reg 527.1.3
     difficulty: 3
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-1e6afe95
     question: To what use are cables that do not meet the flame requirements of Reg 527.1.3 limited?
     answers:
@@ -2001,7 +2001,7 @@ questions:
     reference: BS 7671 Reg 527.1.4
     difficulty: 2
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-7d8ea3e6
     question: Which of these may be installed without special precautions because it has the necessary resistance to flame propagation?
     answers:
@@ -2015,7 +2015,7 @@ questions:
     reference: BS 7671 Reg 527.1.5
     difficulty: 2
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f6a5d9fb
     question: A non-cable part of a wiring system does not meet the flame propagation requirements but meets its product standard in other respects. What must be done if it is used?
     answers:
@@ -2029,7 +2029,7 @@ questions:
     reference: BS 7671 Reg 527.1.6
     difficulty: 3
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ab524e73
     question: A wiring system passes through a fire-resisting wall. To what degree must the remaining opening be sealed?
     answers:
@@ -2043,7 +2043,7 @@ questions:
     reference: BS 7671 Reg 527.2.1
     difficulty: 2
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b2820f3d
     question: When must temporary sealing arrangements be provided as appropriate?
     answers:
@@ -2057,7 +2057,7 @@ questions:
     reference: BS 7671 Reg 527.2.1.1
     difficulty: 1
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d98114c5
     question: Sealing has been disturbed during alteration work. When must it be reinstated?
     answers:
@@ -2071,7 +2071,7 @@ questions:
     reference: BS 7671 Reg 527.2.1.2
     difficulty: 1
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-823b5b32
     question: In addition to external sealing, how must a trunking system be sealed where it passes through a fire-resisting wall?
     answers:
@@ -2085,7 +2085,7 @@ questions:
     reference: BS 7671 Reg 527.2.2
     difficulty: 2
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-31e06c6b
     question: What is the largest internal cross-sectional area of a non-flame-propagating conduit that need not be internally sealed, if the other conditions are met?
     answers:
@@ -2099,7 +2099,7 @@ questions:
     reference: BS 7671 Reg 527.2.3
     difficulty: 3
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-de5bdd41
     question: Which of these must a sealing arrangement achieve?
     answers:
@@ -2113,7 +2113,7 @@ questions:
     reference: BS 7671 Reg 527.2.4
     difficulty: 2
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-89d4014b
     question: Band I and Band II circuits are to share a trunking system. Which arrangement is acceptable?
     answers:
@@ -2127,7 +2127,7 @@ questions:
     reference: BS 7671 Reg 528.1
     difficulty: 3
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d6b65fc3
     question: What is the minimum clearance between underground telecommunication cables and underground power cables that cross or run close, if no other precaution is taken?
     answers:
@@ -2141,7 +2141,7 @@ questions:
     reference: BS 7671 Reg 528.2
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ced659a4
     question: Shielding protects a wiring system from nearby services producing heat. What must the shielding not affect?
     answers:
@@ -2155,7 +2155,7 @@ questions:
     reference: BS 7671 Reg 528.3.1
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-45f3de0f
     question: Wiring is routed below which of these services, which is liable to cause condensation, so that precautions are needed?
     answers:
@@ -2169,7 +2169,7 @@ questions:
     reference: BS 7671 Reg 528.3.2
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-2c96fcc9
     question: Which of these is a way of ensuring work on a non-electrical service cannot damage a nearby electrical service?
     answers:
@@ -2183,7 +2183,7 @@ questions:
     reference: BS 7671 Reg 528.3.3
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ff32b450
     question: An electrical service is in close proximity to a non-electrical service. Which protection must also be afforded in line with Section 411?
     answers:
@@ -2197,7 +2197,7 @@ questions:
     reference: BS 7671 Reg 528.3.4
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ed5882ba
     question: Which cable may be run in a lift well?
     answers:
@@ -2211,7 +2211,7 @@ questions:
     reference: BS 7671 Reg 528.3.5
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-bbab954e
     question: A protective measure has to be removed for maintenance. What must be provided?
     answers:
@@ -2225,7 +2225,7 @@ questions:
     reference: BS 7671 Reg 529.2
     difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-980c073e
     question: What must be provided for all parts of a wiring system that may need maintenance?
     answers:
@@ -2239,7 +2239,7 @@ questions:
     reference: BS 7671 Reg 529.3
     difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-db724a49
     question: In Chapter 53, what does a reference to short-circuit include where relevant?
     answers:
@@ -2253,7 +2253,7 @@ questions:
     reference: BS 7671 Reg 530.1
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-74c11b8c
     question: In a multipole switching device, which contact may close before and open after the others?
     answers:
@@ -2267,7 +2267,7 @@ questions:
     reference: BS 7671 Reg 530.3.2
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-5922b408
     question: In which conductor must a switching device not be inserted on its own?
     answers:
@@ -2281,7 +2281,7 @@ questions:
     reference: BS 7671 Reg 530.3.3
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-8cc2622f
     question: What must equipment intended for protection only not be used for?
     answers:
@@ -2295,7 +2295,7 @@ questions:
     reference: BS 7671 Reg 530.3.5
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-2236bca6
     question: Which marking on a protective device shows that it is unidirectional?
     answers:
@@ -2309,7 +2309,7 @@ questions:
     reference: BS 7671 Reg 530.3.201
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ce3ed4b5
     question: What must erecting equipment avoid putting on the connections between the wiring and the equipment?
     answers:
@@ -2323,7 +2323,7 @@ questions:
     reference: BS 7671 Reg 530.4.1
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b29c0787
     question: Which standard applies to the mounting box that a socket-outlet is fitted to?
     answers:
@@ -2337,7 +2337,7 @@ questions:
     reference: BS 7671 Reg 530.4.2
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-406ccc03
     question: Where equipment is fixed on cable trunking, what must it not be fixed to?
     answers:
@@ -2351,7 +2351,7 @@ questions:
     reference: BS 7671 Reg 530.4.3
     difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-6844b52b
     question: Automatic reclosing devices may be installed only where access is restricted to which persons?
     answers:
@@ -2365,7 +2365,7 @@ questions:
     reference: BS 7671 Reg 531.1.1
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-5e239d82
     question: In a TN-S system, which conductor need not be disconnected if it can be considered reliably at earth potential?
     answers:
@@ -2379,7 +2379,7 @@ questions:
     reference: BS 7671 Reg 531.2.2
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0f66be67
     question: Outside special locations, in which systems is there no requirement to disconnect the neutral under overcurrent conditions?
     answers:
@@ -2393,7 +2393,7 @@ questions:
     reference: BS 7671 Reg 531.2.2.201
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-23bb32e3
     question: What must be permanently and reliably assured for an overcurrent device to give fault protection in a TT system?
     answers:
@@ -2407,7 +2407,7 @@ questions:
     reference: BS 7671 Reg 531.2.3
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-14ba3e56
     question: In an IT system, what must provide fault protection if an overcurrent device cannot disconnect on a second earth fault?
     answers:
@@ -2421,7 +2421,7 @@ questions:
     reference: BS 7671 Reg 531.2.4
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-19eb3599
     question: In general, what must an RCD disconnect?
     answers:
@@ -2435,7 +2435,7 @@ questions:
     reference: BS 7671 Reg 531.3.1
     difficulty: 1
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-78d81108
     question: In which systems need an RCD giving protection against electric shock not disconnect the neutral?
     answers:
@@ -2449,7 +2449,7 @@ questions:
     reference: BS 7671 Reg 531.3.1.201
     difficulty: 2
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-91d1f10c
     question: Which of these is permitted with an RCD?
     answers:
@@ -2463,7 +2463,7 @@ questions:
     reference: BS 7671 Reg 531.3.1.202
     difficulty: 2
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-2aab11a6
     question: What is the greatest accumulated earth leakage current downstream of an RCD, as a proportion of its rated residual operating current, to avoid unwanted tripping?
     answers:
@@ -2477,7 +2477,7 @@ questions:
     reference: BS 7671 Reg 531.3.2
     difficulty: 2
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-69ed95dc
     question: Which of these may be served by a Type AC RCD?
     answers:
@@ -2491,7 +2491,7 @@ questions:
     reference: BS 7671 Reg 531.3.3
     difficulty: 2
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-1d4c60af
     question: Which standard applies to a fused connection unit incorporating an RCD that ordinary persons may operate?
     answers:
@@ -2505,7 +2505,7 @@ questions:
     reference: BS 7671 Reg 531.3.4.1
     difficulty: 2
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e161932d
     question: Which standard applies to a CBR or MRCD used by instructed or skilled persons?
     answers:
@@ -2519,7 +2519,7 @@ questions:
     reference: BS 7671 Reg 531.3.4.2
     difficulty: 2
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0fcb9d9e
     question: Where must the PEN conductor be divided into neutral and protective conductors, relative to the RCDs in a TN system?
     answers:
@@ -2533,7 +2533,7 @@ questions:
     reference: BS 7671 Reg 531.3.5.2
     difficulty: 2
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-55899874
     question: Where an installation has more than one origin, where must RCDs be erected?
     answers:
@@ -2547,7 +2547,7 @@ questions:
     reference: BS 7671 Reg 531.3.5.3.1
     difficulty: 2
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0318e190
     question: What is the maximum rated residual operating current of an RCD where the earth resistance RA is 167 Ω?
     answers:
@@ -2561,7 +2561,7 @@ questions:
     reference: BS 7671 Reg 531.3.5.3.2
     difficulty: 2
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-46f482a6
     question: Where RCDs are used for the second-fault case with all exposed-conductive-parts interconnected, how many RCDs are required?
     answers:
@@ -2575,7 +2575,7 @@ questions:
     reference: BS 7671 Reg 531.3.5.4.2
     difficulty: 2
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-33335fc9
     question: Where exposed-conductive-parts are not all interconnected, one RCD must protect which of these?
     answers:
@@ -2589,7 +2589,7 @@ questions:
     reference: BS 7671 Reg 531.3.5.4.3
     difficulty: 3
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e27166e0
     question: Which of these standards may an RCD for additional protection in an AC installation comply with?
     answers:
@@ -2603,7 +2603,7 @@ questions:
     reference: BS 7671 Reg 531.3.6
     difficulty: 2
     tags: [rcd-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0e880f4b
     question: Who is named as suitable to evaluate the risk of fire in a location?
     answers:
@@ -2617,7 +2617,7 @@ questions:
     reference: BS 7671 Reg 532.1
     difficulty: 1
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-dcbbcd40
     question: What is the maximum rated residual operating current of an RCD used for protection against the risk of fire?
     answers:
@@ -2631,7 +2631,7 @@ questions:
     reference: BS 7671 Reg 532.2
     difficulty: 1
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-9950c620
     question: Which standard applies to an RCM used for fire protection in an IT system?
     answers:
@@ -2645,7 +2645,7 @@ questions:
     reference: BS 7671 Reg 532.3
     difficulty: 2
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0d3c468f
     question: Which of these may also be used with an IMD for fire protection in an IT system?
     answers:
@@ -2659,7 +2659,7 @@ questions:
     reference: BS 7671 Reg 532.4
     difficulty: 2
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-256b4a84
     question: Which of these may be selected in a switchgear assembly to extinguish a fault arc?
     answers:
@@ -2673,7 +2673,7 @@ questions:
     reference: BS 7671 Reg 532.5
     difficulty: 3
     tags: [fire-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0d0315a8
     question: Which of these gives short-circuit protection but no overload protection?
     answers:
@@ -2687,7 +2687,7 @@ questions:
     reference: BS 7671 Reg 533.1.1
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0c104e45
     question: In a fuse base using screw-in fuses, which contact takes the incoming supply conductor?
     answers:
@@ -2701,7 +2701,7 @@ questions:
     reference: BS 7671 Reg 533.1.2.1
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-6dc66210
     question: Which standard may a fuse link comply with if an ordinary person is likely to replace it?
     answers:
@@ -2715,7 +2715,7 @@ questions:
     reference: BS 7671 Reg 533.1.2.2
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0b0d9c62
     question: What nominal diameter of tinned copper wire is specified for a 30 A semi-enclosed fuse element?
     answers:
@@ -2729,7 +2729,7 @@ questions:
     reference: BS 7671 Reg 533.1.2.3
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-27a13f31
     question: Where must a circuit-breaker marked with a voltage and a crossed-out IT symbol not be used?
     answers:
@@ -2743,7 +2743,7 @@ questions:
     reference: BS 7671 Reg 533.1.3
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-135cdc82
     question: In Regulation 433.1 terms, what is I2?
     answers:
@@ -2757,7 +2757,7 @@ questions:
     reference: BS 7671 Reg 533.2.1
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-416fe77b
     question: Where a standard gives both service and ultimate short-circuit breaking capacities, which may be used to select a device for maximum fault current conditions?
     answers:
@@ -2771,7 +2771,7 @@ questions:
     reference: BS 7671 Reg 533.3
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-58cbd582
     question: Which of these is not covered by Section 534?
     answers:
@@ -2785,7 +2785,7 @@ questions:
     reference: BS 7671 Reg 534.1
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-235365b3
     question: Which pair of SPD types may be installed at the origin of an installation?
     answers:
@@ -2799,7 +2799,7 @@ questions:
     reference: BS 7671 Reg 534.4.1.1
     difficulty: 1
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c4b42ea6
     question: Under the LPZ concept, what must be installed where a cable crosses a zonal interface?
     answers:
@@ -2813,7 +2813,7 @@ questions:
     reference: BS 7671 Reg 534.4.1.2
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d29d0398
     question: Section 443 requires SPDs and the structure has an external lightning protection system. Which type goes nearest the origin?
     answers:
@@ -2827,7 +2827,7 @@ questions:
     reference: BS 7671 Reg 534.4.1.3
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d344eb26
     question: Section 443 requires SPDs and the structure has no external lightning protection system. Which type goes nearest the origin?
     answers:
@@ -2841,7 +2841,7 @@ questions:
     reference: BS 7671 Reg 534.4.1.4
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d75168fc
     question: Which pair of SPD types suits sub-distribution boards, or a position next to the protected equipment?
     answers:
@@ -2855,7 +2855,7 @@ questions:
     reference: BS 7671 Reg 534.4.1.5
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-8017f3ae
     question: Which of these is a source of overvoltage for which the provision of SPDs should be considered?
     answers:
@@ -2869,7 +2869,7 @@ questions:
     reference: BS 7671 Reg 534.4.1.6
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-54199391
     question: Between which conductors does common mode protection against transient overvoltages act?
     answers:
@@ -2883,7 +2883,7 @@ questions:
     reference: BS 7671 Reg 534.4.2
     difficulty: 1
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-8232c9f2
     question: What does an SPD assembly of connection Type CT1 provide?
     answers:
@@ -2897,7 +2897,7 @@ questions:
     reference: BS 7671 Reg 534.4.3.1
     difficulty: 3
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-417b335a
     question: What does an SPD assembly of connection Type CT2 provide?
     answers:
@@ -2911,7 +2911,7 @@ questions:
     reference: BS 7671 Reg 534.4.3.2
     difficulty: 3
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-6d15fb48
     question: Which of these parameters must be considered for SPD protection?
     answers:
@@ -2925,7 +2925,7 @@ questions:
     reference: BS 7671 Reg 534.4.4.1
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-96fc1fb5
     question: What is the highest Up allowed for an SPD assembly on a 230/400 V installation?
     answers:
@@ -2939,7 +2939,7 @@ questions:
     reference: BS 7671 Reg 534.4.4.2
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-5920643d
     question: What is the minimum required Uc for an SPD connected between line conductor and PE in an IT system?
     answers:
@@ -2953,7 +2953,7 @@ questions:
     reference: BS 7671 Reg 534.4.4.3
     difficulty: 3
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c8bbf4e5
     question: A building is protected against direct lightning strike. Which rating selects the SPDs at its origin?
     answers:
@@ -2967,7 +2967,7 @@ questions:
     reference: BS 7671 Reg 534.4.4.4
     difficulty: 3
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e5183368
     question: What is the minimum Inspd for a Type 2 SPD between N and PE with CT2 connection in a three-phase system?
     answers:
@@ -2981,7 +2981,7 @@ questions:
     reference: BS 7671 Reg 534.4.4.4.1
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-661f3d96
     question: Where no risk analysis has been carried out, what is the minimum Iimp for a Type 1 SPD between N and PE with CT2 connection in a three-phase system?
     answers:
@@ -2995,7 +2995,7 @@ questions:
     reference: BS 7671 Reg 534.4.4.4.2
     difficulty: 3
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-7956cecd
     question: What must be used as the reference when selecting and erecting SPDs for coordination in operation?
     answers:
@@ -3009,7 +3009,7 @@ questions:
     reference: BS 7671 Reg 534.4.4.5
     difficulty: 1
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c1e03935
     question: In general, how does the Isccr of an SPD relate to the largest prospective fault current where it connects?
     answers:
@@ -3023,7 +3023,7 @@ questions:
     reference: BS 7671 Reg 534.4.4.6
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0f59a56c
     question: If declared, how does the Ifi of an SPD relate to the largest prospective fault current where it connects?
     answers:
@@ -3037,7 +3037,7 @@ questions:
     reference: BS 7671 Reg 534.4.4.7
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-4f4837c1
     question: How must the rating of an external OCPD protecting an SPD assembly be chosen?
     answers:
@@ -3051,7 +3051,7 @@ questions:
     reference: BS 7671 Reg 534.4.5.1
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-57c40ec2
     question: An SPD fails and its own external OCPD operates. What is the result?
     answers:
@@ -3065,7 +3065,7 @@ questions:
     reference: BS 7671 Reg 534.4.5.2
     difficulty: 3
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-656d0b94
     question: Where selectivity between OCPDs is necessary for an SPD installation, what must be taken into account?
     answers:
@@ -3079,7 +3079,7 @@ questions:
     reference: BS 7671 Reg 534.4.5.3
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-64bf6ef3
     question: In which supply system may an SPD with connection Type CT1 be used only downstream of an RCD?
     answers:
@@ -3093,7 +3093,7 @@ questions:
     reference: BS 7671 Reg 534.4.6
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-df716ad7
     question: What is the least surge current immunity of an RCD on the load side of an SPD?
     answers:
@@ -3107,7 +3107,7 @@ questions:
     reference: BS 7671 Reg 534.4.7
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-2cd11a9f
     question: What total wiring length between the connection points of an SPD assembly must in no case be exceeded?
     answers:
@@ -3121,7 +3121,7 @@ questions:
     reference: BS 7671 Reg 534.4.8
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-4de4e0bb
     question: What is the smallest copper cross-sectional area for the conductor from a Type 1 SPD at the origin to the main earthing terminal?
     answers:
@@ -3135,7 +3135,7 @@ questions:
     reference: BS 7671 Reg 534.4.10
     difficulty: 2
     tags: [surge-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-fbc3901d
     question: Which of these devices is one of those whose coordination is covered by Section 536?
     answers:
@@ -3149,7 +3149,7 @@ questions:
     reference: BS 7671 Reg 536.1
     difficulty: 1
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-80b9e727
     question: Which of these is an aspect of coordination between electrical devices?
     answers:
@@ -3163,7 +3163,7 @@ questions:
     reference: BS 7671 Reg 536.3
     difficulty: 1
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e7340656
     question: What must be taken into account when time/current characteristics are used in a desk study to verify selectivity between OCPDs?
     answers:
@@ -3177,7 +3177,7 @@ questions:
     reference: BS 7671 Reg 536.4.1.2.1
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c0e834cf
     question: What must be taken into account when energy limitation curves are used in a desk study to verify short-circuit selectivity?
     answers:
@@ -3191,7 +3191,7 @@ questions:
     reference: BS 7671 Reg 536.4.1.3.1
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f45a2441
     question: What is the least ratio of rated residual operating current, upstream RCD to downstream RCD, for selectivity?
     answers:
@@ -3205,7 +3205,7 @@ questions:
     reference: BS 7671 Reg 536.4.1.4
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-44f9bff4
     question: Which device must be used where selectivity is required between an RCD and an upstream OCPD?
     answers:
@@ -3219,7 +3219,7 @@ questions:
     reference: BS 7671 Reg 536.4.1.5.1
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-abc27da7
     question: Which downstream device must be used for selectivity with an upstream RCD, where earth fault current may be below an OCPD's instantaneous tripping current?
     answers:
@@ -3233,7 +3233,7 @@ questions:
     reference: BS 7671 Reg 536.4.1.6
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f1a8c1a4
     question: Two OCPDs in series are to give combined short-circuit protection. Whose instructions must be consulted?
     answers:
@@ -3247,7 +3247,7 @@ questions:
     reference: BS 7671 Reg 536.4.2.1
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-eb1d76ea
     question: What must the rated conditional short-circuit current of a contactor be higher than?
     answers:
@@ -3261,7 +3261,7 @@ questions:
     reference: BS 7671 Reg 536.4.2.2
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-9dc96983
     question: Which of these needs no upstream OCPD for short-circuit protection, because the manufacturer declares its capability?
     answers:
@@ -3275,7 +3275,7 @@ questions:
     reference: BS 7671 Reg 536.4.2.3
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ed12922e
     question: Where does the rated conditional short-circuit current of an RCCB with its OCPD come from?
     answers:
@@ -3289,7 +3289,7 @@ questions:
     reference: BS 7671 Reg 536.4.2.4
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-13b501f6
     question: How is the rated current of an OCPD protecting a contactor against overload selected?
     answers:
@@ -3303,7 +3303,7 @@ questions:
     reference: BS 7671 Reg 536.4.3.1
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e5df2e84
     question: Which device, used instead of an RCCB, needs no further consideration of its own overload protection?
     answers:
@@ -3317,7 +3317,7 @@ questions:
     reference: BS 7671 Reg 536.4.3.2
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-5aa9c98b
     question: To keep selectivity, what must the operation of an undervoltage relay be time-delayed according to?
     answers:
@@ -3331,7 +3331,7 @@ questions:
     reference: BS 7671 Reg 536.4.4
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-5fc6366a
     question: Who declares the characteristics of an assembly conforming to the BS EN 61439 series?
     answers:
@@ -3345,7 +3345,7 @@ questions:
     reference: BS 7671 Reg 536.4.5
     difficulty: 1
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-63687876
     question: What conditional short-circuit test rating must a consumer unit for a 230 V single-phase supply up to 100 A, under ordinary persons' control, include?
     answers:
@@ -3359,7 +3359,7 @@ questions:
     reference: BS 7671 Reg 536.4.201
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-38d0a1b9
     question: Which of these can be higher than the current rating of a circuit within an assembly?
     answers:
@@ -3373,7 +3373,7 @@ questions:
     reference: BS 7671 Reg 536.4.202
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b12c3c05
     question: Which components may be built into a consumer unit?
     answers:
@@ -3387,7 +3387,7 @@ questions:
     reference: BS 7671 Reg 536.4.203
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-8fb72f9a
     question: To which document must the device coordination information be added when the initial verification is made?
     answers:
@@ -3401,7 +3401,7 @@ questions:
     reference: BS 7671 Reg 536.5
     difficulty: 1
     tags: [overcurrent-protection]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-fadcc2ba
     question: Which of these does Section 537 give requirements for?
     answers:
@@ -3415,7 +3415,7 @@ questions:
     reference: BS 7671 Reg 537.1
     difficulty: 1
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0689df25
     question: Which of these devices in Table 537.4 provides functional switching but not isolation?
     answers:
@@ -3429,7 +3429,7 @@ questions:
     reference: BS 7671 Reg 537.1.1
     difficulty: 3
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ae7b3679
     question: What must be fitted to an enclosure with live parts fed from several supplies, if no interlock isolates every circuit?
     answers:
@@ -3443,7 +3443,7 @@ questions:
     reference: BS 7671 Reg 537.1.2
     difficulty: 1
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c972b1eb
     question: How is the isolation function provided by a plug and socket-outlet?
     answers:
@@ -3457,7 +3457,7 @@ questions:
     reference: BS 7671 Reg 537.1.3
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-82850ddd
     question: Which arrangement is acceptable for switching the earthing conductor of one source of a multiple-source installation?
     answers:
@@ -3471,7 +3471,7 @@ questions:
     reference: BS 7671 Reg 537.1.5
     difficulty: 3
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ec494756
     question: What must be true of a device used for isolation?
     answers:
@@ -3485,7 +3485,7 @@ questions:
     reference: BS 7671 Reg 537.2.1
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-2331549c
     question: Which type of device must not be used as an isolating device?
     answers:
@@ -3499,7 +3499,7 @@ questions:
     reference: BS 7671 Reg 537.2.2
     difficulty: 1
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-84b5f445
     question: For which overvoltage categories must devices for isolation be designed, apart from one particular kind of plug?
     answers:
@@ -3513,7 +3513,7 @@ questions:
     reference: BS 7671 Reg 537.2.3
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-9b4ca0f2
     question: Which of these helps prevent unwanted closure of a device for isolation?
     answers:
@@ -3527,7 +3527,7 @@ questions:
     reference: BS 7671 Reg 537.2.4
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-519261ce
     question: Which of these may secure an off-load isolating device against unwanted opening?
     answers:
@@ -3541,7 +3541,7 @@ questions:
     reference: BS 7671 Reg 537.2.5
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b919f55e
     question: What is the preferred means of isolation?
     answers:
@@ -3555,7 +3555,7 @@ questions:
     reference: BS 7671 Reg 537.2.6
     difficulty: 1
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d806c90a
     question: How must each device used for isolation show which circuit it isolates?
     answers:
@@ -3569,7 +3569,7 @@ questions:
     reference: BS 7671 Reg 537.2.7
     difficulty: 1
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f6e48f01
     question: Who may have access to a link in the neutral conductor used for isolating purposes?
     answers:
@@ -3583,7 +3583,7 @@ questions:
     reference: BS 7671 Reg 537.2.8
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-33853f72
     question: What must a functional switching device be suitable for?
     answers:
@@ -3597,7 +3597,7 @@ questions:
     reference: BS 7671 Reg 537.3.1.2
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-2490d3a6
     question: Which of these can switch a circuit's current without separating its poles?
     answers:
@@ -3611,7 +3611,7 @@ questions:
     reference: BS 7671 Reg 537.3.1.3
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d60db2f4
     question: What must a switch for mechanical maintenance be capable of cutting off?
     answers:
@@ -3625,7 +3625,7 @@ questions:
     reference: BS 7671 Reg 537.3.2.2
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-42419c5e
     question: What kind of operation must a device for switching off for mechanical maintenance, or its control switch, require?
     answers:
@@ -3639,7 +3639,7 @@ questions:
     reference: BS 7671 Reg 537.3.2.3
     difficulty: 1
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-492eed39
     question: How must a device for switching off for mechanical maintenance be identified for its purpose?
     answers:
@@ -3653,7 +3653,7 @@ questions:
     reference: BS 7671 Reg 537.3.2.4
     difficulty: 1
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e296c684
     question: Emergency switching off is meant to remove the supply where there is a risk of what?
     answers:
@@ -3667,7 +3667,7 @@ questions:
     reference: BS 7671 Reg 537.3.3
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f8091dee
     question: What must a device for emergency switching off be able to break?
     answers:
@@ -3681,7 +3681,7 @@ questions:
     reference: BS 7671 Reg 537.3.3.2
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-9d28885f
     question: Which of these must not be provided as a means for emergency switching off?
     answers:
@@ -3695,7 +3695,7 @@ questions:
     reference: BS 7671 Reg 537.3.3.3
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-05a538e1
     question: Which type of device is to be selected for emergency switching off where practicable?
     answers:
@@ -3709,7 +3709,7 @@ questions:
     reference: BS 7671 Reg 537.3.3.4
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-7c8264d0
     question: If a colour identifies the means of operating an emergency switching off device, which colour must it be?
     answers:
@@ -3723,7 +3723,7 @@ questions:
     reference: BS 7671 Reg 537.3.3.5
     difficulty: 1
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-84b3a92f
     question: Where must the means of operating emergency switching off be readily accessible?
     answers:
@@ -3737,7 +3737,7 @@ questions:
     reference: BS 7671 Reg 537.3.3.6
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ed557f4c
     question: When need the means of operation of an emergency switching device not latch in the OFF position?
     answers:
@@ -3751,7 +3751,7 @@ questions:
     reference: BS 7671 Reg 537.3.3.7
     difficulty: 3
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c8cce2cb
     question: With which standard may a firefighter's switch comply?
     answers:
@@ -3765,7 +3765,7 @@ questions:
     reference: BS 7671 Reg 537.4.1
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-947ec3f5
     question: A firefighter's switch is required in the low voltage circuit supplying which of these?
     answers:
@@ -3779,7 +3779,7 @@ questions:
     reference: BS 7671 Reg 537.4.2
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-9ef118d4
     question: How should the outdoor and internal installations on one premises be controlled by firefighter's switches?
     answers:
@@ -3793,7 +3793,7 @@ questions:
     reference: BS 7671 Reg 537.4.2.1
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-083efef5
     question: What is the greatest height above the ground or standing at which a firefighter's switch should be placed?
     answers:
@@ -3807,7 +3807,7 @@ questions:
     reference: BS 7671 Reg 537.4.2.2
     difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-2b17128d
     question: What must a firefighter's switch be marked to show?
     answers:
@@ -3821,7 +3821,7 @@ questions:
     reference: BS 7671 Reg 537.4.3
     difficulty: 1
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0799fe0c
     question: What is the minimum height of the letters marking the ON and OFF positions of a firefighter's switch?
     answers:
@@ -3835,7 +3835,7 @@ questions:
     reference: BS 7671 Reg 537.4.4
     difficulty: 1
     tags: [isolation-switching]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-7ed3c5cb
     question: Where must an insulation monitoring device (IMD) be installed in relation to the part of the installation it monitors?
     answers:
@@ -3849,7 +3849,7 @@ questions:
     reference: BS 7671 Reg 538.1.1
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-bc5ff7b0
     question: In a polyphase system, an IMD has its line terminal on a single line conductor. What voltage must it at least withstand against earth?
     answers:
@@ -3863,7 +3863,7 @@ questions:
     reference: BS 7671 Reg 538.1.2
     difficulty: 3
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-8c297793
     question: What is the example setting for an IMD pre-warning, in ohms per volt of rated system voltage?
     answers:
@@ -3877,7 +3877,7 @@ questions:
     reference: BS 7671 Reg 538.1.3
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e2ba72b9
     question: Which standard covers equipment that locates insulation faults in an IT system?
     answers:
@@ -3891,7 +3891,7 @@ questions:
     reference: BS 7671 Reg 538.2
     difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-6604cf78
     question: Off-line insulation measurement is made with the equipment disconnected. The alarm level should be set higher than what value?
     answers:
@@ -3905,7 +3905,7 @@ questions:
     reference: BS 7671 Reg 538.3
     difficulty: 3
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-12d1190d
     question: An RCD is installed upstream of an RCM. To what is the RCM's residual actuating current recommended to be no higher?
     answers:
@@ -3919,7 +3919,7 @@ questions:
     reference: BS 7671 Reg 538.4.1
     difficulty: 3
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e24b6f18
     question: Which kind of RCM is recommended in an IT system where high leakage capacitances may exist downstream?
     answers:
@@ -3933,7 +3933,7 @@ questions:
     reference: BS 7671 Reg 538.4.2
     difficulty: 3
     tags: [common-rules-identification]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-2aaa900e
     question: What must be true of each part when an installation's earthing system is subdivided?
     answers:
@@ -3947,7 +3947,7 @@ questions:
     reference: BS 7671 Reg 541.2
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c0d74807
     question: Which standard is referred to where an installation also has a lightning protection system?
     answers:
@@ -3961,7 +3961,7 @@ questions:
     reference: BS 7671 Reg 541.3
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b4a12b49
     question: For what purposes may the earthing arrangements of an installation be used?
     answers:
@@ -3975,7 +3975,7 @@ questions:
     reference: BS 7671 Reg 542.1.1
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-5a158361
     question: In a TN-S system, where does the installation's main earthing terminal connect to the supply?
     answers:
@@ -3989,7 +3989,7 @@ questions:
     reference: BS 7671 Reg 542.1.2.1
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-afa3bdf3
     question: In a TN-C-S system with protective multiple earthing, who connects the installation's main earthing terminal to the neutral of the source?
     answers:
@@ -4003,7 +4003,7 @@ questions:
     reference: BS 7671 Reg 542.1.2.2
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-2e982cdf
     question: To what is the main earthing terminal connected in a TT system?
     answers:
@@ -4017,7 +4017,7 @@ questions:
     reference: BS 7671 Reg 542.1.2.3
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d34f872d
     question: Which of these must the earthing arrangements be able to do?
     answers:
@@ -4031,7 +4031,7 @@ questions:
     reference: BS 7671 Reg 542.1.3.1
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-36b845fe
     question: What risk must be guarded against in respect of other metallic parts when earthing arrangements are provided?
     answers:
@@ -4045,7 +4045,7 @@ questions:
     reference: BS 7671 Reg 542.1.3.2
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-54fb57f1
     question: Several installations have separate earthing arrangements and share a protective conductor. What is one acceptable arrangement?
     answers:
@@ -4059,7 +4059,7 @@ questions:
     reference: BS 7671 Reg 542.1.3.3
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f406c813
     question: What must the design and construction of an earth electrode allow for?
     answers:
@@ -4073,7 +4073,7 @@ questions:
     reference: BS 7671 Reg 542.2.1
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-cfd4b787
     question: Which of these is a recognised type of earth electrode?
     answers:
@@ -4087,7 +4087,7 @@ questions:
     reference: BS 7671 Reg 542.2.2
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f8502f1e
     question: What must the materials and dimensions of foundation earth electrodes be selected to provide?
     answers:
@@ -4101,7 +4101,7 @@ questions:
     reference: BS 7671 Reg 542.2.3
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-20a6650a
     question: What must the type and depth of an earth electrode prevent from raising its resistance too far?
     answers:
@@ -4115,7 +4115,7 @@ questions:
     reference: BS 7671 Reg 542.2.4
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f1e9911b
     question: Which of these is a condition for using the lead sheath of a cable as an earth electrode?
     answers:
@@ -4129,7 +4129,7 @@ questions:
     reference: BS 7671 Reg 542.2.5
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-e5fcf6ef
     question: Which of these may be used as an earth electrode if precautions are taken against its removal and its use has been considered?
     answers:
@@ -4143,7 +4143,7 @@ questions:
     reference: BS 7671 Reg 542.2.6
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c449e1bf
     question: Which of these must an earth electrode not consist of?
     answers:
@@ -4157,7 +4157,7 @@ questions:
     reference: BS 7671 Reg 542.2.7
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-55a7770a
     question: Which of these is an acceptable way to join the parts of an earth electrode?
     answers:
@@ -4171,7 +4171,7 @@ questions:
     reference: BS 7671 Reg 542.2.8
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-17885396
     question: What is the minimum cross-sectional area of a buried copper earthing conductor with a protective sheath but no protection against mechanical damage?
     answers:
@@ -4185,7 +4185,7 @@ questions:
     reference: BS 7671 Reg 542.3.1
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-03e477a8
     question: What is required of the joint between an earthing conductor and an earth electrode?
     answers:
@@ -4199,7 +4199,7 @@ questions:
     reference: BS 7671 Reg 542.3.2
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c59491ef
     question: Which of these must be connected to the main earthing terminal?
     answers:
@@ -4213,7 +4213,7 @@ questions:
     reference: BS 7671 Reg 542.4.1
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-a2f2f49b
     question: How must the joint be made that lets the earthing conductor be disconnected for measuring earth resistance?
     answers:
@@ -4227,7 +4227,7 @@ questions:
     reference: BS 7671 Reg 542.4.2
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-8bd67214
     question: What is the smallest copper-equivalent size of a protective conductor that is not part of a cable, conduit or trunking and has no mechanical protection?
     answers:
@@ -4241,7 +4241,7 @@ questions:
     reference: BS 7671 Reg 543.1.1
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-66864950
     question: A protective conductor is common to several circuits and is selected from Table 54.7. Which line conductor does its size have to match?
     answers:
@@ -4255,7 +4255,7 @@ questions:
     reference: BS 7671 Reg 543.1.2
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-7cd58e26
     question: Up to what disconnection time does the adiabatic equation for protective conductor size apply?
     answers:
@@ -4269,7 +4269,7 @@ questions:
     reference: BS 7671 Reg 543.1.3
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-12607bbc
     question: Using Table 54.7, what is the minimum size of a copper protective conductor for a 25 mm² copper line conductor?
     answers:
@@ -4283,7 +4283,7 @@ questions:
     reference: BS 7671 Reg 543.1.4
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-502b29ba
     question: Which of these may be used as a protective conductor?
     answers:
@@ -4297,7 +4297,7 @@ questions:
     reference: BS 7671 Reg 543.2.1
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-36a5add3
     question: A metal busbar trunking enclosure is used as a protective conductor. What must it allow at each predetermined tap-off point?
     answers:
@@ -4311,7 +4311,7 @@ questions:
     reference: BS 7671 Reg 543.2.2
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b131d662
     question: Which of these must not be selected as a protective conductor?
     answers:
@@ -4325,7 +4325,7 @@ questions:
     reference: BS 7671 Reg 543.2.3
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-783da4b1
     question: Up to what cross-sectional area must a protective conductor of the single-core, cable-core, common-enclosure or fixed-conductor types be copper?
     answers:
@@ -4339,7 +4339,7 @@ questions:
     reference: BS 7671 Reg 543.2.4
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-259ea059
     question: Which of these may be the protective conductor of its own circuit, if its continuity and cross-sectional area are adequate?
     answers:
@@ -4353,7 +4353,7 @@ questions:
     reference: BS 7671 Reg 543.2.5
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-7b862899
     question: Which of these is a requirement before an extraneous-conductive-part is used as a protective conductor?
     answers:
@@ -4367,7 +4367,7 @@ questions:
     reference: BS 7671 Reg 543.2.6
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-266a0ad3
     question: Conduit forms the protective conductor. How is the earthing terminal of an accessory connected to the earthing terminal of its box?
     answers:
@@ -4381,7 +4381,7 @@ questions:
     reference: BS 7671 Reg 543.2.7
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-828bfb68
     question: How is the circuit protective conductor of a ring final circuit normally run?
     answers:
@@ -4395,7 +4395,7 @@ questions:
     reference: BS 7671 Reg 543.2.9
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-1514b287
     question: Which of these must not act as a PEN conductor?
     answers:
@@ -4409,7 +4409,7 @@ questions:
     reference: BS 7671 Reg 543.2.10
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-005fa583
     question: Against which of these must a protective conductor be suitably protected?
     answers:
@@ -4423,7 +4423,7 @@ questions:
     reference: BS 7671 Reg 543.3.1
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-77867f38
     question: What voltage rating must the covering of a protective conductor of up to 6 mm² have, if it is not part of a multicore cable?
     answers:
@@ -4437,7 +4437,7 @@ questions:
     reference: BS 7671 Reg 543.3.2
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ed8e5a35
     question: Which of these may be inserted in a protective conductor?
     answers:
@@ -4451,7 +4451,7 @@ questions:
     reference: BS 7671 Reg 543.3.3.101
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-daa10b1b
     question: With electrical earth monitoring, what must not be wired in line with the protective conductor?
     answers:
@@ -4465,7 +4465,7 @@ questions:
     reference: BS 7671 Reg 543.3.4
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c2921e31
     question: Which of these may form a protective conductor for other equipment?
     answers:
@@ -4479,7 +4479,7 @@ questions:
     reference: BS 7671 Reg 543.3.5
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-623fd7d0
     question: What must every joint in metallic conduit be?
     answers:
@@ -4493,7 +4493,7 @@ questions:
     reference: BS 7671 Reg 543.3.6
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-3464d30e
     question: When may the later PEN conductor rules in Section 543 be applied?
     answers:
@@ -4507,7 +4507,7 @@ questions:
     reference: BS 7671 Reg 543.4.2
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-620874bc
     question: Once neutral and earth are carried on separate conductors, what must not be done further along the circuit?
     answers:
@@ -4521,7 +4521,7 @@ questions:
     reference: BS 7671 Reg 543.4.3
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-5a426942
     question: How many circuits may share one concentric cable's outer conductor?
     answers:
@@ -4535,7 +4535,7 @@ questions:
     reference: BS 7671 Reg 543.4.4
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0c93aeed
     question: A multicore cable serves several points of one final circuit. What must the outer conductor's conductance at least match?
     answers:
@@ -4549,7 +4549,7 @@ questions:
     reference: BS 7671 Reg 543.4.5
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b93ea880
     question: What must back up the continuity of a concentric cable's outer conductor at a joint, besides sealing and clamping?
     answers:
@@ -4563,7 +4563,7 @@ questions:
     reference: BS 7671 Reg 543.4.6
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-24072ce6
     question: Which of these must not be fitted in a concentric cable's outer conductor?
     answers:
@@ -4577,7 +4577,7 @@ questions:
     reference: BS 7671 Reg 543.4.7
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-bc276ac4
     question: Which cable type is excused from insulating its PEN conductor, when installed as the maker directs?
     answers:
@@ -4591,7 +4591,7 @@ questions:
     reference: BS 7671 Reg 543.4.8
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b9050133
     question: What is the smallest copper conductor allowed as a PEN conductor in a fixed installation, in a cable not subject to flexing and not supplied through an RCD?
     answers:
@@ -4605,7 +4605,7 @@ questions:
     reference: BS 7671 Reg 543.4.201
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-a887b2ee
     question: Where earthing is needed for both protective and functional purposes, which requirements take precedence?
     answers:
@@ -4619,7 +4619,7 @@ questions:
     reference: BS 7671 Reg 543.5.1
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-90d3d39d
     question: Fault protection is by overcurrent device. Where must the protective conductor be?
     answers:
@@ -4633,7 +4633,7 @@ questions:
     reference: BS 7671 Reg 543.6.1
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-26bc9e62
     question: Equipment has a protective conductor current above 10 mA. What is the smallest protective conductor in the flexible cable of a BS EN 60309-2 plug rated above 16 A?
     answers:
@@ -4647,7 +4647,7 @@ questions:
     reference: BS 7671 Reg 543.7.1.202
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-8adf1d0d
     question: For a high integrity protective connection, what is the smallest single copper protective conductor when it is enclosed against mechanical damage?
     answers:
@@ -4661,7 +4661,7 @@ questions:
     reference: BS 7671 Reg 543.7.1.203
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-ab5abf8f
     question: Where must information on circuits with a high protective conductor current be provided?
     answers:
@@ -4675,7 +4675,7 @@ questions:
     reference: BS 7671 Reg 543.7.1.205
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-dc9a554e
     question: Which of these is an acceptable arrangement for a final circuit of socket-outlets with a total protective conductor current above 10 mA?
     answers:
@@ -4689,7 +4689,7 @@ questions:
     reference: BS 7671 Reg 543.7.2.201
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-a4d2ddab
     question: Where PME conditions apply and the supply PEN conductor is 50 mm² copper equivalent, what is the smallest main protective bonding conductor?
     answers:
@@ -4703,7 +4703,7 @@ questions:
     reference: BS 7671 Reg 544.1.1
     difficulty: 2
     tags: [protective-bonding]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-46908c17
     question: How close to the meter outlet union should a main bonding connection to the pipework be, where practicable?
     answers:
@@ -4717,7 +4717,7 @@ questions:
     reference: BS 7671 Reg 544.1.2
     difficulty: 2
     tags: [protective-bonding]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-c6b538c2
     question: What is the smallest size of unprotected supplementary bonding conductor linking two exposed-conductive-parts?
     answers:
@@ -4731,7 +4731,7 @@ questions:
     reference: BS 7671 Reg 544.2.1
     difficulty: 2
     tags: [protective-bonding]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b62d2870
     question: A protected supplementary bonding conductor links an exposed part and an extraneous part. What fraction of the exposed part's protective conductor conductance must it have at least?
     answers:
@@ -4745,7 +4745,7 @@ questions:
     reference: BS 7671 Reg 544.2.2
     difficulty: 2
     tags: [protective-bonding]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-38719520
     question: What is the smallest cross-sectional area of a sheathed supplementary bonding conductor between two extraneous-conductive-parts, where neither is bonded to an exposed part?
     answers:
@@ -4759,7 +4759,7 @@ questions:
     reference: BS 7671 Reg 544.2.3
     difficulty: 2
     tags: [protective-bonding]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-bfaf10bd
     question: Which of these can supply supplementary bonding instead of a bonding conductor?
     answers:
@@ -4773,7 +4773,7 @@ questions:
     reference: BS 7671 Reg 544.2.4
     difficulty: 2
     tags: [protective-bonding]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-fdbf1ff4
     question: A fixed appliance has a short flex from a nearby connection unit with a flex outlet. What counts as its supplementary bonding?
     answers:
@@ -4787,7 +4787,7 @@ questions:
     reference: BS 7671 Reg 544.2.5
     difficulty: 2
     tags: [protective-bonding]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-d473008f
     question: For a generating set above what output, in parallel with the public supply, should the distributor's requirements be found out before connecting?
     answers:
@@ -4801,7 +4801,7 @@ questions:
     reference: BS 7671 Reg 551.1
     difficulty: 2
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-aaa918b7
     question: Which of these is named as a power source for the generating sets considered in Section 551?
     answers:
@@ -4815,7 +4815,7 @@ questions:
     reference: BS 7671 Reg 551.1.1
     difficulty: 1
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-7b566dde
     question: Which of these electrical characteristics of generating set is named in Section 551?
     answers:
@@ -4829,7 +4829,7 @@ questions:
     reference: BS 7671 Reg 551.1.2
     difficulty: 3
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-66e90213
     question: Which of these uses of generating sets is considered in Section 551?
     answers:
@@ -4843,7 +4843,7 @@ questions:
     reference: BS 7671 Reg 551.1.3
     difficulty: 1
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-27170ad5
     question: What must a generating set's operation not impair?
     answers:
@@ -4857,7 +4857,7 @@ questions:
     reference: BS 7671 Reg 551.2.1
     difficulty: 1
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-0135409d
     question: What must the designer assess for every independent source, or group of sources working together?
     answers:
@@ -4871,7 +4871,7 @@ questions:
     reference: BS 7671 Reg 551.2.2
     difficulty: 2
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f369c844
     question: A generating set supplies an installation not connected to the public system. What must happen if the capacity of the set is exceeded?
     answers:
@@ -4885,7 +4885,7 @@ questions:
     reference: BS 7671 Reg 551.2.3
     difficulty: 2
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f9fdd4df
     question: For which sources must provision for isolation be made in an installation with a generating set?
     answers:
@@ -4899,7 +4899,7 @@ questions:
     reference: BS 7671 Reg 551.2.4
     difficulty: 1
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-575f601b
     question: A SELV system is fed from several sources and one source does not meet the source requirements for SELV and PELV. How is the system treated?
     answers:
@@ -4913,7 +4913,7 @@ questions:
     reference: BS 7671 Reg 551.3.1
     difficulty: 2
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-acf8ac29
     question: An extra-low voltage system must keep its supply after the loss of a source. What must each independently operating source be able to supply?
     answers:
@@ -4927,7 +4927,7 @@ questions:
     reference: BS 7671 Reg 551.3.2
     difficulty: 2
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-1773d9c0
     question: Parts of an installation use different earthing arrangements depending on the active source. What might be needed to avoid one affecting the other?
     answers:
@@ -4941,7 +4941,7 @@ questions:
     reference: BS 7671 Reg 551.4.1
     difficulty: 2
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-b22510e0
     question: For which sources must the RCD protection in an installation with a generating set stay effective?
     answers:
@@ -4955,7 +4955,7 @@ questions:
     reference: BS 7671 Reg 551.4.2
     difficulty: 2
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-58e9bc5b
     question: A generator is a switched alternative to a TN public supply. What must automatic disconnection not rely upon?
     answers:
@@ -4969,7 +4969,7 @@ questions:
     reference: BS 7671 Reg 551.4.3.2.1
     difficulty: 2
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-5c4ca788
     question: What is the condition for the resistance R of supplementary bonding on the load side of a static convertor relying on its bypass switch?
     answers:
@@ -4983,7 +4983,7 @@ questions:
     reference: BS 7671 Reg 551.4.3.3.1
     difficulty: 3
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-edbf7194
     question: What must not be impaired by DC currents or filters associated with a static convertor?
     answers:
@@ -4997,7 +4997,7 @@ questions:
     reference: BS 7671 Reg 551.4.3.3.2
     difficulty: 2
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-04bcc5bc
     question: A means of isolation is needed on both sides of a static convertor. Where is it not required?
     answers:
@@ -5011,7 +5011,7 @@ questions:
     reference: BS 7671 Reg 551.4.3.3.3
     difficulty: 3
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-098e5e13
     question: To which generating sets do the extra requirements for automatic disconnection apply?
     answers:
@@ -5025,7 +5025,7 @@ questions:
     reference: BS 7671 Reg 551.4.4
     difficulty: 1
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-5b5b7ef4
     question: How must protective conductors between separate items of equipment be provided for a portable generating set?
     answers:
@@ -5039,7 +5039,7 @@ questions:
     reference: BS 7671 Reg 551.4.4.1
     difficulty: 2
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-f24883dc
     question: What additional protection must every final circuit have where the installation and generating set are not permanently fixed?
     answers:
@@ -5053,7 +5053,7 @@ questions:
     reference: BS 7671 Reg 551.4.4.2
     difficulty: 2
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
   - id: q-fccdfd8a
     question: Where a generating set needs overcurrent protection, where is it placed?
     answers:
@@ -5067,4 +5067,4 @@ questions:
     reference: BS 7671 Reg 551.5.1
     difficulty: 1
     tags: [other-equipment]
-    labels: [claude-draft, "source: A2:2022+A3:2024"]
+    labels: ["source: A2:2022+A3:2024"]
