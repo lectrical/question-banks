@@ -2386,9 +2386,15 @@ questions:
     hint: Look at the start of Section 421.
     explanation: The opening regulation of Section 421 says the **manufacturer's instructions** apply in addition to the Regulations. The other options may be useful, but they are not named there.
     reference: BS 7671 Reg 421.1.1
+    find:
+      keys: [heat and fire]
+      why: Section 421 deals with fire risk from electrical equipment itself, and its opening paragraph sets out what applies alongside the Regulations.
+      not_here: "532"
+      not_here_why: Section 532 is about protective devices that guard against fire, not the general duties for equipment.
+      index: Fire, protection against, fire hazard to adjacent materials
     difficulty: 1
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-090f6202
     question: Fixed equipment may reach a surface temperature that endangers nearby materials. Which of these is an accepted installation method?
     answers:
@@ -2400,9 +2406,15 @@ questions:
     hint: Look at the list of installation methods in Regulation 421.1.2.
     explanation: A support or screen of **low thermal conductance** limits how much heat reaches adjacent material. Equipment may also be placed at a safe distance with room for heat to disperse. Placing it against the material, or using high-conductance material, passes the heat on.
     reference: BS 7671 Reg 421.1.2
+    find:
+      keys: [Fixed equipment, surface temperature]
+      why: Section 421 covers how fixed equipment is installed so that its heat does not endanger nearby materials, and this regulation lists the methods.
+      not_here: "532"
+      not_here_why: Section 532 deals with protective devices against fire, not how heat-producing equipment is mounted.
+      index: Fire, protection against, surface temperature of equipment
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-18f6590b
     question: Which of these is one way to deal with fixed equipment that gives off arcs or sparks in normal service?
     answers:
@@ -2414,9 +2426,15 @@ questions:
     hint: Look at the options listed in Regulation 421.1.3.
     explanation: Totally enclosing the equipment in **arc-resistant material** is one of the listed options, as is screening or spacing it, or complying with its own standard. The other answers belong to neighbouring regulations dealing with other hazards.
     reference: BS 7671 Reg 421.1.3
+    find:
+      keys: [arcs or sparks, Fixed equipment]
+      why: Section 421 is about fire hazards from equipment, and this regulation covers equipment that produces arcs or sparks in normal use.
+      not_here: "532"
+      not_here_why: Section 532 is about devices that detect or limit fire risk, not how arcing equipment is contained.
+      index: Arc-resistant material, use of
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-82dbd2d3
     question: What must be done with fixed equipment that concentrates and focuses heat?
     answers:
@@ -2428,9 +2446,15 @@ questions:
     hint: Look at Regulation 421.1.4.
     explanation: Heat that is focused can bring a dangerous temperature to what it falls on, so the equipment must be placed a **safe distance** from fixed objects and parts of the building in normal conditions.
     reference: BS 7671 Reg 421.1.4
+    find:
+      keys: [focuses heat, Fixed equipment]
+      why: Section 421 covers fire risk from equipment, including equipment whose heat is concentrated on one spot.
+      not_here: "532"
+      not_here_why: Section 532 deals with protective devices against fire, not where heat-focusing equipment may be placed.
+      index: Fire, protection against, fire hazard to fixed object or building element
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-fe3e1dd4
     question: From what quantity of flammable liquid in equipment in one location do the precautions normally apply?
     answers:
@@ -2442,9 +2466,15 @@ questions:
     hint: Look at the notes under Regulation 421.1.5.
     explanation: The notes put the usual threshold at **25 litres**. Below that, it is enough to stop the liquid escaping.
     reference: BS 7671 Reg 421.1.5
+    find:
+      keys: [flammable liquid]
+      why: Section 421 deals with fire risk from equipment, and equipment holding flammable liquid has its own regulation and notes there.
+      not_here: "532"
+      not_here_why: Section 532 is about fire protection devices, not precautions for equipment that contains liquid.
+      index: Flammable liquid, in equipment
     difficulty: 1
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a6a57bdf
     question: Where no product standard exists, what must the materials of an equipment enclosure withstand?
     answers:
@@ -2456,9 +2486,15 @@ questions:
     hint: Look at the second paragraph of Regulation 421.1.6.
     explanation: With no product standard to follow, the enclosure material must cope with the **highest temperature likely in normal use**. Fault temperatures are not the measure here.
     reference: BS 7671 Reg 421.1.6
+    find:
+      keys: [equipment enclosure]
+      why: Section 421 covers fire hazards from equipment, including enclosures made during erection where no product standard applies.
+      not_here: "532"
+      not_here_why: Section 532 is about protective devices against fire, not what an enclosure's materials must withstand.
+      index: Fire, protection against, equipment enclosure constructed during erection
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-24777a2c
     question: What minimum light transmittance is given for cables needing improved fire performance, where Regulations 422.2 to 422.6 do not cover them?
     answers:
@@ -2470,9 +2506,15 @@ questions:
     hint: Look at the last paragraph of Regulation 422.1.
     explanation: Such cables are tested to BS EN 61034-2 and must reach at least **60 %** light transmittance, as well as limiting flame propagation.
     reference: BS 7671 Reg 422.1
+    find:
+      keys: [improved fire performance, cables]
+      why: Section 422 covers locations with a particular fire risk, and its opening regulation sets what equipment and cables must meet there.
+      not_here: "527"
+      not_here_why: Section 527 is about limiting the spread of fire along wiring and through building elements, not how cables are tested for fire performance.
+      index: Fire, protection against, where particular risks
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1472ee59
     question: Which wiring systems are excused from the rule restricting equipment to that needed for the use of a location with a fire risk?
     answers:
@@ -2484,9 +2526,15 @@ questions:
     hint: Look at the opening words of Regulation 422.1.1.
     explanation: The exception is for wiring systems that meet **Regulation 422.3.5**, which covers wiring that passes through the location without supplying it. Regulation 422.3.4 is a different requirement for cables in such locations.
     reference: BS 7671 Reg 422.1.1
+    find:
+      keys: [fire risk, wiring systems]
+      why: Section 422 covers locations with a particular fire risk, and its first regulation limits equipment there and names an exception.
+      not_here: "527"
+      not_here_why: Section 527 is about stopping fire spreading along wiring, not what equipment a risky location may contain.
+      index: Fire, protection against, where particular risks
     difficulty: 3
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-71080812
     question: When are special measures against temperature rise not necessary for equipment?
     answers:
@@ -2498,9 +2546,15 @@ questions:
     hint: Look at the second paragraph of Regulation 422.1.2.
     explanation: Special measures can be left out where the surface temperature is **unlikely to set nearby substances alight**. The voltage, an RCD or an enclosure do not decide the matter.
     reference: BS 7671 Reg 422.1.2
+    find:
+      keys: [temperature rise]
+      why: Section 422 covers locations with a particular fire risk, and this regulation deals with equipment that heats up there.
+      not_here: "532"
+      not_here_why: Section 532 is about protective devices against fire, not when temperature measures are needed.
+      index: Fire, protection against, where particular risks
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-06d15477
     question: How must a temperature cut-out device be reset?
     answers:
@@ -2512,9 +2566,15 @@ questions:
     hint: Look at Regulation 422.1.3.
     explanation: A temperature cut-out must be **manual reset**. If it reset itself, the equipment could heat up again without anyone knowing.
     reference: BS 7671 Reg 422.1.3
+    find:
+      keys: [temperature cut-out]
+      why: Section 422 covers locations with a particular fire risk, and this regulation sets how safeguards against overheating must behave.
+      not_here: "421"
+      not_here_why: Section 421 deals with fire hazards from equipment in general, not the extra rules for risky locations.
+      index: Fire, protection against, where particular risks
     difficulty: 1
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-40d65ec7
     question: Which of these may be installed in a protected escape route?
     answers:
@@ -2526,9 +2586,15 @@ questions:
     hint: Look at the list of permitted items in Regulation 422.2.
     explanation: Socket-outlets provided for **cleaning or maintenance** are allowed, together with essential fire safety systems and general needs lighting. Other power equipment is not.
     reference: BS 7671 Reg 422.2
+    find:
+      keys: [protected escape route]
+      why: Section 422 covers locations with a particular fire risk, and escape routes get their own regulation limiting what may be installed in them.
+      not_here: "527"
+      not_here_why: Section 527 is about stopping fire spreading through wiring and building elements, not what equipment may be in an escape route.
+      index: Escape route (emergency), wiring systems
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6d7413ca
     question: Where no regulation or standard sets a time, what resistance to fire rating must cables supplying safety circuits in protected escape routes have?
     answers:
@@ -2540,9 +2606,15 @@ questions:
     hint: Look at the last paragraph of Regulation 422.2.1.
     explanation: The rating is the time set by regulations or British Standards for the circuit, or **one hour** where there is none.
     reference: BS 7671 Reg 422.2.1
+    find:
+      keys: [protected escape routes, safety circuits]
+      why: Section 422 covers locations with a particular fire risk, and its escape-route rules include how wiring there must withstand fire.
+      not_here: "560"
+      not_here_why: Chapter 56 deals with supplies for safety services in general, while the escape-route wiring rule sits with the fire-risk locations.
+      index: Escape route (emergency), wiring systems
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b727892d
     question: Which of these is exempt from the rules on access and enclosure for switchgear in an escape route?
     answers:
@@ -2554,9 +2626,15 @@ questions:
     hint: Look at the paragraph after Regulation 422.2.2.
     explanation: Items installed to help people leave, such as a **fire alarm call point**, are exempt. Other switchgear in an escape route must be limited to authorized persons and enclosed.
     reference: BS 7671 Reg 422.2.2
+    find:
+      keys: [switchgear, escape route]
+      why: Section 422 covers locations with a particular fire risk, and its escape-route rules control who may reach switchgear there and how it is enclosed.
+      not_here: "537"
+      not_here_why: Section 537 is about choosing and installing switching devices, not extra limits on them in escape routes.
+      index: Escape route (emergency), switchgear and controlgear located in
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-284db052
     question: Which of these is not caught by the ban on equipment containing flammable liquid in protected escape routes?
     answers:
@@ -2568,9 +2646,15 @@ questions:
     hint: Look at the paragraph after Regulation 422.2.3.
     explanation: The ban does not apply to individual **capacitors built into equipment**, such as in a discharge luminaire or motor starter. Equipment that is itself filled with flammable liquid is not permitted.
     reference: BS 7671 Reg 422.2.3
+    find:
+      keys: [flammable liquid, protected escape routes]
+      why: Section 422 covers locations with a particular fire risk, and its escape-route rules restrict equipment that holds flammable liquid.
+      not_here: "421"
+      not_here_why: Section 421 gives general precautions for flammable liquid in equipment, not the limits for escape routes.
+      index: Escape route (emergency), switchgear and controlgear located in
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-96aea483
     question: Which of these is given as an example of a location with BE2 conditions?
     answers:
@@ -2582,9 +2666,14 @@ questions:
     hint: Look at the notes to Regulation 422.3.
     explanation: A **barn** is listed, because dust and fibres build up there. Others given include woodworking facilities, paper mills and textile factories.
     reference: BS 7671 Reg 422.3
+    find:
+      keys: [BE2 conditions]
+      why: Section 422 covers locations with a particular fire risk, and its notes give examples of places where processed or stored materials create that risk.
+      not_here: "522"
+      not_here_why: Section 522 is about how wiring suits its surroundings in general, not the classification of fire-risk locations.
     difficulty: 1
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-932ff307
     question: Unless the manufacturer says otherwise, what is the minimum distance from combustible materials for a 250 W small spotlight?
     answers:
@@ -2596,9 +2685,15 @@ questions:
     hint: Look at the list of ratings in Regulation 422.3.1.
     explanation: A rating over 100 W and up to 300 W needs at least **0.8 m**. The 0.5 m figure is for ratings up to 100 W and the 1.0 m figure for ratings over 300 W up to 500 W.
     reference: BS 7671 Reg 422.3.1
+    find:
+      keys: [combustible materials, spotlight]
+      why: Section 422 covers locations with a particular fire risk, and its rules for stored or processed materials include how far lighting equipment must stand from them.
+      not_here: "559"
+      not_here_why: Section 559 is about choosing and installing luminaires generally, not the clearances in fire-risk locations.
+      index: Spotlight
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-27c31847
     question: What is the maximum temperature for the enclosure of equipment such as a heater in a BE2 location under fault conditions?
     answers:
@@ -2610,9 +2705,14 @@ questions:
     hint: Look at the list of temperatures in Regulation 422.3.2.
     explanation: The limit is **115 °C** under fault conditions. The lower figure, 90 °C, is for normal conditions.
     reference: BS 7671 Reg 422.3.2
+    find:
+      keys: [BE2 location, enclosure]
+      why: Section 422 covers locations with a particular fire risk, and its rules for BE2 locations set limits on equipment temperatures.
+      not_here: "421"
+      not_here_why: Section 421 covers fire hazards from equipment in general, not the temperature limits for fire-risk locations.
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e38f960b
     question: What is the minimum degree of protection for an enclosure of switchgear in a BE2 location where the dust is electrically conductive?
     answers:
@@ -2624,9 +2724,15 @@ questions:
     hint: Look at the second item of Regulation 422.3.3.
     explanation: Conductive dust calls for **IP6X**. IP4X applies generally and IP5X where there is dust that is not conductive.
     reference: BS 7671 Reg 422.3.3
+    find:
+      keys: [BE2 location, switchgear]
+      why: Section 422 covers locations with a particular fire risk, and its BE2 rules set how switchgear enclosures must keep dust out.
+      not_here: "512"
+      not_here_why: Section 512 deals with conditions of use and surroundings in general, not the enclosure rules for fire-risk locations.
+      index: Degree of protection (IP), location with risk of fire, switchgear
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-4d9ed252
     question: Which of these is a situation where the risk of flame propagation along cables can be high?
     answers:
@@ -2638,9 +2744,14 @@ questions:
     hint: Look at the notes to Regulation 422.3.4.
     explanation: A note names **bunched cables and long vertical runs** as cases of high risk. Cables fully embedded in non-combustible material are in fact excused from the basic test.
     reference: BS 7671 Reg 422.3.4
+    find:
+      keys: [flame propagation, cables]
+      why: Section 422 covers locations with a particular fire risk, and its BE2 rules say how cables must resist carrying flame.
+      not_here: "527"
+      not_here_why: Section 527 is about limiting fire spread in wiring generally, not the cable rules for fire-risk locations.
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-586895ec
     question: Which of these must a wiring system passing through a BE2 location without supplying it not have within the location, unless suitably enclosed?
     answers:
@@ -2652,9 +2763,14 @@ questions:
     hint: Look at the list in Regulation 422.3.5.
     explanation: Such a wiring system must have no **connection or joint** in the location, unless it is in an enclosure that does not worsen flame propagation. It must also avoid bare live conductors.
     reference: BS 7671 Reg 422.3.5
+    find:
+      keys: [BE2 location, wiring system]
+      why: Section 422 covers locations with a particular fire risk, and its BE2 rules cover wiring that merely passes through such a place.
+      not_here: "526"
+      not_here_why: Section 526 is about making connections in general, not extra limits for wiring crossing a fire-risk location.
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-af4ed1e9
     question: Which CA code describes a building built largely from wood or similar burnable material?
     answers:
