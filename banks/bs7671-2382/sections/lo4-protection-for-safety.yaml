@@ -792,9 +792,15 @@ questions:
     hint: Look at the earthing of exposed-conductive-parts in the IT system rules.
     explanation: RA x Id must not exceed **50 V** in AC IT systems, where RA is the earth electrode plus protective conductor resistance and Id is the first-fault current.
     reference: BS 7671 Reg 411.6.2
+    find:
+      keys: [IT system, touch voltage]
+      why: Section 411 deals with protection by automatic disconnection, and its IT system rules cover how exposed metalwork is earthed and the condition that keeps touch voltage safe.
+      not_here: "543"
+      not_here_why: Section 543 is about the protective conductors themselves, not the conditions an IT system has to meet.
+      index: IT system, exposed-conductive-parts in
     difficulty: 1
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-266f4079
     question: Which of these may be used as a monitoring or protective device in an IT system?
     answers:
@@ -806,9 +812,15 @@ questions:
     hint: Look at the list of devices given in the IT system rules.
     explanation: The list for IT systems includes insulation monitoring devices, **residual current monitoring devices**, insulation fault location systems, overcurrent protective devices and RCDs. The other three devices are not in that list.
     reference: BS 7671 Reg 411.6.3
+    find:
+      keys: [IT system, monitoring or protective device]
+      why: Section 411 includes a part on IT systems, which lists the kinds of monitoring and protective devices allowed there.
+      not_here: "531"
+      not_here_why: Section 531 is about choosing and installing devices in general, not the list tied to an IT system.
+      index: IT system, exposed-conductive-parts in
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b433acb5
     question: Which device may indicate a first fault in an IT system designed not to disconnect?
     answers:
@@ -820,9 +832,15 @@ questions:
     hint: Look at how a first fault must be signalled in the IT system rules.
     explanation: A first fault is indicated by an **insulation monitoring device** (which may be combined with fault location) or by a residual current monitor. An RCD or overcurrent device would disconnect rather than indicate.
     reference: BS 7671 Reg 411.6.4
+    find:
+      keys: [first fault, IT system]
+      why: Section 411 covers automatic disconnection and has an IT system part that says how a first fault must be signalled when the system is not set up to disconnect.
+      not_here: "531"
+      not_here_why: Section 531 is about picking and fitting disconnecting devices, not how an IT system signals its first fault.
+      index: IT system, first fault in
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5bc14c6d
     question: In the Zs condition for a second fault in an IT system with a non-distributed neutral, which voltage is used?
     answers:
@@ -834,9 +852,15 @@ questions:
     hint: Look at the conditions after the first fault, for exposed-conductive-parts that are collectively earthed.
     explanation: Where the neutral is not distributed, the formula uses U, the **nominal voltage between line conductors**. Uo, the line to neutral voltage, is used only where the neutral or midpoint conductor is distributed.
     reference: BS 7671 Reg 411.6.5
+    find:
+      keys: [IT system, second fault, non-distributed neutral]
+      why: Section 411 deals with automatic disconnection, and its IT system rules set the conditions that apply after a first fault when a second one could follow.
+      not_here: "543"
+      not_here_why: Section 543 covers the protective conductors, not the disconnection conditions for a second fault.
+      index: IT system, neutral distribution in
     difficulty: 3
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-71ad4508
     question: What are the nominal voltage limits of a circuit for which FELV may be used?
     answers:
@@ -848,9 +872,15 @@ questions:
     hint: Look at the general rule for FELV at the start of the FELV regulations.
     explanation: FELV applies where the nominal voltage does not exceed **50 V AC or 120 V DC** but not all the SELV or PELV requirements are met. 110 V is the limit for reduced low voltage, which is a different system.
     reference: BS 7671 Reg 411.7.1
+    find:
+      keys: [FELV, nominal voltage limits]
+      why: Functional extra-low voltage is dealt with inside Section 411, in a part of its own whose opening rule says when the arrangement applies.
+      not_here: "414"
+      not_here_why: Section 414 is about SELV and PELV, which are different systems with stricter conditions than FELV.
+      index: Functional extra-low voltage systems, application of
     difficulty: 1
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a11823f2
     question: Basic insulation providing basic protection in an FELV system must suit which voltage?
     answers:
@@ -862,9 +892,15 @@ questions:
     hint: Look at the basic protection requirements for FELV.
     explanation: The insulation is rated for the **primary side of the source**, not the lower voltage of the FELV circuit itself. Barriers or enclosures to Reg 416.2 are the alternative.
     reference: BS 7671 Reg 411.7.2
+    find:
+      keys: [basic insulation, FELV system]
+      why: Section 411 has a part on FELV, and its basic protection rules say what the insulation has to be suited to.
+      not_here: "416"
+      not_here_why: Section 416 describes basic protection by insulation, barriers and enclosures in general, not the FELV rule.
+      index: Functional extra-low voltage systems, basic protection for
     difficulty: 3
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-32882f91
     question: To what must the exposed-conductive-parts of FELV circuit equipment be connected?
     answers:
@@ -876,9 +912,15 @@ questions:
     hint: Look at the fault protection requirements for FELV.
     explanation: They are joined to the **primary circuit's protective conductor**, provided the primary side is itself protected by automatic disconnection.
     reference: BS 7671 Reg 411.7.3
+    find:
+      keys: [exposed-conductive-parts, FELV circuit]
+      why: Section 411 includes the FELV rules, and its fault protection part says how the exposed metalwork of such equipment is dealt with.
+      not_here: "543"
+      not_here_why: Section 543 covers protective conductors in general, not what FELV equipment is joined to.
+      index: Functional extra-low voltage systems, exposed-conductive-parts of
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b0ce9727
     question: Which of these may be the source of an FELV system?
     answers:
@@ -890,9 +932,15 @@ questions:
     hint: Look at the rules on sources for FELV.
     explanation: The allowed choice is a **transformer giving at least simple separation** of its windings. An autotransformer, potentiometer or semiconductor device gives no such separation, so its output is treated as an extension of the input circuit.
     reference: BS 7671 Reg 411.7.4
+    find:
+      keys: [source, FELV system]
+      why: Section 411 has a part on FELV, and its sources rule lists what may supply such a system.
+      not_here: "414"
+      not_here_why: Section 414 lists the sources allowed for SELV and PELV, which are not the FELV sources.
+      index: Functional extra-low voltage systems, primary circuit of
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8d802dae
     question: Which requirement applies to plugs and socket-outlets of an FELV system?
     answers:
@@ -904,9 +952,15 @@ questions:
     hint: Look at the plugs and socket-outlets requirement for FELV.
     explanation: FELV plugs and socket-outlets need **a protective conductor contact** and must not fit those of any other system used in the same premises.
     reference: BS 7671 Reg 411.7.5
+    find:
+      keys: [plugs, socket-outlets, FELV system]
+      why: Section 411 includes the FELV rules, which end with a part on the plugs and socket-outlets such a system may use.
+      not_here: "414"
+      not_here_why: Section 414 sets the plug and socket rules for SELV and PELV, which differ from the FELV ones.
+      index: Functional extra-low voltage systems, plugs, socket-outlets, etc. of
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-3e0a18fe
     question: When may a reduced low voltage system be used?
     answers:
@@ -918,9 +972,15 @@ questions:
     hint: Look at the general rule that opens the reduced low voltage regulations.
     explanation: Reduced low voltage is for cases where, for functional reasons, **extra-low voltage is impracticable** and SELV or PELV is not required.
     reference: BS 7671 Reg 411.8.1.1
+    find:
+      keys: [reduced low voltage system]
+      why: Reduced low voltage systems are covered in their own part of Section 411, whose opening rule says when one may be used.
+      not_here: "414"
+      not_here_why: Section 414 covers SELV and PELV, which are separate extra-low voltage measures.
+      index: Reduced low voltage system, application
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-435cc319
     question: What is the maximum nominal voltage between lines of a reduced low voltage circuit?
     answers:
@@ -932,9 +992,15 @@ questions:
     hint: Look at the voltage limit in the reduced low voltage regulations.
     explanation: The limit is **110 V AC rms between lines**. 63.5 V and 55 V are the three-phase and single-phase values to an earthed neutral or midpoint, and 50 V is the AC limit for FELV.
     reference: BS 7671 Reg 411.8.1.2
+    find:
+      keys: [reduced low voltage circuit, nominal voltage]
+      why: Section 411 has a part on reduced low voltage systems, and its general rules set the voltage that defines such a circuit.
+      not_here: "414"
+      not_here_why: Section 414 gives the voltage limits for SELV and PELV, which are a different system.
+      index: Reduced low voltage system, application
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-02413fc3
     question: Besides basic insulation, what may provide basic protection in a reduced low voltage system?
     answers:
@@ -946,9 +1012,15 @@ questions:
     hint: Look at the basic protection requirements for reduced low voltage.
     explanation: Basic protection is by basic insulation for the maximum voltage of the system, or by **barriers or enclosures** to Reg 416.2. The other measures are not offered here.
     reference: BS 7671 Reg 411.8.2
+    find:
+      keys: [basic protection, reduced low voltage system]
+      why: Section 411 has a part on reduced low voltage, and its basic protection rules say what may be used besides insulation.
+      not_here: "416"
+      not_here_why: Section 416 describes the basic protection measures in general, not which of them this system offers.
+      index: Reduced low voltage system, application
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-cf72c93a
     question: What is the maximum Zs for a 20 A Type B circuit-breaker in a single-phase reduced low voltage system at 55 V?
     answers:
@@ -960,9 +1032,15 @@ questions:
     hint: Look at the table of Zs values for reduced low voltage, and read the 55 V column for Type B.
     explanation: Table 41.6 gives **0.52 Ω** for a 20 A Type B device at 55 V. 0.60 Ω is the same device at 63.5 V, 0.26 Ω is the Type C or D value at 55 V, and 0.67 Ω is the 20 A fuse value at 55 V.
     reference: BS 7671 Reg 411.8.3
+    find:
+      keys: [maximum Zs, reduced low voltage system]
+      why: Section 411 has a part on reduced low voltage, and its fault protection rules point to a table of loop impedance limits for these systems.
+      not_here: "531"
+      not_here_why: Section 531 is about choosing the devices, and does not hold the loop impedance limits for this system.
+      index: Reduced low voltage system, application
     difficulty: 3
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e61ec4d8
     question: Which of these may supply a reduced low voltage circuit?
     answers:
@@ -974,9 +1052,15 @@ questions:
     hint: Look at the list of sources for reduced low voltage.
     explanation: The permitted sources are a **double-wound isolating transformer**, a motor-generator set with equivalent isolation, or a source independent of other supplies. Devices giving no separation are not on the list.
     reference: BS 7671 Reg 411.8.4.1
+    find:
+      keys: [supply, reduced low voltage circuit]
+      why: Section 411 has a part on reduced low voltage, and its sources rules list what may supply such a circuit.
+      not_here: "414"
+      not_here_why: Section 414 lists the sources for SELV and PELV, not for reduced low voltage.
+      index: Reduced low voltage system, application
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5c7a0e15
     question: What must be connected to Earth on the secondary of a three-phase transformer supplying a reduced low voltage system?
     answers:
@@ -988,9 +1072,15 @@ questions:
     hint: Look at the source requirements for reduced low voltage.
     explanation: It is the **star point** on the secondary side that is earthed. For a single-phase source, the secondary midpoint is earthed instead.
     reference: BS 7671 Reg 411.8.4.2
+    find:
+      keys: [three-phase transformer, reduced low voltage system]
+      why: Section 411 has a part on reduced low voltage, and its sources rules also say how the secondary of the supplying transformer is connected to Earth.
+      not_here: "542"
+      not_here_why: Section 542 is about earthing arrangements and electrodes for the installation, not the source rules of this system.
+      index: Reduced low voltage system, application
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-cdde64c5
     question: Which contact must every plug and socket-outlet of a reduced low voltage system have?
     answers:
@@ -1002,9 +1092,15 @@ questions:
     hint: Look at the circuit requirements for reduced low voltage.
     explanation: Each one needs **a protective conductor contact**, and it must not fit the plugs and sockets of any other system used in the same premises.
     reference: BS 7671 Reg 411.8.5
+    find:
+      keys: [plug and socket-outlet, reduced low voltage system]
+      why: Section 411 has a part on reduced low voltage, and its last rules cover the circuits, including the plugs and socket-outlets used.
+      not_here: "553"
+      not_here_why: Section 553 covers choosing and fitting plugs and socket-outlets in general, not the extra rule for this system.
+      index: Reduced low voltage system, application
     difficulty: 1
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d63029a8
     question: Which type of insulation alone provides both basic and fault protection between live parts and accessible parts?
     answers:
@@ -1016,9 +1112,15 @@ questions:
     hint: Look at how the double or reinforced insulation measure is defined.
     explanation: "**Reinforced insulation** gives both. In the other arrangement, basic insulation gives basic protection and supplementary insulation gives fault protection."
     reference: BS 7671 Reg 412.1.1
+    find:
+      keys: [basic and fault protection, insulation]
+      why: Section 412 deals with double or reinforced insulation as a protective measure, and its opening rule describes how the measure is built up.
+      not_here: "416"
+      not_here_why: Section 416 covers basic protection by insulation and barriers, not this measure that gives both kinds of protection.
+      index: Double or reinforced insulation, description of protective measure
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d62eb8e4
     question: What must be verified before double insulation is used as the sole protective measure for a circuit?
     answers:
@@ -1030,9 +1132,15 @@ questions:
     hint: Look at the conditions for using double or reinforced insulation on its own.
     explanation: As a sole measure it depends on **effective measures such as supervision** so nothing can be changed to reduce its effect. The other options are not conditions of this measure.
     reference: BS 7671 Reg 412.1.2
+    find:
+      keys: [double insulation, sole protective measure]
+      why: Section 412 deals with double or reinforced insulation, and its general part sets the conditions for relying on it alone.
+      not_here: "411"
+      not_here_why: Section 411 covers automatic disconnection, whose conditions such as bonding and RCDs do not apply to this measure.
+      index: Double or reinforced insulation, application of
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5f086433
     question: Which type of equipment can be used for double or reinforced insulation protection without any insulation added on site?
     answers:
@@ -1044,9 +1152,15 @@ questions:
     hint: Look at Regulation 412.2.1.1 under the equipment requirements for double or reinforced insulation.
     explanation: Equipment that is already **Class II** is accepted as it is, as is equipment its product standard declares equivalent, such as assemblies with total insulation. Either kind must have passed type tests and carry the markings its standards require.
     reference: BS 7671 Reg 412.2.1.1
+    find:
+      keys: [double or reinforced insulation, type of equipment]
+      why: Section 412 covers double or reinforced insulation, and its equipment rules list the kinds of equipment accepted as they come.
+      not_here: "416"
+      not_here_why: Section 416 deals with insulation, barriers and enclosures added as basic protection, not equipment types for this measure.
+      index: Double insulation, of equipment
     difficulty: 1
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-afcfd549
     question: Which insulation must be applied while erecting the installation to equipment that has basic insulation only?
     answers:
@@ -1058,9 +1172,15 @@ questions:
     hint: Look at Regulation 412.2.1.2, then compare it with the next regulation.
     explanation: Basic insulation alone is not enough, so **supplementary insulation** is added during erection to reach a level of safety equal to Class II equipment. Reinforced insulation is the answer for equipment with uninsulated live parts instead (Reg 412.2.1.3).
     reference: BS 7671 Reg 412.2.1.2
+    find:
+      keys: [erecting the installation, basic insulation only]
+      why: Section 412 covers double or reinforced insulation, and its equipment rules say what must be added on site to equipment that is not already suitable.
+      not_here: "416"
+      not_here_why: Section 416 covers basic protection by insulation, not the extra insulation added to build up this measure.
+      index: Supplementary insulation, applied during erection
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8657c1f4
     question: Which insulation is applied during erection to equipment that has uninsulated live parts, where its construction prevents double insulation?
     answers:
