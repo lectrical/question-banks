@@ -2782,9 +2782,15 @@ questions:
     hint: Look at the note to Regulation 422.4, and at Appendix 5 for the codes.
     explanation: The extra requirements of 422.4 apply where **CA2** conditions exist, meaning a building built largely from wood or similar burnable material. CB2 is about the spread of fire and is dealt with by Regulation 422.5.
     reference: BS 7671 Reg 422.4
+    find:
+      keys: [CA code, building, wood]
+      why: Section 422 deals with locations where fire is a particular risk, and its rules for combustible building materials are tied to the external-influence codes.
+      not_here: "527"
+      not_here_why: Section 527 is about sealing wiring where it passes through fire barriers, not about which kinds of building need extra precautions.
+      index: Building materials, fire hazard from equipment
     difficulty: 1
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c560af32
     question: What is the minimum degree of protection for boxes and enclosures in a prefabricated hollow wall that is liable to be drilled during erection?
     answers:
@@ -2796,9 +2802,15 @@ questions:
     hint: Look at Regulation 422.4.1, in the group on fire precautions.
     explanation: Boxes and enclosures with a pre-installed wiring system in such a wall need at least **IP3X**. The higher figures are not what this regulation asks for.
     reference: BS 7671 Reg 422.4.1
+    find:
+      keys: [boxes and enclosures, prefabricated hollow wall]
+      why: Section 422 deals with fire risk in buildings made of combustible material, which includes walls that are drilled or built up on site.
+      not_here: "522"
+      not_here_why: Section 522 is about how wiring suits its surroundings in general, not the extra fire precautions for combustible construction.
+      index: Building materials, fire hazard from equipment
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-968f36d4
     question: What is the minimum distance from combustible materials for a 250 W small spotlight, unless the manufacturer recommends otherwise?
     answers:
@@ -2810,9 +2822,15 @@ questions:
     hint: Look at the list of ratings in Regulation 422.4.2.
     explanation: A rating over 100 W and up to 300 W falls in the middle band, which needs **0.8 m**. Up to 100 W needs less, and over 300 W up to 500 W needs more.
     reference: BS 7671 Reg 422.4.2
+    find:
+      keys: [spotlight, combustible materials]
+      why: Section 422 covers installations near combustible materials, including how far lamps and projectors must be kept from them.
+      not_here: "559"
+      not_here_why: Section 559 is about choosing and fixing luminaires in general, not the clearances needed from burnable surfaces.
+      index: Projector, minimum distance of, from combustible material
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-084527ac
     question: Equipment such as a distribution board on or in a combustible wall must comply with the relevant standard for which of these?
     answers:
@@ -2824,9 +2842,15 @@ questions:
     hint: Look at Regulation 422.4.201.
     explanation: Equipment installed on or in a combustible wall must meet the relevant standard for **enclosure temperature rise**, so that the wall is not heated enough to ignite.
     reference: BS 7671 Reg 422.4.201
+    find:
+      keys: [distribution board, combustible wall]
+      why: Section 422 sets extra rules for equipment fixed on or in walls made of burnable material, to stop the wall being heated to ignition.
+      not_here: "421"
+      not_here_why: Section 421 is about fire caused by equipment in general, not the extra rules for combustible walls.
+      index: Building materials, fire hazard from equipment
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-627d2023
     question: Equipment that fails the enclosure temperature rise requirement is enclosed in non-flammable material. What must be taken into account?
     answers:
@@ -2838,9 +2862,15 @@ questions:
     hint: Look at Regulation 422.4.202, just after the one about enclosure temperature rise.
     explanation: The non-flammable enclosure can trap heat, so the designer must allow for its effect on **heat dissipation** from the equipment.
     reference: BS 7671 Reg 422.4.202
+    find:
+      keys: [enclosure temperature rise, non-flammable material]
+      why: Section 422 follows its rule on enclosure temperature with a further rule on what to allow for when equipment is boxed in to meet it.
+      not_here: "421"
+      not_here_why: Section 421 gives general rules on fire from equipment, not the extra conditions for combustible walls.
+      index: Building materials, fire hazard from equipment
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b0abb5bf
     question: Which standard must cables comply with in a location where CA2 conditions exist?
     answers:
@@ -2852,9 +2882,15 @@ questions:
     hint: Look at Regulation 422.4.203.
     explanation: Cables must comply with **BS EN 60332-1-2**. The BS EN 60332-3 series is called for in Regulation 422.5 where the risk of flame propagation is high. The other two relate to conduit and trunking.
     reference: BS 7671 Reg 422.4.203
+    find:
+      keys: [cables, CA2 conditions]
+      why: Section 422 lists which standards the wiring must meet in locations with combustible construction, cables first.
+      not_here: "521"
+      not_here_why: Section 521 is about the types of wiring system allowed, not the fire-test standards for combustible surroundings.
+      index: Building materials, fire hazard from equipment
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0788eabd
     question: Which standard must conduit systems be in accordance with where CA2 conditions exist?
     answers:
@@ -2866,9 +2902,15 @@ questions:
     hint: Look at Regulation 422.4.204.
     explanation: Conduit systems follow **BS EN 61386-1**, and trunking follows BS EN 50085-1. BS EN 60332-1-2 is the cable standard of the previous regulation.
     reference: BS 7671 Reg 422.4.204
+    find:
+      keys: [conduit systems, CA2 conditions]
+      why: Section 422 gives separate standards for each kind of wiring enclosure in combustible construction, and conduit has its own item.
+      not_here: "521"
+      not_here_why: Section 521 is about the types of wiring system allowed, not the product standards for combustible surroundings.
+      index: Building materials, fire hazard from equipment
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-897d6bf6
     question: Which standard must a cable meet in a CB2 location when flame spread is a high risk?
     answers:
@@ -2880,9 +2922,15 @@ questions:
     hint: Look at Regulation 422.5, in the group on fire precautions.
     explanation: In CB2 locations, where the building shape or ventilation helps fire to spread, a cable at high risk of flame propagation must meet the **BS EN 60332-3 series**. BS EN 60332-1-2 is the cable standard for CA2 locations.
     reference: BS 7671 Reg 422.5
+    find:
+      keys: [CB2 location, flame spread]
+      why: Section 422 also covers structures that help fire to travel, and sets what cables must withstand there.
+      not_here: "527"
+      not_here_why: Section 527 is about sealing wiring at fire barriers, not the fire-test standard a cable must meet.
+      index: Building materials, fire hazard from equipment
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-059d7e32
     question: Which of these structures needs precautions so that the installation does not help to spread a fire?
     answers:
@@ -2894,9 +2942,15 @@ questions:
     hint: Look at Regulation 422.5.1, and the note to Regulation 422.5.
     explanation: A structure whose shape and size help fire to spread, for example by a chimney effect, needs precautions so that the installation does not **propagate fire**. The other three are covered by the CA2 regulations in 422.4.
     reference: BS 7671 Reg 422.5.1
+    find:
+      keys: [spread a fire, structures]
+      why: Section 422 deals with places where fire is a particular risk, including the kinds of structure whose shape helps a fire to travel.
+      not_here: "527"
+      not_here_why: Section 527 is about sealing and fire barriers in the wiring itself, not which structures need precautions.
+      index: Building materials, fire hazard from equipment
     difficulty: 3
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ae4aac7d
     question: What is the maximum temperature under normal load for an accessible non-metallic hand-held part within arm's reach?
     answers:
@@ -2908,9 +2962,14 @@ questions:
     hint: Look at Table 42.1.
     explanation: Table 42.1 gives **65 °C** for a non-metallic hand-held part. Metallic hand-held parts are limited to 55 °C, and parts that are touched but not held have higher limits.
     reference: BS 7671 Reg 423.1
+    find:
+      keys: [hand-held part, arm's reach, normal load]
+      why: Section 423 deals with protection against burns, and sets limits on the temperature of parts people can touch.
+      not_here: "421"
+      not_here_why: Section 421 is about fire caused by equipment, not the surface temperatures that could burn someone.
     difficulty: 1
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-78b4c90d
     question: In Chapter 43, disconnection does not necessarily mean which of these?
     answers:
@@ -2922,9 +2981,15 @@ questions:
     hint: Look at the notes to Regulation 430.1.
     explanation: A note to the scope says that disconnection in this chapter does not necessarily mean **isolation**.
     reference: BS 7671 Reg 430.1
+    find:
+      keys: [Chapter 43, disconnection]
+      why: Section 430 opens Chapter 43 and sets out what the chapter covers, with notes on how its words are used.
+      not_here: "46"
+      not_here_why: Chapter 46 deals with isolation and switching as separate jobs, not with what the overcurrent chapter means by disconnection.
+      index: Overcurrent, protection against
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-32560d5e
     question: The protection against overload current and fault current must be coordinated in accordance with which Section?
     answers:
@@ -2936,9 +3001,15 @@ questions:
     hint: Look at Regulation 430.3, and at the list of sections in Chapter 43.
     explanation: Coordination of the two kinds of protection is the subject of **Section 435**. Section 433 covers overload, Section 434 covers fault current and Section 436 covers limiting overcurrent by the supply.
     reference: BS 7671 Reg 430.3
+    find:
+      keys: [overload current, fault current, coordinated]
+      why: Section 430 gives the general requirement for Chapter 43 and points on to the section that deals with each part of it.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing the protective devices, not which part of the chapter handles their coordination.
+      index: Overcurrent, protection against, basic requirement
     difficulty: 1
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-be40692d
     question: When overcurrent is detected in one line conductor, what must the detection cause as a minimum?
     answers:
@@ -2950,9 +3021,15 @@ questions:
     hint: Look at Regulation 431.1.1.
     explanation: Detection must disconnect the line conductor in which the overcurrent is found. The others need not be disconnected unless disconnecting just one could cause damage or danger, as with a three-phase motor.
     reference: BS 7671 Reg 431.1.1
+    find:
+      keys: [overcurrent, line conductor]
+      why: Section 431 deals with detecting overcurrent in the line and neutral conductors and what the detection must do.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing the protective devices, not what detection in each conductor must cause.
+      index: Overcurrent detection, line conductors
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-4b133d3d
     question: In a TN or TT circuit between line conductors with no distributed neutral, overcurrent detection may be left out of one line conductor if what is provided?
     answers:
@@ -2964,9 +3041,15 @@ questions:
     hint: Look at the two conditions in Regulation 431.1.2.
     explanation: "One condition is differential protection, in the circuit or on the supply side, that detects unbalanced loads and disconnects **all the line conductors**. The other concerns the neutral: none may be taken from an artificial neutral point on the load side of that device."
     reference: BS 7671 Reg 431.1.2
+    find:
+      keys: [TN or TT, overcurrent detection, line conductors]
+      why: Section 431 deals with overcurrent detection in the line conductors, including the cases where one may be left without it.
+      not_here: "531"
+      not_here_why: Section 531 is about the devices that do the disconnecting, not where detection must be fitted.
+      index: Overcurrent detection, line conductors
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2adf920b
     question: In a TN or TT system, when need overcurrent detection not be provided for the neutral conductor?
     answers:
@@ -2978,9 +3061,15 @@ questions:
     hint: Look at the second item of Regulation 431.2.1.
     explanation: Detection can be left out when the neutral is **at least as large as the line conductors** and its current is not expected to exceed theirs. A smaller neutral needs its own detection, and a neutral expected to carry more current is dealt with by Regulation 431.2.3.
     reference: BS 7671 Reg 431.2.1
+    find:
+      keys: [TN or TT, neutral conductor, overcurrent detection]
+      why: Section 431 deals with protecting the neutral conductor, with separate rules for each type of system.
+      not_here: "523"
+      not_here_why: Section 523 is about how much current a cable can carry, not when the neutral needs detection.
+      index: Overcurrent, protection against, neutral conductor, TN or TT
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7f7fb95e
     question: In an IT system, an RCD protecting a circuit with a distributed neutral must have a rated residual operating current not exceeding what multiple of the neutral's current-carrying capacity?
     answers:
@@ -2992,9 +3081,15 @@ questions:
     hint: Look at the third option in Regulation 431.2.2.
     explanation: The limit on the RCD's rated residual operating current is **0.2 times** the neutral's capacity. It must also disconnect all the live conductors of that circuit, including the neutral.
     reference: BS 7671 Reg 431.2.2
+    find:
+      keys: [IT system, distributed neutral, RCD]
+      why: Section 431 deals with protecting the neutral conductor, and has its own rule for IT systems.
+      not_here: "531"
+      not_here_why: Section 531 is about choosing and fitting RCDs, not the rule for protecting the neutral in an IT system.
+      index: Overcurrent detection, neutral conductor, IT systems
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-49c73505
     question: Which of these means overcurrent detection must be provided for the neutral conductor of a polyphase circuit?
     answers:
@@ -3006,9 +3101,15 @@ questions:
     hint: Look at Regulation 431.2.3, headed with a kind of current.
     explanation: Where **harmonic currents** could push the neutral current above the neutral's current-carrying capacity, detection is needed. The line conductors must be disconnected; the neutral need not be.
     reference: BS 7671 Reg 431.2.3
+    find:
+      keys: [neutral conductor, polyphase circuit]
+      why: Section 431 deals with protecting the neutral conductor, including a rule for when the current it carries can exceed what is expected.
+      not_here: "523"
+      not_here_why: Section 523 is about the current-carrying capacity of cables and how harmonics change it, not when the neutral needs detection.
+      index: Harmonic currents, neutral conductors
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ca81e117
     question: When a switch in the neutral conductor reconnects the circuit, when must the neutral be made?
     answers:
@@ -3020,9 +3121,14 @@ questions:
     hint: Look at Regulation 431.3.
     explanation: On reconnection the neutral must make **together with, or ahead of,** the line conductors. On disconnection it must not break before them.
     reference: BS 7671 Reg 431.3
+    find:
+      keys: [switch, neutral conductor, reconnects]
+      why: Section 431 ends with the order in which the neutral and line conductors must be connected and disconnected.
+      not_here: "537"
+      not_here_why: Section 537 is about which switching devices to use and how to install them, not the order they act in.
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8ba299be
     question: A device giving both overload and fault protection must be able to break, and for a circuit-breaker make, up to which current?
     answers:
@@ -3034,9 +3140,14 @@ questions:
     hint: Look at Regulation 432.1.
     explanation: The device must handle any overcurrent up to the **maximum prospective fault current wherever it is installed**, apart from the case allowed by Regulation 434.5.1.
     reference: BS 7671 Reg 432.1
+    find:
+      keys: [overload and fault protection, circuit-breaker]
+      why: Section 432 sorts protective devices by the job they do, and starts with those that give both kinds of protection.
+      not_here: "434"
+      not_here_why: Section 434 covers fault current protection in general, not the requirements for a device that does both jobs.
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a32f7484
     question: What type of characteristic does a device giving overload protection only generally have?
     answers:
@@ -3048,9 +3159,15 @@ questions:
     hint: Look at Regulation 432.2.
     explanation: Such a device is generally **inverse time-lag**, and its breaking capacity for short-circuits can be lower than the maximum prospective fault current there. A short-circuit release is a fault-current device (Regulation 432.3).
     reference: BS 7671 Reg 432.2
+    find:
+      keys: [overload protection only, characteristic]
+      why: Section 432 sorts protective devices by the job they do, and has a rule for devices that give overload protection alone.
+      not_here: "433"
+      not_here_why: Section 433 covers how overload protection is applied to a circuit, not what kind of device gives it.
+      index: Breaking capacity, overload protective devices
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-42e223bf
     question: Which of these may be used as a device giving protection against fault current only?
     answers:
