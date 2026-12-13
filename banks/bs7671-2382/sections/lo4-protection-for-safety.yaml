@@ -1990,9 +1990,15 @@ questions:
     hint: Look at Section 418 and the section it points to.
     explanation: Every item of equipment there must meet one of the basic protection provisions set out in **Section 416**.
     reference: BS 7671 Reg 418.1.1
+    find:
+      keys: [non-conducting location, basic protection]
+      why: Section 418 deals with the other protective measures, including the non-conducting location, and its opening regulation points you on to where equipment's basic protection is set out.
+      not_here: "411"
+      not_here_why: Section 411 is about protection by automatic disconnection, which is a different measure from this one.
+      index: Non-conducting location, protection by
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-aaab4497
     question: When may protection by earth-free local equipotential bonding be used?
     answers:
@@ -2004,9 +2010,15 @@ questions:
     hint: Look at the opening regulation of the earth-free local equipotential bonding section in Section 418.
     explanation: This measure is kept for **special circumstances**. It is not a general-purpose choice for ordinary circuits or locations.
     reference: BS 7671 Reg 418.2
+    find:
+      keys: [earth-free local equipotential bonding]
+      why: Section 418 covers earth-free local equipotential bonding as one of the other protective measures, and the opening regulation of its part on this measure says when it suits.
+      not_here: "415"
+      not_here_why: Section 415 is about supplementary bonding in ordinary earthed installations, not this earth-free measure.
+      index: Earth-free local equipotential bonding, protection by
     difficulty: 1
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b86a131f
     question: Equipment in an earth-free equipotential location must meet one of the basic protection provisions in which Section?
     answers:
@@ -2018,9 +2030,15 @@ questions:
     hint: Look at the first numbered regulation under earth-free local equipotential bonding in Section 418.
     explanation: Basic protection for the equipment is dealt with in **Section 416**. The other sections cover fault protection or other measures.
     reference: BS 7671 Reg 418.2.1
+    find:
+      keys: [earth-free equipotential location, basic protection]
+      why: Section 418 deals with the earth-free location, and the first numbered regulation of that part points you on to where equipment's basic protection is set out.
+      not_here: "411"
+      not_here_why: Section 411 is about protection by automatic disconnection, not about this location.
+      index: Earth-free local equipotential bonding, protection by
     difficulty: 1
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-808b5240
     question: In an earth-free equipotential location, what must the protective bonding conductors interconnect?
     answers:
@@ -2032,9 +2050,15 @@ questions:
     hint: Look at Regulation 418.2.2.
     explanation: The bonding must tie together all the exposed and extraneous conductive parts a person could touch at the same time, so no dangerous voltage can appear between them.
     reference: BS 7671 Reg 418.2.2
+    find:
+      keys: [earth-free equipotential location, protective bonding conductors]
+      why: Section 418 sets out the requirements for the earth-free location, including what its bonding has to tie together.
+      not_here: "544"
+      not_here_why: Section 544 is about selecting and sizing bonding conductors, not about what this particular location's bonding must join.
+      index: Earth-free local equipotential bonding, protection by
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-747d91d3
     question: Where the earth-free requirement for local bonding conductors cannot be met, which protective measure applies?
     answers:
@@ -2046,9 +2070,15 @@ questions:
     hint: Look at the note under Regulation 418.2.3, which points to another Section.
     explanation: If the bonding conductors cannot be kept free of contact with Earth, the note directs you to **automatic disconnection of supply** under Section 411.
     reference: BS 7671 Reg 418.2.3
+    find:
+      keys: [earth-free requirement, local bonding conductors]
+      why: Section 418 covers the earth-free bonding measure, and a note to its regulation on contact with Earth says what to do when the requirement fails.
+      not_here: "415"
+      not_here_why: Section 415 sounds right because it concerns bonding, but it is not where this fallback is pointed.
+      index: Earth-free local equipotential bonding, protection by
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-29c22747
     question: What must precautions at the entrance to an earth-free equipotential location protect persons from?
     answers:
@@ -2060,9 +2090,15 @@ questions:
     hint: Look at Regulation 418.2.4, which mentions the floor.
     explanation: A person stepping in could meet a **dangerous potential difference**, for example a conductive floor that is isolated from Earth but joined to the bonding conductors.
     reference: BS 7671 Reg 418.2.4
+    find:
+      keys: [earth-free equipotential location, entrance]
+      why: Section 418 deals with the earth-free location, and one of its regulations covers what must be done for people coming in.
+      not_here: "411"
+      not_here_why: Section 411 deals with disconnecting the supply on a fault, not with the hazards of entering this kind of location.
+      index: Earth-free local equipotential bonding, protection by
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-03c6bd8c
     question: Where must the warning notice for an earth-free equipotential location be fixed?
     answers:
@@ -2074,9 +2110,15 @@ questions:
     hint: Look at the last regulation under earth-free local equipotential bonding in Section 418.
     explanation: The notice must be in a prominent position beside **every point of access** to the location, so anyone entering sees it.
     reference: BS 7671 Reg 418.2.5
+    find:
+      keys: [warning notice, earth-free equipotential location]
+      why: Section 418 gives the extra requirements for the earth-free location, and the last of them is about its notice.
+      not_here: "514"
+      not_here_why: Section 514 covers the general rules for notices and marking, but this measure's own section says where its notice goes.
+      index: Earth-free local equipotential bonding, protection by
     difficulty: 1
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-32049f9a
     question: When is a warning notice required at the access points of a location using electrical separation?
     answers:
@@ -2088,9 +2130,15 @@ questions:
     hint: Look at the opening regulation of the electrical separation section in Section 418.
     explanation: The notice is needed where the measure feeds **more than one item** of equipment from a single source.
     reference: BS 7671 Reg 418.3
+    find:
+      keys: [warning notice, electrical separation]
+      why: Section 418 has its own part on electrical separation for a supply to several items, and its opening regulation says when a notice is needed.
+      not_here: "413"
+      not_here_why: Section 413 describes electrical separation as a measure, but the extra rules for supplying more than one item are in the later section.
+      index: Electrical separation, protection by
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-48e84a91
     question: Equipment in a separated circuit supplying more than one item must meet one of the basic protection provisions in which Section?
     answers:
@@ -2102,9 +2150,15 @@ questions:
     hint: Look at the first numbered regulation under electrical separation for more than one item in Section 418.
     explanation: Basic protection is covered by **Section 416**. Section 413 is the fault protection measure of electrical separation itself.
     reference: BS 7671 Reg 418.3.1
+    find:
+      keys: [separated circuit, basic protection]
+      why: Section 418 covers electrical separation for a supply to several items, and its first numbered regulation points you on to where equipment's basic protection is set out.
+      not_here: "413"
+      not_here_why: Section 413 is the measure of electrical separation itself, not the place that names the basic protection provisions for equipment.
+      index: Electrical separation, protection by
     difficulty: 1
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d482a484
     question: Electrical separation for more than one item of equipment must meet Section 413 except which regulation?
     answers:
@@ -2116,9 +2170,15 @@ questions:
     hint: Look at Regulation 418.3.2, which also lists the 418.3 requirements that apply.
     explanation: Everything in Section 413 applies **except 413.1.2**, and 418.3.3 to 418.3.8 are added.
     reference: BS 7671 Reg 418.3.2
+    find:
+      keys: [Electrical separation, more than one item]
+      why: Section 418 explains how electrical separation for several items is built from another section's rules plus extra ones of its own, and says which are left out.
+      not_here: "413"
+      not_here_why: Section 413 holds the general rules, but it does not list which of them are set aside when several items are supplied.
+      index: Electrical separation, protection by
     difficulty: 3
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e240cb7c
     question: What must precautions for a separated circuit protect it from?
     answers:
@@ -2130,9 +2190,15 @@ questions:
     hint: Look at Regulation 418.3.3.
     explanation: The separated circuit has to be protected against **damage and insulation failure**, since its protection depends on staying isolated.
     reference: BS 7671 Reg 418.3.3
+    find:
+      keys: [separated circuit, precautions]
+      why: Section 418 sets the added requirements for a separated circuit supplying several items, including what must be guarded against.
+      not_here: "413"
+      not_here_why: Section 413 covers electrical separation in general, but the extra precautions for several items are in the later section.
+      index: Electrical separation, protection by
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-03e47027
     question: How must the exposed-conductive-parts of a separated circuit be connected together?
     answers:
@@ -2144,9 +2210,15 @@ questions:
     hint: Look at Regulation 418.3.4 and its note.
     explanation: The bonding conductors are **insulated and not earthed**, and they must not link to the protective conductor or exposed parts of other circuits, or to extraneous-conductive-parts.
     reference: BS 7671 Reg 418.3.4
+    find:
+      keys: [exposed-conductive-parts, separated circuit]
+      why: Section 418 deals with how the exposed metalwork of a separated circuit supplying several items is tied together.
+      not_here: "544"
+      not_here_why: Section 544 is about ordinary protective bonding conductors, which work differently from the bonding in a separated circuit.
+      index: Electrical separation, protection by, bonding of equipment
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2a34c980
     question: In a separated circuit, to what must the protective conductor contact of each socket-outlet be connected?
     answers:
@@ -2158,9 +2230,15 @@ questions:
     hint: Look at Regulation 418.3.5, which refers back to 418.3.4.
     explanation: Each socket-outlet has a protective conductor contact joined to the **bonding system of the separated circuit**, not to Earth.
     reference: BS 7671 Reg 418.3.5
+    find:
+      keys: [separated circuit, socket-outlet]
+      why: Section 418 deals with how socket-outlets are arranged on a separated circuit supplying several items.
+      not_here: "411"
+      not_here_why: Section 411 is about earthed protection by automatic disconnection, where the protective contact is treated differently.
+      index: Electrical separation, protection by, socket-outlets for
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f616c518
     question: In a separated circuit, which flexible cable need not include a protective conductor for bonding?
     answers:
@@ -2172,9 +2250,15 @@ questions:
     hint: Look at Regulation 418.3.6 for the exception.
     explanation: Flexible cables must carry a protective conductor used for bonding, but equipment with **double or reinforced insulation** is the exception.
     reference: BS 7671 Reg 418.3.6
+    find:
+      keys: [flexible cable, separated circuit]
+      why: Section 418 covers flexible cables in a separated circuit supplying several items, including when an exception applies.
+      not_here: "543"
+      not_here_why: Section 543 is about protective conductors in general, not the special arrangements for this circuit.
+      index: Electrical separation, protection by, flexible cables for
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7c3a019b
     question: In a separated circuit, two faults affect exposed-conductive-parts fed by conductors of different polarity. Disconnection must meet the times in which table?
     answers:
@@ -2186,9 +2270,15 @@ questions:
     hint: Look at Regulation 418.3.7 for the table it names.
     explanation: A protective device must disconnect the supply within a time conforming with **Table 41.1**.
     reference: BS 7671 Reg 418.3.7
+    find:
+      keys: [separated circuit, two faults]
+      why: Section 418 covers the double-fault case for a separated circuit supplying several items, and says how quickly the supply must then be disconnected.
+      not_here: "413"
+      not_here_why: Section 413 describes electrical separation generally, but it does not deal with this double-fault case for several items.
+      index: Electrical separation, protection by, disconnection where two faults occur
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b6c76343
     question: What is the maximum product of nominal voltage and wiring length for a separated circuit supplying more than one item?
     answers:
@@ -2200,9 +2290,15 @@ questions:
     hint: Look at Regulation 418.3.8.
     explanation: The voltage in volts multiplied by the length in metres must not exceed **100 000 Vm**. The wiring length itself also has a separate limit of 500 m, which is not the product limit.
     reference: BS 7671 Reg 418.3.8
+    find:
+      keys: [separated circuit, nominal voltage]
+      why: Section 418 ends its electrical separation rules for several items with a limit on the size of the circuit.
+      not_here: "413"
+      not_here_why: Section 413 limits the voltage of a separated circuit, but the limit involving wiring length for several items is in the later section.
+      index: Electrical separation, protection by
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-43c1c47b
     question: Regulations 419.2 and 419.3 apply where automatic disconnection is not feasible because of which circumstance?
     answers:
@@ -2214,9 +2310,14 @@ questions:
     hint: Look at Regulation 419.1, which gives two circumstances.
     explanation: One of the two circumstances is electronic equipment whose **short-circuit current is limited**. The other is where a protective device cannot achieve the required disconnection times.
     reference: BS 7671 Reg 419.1
+    find:
+      keys: [automatic disconnection, not feasible]
+      why: Section 419 is the short section on what applies when automatic disconnection is not practicable, and its opening regulation sets out when that is.
+      not_here: "411"
+      not_here_why: Section 411 is the ordinary automatic disconnection measure, so it does not say what happens when that measure cannot be used.
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2346b8e5
     question: Where automatic disconnection is not feasible, to what must a power electronic convertor reduce its output voltage on a fault to Earth?
     answers:
@@ -2228,9 +2329,14 @@ questions:
     hint: Look at Regulation 419.2.
     explanation: The output must fall to a ceiling of **50 V AC or 120 V DC** within the time that applies from Regulations 411.3.2.2 to 411.3.2.4. Do not swap the AC and DC figures.
     reference: BS 7671 Reg 419.2
+    find:
+      keys: [power electronic convertor, fault to Earth]
+      why: Section 419 deals with cases where automatic disconnection is not practicable, and its second regulation covers installations with power electronic convertors.
+      not_here: "411"
+      not_here_why: Section 411 deals with disconnecting the supply, whereas here the source itself must act on a fault.
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-fcc050f7
     question: Where automatic disconnection cannot be achieved in time and 419.2 does not apply, what must be provided?
     answers:
@@ -2242,9 +2348,14 @@ questions:
     hint: Look at Regulation 419.3, which refers to Regulation 415.2.
     explanation: "**Supplementary protective equipotential bonding** under 415.2 is needed, and the voltage between simultaneously accessible parts must stay at or below 50 V AC or 120 V DC."
     reference: BS 7671 Reg 419.3
+    find:
+      keys: [automatic disconnection, cannot be achieved in time]
+      why: Section 419 covers what applies when automatic disconnection is not practicable, and its third regulation gives the fallback for cases outside the convertor rule.
+      not_here: "411"
+      not_here_why: Section 411 sets the disconnection times, but it does not say what to provide when they cannot be met.
     difficulty: 2
     tags: [other-shock-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2ecabcab
     question: Which of these is covered by another chapter rather than by Chapter 42?
     answers:
@@ -2256,9 +2367,14 @@ questions:
     hint: Look at the notes to the scope of Chapter 42.
     explanation: Chapter 42 deals with heat, ignition, flame and smoke spread, and loss of safety services. A note in the scope sends overcurrent protection to **Chapter 43**, so it is not dealt with here.
     reference: BS 7671 Reg 420.1
+    find:
+      keys: [Chapter 42, another chapter]
+      why: Section 420 opens Chapter 42 with its scope, and the notes there say which subjects the chapter leaves to other parts of the book.
+      not_here: "527"
+      not_here_why: Section 527 is about stopping fire spreading along wiring, but the scope notes are what decide what falls outside the chapter.
     difficulty: 1
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1d2581d4
     question: Which of these must be taken into account as well as the requirements of BS 7671 when protecting against heat and fire?
     answers:
