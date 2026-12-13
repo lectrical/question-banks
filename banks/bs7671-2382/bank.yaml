@@ -167,6 +167,7 @@ book:
             title: About shock protection
           - id: "411"
             title: Automatic disconnection (ADS)
+            confused_with: ["531", "543", "544"]
           - id: "412"
             title: Double and reinforced insulation
           - id: "413"
@@ -175,6 +176,7 @@ book:
             title: SELV and PELV
           - id: "415"
             title: RCDs and supplementary bonding
+            confused_with: ["531", "544"]
           - id: "416"
             title: Insulation, barriers and enclosures
           - id: "417"
@@ -190,8 +192,10 @@ book:
             title: About thermal protection
           - id: "421"
             title: Fire from equipment
+            confused_with: ["532"]
           - id: "422"
             title: Locations with fire risks
+            confused_with: ["527", "532"]
           - id: "423"
             title: Hot surfaces and burns
       - id: "43"
@@ -205,8 +209,10 @@ book:
             title: Kinds of protective device
           - id: "433"
             title: Overload
+            confused_with: ["533", "523"]
           - id: "434"
             title: Fault current
+            confused_with: ["533", "536"]
           - id: "435"
             title: Overload and fault together
       - id: "44"
@@ -218,12 +224,14 @@ book:
             title: Overvoltages from HV earth faults
           - id: "443"
             title: Surges from lightning and switching
+            confused_with: ["534"]
           - id: "444"
             title: Electromagnetic interference
           - id: "445"
             title: Voltage dips and loss
       - id: "46"
         title: "Isolating and switching: the rules"
+        confused_with: ["537"]
         children:
           - id: "461"
             title: "Isolating and switching: general"
@@ -262,6 +270,7 @@ book:
             title: Kinds of wiring system
           - id: "522"
             title: Wiring and its surroundings
+            confused_with: ["512"]
           - id: "523"
             title: How much current cables carry
           - id: "524"
@@ -315,6 +324,7 @@ book:
             title: Auxiliary (control) circuits
           - id: "559"
             title: Lighting and luminaires
+            confused_with: ["711", "714"]
       - id: "56"
         title: Supplies for safety services
         children:
@@ -325,6 +335,7 @@ book:
     children:
       - id: "64"
         title: Checking a new installation
+        confused_with: ["65"]
         children:
           - id: "643"
             title: Tests at first verification
@@ -335,19 +346,57 @@ book:
     children:
       - id: "701"
         title: Bathrooms and shower rooms
+        confused_with: ["411", "415"]
       - id: "704"
         title: Building and demolition sites
+        confused_with: ["411", "537"]
       - id: "708"
         title: Caravan and camping parks
+        confused_with: ["411", "415"]
       - id: "711"
         title: Exhibitions and show stands
+        confused_with: ["411"]
       - id: "714"
         title: Outdoor lighting
+        confused_with: ["411", "537"]
   - id: "8"
     title: How installations must perform
     children:
       - id: "82"
         title: Installations that make and use power
+guide:
+  - title: A special location named? Try Part 7 first
+    text: When a question names a special location or installation, such as a bathroom, a building site, a caravan park, an exhibition stand or outdoor lighting, open its section in Part 7 first. Part 7 adds to or changes the general rules for that place only, and where it says nothing on a point, the general rule elsewhere in the book still applies. The number after the section number usually matches the general rule it changes, so 701.411.3.3 changes 411.3.3.
+    places: ["7", "411", "415"]
+  - title: Part 4 or Part 5?
+    text: Part 4 says what protection is needed and when, such as which protective measure to use, how quickly the supply must be disconnected, or where an RCD is required. Part 5 says how to choose and install the equipment that gives that protection, such as a device's type and rating, cable sizes and how wiring is run. If the question asks what is required, start in Part 4. If it asks which device, size or method, start in Part 5.
+    places: ["4", "5"]
+  - title: Shock protection or the device? Chapter 41 or Section 531
+    text: Chapter 41 sets the rules that protect against electric shock, including disconnection times, the maximum earth fault loop impedance for common devices, and where 30 mA RCDs give additional protection. Section 531 is about the devices that do the disconnecting, such as which type of RCD to use and how to avoid unwanted tripping.
+    places: ["41", "531"]
+  - title: Earthing and bonding, Chapter 41 or Chapter 54?
+    text: Chapter 41 says what must be earthed and bonded, and why, as part of protection against electric shock. Chapter 54 says how, covering earth electrodes, the earthing conductor, the main earthing terminal, and the sizes of protective and bonding conductors.
+    places: ["41", "54"]
+  - title: Overcurrent, Chapter 43, Section 533 or Section 523?
+    text: Chapter 43 says what overcurrent protection must achieve, such as how the design current, the device's rating and the cable's capacity must relate, and how fault current must be broken safely. Section 533 is about choosing the protective devices themselves. Section 523, with Appendix 4, gives how much current a cable can carry where and how it is installed.
+    places: ["43", "533", "523"]
+  - title: Surges, Section 443 or Section 534?
+    text: Section 443 decides whether protection against transient overvoltages (surges) is needed. Section 534 says how to choose and install the surge protective devices (SPDs) that give it.
+    places: ["443", "534"]
+  - title: Fire, Chapter 42, Section 527 or Section 532?
+    text: Chapter 42 says how the installation must protect against fire and burns, with extra rules for locations where there is a particular risk of fire. Section 527 is about stopping fire spreading along wiring, such as sealing where it passes through floors and walls. Section 532 covers devices that protect against fire, such as RCDs, monitoring devices and arc fault detection devices (AFDDs).
+    places: ["42", "527", "532"]
+  - title: Isolation and switching, Chapter 46 or Section 537?
+    text: Chapter 46 says where isolation and switching are needed and what each kind must do, whether isolating, switching for control, switching off for mechanical maintenance or emergency switching. Section 537 says which devices can do each job and how to install them.
+    places: ["46", "537"]
+  - title: New or in service, Chapter 64 or Chapter 65?
+    text: Chapter 64 covers inspecting and testing a new installation, or an addition or alteration, before it is put into service. Chapter 65 covers periodic inspection and testing of an installation that is already in use.
+    places: ["64", "65"]
+  - title: Part 8 or an appendix?
+    text: Part 8 is about installations that make, store or use their own energy, known as prosumer installations. Tables and forms that the numbered chapters point to are in the appendices at the back, such as time/current curves for protective devices (Appendix 3), cable current ratings and voltage drop (Appendix 4), and the model certificates and reports (Appendix 6).
+    places: ["8"]
+  - title: What a word means? Part 2
+    text: When the answer depends on what a term means, look it up in Part 2, where the definitions are listed in alphabetical order.
 sections:
   - id: lo1-scope-principles
     title: 1. Understand the scope, object and fundamental principles of BS 7671

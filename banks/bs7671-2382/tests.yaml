@@ -3,6 +3,8 @@ tests:
     title: BS 7671 exam (60 questions)
     time_limit_minutes: 120
     pass_mark_percent: 60
+    order: exam
+    mix_from: lo4-protection-for-safety
     sections:
       - section: lo1-scope-principles
         count: 4
