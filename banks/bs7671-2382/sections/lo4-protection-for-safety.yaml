@@ -4273,9 +4273,15 @@ questions:
     hint: Look at Regulation 444.5.1.2, Between buildings.
     explanation: Regulation **542.1.3.3** sets the requirements for both protective and functional earthing between buildings. Regulation 542.4.1 deals with connection within a single building.
     reference: BS 7671 Reg 444.5.1.2
+    find:
+      keys: [data links, several buildings]
+      why: Section 444 deals with electromagnetic disturbances, including how earthing and bonding are arranged for communication and data systems.
+      not_here: "528"
+      not_here_why: Section 528 is about wiring near other services, not how buildings linked by data cables are earthed.
+      index: Electromagnetic disturbances, measures against, earthing and equipotential bonding
     difficulty: 3
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9769be74
     question: What must be done when the screens of signal or data cables are earthed?
     answers:
@@ -4287,9 +4293,15 @@ questions:
     hint: Look at the list in Regulation 444.5.2.
     explanation: Care is needed to **limit fault current from the power system flowing through screens and cores** of signal or data cables. Screens of cables are normally bonded to the common bonding network unless safety requires otherwise.
     reference: BS 7671 Reg 444.5.2
+    find:
+      keys: [screens, data cables]
+      why: Section 444 deals with electromagnetic disturbances, and its earthing and bonding rules cover the screens of signal and data cables.
+      not_here: "54"
+      not_here_why: Chapter 54 covers general earthing and protective conductors, not the care needed with signal cable screens against interference.
+      index: Electromagnetic disturbances, measures against, earthing and equipotential bonding
     difficulty: 3
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a372fae9
     question: What is the minimum round diameter of a copper bonding ring network conductor?
     answers:
@@ -4301,9 +4313,15 @@ questions:
     hint: Look at Regulation 444.5.3 for minimum nominal dimensions.
     explanation: A round bonding ring network conductor is at least **8 mm** in diameter. A flat conductor must be at least 25 mm x 3 mm.
     reference: BS 7671 Reg 444.5.3
+    find:
+      keys: [bonding ring network conductor]
+      why: A bonding ring network is one of the measures in Section 444 against electromagnetic disturbances, which sets out how it is built.
+      not_here: "544"
+      not_here_why: Section 544 sizes protective bonding conductors used for safety, not bonding networks used against interference.
+      index: Electromagnetic disturbances, measures against, earthing and equipotential bonding
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5ed8aadc
     question: Which of these must be connected to the equipotential bonding network?
     answers:
@@ -4315,9 +4333,15 @@ questions:
     hint: Look at the list in Regulation 444.5.3.1.
     explanation: The list includes metallic containment, screens and armouring of data cables, the earthed pole of DC supplies to ICT equipment, functional earthing conductors (including those of **antenna systems**) and protective conductors.
     reference: BS 7671 Reg 444.5.3.1
+    find:
+      keys: [equipotential bonding network]
+      why: Section 444 deals with electromagnetic disturbances and lists what joins the bonding network used to limit them.
+      not_here: "544"
+      not_here_why: Section 544 is about protective bonding conductors for shock protection, not what joins a network against interference.
+      index: Electromagnetic disturbances, measures against, earthing and equipotential bonding
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-483249cc
     question: What should be considered where an earthing busbar is installed to support the bonding network of a significant amount of ICT equipment?
     answers:
@@ -4329,9 +4353,15 @@ questions:
     hint: Look at Regulation 444.5.7.1 and Annex A444 Figure A444.2.
     explanation: Consideration is given to a **ring conductor or mesh network** for bonding. The busbar extends the main earthing terminal so ICT equipment connects by the shortest practicable route.
     reference: BS 7671 Reg 444.5.7.1
+    find:
+      keys: [earthing busbar, ICT equipment]
+      why: Section 444 covers functional earthing and bonding for information and communications technology, including the use of earthing busbars.
+      not_here: "542"
+      not_here_why: Section 542 is about electrodes, earthing conductors and the main earthing terminal, not bonding arrangements for large amounts of ICT equipment.
+      index: Electromagnetic disturbances, measures against, earthing and equipotential bonding
     difficulty: 3
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1991950f
     question: What is the minimum copper cross-sectional area of an earthing busbar for a supply rated at 200 A per phase or above?
     answers:
@@ -4343,9 +4373,15 @@ questions:
     hint: Look at Regulation 444.5.7.2.
     explanation: With a supply of 200 A per phase or above the busbar is at least **50 mm²** copper. For smaller supplies the size is selected from Table 54.8.
     reference: BS 7671 Reg 444.5.7.2
+    find:
+      keys: [earthing busbar, supply rated]
+      why: Section 444 covers the functional earthing of information and communications technology, and deals with the earthing busbar it may need.
+      not_here: "543"
+      not_here_why: Section 543 sizes circuit protective conductors and PEN conductors, not functional earthing busbars.
+      index: Electromagnetic disturbances, measures against, earthing and equipotential bonding
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-233a1b1f
     question: Which regulations apply to Band I and Band II cables sharing the same cable management system or route?
     answers:
@@ -4357,9 +4393,15 @@ questions:
     hint: Look at Regulation 444.6.1, General.
     explanation: Such cables are installed according to Regulations **528.1 and 528.2**. Safety and EMC may need different segregation, and the design must satisfy both.
     reference: BS 7671 Reg 444.6.1
+    find:
+      keys: [Band I, Band II, cable management system]
+      why: Section 444 deals with electromagnetic disturbances, and ends with how circuits are segregated, pointing on to the detailed rules.
+      not_here: "515"
+      not_here_why: Section 515 is about harmful interaction in general, not cables of different voltage bands sharing a route.
+      index: Electromagnetic disturbances, measures against, segregation of circuits
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-4e99f878
     question: What is the minimum distance between ICT cables and discharge or neon lamps?
     answers:
@@ -4371,9 +4413,15 @@ questions:
     hint: Look at Regulation 444.6.2, Equipment.
     explanation: The minimum distance is **130 mm**. Low energy lamps (cfl) are treated as gas discharge sources for this purpose.
     reference: BS 7671 Reg 444.6.2
+    find:
+      keys: [ICT cables, neon lamps]
+      why: Keeping data cabling clear of sources of interference is a segregation matter, dealt with in Section 444 on electromagnetic disturbances.
+      not_here: "528"
+      not_here_why: Section 528 is about wiring near other services and circuits, not the spacing of data cables from particular lamps.
+      index: Electromagnetic disturbances, measures against, segregation of circuits
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8438f39d
     question: Where damage from a drop in voltage is unlikely to cause danger, which action is acceptable?
     answers:
@@ -4385,9 +4433,15 @@ questions:
     hint: Look at Regulation 445.1.1.
     explanation: Either precautions against the damage are provided, or it is verified, **in consultation with the person responsible for the installation**, that the damage is an acceptable risk.
     reference: BS 7671 Reg 445.1.1
+    find:
+      keys: [drop in voltage]
+      why: Section 445 deals with protection against undervoltage, so it covers what is needed when a fall or loss of voltage could matter.
+      not_here: "525"
+      not_here_why: Section 525 is about voltage drop along the installation's conductors in normal use, not protection when the supply voltage falls away.
+      index: Undervoltage, protection against
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0b8ec76d
     question: When may a time delay be incorporated in an undervoltage protective device?
     answers:
@@ -4399,9 +4453,15 @@ questions:
     hint: Look at Regulation 445.1.2.
     explanation: A suitable delay may be used if the equipment allows a **brief reduction or loss of voltage without danger**.
     reference: BS 7671 Reg 445.1.2
+    find:
+      keys: [time delay, undervoltage protective device]
+      why: Section 445 deals with protection against undervoltage, including how the protective devices for it may behave.
+      not_here: "536"
+      not_here_why: Section 536 is about devices working together, such as selectivity, not delays for loss of voltage.
+      index: Time delay, for undervoltage protective devices
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d5054df8
     question: What must a contactor's delay in opening or closing again never prevent?
     answers:
@@ -4413,9 +4473,15 @@ questions:
     hint: Look at Regulation 445.1.3.
     explanation: A contactor delay must not prevent **instantaneous disconnection** by a control or protective device.
     reference: BS 7671 Reg 445.1.3
+    find:
+      keys: [contactor's delay]
+      why: Section 445 on undervoltage covers delays in protective arrangements that respond to loss and return of voltage, contactors included.
+      not_here: "537"
+      not_here_why: Section 537 is about choosing isolating and switching devices, not limits on delays for undervoltage protection.
+      index: Undervoltage, protection against
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-565ff18f
     question: With what must the characteristics of an undervoltage protective device be compatible?
     answers:
@@ -4427,9 +4493,15 @@ questions:
     hint: Look at Regulation 445.1.4.
     explanation: They must suit the **starting and use requirements of the equipment** protected, as stated in the relevant British or Harmonized Standard.
     reference: BS 7671 Reg 445.1.4
+    find:
+      keys: [undervoltage protective device]
+      why: Section 445 deals with protection against undervoltage, including what is asked of the devices that provide it.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing overcurrent devices, not devices that respond to low voltage.
+      index: Undervoltage, protection against
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-553f60e8
     question: When must the reclosure of a protective device not be automatic?
     answers:
@@ -4441,9 +4513,15 @@ questions:
     hint: Look at Regulation 445.1.5.
     explanation: Where reclosure could cause danger it must **not be automatic**.
     reference: BS 7671 Reg 445.1.5
+    find:
+      keys: [reclosure, protective device]
+      why: Section 445 deals with undervoltage and the return of voltage afterwards, so it covers how devices may close again.
+      not_here: "531"
+      not_here_why: Section 531 is about devices for automatic disconnection against shock, not how a device recloses after loss of voltage.
+      index: Undervoltage, protection against
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9dd53492
     question: In which type of conductor must isolation or switching not be provided in a TN-C system?
     answers:
@@ -4455,9 +4533,15 @@ questions:
     hint: Look in Section 461, the general requirements for isolation and switching.
     explanation: In a TN-C or TN-C-S system the **PEN conductor** does the job of both neutral and protective conductor, so it must never be isolated or switched. A device in it could leave exposed-conductive-parts without their earth connection.
     reference: BS 7671 Reg 461.2
+    find:
+      keys: [isolation or switching, TN-C system]
+      why: Section 461 opens Chapter 46 with the general rules for all isolation and switching, including which conductors may be broken.
+      not_here: "537"
+      not_here_why: Section 537 is about which devices do each job, not which conductors must never be interrupted.
+      index: PEN conductors, isolation or switching of, prohibited
     difficulty: 1
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-445019b5
     question: What must a main switch for ordinary persons in a single-phase household installation interrupt?
     answers:
@@ -4469,9 +4553,15 @@ questions:
     hint: Look in Section 462 for the main switch requirement at the origin.
     explanation: A main switch operated by ordinary persons in a household or similar single-phase installation must break **both live conductors**, which are the line and the neutral.
     reference: BS 7671 Reg 462.1.201
+    find:
+      keys: [main switch, ordinary persons]
+      why: Section 462 covers isolation, including the main switch every installation needs near its origin.
+      not_here: "537"
+      not_here_why: Section 537 is about choosing and installing switching devices, not what the main switch is required to do.
+      index: Household or similar installations, main switch for
     difficulty: 1
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-cf85558d
     question: Which circuits must have a means of isolation for all live conductors?
     answers:
@@ -4483,9 +4573,15 @@ questions:
     hint: Look in Section 462, the requirements for isolation of circuits.
     explanation: "**Every circuit** needs isolation of all its live conductors, apart from the case dealt with in Regulation 461.2. A group of circuits may share one isolating device where service conditions allow."
     reference: BS 7671 Reg 462.2
+    find:
+      keys: [circuits, isolation]
+      why: Section 462 deals with isolation, setting out what must be able to be isolated and how far that goes.
+      not_here: "537"
+      not_here_why: Section 537 says which devices are suitable for isolation, not where isolation has to be provided.
+      index: Circuits, isolation
     difficulty: 1
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b8fd8f1c
     question: Which of these is given as a precaution against unintentional closure of an isolating device?
     answers:
@@ -4497,9 +4593,15 @@ questions:
     hint: Look at the examples listed under the isolation requirements in Section 462.
     explanation: "**Padlocking** is one of the listed precautions, along with a lockable space or enclosure and placing the device next to the equipment it isolates. A label does not physically prevent closure."
     reference: BS 7671 Reg 462.3
+    find:
+      keys: [unintentional closure, isolating device]
+      why: Section 462 covers isolation, including how an isolator is kept from being closed while someone relies on it.
+      not_here: "537"
+      not_here_why: Section 537 is mainly about which devices may be used and their features, while the precautions asked about belong with the isolation rules.
+      index: Isolation
     difficulty: 2
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f7902b44
     question: What must be provided where residual electrical energy may be present after isolation?
     answers:
@@ -4511,9 +4613,15 @@ questions:
     hint: Look at the last regulation of Section 462.
     explanation: Where energy may remain, a way of **discharging it** must be provided. Where relevant, a label should give the discharge time needed before the enclosure is opened.
     reference: BS 7671 Reg 462.4
+    find:
+      keys: [residual electrical energy, isolation]
+      why: Section 462 deals with isolation, including dangers that can remain after the supply has been disconnected.
+      not_here: "537"
+      not_here_why: Section 537 is about the switching devices themselves, not energy left behind in the equipment.
+      index: Discharge of energy, for isolation
     difficulty: 2
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-369e1088
     question: For which parts of a circuit must functional switching be provided?
     answers:
@@ -4525,9 +4633,15 @@ questions:
     hint: Look in Section 463, the first regulation on functional switching.
     explanation: Functional switching goes wherever part of a circuit may need to be **controlled independently** of the rest of the installation.
     reference: BS 7671 Reg 463.1.1
+    find:
+      keys: [functional switching]
+      why: Section 463 deals with functional switching, meaning everyday control, and says where it has to be provided.
+      not_here: "537"
+      not_here_why: Section 537 is about the devices used for switching, not which parts of circuits need it.
+      index: Functional switching, provision of
     difficulty: 1
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6f39d38f
     question: Where may a single-pole functional switching device be placed in the neutral conductor?
     answers:
@@ -4539,9 +4653,15 @@ questions:
     hint: Look at Regulation 463.1.2 and the figure that goes with it.
     explanation: "A single-pole device must not be in the neutral, with one exception: the **connection of the control device in a lighting circuit**, as shown in Figure 46.1. Regulation 530.3.3 also applies to neutral switching."
     reference: BS 7671 Reg 463.1.2
+    find:
+      keys: [single-pole, neutral conductor]
+      why: Section 463 deals with functional switching, including which conductors a control switch may break.
+      not_here: "537"
+      not_here_why: Section 537 is about selecting switching devices, not where a single-pole control switch may sit.
+      index: Lamp control circuit, switched neutral in
     difficulty: 2
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d2085d77
     question: How is current-using equipment that needs control normally controlled?
     answers:
@@ -4553,9 +4673,15 @@ questions:
     hint: Look in Section 463 on functional switching.
     explanation: In general such equipment is controlled by a **functional switching device** suited to it. One device may control several items that operate together.
     reference: BS 7671 Reg 463.1.3
+    find:
+      keys: [current-using equipment, control]
+      why: Section 463 deals with functional switching, which is how equipment is controlled in normal use.
+      not_here: "537"
+      not_here_why: Section 537 covers the features of particular devices, not the general rule on how equipment is controlled.
+      index: Switching, current-using equipment
     difficulty: 1
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-645cf49b
     question: What must a changeover device between alternative supply sources do to the live conductors?
     answers:
@@ -4567,9 +4693,15 @@ questions:
     hint: Look in Section 463 for changeover between sources.
     explanation: A changeover device **switches off all live conductors** and must not be able to put the sources in parallel unless the installation was designed for that.
     reference: BS 7671 Reg 463.1.4
+    find:
+      keys: [changeover device, alternative supply sources]
+      why: Section 463 deals with functional switching, including switching the installation from one source of supply to another.
+      not_here: "551"
+      not_here_why: Section 551 is about generating sets themselves, while the general rule for changeover switching sits with functional switching.
+      index: Switches, more than one source
     difficulty: 2
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ed630ba3
     question: What must the design of auxiliary circuits keep to a minimum?
     answers:
@@ -4581,9 +4713,15 @@ questions:
     hint: Look at the regulation on auxiliary circuits in Section 463; it points to Section 557.
     explanation: The layout and protection of auxiliary circuits must keep the **risk from faults** low, including insulation faults to other conductive parts that could make the controlled apparatus misbehave.
     reference: BS 7671 Reg 463.2
+    find:
+      keys: [auxiliary circuits]
+      why: Section 463 on control switching includes a general rule for auxiliary circuits, then points on for the detail.
+      not_here: "557"
+      not_here_why: Section 557 gives the detailed rules for auxiliary circuits, but the general aim asked about is stated with functional switching.
+      index: Switching, functional
     difficulty: 2
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b33d8c64
     question: What must a motor control circuit stop a motor doing once the supply voltage has dropped or failed, where this is hazardous?
     answers:
@@ -4595,9 +4733,15 @@ questions:
     hint: Look in Section 463 for the requirements on motors.
     explanation: Where it could be hazardous, the circuit must stop the motor **starting again by itself** after a voltage dip or failure. Earth faults in the control circuit should not cause unintended starting either.
     reference: BS 7671 Reg 463.3.1
+    find:
+      keys: [motor control circuit]
+      why: Section 463 on functional switching has its own part on motor control, covering hazards a control circuit must guard against.
+      not_here: "445"
+      not_here_why: Section 445 covers undervoltage protection in general and leaves motor circuits to rules elsewhere.
+      index: Motors, automatic restarting, prevention of
     difficulty: 1
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e02b39db
     question: What must be avoided at the end of reverse-current braking of a motor if it could cause danger?
     answers:
@@ -4609,9 +4753,15 @@ questions:
     hint: Look in Section 463 under the requirements for motors.
     explanation: With reverse-current braking, provision must be made to prevent the motor **running in reverse** once it has stopped, where that could be dangerous.
     reference: BS 7671 Reg 463.3.2
+    find:
+      keys: [reverse-current braking, motor]
+      why: Braking is part of controlling a motor, and Section 463 has the rules for motor control.
+      not_here: "537"
+      not_here_why: Section 537 is about isolating and switching devices, not the hazards of braking a motor.
+      index: Motors, reverse-current braking
     difficulty: 2
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-3f0e2853
     question: What must the design guard against for a motor whose safe use relies on turning one way?
     answers:
@@ -4623,9 +4773,15 @@ questions:
     hint: Look in Section 463 under the requirements for motors.
     explanation: If safety relies on turning one way, the motor must not **run backwards because the phases are swapped**. A note also warns of the danger from loss of one phase.
     reference: BS 7671 Reg 463.3.3
+    find:
+      keys: [motor, turning one way]
+      why: Section 463 covers motor control, including dangers connected with how a motor runs.
+      not_here: "537"
+      not_here_why: Section 537 is about switching devices, not what a motor's control design has to prevent.
+      index: Motors, direction of rotation
     difficulty: 2
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-54cb72c5
     question: What is required for equipment where maintenance of moving parts could injure someone?
     answers:
@@ -4637,9 +4793,15 @@ questions:
     hint: Look in Section 464, switching off for mechanical maintenance.
     explanation: Means for **switching off** must be provided. It must disconnect all live conductors, other than as allowed by Regulation 461.2, using a device suitable for isolation.
     reference: BS 7671 Reg 464.1
+    find:
+      keys: [maintenance, moving parts]
+      why: Section 464 deals with switching off for mechanical maintenance, where people work on equipment that could hurt them.
+      not_here: "537"
+      not_here_why: Section 537 says which devices suit the job, not when the facility has to be provided.
+      index: Mechanical maintenance switching, requirements
     difficulty: 1
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-cb606773
     question: What is needed to stop equipment reactivating during maintenance, unless the switch stays under the control of the person doing the work?
     answers:
@@ -4651,9 +4813,15 @@ questions:
     hint: Look in Section 464 after the switching off requirement.
     explanation: "**Suitable means** must prevent equipment starting again unintentionally while maintenance is under way, unless the switching off device remains continuously under the control of the person doing the work."
     reference: BS 7671 Reg 464.2
+    find:
+      keys: [reactivating, maintenance]
+      why: Section 464 covers switching off for mechanical maintenance, including keeping equipment from starting while work goes on.
+      not_here: "462"
+      not_here_why: Section 462 is about isolation against electrical danger, not equipment starting up during mechanical work.
+      index: Mechanical maintenance switching, requirements
     difficulty: 2
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a2c3d4d9
     question: For which parts of an installation must emergency switching off be provided?
     answers:
@@ -4665,9 +4833,15 @@ questions:
     hint: Look in Section 465, emergency switching off.
     explanation: Emergency switching off is needed for **any part of the installation** whose supply might have to be cut quickly because of a sudden hazard.
     reference: BS 7671 Reg 465.1
+    find:
+      keys: [emergency switching off]
+      why: Section 465 deals with emergency switching off and begins by saying where it is needed.
+      not_here: "537"
+      not_here_why: Section 537 is about the devices used for emergency switching, not where it must be provided.
+      index: Emergency switching off, provision of
     difficulty: 1
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6e451561
     question: What must emergency switching off disconnect where there is a risk of electric shock?
     answers:
@@ -4679,9 +4853,15 @@ questions:
     hint: Look in Section 465, after the general requirement for emergency switching.
     explanation: Where shock or another electrical risk is involved, emergency switching must disconnect **all live conductors** (with the exception in Regulation 461.2) using a device suitable for isolation.
     reference: BS 7671 Reg 465.2
+    find:
+      keys: [emergency switching off, electric shock]
+      why: Section 465 sets what emergency switching off has to achieve, including when the danger is electrical.
+      not_here: "41"
+      not_here_why: Chapter 41 is about automatic and built-in shock protection, not switching operated by someone in an emergency.
+      index: Electric shock, emergency switching off
     difficulty: 2
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-4f11c1cc
     question: How many actions should it take to interrupt the supply by emergency switching off?
     answers:
@@ -4693,9 +4873,15 @@ questions:
     hint: Look in Section 465 for how directly the switching must act.
     explanation: The arrangement must be such that **one single action** interrupts the supply, and the means must act as directly as possible on the supply conductors.
     reference: BS 7671 Reg 465.3
+    find:
+      keys: [emergency switching off]
+      why: Section 465 deals with emergency switching off, including how quickly and directly a person must be able to work it.
+      not_here: "537"
+      not_here_why: Section 537 is about selecting the devices, while the performance asked of the arrangement is set in Chapter 46.
+      index: Switching, emergency switching off
     difficulty: 1
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d32d6295
     question: What must operating an emergency switching device avoid?
     answers:
@@ -4707,6 +4893,12 @@ questions:
     hint: Look at the end of Section 465.
     explanation: Using the emergency switching must not **create another hazard** or get in the way of the action needed to end the danger. It must also not impair protective devices or other safety functions.
     reference: BS 7671 Reg 465.4
+    find:
+      keys: [emergency switching device]
+      why: Section 465 deals with emergency switching off, including conditions on what happens when it is used.
+      not_here: "537"
+      not_here_why: Section 537 covers the construction and choice of devices, not the effects the arrangement as a whole must not have.
+      index: Switching, emergency switching off
     difficulty: 2
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
