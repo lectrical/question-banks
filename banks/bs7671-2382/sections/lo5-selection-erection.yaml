@@ -691,9 +691,15 @@ questions:
     hint: Look at Regulation 514.4.3, PEN conductor.
     explanation: A PEN conductor can be green-and-yellow throughout with **blue** markings at its terminations, or blue throughout with green-and-yellow markings there. The other colours are not used for this marking.
     reference: BS 7671 Reg 514.4.3
+    find:
+      keys: [PEN conductor, marking]
+      why: Section 514 covers identification, including how each kind of conductor is coloured and marked.
+      not_here: "543"
+      not_here_why: Section 543 deals with sizing and choosing protective and PEN conductors, not how they are marked.
+      index: PEN conductors, identification
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a299356d
     question: How may a bare conductor be identified where identification is necessary?
     answers:
@@ -705,9 +711,15 @@ questions:
     hint: Look at Regulation 514.4.6, bare conductors.
     explanation: Where a bare conductor needs identifying, a tape, sleeve or disc of the colour given in Table 51, or paint of that colour, is applied to it. Labels and glands on the enclosure do not identify the conductor itself.
     reference: BS 7671 Reg 514.4.6
+    find:
+      keys: [bare conductor, identification]
+      why: Section 514 is where the rules for identifying conductors are, whether they are insulated or not.
+      not_here: "543"
+      not_here_why: Section 543 is about the size and type of protective conductors, not how conductors are identified.
+      index: Bare conductors, identification
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e6da8ea1
     question: Which unattached numerals must be underlined when conductors are identified by numbers?
     answers:
@@ -719,9 +731,14 @@ questions:
     hint: Look at Regulation 514.5.1, lettering and numbering systems.
     explanation: The numerals **6 and 9** look alike when upside down, so an unattached 6 or 9 is underlined to avoid confusion.
     reference: BS 7671 Reg 514.5.1
+    find:
+      keys: [numerals, identified by numbers]
+      why: Section 514 covers identification, including the rules for marking conductors with letters and numbers.
+      not_here: "526"
+      not_here_why: Section 526 deals with making connections, not how conductors are lettered or numbered.
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-384483f7
     question: A conductor with green-and-yellow identification may be numbered only for what purpose?
     answers:
@@ -733,9 +750,15 @@ questions:
     hint: Look at Regulation 514.5.2, protective conductor.
     explanation: Green-and-yellow conductors are not numbered, except to show which **circuit** they belong to.
     reference: BS 7671 Reg 514.5.2
+    find:
+      keys: [green-and-yellow, numbered]
+      why: Section 514 covers identification, including what may be done when protective conductors are lettered or numbered.
+      not_here: "543"
+      not_here_why: Section 543 is about choosing and sizing protective conductors, not labelling them.
+      index: Protective conductors, identification of
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-80ad0eaa
     question: Which number is reserved for the neutral or midpoint conductor when conductors are numbered?
     answers:
@@ -747,9 +770,15 @@ questions:
     hint: Look at Regulation 514.5.4, numeric identification.
     explanation: When numbers are used, **0** is kept for the neutral or midpoint conductor.
     reference: BS 7671 Reg 514.5.4
+    find:
+      keys: [neutral, numbered]
+      why: Section 514 covers identification, including the numbering of conductors.
+      not_here: "524"
+      not_here_why: Section 524 deals with conductor sizes, including the neutral's, not with numbering.
+      index: Neutral, conductor, identification of
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c09414f6
     question: Which of these needs no identification by colour or marking?
     answers:
@@ -761,9 +790,15 @@ questions:
     hint: Look at Regulation 514.6.1, where identification is not required.
     explanation: Concentric conductors of cables are in the list that needs no colour or marking. Insulated neutral, protective and line conductors are identified as set out in Table 51.
     reference: BS 7671 Reg 514.6.1
+    find:
+      keys: [identification, colour or marking]
+      why: Section 514 sets out how conductors are identified, and also where that identification can be left off.
+      not_here: "521"
+      not_here_why: Section 521 is about the kinds of wiring system, not which parts need identifying.
+      index: Colour, identification of cables and conductors
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c5663b99
     question: A protective device must be arranged and identified so that a person can easily recognise what?
     answers:
@@ -775,9 +810,15 @@ questions:
     hint: Look at Regulation 514.8.1, identification of protective devices.
     explanation: The arrangement and labelling must make it easy to tell which **circuit** the device protects.
     reference: BS 7671 Reg 514.8.1
+    find:
+      keys: [protective device, identified]
+      why: Section 514 covers identification and labelling, including that of protective devices.
+      not_here: "533"
+      not_here_why: Section 533 is about selecting overcurrent devices, not how they are labelled.
+      index: Identification, protective devices
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a20c51fd
     question: Which of these must a diagram, chart or table for the installation indicate?
     answers:
@@ -789,9 +830,15 @@ questions:
     hint: Look at Regulation 514.9.1, diagrams and charts.
     explanation: The information must show the type and composition of each circuit, such as the points served, the number and size of conductors and the wiring type. It also covers the devices for protection, isolation and switching. Test results and installation dates are not in the list.
     reference: BS 7671 Reg 514.9.1
+    find:
+      keys: [diagram, chart or table]
+      why: Section 514 covers identification and notices, including the diagrams and charts that describe an installation.
+      not_here: "643"
+      not_here_why: Section 643 deals with the tests made on a new installation, not the information provided about its circuits.
+      index: Diagrams, provision of
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7fcd1310
     question: For which installation need the requirement for a diagram, chart or table not be applied?
     answers:
@@ -803,9 +850,15 @@ questions:
     hint: Look at the last paragraph of Regulation 514.9.1.
     explanation: Domestic and similar installations are exempt once the initial verification certificate, with its Appendix 6 guidance, has gone to whoever ordered the work.
     reference: BS 7671 Reg 514.9.1
+    find:
+      keys: [diagram, chart or table]
+      why: Section 514 sets the rule for providing diagrams and charts, and says when it can be relaxed.
+      not_here: "64"
+      not_here_why: Chapter 64 is about inspecting, testing and certifying new work, not the diagrams an installation must have.
+      index: Diagrams, provision of
     difficulty: 3
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1991fc8d
     question: Above what nominal voltage to earth must a warning notice be visible before access to live parts, where such a voltage would not be expected?
     answers:
@@ -817,9 +870,14 @@ questions:
     hint: Look at Regulation 514.10.1, warning of voltage.
     explanation: The notice is needed where a nominal voltage **exceeding 230 V** to earth is present but would not normally be expected. It must warn of the maximum voltage to earth.
     reference: BS 7671 Reg 514.10.1
+    find:
+      keys: [warning notice, voltage to earth]
+      why: Section 514 gathers the warning notices an installation needs, including those about voltage.
+      not_here: "41"
+      not_here_why: Chapter 41 deals with the measures that protect against shock, not the wording or use of notices.
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8c775628
     question: When must a warning notice be fixed because of the isolation arrangements?
     answers:
@@ -831,9 +889,15 @@ questions:
     hint: Look at Regulation 514.11.1, warning notice for isolation.
     explanation: A durable notice is needed in each position where live parts cannot all be isolated by one device. Where one device isolates everything, this notice is not needed.
     reference: BS 7671 Reg 514.11.1
+    find:
+      keys: [warning notice, isolation]
+      why: The question is about a notice, and Section 514 is where the warning notices are, including the one about isolating.
+      not_here: "537"
+      not_here_why: Section 537 is about the devices used to isolate and switch, not the notices that go with them.
+      index: Notices, warning notice types and details, isolation of equipment
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b3550017
     question: Where must the notice about periodic inspection and testing be fixed?
     answers:
@@ -845,9 +909,15 @@ questions:
     hint: Look at Regulation 514.12.1, periodic inspection notice.
     explanation: The notice sits somewhere prominent, beside the distribution board concerned. It is durable and its lettering is indelible.
     reference: BS 7671 Reg 514.12.1
+    find:
+      keys: [notice, periodic inspection]
+      why: Section 514 covers notices, including the one telling the user that the installation needs periodic checking.
+      not_here: "65"
+      not_here_why: Chapter 65 is about carrying out periodic inspection and testing, not where its notice goes.
+      index: Notices, periodic inspection and testing
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7b0c9a0a
     question: At which point must a Safety Electrical Connection notice be fixed?
     answers:
@@ -859,9 +929,15 @@ questions:
     hint: Look at Regulation 514.13.1, notice for earthing and bonding connections.
     explanation: Every point where a bonding conductor joins an extraneous-conductive-part needs the notice. So does each earth electrode connection, and a main earthing terminal kept apart from the switchgear.
     reference: BS 7671 Reg 514.13.1
+    find:
+      keys: [Safety Electrical Connection, notice]
+      why: Section 514 covers warning notices, including those for earthing and bonding connections.
+      not_here: "544"
+      not_here_why: Section 544 is about the bonding conductors themselves, such as their sizes, not the notices fixed to them.
+      index: Notices, warning notice types and details, earthing and bonding connections
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0ada1eca
     question: What must the notice say about protective bonding conductors in an earth-free location?
     answers:
@@ -873,9 +949,15 @@ questions:
     hint: Look at Regulation 514.13.2, notice for earth-free bonding (see 418.2.5 and 418.3).
     explanation: In such a location the bonding conductors must **not be connected to earth**. The notice also warns that equipment with earthed exposed-conductive-parts must not be brought in.
     reference: BS 7671 Reg 514.13.2
+    find:
+      keys: [notice, earth-free location]
+      why: The question asks about the content of a notice, and Section 514 is where the notices are set out.
+      not_here: "418"
+      not_here_why: Section 418 describes the earth-free measure and calls for a notice, but the notice itself is set out elsewhere.
+      index: Notices, warning notice types and details, earth-free locations
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e1f34ad6
     question: An installation has an additional source of supply. At which location must a warning notice be affixed?
     answers:
@@ -887,9 +969,15 @@ questions:
     hint: Look at Regulation 514.15.1, alternative or additional sources of supply.
     explanation: Notices go at the origin, at a meter position away from the origin, at the board the sources feed, and at every point of isolation.
     reference: BS 7671 Reg 514.15.1
+    find:
+      keys: [additional source of supply, warning notice]
+      why: Section 514 covers warning notices, including the one for installations with more than one source of supply.
+      not_here: "551"
+      not_here_why: Section 551 is about generating sets and how they are installed, not where supply notices are fixed.
+      index: Alternative supplies, warning notice
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-bc3c674b
     question: What must be shown by an information notice beside a distribution board?
     answers:
@@ -901,9 +989,15 @@ questions:
     hint: Look at Regulation 514.16.1, notice about SPDs.
     explanation: The notice shows that **SPDs** are installed. Domestic and similar installations can do without it where the initial verification certificate records the information.
     reference: BS 7671 Reg 514.16.1
+    find:
+      keys: [information notice, distribution board]
+      why: Section 514 covers notices, including the information notices placed at distribution boards.
+      not_here: "534"
+      not_here_why: Section 534 is about selecting and installing surge protective devices, not about information notices.
+      index: Surge protective devices (SPDs), information notice
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0d9edd42
     question: Electrical equipment must be selected and erected to avoid harmful influence between the electrical installation and what?
     answers:
@@ -915,9 +1009,15 @@ questions:
     hint: Look at Regulation 515.1, mutual detrimental influence.
     explanation: The regulation is about harmful influence between the electrical installation and **non-electrical installations** that are envisaged.
     reference: BS 7671 Reg 515.1
+    find:
+      keys: [harmful influence]
+      why: Section 515 deals with stopping equipment and installations from harming one another.
+      not_here: "332"
+      not_here_why: Section 332 is about electromagnetic compatibility only, which is narrower than harmful influence in general.
+      index: Mutual detrimental influence, electrical and non-electrical equipment, prevention between
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a257d078
     question: Equipment of different voltages shares one enclosure. What must be done where necessary?
     answers:
@@ -929,9 +1029,15 @@ questions:
     hint: Look at Regulation 515.2, equipment in a common assembly.
     explanation: Within a shared switchboard, cubicle or control desk, each type of current or voltage is kept apart, or **segregated**, so that they do not interfere with each other.
     reference: BS 7671 Reg 515.2
+    find:
+      keys: [different voltages, one enclosure]
+      why: Section 515 deals with harmful interaction, including between equipment grouped in a common assembly.
+      not_here: "528"
+      not_here_why: Section 528 is about wiring systems near other circuits and services, not equipment grouped in one assembly.
+      index: Segregation, different currents and voltages
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f3d55d1a
     question: Which of these is an item the designer must consider against the fundamental principles for a wiring system?
     answers:
@@ -943,9 +1049,14 @@ questions:
     hint: Look at the general regulation at the start of Chapter 52.
     explanation: Cables and conductors, their connections and joints, their **supports or suspensions** and their enclosure or protection against external influences are all considered against the fundamental principles. The other options are parts of the installation, but not on that list.
     reference: BS 7671 Reg 520.4
+    find:
+      keys: [fundamental principles, wiring system]
+      why: Section 520 opens Chapter 52 and says how the basic principles of safety apply to wiring systems.
+      not_here: "13"
+      not_here_why: Chapter 13 states the principles in general terms, without listing what they cover for wiring systems.
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6a7364e2
     question: A cable installation method is not shown in Table 4A2. What is the position?
     answers:
@@ -957,9 +1068,15 @@ questions:
     hint: Look at Regulation 521.2, installation methods and situations.
     explanation: Table 4A2 is a guide to installation methods for particular situations, but other methods are **permitted** if they fulfil the requirements of Chapter 52.
     reference: BS 7671 Reg 521.2
+    find:
+      keys: [cable installation method]
+      why: Section 521 covers the kinds of wiring system and ways of installing them.
+      not_here: "523"
+      not_here_why: Section 523 is about how much current cables carry, not which installation methods may be used.
+      index: Wiring systems, installation methods
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a93f3cd1
     question: What does Table 4A2 give for the methods of installing cables?
     answers:
@@ -971,9 +1088,15 @@ questions:
     hint: Look at Regulation 521.3, examples of wiring systems.
     explanation: The table is a set of **examples** with a reference method for finding current-carrying capacity. It does not make those methods compulsory or rule out others.
     reference: BS 7671 Reg 521.3
+    find:
+      keys: [methods of installing cables]
+      why: Section 521 covers the kinds of wiring system and explains the status of the installation method table.
+      not_here: "523"
+      not_here_why: Section 523 is about current-carrying capacity, not what the installation method table is for.
+      index: Wiring systems, installation methods
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e57a01fc
     question: Which standard must a busbar trunking system comply with?
     answers:
@@ -985,9 +1108,15 @@ questions:
     hint: Look at Regulation 521.4, busbar trunking and powertrack systems.
     explanation: A busbar trunking system must comply with **BS EN 61439-6**. A powertrack system is different and follows the BS EN 61534 series. Both are installed following the manufacturer's instructions.
     reference: BS 7671 Reg 521.4
+    find:
+      keys: [busbar trunking system]
+      why: Section 521 covers each kind of wiring system, including busbar systems and the standards they follow.
+      not_here: "511"
+      not_here_why: Section 511 states the general rule on standards, without naming the one for each wiring system.
+      index: Busbar trunking systems, standard for
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a7fda192
     question: A circuit is installed in a steel conduit. Which conductors must be in the same conduit?
     answers:
@@ -999,9 +1128,15 @@ questions:
     hint: Look at Regulation 521.5.1, ferromagnetic enclosures.
     explanation: For an AC circuit, all the line conductors, any neutral and the appropriate **protective conductor** go together in the enclosure, so that electromagnetic effects are avoided. Leaving one out is not allowed.
     reference: BS 7671 Reg 521.5.1
+    find:
+      keys: [steel conduit, conductors]
+      why: Section 521 deals with wiring systems, including the electromagnetic effects of steel enclosures on AC circuits.
+      not_here: "543"
+      not_here_why: Section 543 is about sizing and types of protective conductor, not which conductors share an enclosure.
+      index: Ferromagnetic enclosures
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-390af097
     question: Which cable must not be used for an AC circuit?
     answers:
@@ -1013,9 +1148,15 @@ questions:
     hint: Look at Regulation 521.5.2, cables and ferromagnetic enclosures.
     explanation: The steel armour of a **single-core** cable counts as a ferromagnetic enclosure, so the cable is not used for AC. Aluminium armour may be considered instead.
     reference: BS 7671 Reg 521.5.2
+    find:
+      keys: [cable, AC circuit]
+      why: Section 521 covers kinds of wiring system, including which cables suit AC circuits given their electromagnetic effects.
+      not_here: "522"
+      not_here_why: Section 522 is about the surroundings wiring must withstand, not the effects of alternating current.
+      index: Cables, AC, types for
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9e5acec4
     question: What must every conductor or cable be able to withstand when carrying current?
     answers:
@@ -1027,9 +1168,15 @@ questions:
     hint: Look at Regulation 521.5.201, electromechanical stresses.
     explanation: Current produces mechanical forces in and between conductors, and these are greatest at **fault current**. Cables must be strong enough and fixed well enough to withstand them.
     reference: BS 7671 Reg 521.5.201
+    find:
+      keys: [conductor or cable, carrying current]
+      why: Section 521 includes, among the electromagnetic effects, what current flowing does to the conductors themselves.
+      not_here: "434"
+      not_here_why: Section 434 is about the devices that protect against fault current, not the strength of the cables.
+      index: Cables, electromechanical stresses
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-739edeaf
     question: Which standard series must cable trunking or ducting comply with?
     answers:
@@ -1041,9 +1188,15 @@ questions:
     hint: Look at Regulation 521.6, conduit, ducting, trunking, tray and ladder systems.
     explanation: Trunking and ducting follow **BS EN 50085**. Conduit follows the BS EN 61386 series, and tray and ladder systems follow BS EN 61537.
     reference: BS 7671 Reg 521.6
+    find:
+      keys: [trunking, ducting]
+      why: Section 521 covers each kind of wiring system, including containment and the standards it follows.
+      not_here: "527"
+      not_here_why: Section 527 is about stopping fire spreading along wiring, not the product standards for containment.
+      index: Trunking systems, selection of
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-4ca29043
     question: Which arrangement is acceptable for the conductors of one circuit?
     answers:
@@ -1055,9 +1208,14 @@ questions:
     hint: Look at Regulation 521.8.1, parts of a circuit and multicore cables.
     explanation: The conductors of a circuit are normally kept together. The exception is cables in parallel, where each cable must contain **one conductor of each line**.
     reference: BS 7671 Reg 521.8.1
+    find:
+      keys: [conductors of one circuit]
+      why: Section 521 covers wiring systems, including how a circuit's conductors are arranged among cables and containment.
+      not_here: "523"
+      not_here_why: Section 523 deals with current-carrying capacity, including parallel cables' share of current, not how circuits are arranged.
     difficulty: 3
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-42d01d99
     question: Why must the line and neutral conductors of one final circuit be electrically separate from those of another?
     answers:
@@ -1069,9 +1227,14 @@ questions:
     hint: Look at Regulation 521.8.2, final circuits.
     explanation: If circuits shared line or neutral conductors, a circuit that had been isolated for work could be made live through the other. Keeping them **separate** prevents this.
     reference: BS 7671 Reg 521.8.2
+    find:
+      keys: [line and neutral conductors, final circuit]
+      why: Section 521 covers circuit arrangements within wiring systems, including keeping final circuits apart.
+      not_here: "314"
+      not_here_why: Section 314 is about dividing an installation into circuits, not how their conductors are arranged in the wiring.
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b12d75a1
     question: Which standard must a junction box meet if two or more circuits terminate in it?
     answers:
@@ -1083,9 +1246,15 @@ questions:
     hint: Look at Regulation 521.8.3, junction boxes.
     explanation: A junction box terminating several circuits must comply with **BS EN 60670-22**. BS EN 61535 relates to installation couplers.
     reference: BS 7671 Reg 521.8.3
+    find:
+      keys: [junction box, circuits]
+      why: Section 521 covers circuit arrangements, including junction boxes where more than one circuit ends.
+      not_here: "526"
+      not_here_why: Section 526 is about making and enclosing connections, not this rule on circuits sharing a box.
+      index: Junction boxes, circuits terminated in
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-25145fe2
     question: Which type of flexible cable is used for fixed wiring unless the risk of mechanical damage is low or has been dealt with?
     answers:
@@ -1097,9 +1266,15 @@ questions:
     hint: Look at Regulation 521.9.1, flexible cables for fixed wiring.
     explanation: Flexible cables used for fixed wiring must be the **heavy duty** type, unless damage from impact or other stress is unlikely, has been minimised, or protection is provided.
     reference: BS 7671 Reg 521.9.1
+    find:
+      keys: [flexible cable, fixed wiring]
+      why: Section 521 covers the kinds of wiring system, including when and how flexible cables are used.
+      not_here: "522"
+      not_here_why: Section 522 is about protecting wiring from its surroundings, not which type of flexible cable to use.
+      index: Cables, flexible, fixed wiring, use for
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a60cc2ef
     question: How must equipment that is designed to be moved while in use be connected, other than equipment fed from contact rails?
     answers:
@@ -1111,9 +1286,15 @@ questions:
     hint: Look at Regulation 521.9.2, equipment that moves in use.
     explanation: Equipment designed to move in use needs **flexible cables**. The one exception is equipment fed from contact rails.
     reference: BS 7671 Reg 521.9.2
+    find:
+      keys: [moved while in use, connected]
+      why: Section 521 covers kinds of wiring system, including what is used to connect equipment that moves.
+      not_here: "55"
+      not_here_why: Chapter 55 deals with particular items of equipment, not the general rule on wiring for movable equipment.
+      index: Cables, flexible, selection of
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-4465803c
     question: A cooker is moved temporarily for cleaning. When may non-flexible cable connect it?
     answers:
@@ -1125,9 +1306,15 @@ questions:
     hint: Look at Regulation 521.9.3, stationary equipment moved temporarily.
     explanation: Such equipment is normally connected with flexible cable. Non-flexible cable is acceptable where **no vibration** affects the equipment.
     reference: BS 7671 Reg 521.9.3
+    find:
+      keys: [cooker, moved temporarily]
+      why: Section 521 covers the use of flexible cables, including for fixed equipment that is sometimes moved.
+      not_here: "522"
+      not_here_why: Section 522 is about wiring withstanding its surroundings, not how movable equipment is connected.
+      index: Cables, flexible, appliances, for
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a3add4d0
     question: How must a bare live conductor be installed?
     answers:
@@ -1139,9 +1326,14 @@ questions:
     hint: Look at Regulation 521.10.201, bare live conductors.
     explanation: A bare live conductor has no insulation of its own, so it is installed on **insulators**.
     reference: BS 7671 Reg 521.10.201
+    find:
+      keys: [bare live conductor, installed]
+      why: Section 521 covers wiring systems and how cables and conductors are installed in them.
+      not_here: "416"
+      not_here_why: Section 416 is about basic protection by insulation, barriers and enclosures, not how bare conductors are installed.
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-84561c90
     question: Which support for cables clipped to a surface fails the requirement about early collapse in a fire?
     answers:
@@ -1153,9 +1345,15 @@ questions:
     hint: Look at Regulation 521.10.202 and its notes, support in a fire.
     explanation: Wiring must not fall early in a fire. Plastic clips or ties used as the **sole support** could fail, while well-spaced steel or copper fixings are acceptable.
     reference: BS 7671 Reg 521.10.202
+    find:
+      keys: [support, cables, fire]
+      why: Section 521 covers the installation of cables, including how they are supported with fire in mind.
+      not_here: "422"
+      not_here_why: Section 422 adds rules for locations with particular fire risks, while this rule on supports applies to wiring generally.
+      index: Supports for cables for fixed wiring
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ca27556f
     question: A wiring system must suit which local temperatures?
     answers:
@@ -1167,9 +1365,15 @@ questions:
     hint: Look at Regulation 522.1.1, ambient temperature.
     explanation: Both extremes matter, the **highest and lowest** local ambient temperatures. The limiting temperatures in normal operation and in a fault must also not be exceeded.
     reference: BS 7671 Reg 522.1.1
+    find:
+      keys: [wiring system, temperatures]
+      why: Section 522 deals with choosing wiring to suit its surroundings, starting with temperature.
+      not_here: "512"
+      not_here_why: Section 512 covers conditions for equipment in general, while wiring systems have their own section.
+      index: Wiring systems, ambient temperature for
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-eebb2dde
     question: What limits the temperatures at which cables and wiring accessories may be installed or handled?
     answers:
