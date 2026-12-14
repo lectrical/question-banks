@@ -4179,9 +4179,15 @@ questions:
     hint: Look in Section 534, at the regulation on selecting by voltage protection level.
     explanation: The installed assembly must not exceed **2.5 kV** at 230/400 V, because the connecting leads add an inductive voltage drop. A lower-rated SPD may therefore be needed.
     reference: BS 7671 Reg 534.4.4.2
+    find:
+      keys: [Up, SPD assembly]
+      why: Section 534 covers choosing and fitting surge protective devices, including the parameters each one is selected by.
+      not_here: "443"
+      not_here_why: Section 443 is about whether surge protection is needed, not about choosing the devices.
+      index: Overvoltage, protection against, devices (SPDs)
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5920643d
     question: What is the minimum required Uc for an SPD connected between line conductor and PE in an IT system?
     answers:
@@ -4193,9 +4199,15 @@ questions:
     hint: Look in Table 534.2, in the IT system column.
     explanation: Between line and PE in an IT system, Table 534.2 gives **1.1 U**. In TN and TT systems the same connection needs only 1.1U/√3, and U/√3 is the neutral-to-PE value in those systems.
     reference: BS 7671 Reg 534.4.4.3
+    find:
+      keys: [Uc, SPD]
+      why: Section 534 covers selecting surge protective devices, including the voltage they must stand continuously for each system type.
+      not_here: "443"
+      not_here_why: Section 443 decides whether surge protection is needed rather than how a device is rated.
+      index: Overvoltage, protection against, devices (SPDs)
     difficulty: 3
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c8bbf4e5
     question: A building is protected against direct lightning strike. Which rating selects the SPDs at its origin?
     answers:
@@ -4207,9 +4219,15 @@ questions:
     hint: Look in Section 534, at the regulation on discharge current, and its reference to Table 534.4.
     explanation: A building protected against direct strike has its origin SPDs chosen by **Iimp** using Table 534.4. In other cases the selection is by nominal discharge current, Inspd.
     reference: BS 7671 Reg 534.4.4.4
+    find:
+      keys: [SPDs, origin]
+      why: Section 534 deals with selecting surge protective devices, including their discharge current ratings at the origin.
+      not_here: "443"
+      not_here_why: Section 443 is about the need for surge protection, not which rating picks the device.
+      index: Overvoltage, protection against, devices (SPDs)
     difficulty: 3
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e5183368
     question: What is the minimum Inspd for a Type 2 SPD between N and PE with CT2 connection in a three-phase system?
     answers:
@@ -4221,9 +4239,15 @@ questions:
     hint: Look in Table 534.3, in the three-phase CT2 column.
     explanation: Table 534.3 gives **20 kA** for N - PE in a three-phase CT2 arrangement. 10 kA is the single-phase CT2 value and 5 kA is the CT1 value.
     reference: BS 7671 Reg 534.4.4.4.1
+    find:
+      keys: [Inspd, Type 2 SPD]
+      why: Section 534 sets out how surge protective devices are selected, with tables of discharge current ratings by connection type.
+      not_here: "443"
+      not_here_why: Section 443 covers whether surge protection is required, not device current ratings.
+      index: Overvoltage, protection against, devices (SPDs)
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-661f3d96
     question: Where no risk analysis has been carried out, what is the minimum Iimp for a Type 1 SPD between N and PE with CT2 connection in a three-phase system?
     answers:
@@ -4235,9 +4259,15 @@ questions:
     hint: Look in Table 534.4, in the three-phase CT2 column.
     explanation: Table 534.4 gives **50 kA** for N - PE in a three-phase CT2 arrangement. 25 kA is the single-phase CT2 value and 12.5 kA is the CT1 value.
     reference: BS 7671 Reg 534.4.4.4.2
+    find:
+      keys: [Iimp, Type 1 SPD]
+      why: Section 534 sets out how surge protective devices are selected, including impulse current ratings for Type 1 devices.
+      not_here: "443"
+      not_here_why: Section 443 covers whether surge protection is required, not device current ratings.
+      index: Overvoltage, protection against, devices (SPDs)
     difficulty: 3
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7956cecd
     question: What must be used as the reference when selecting and erecting SPDs for coordination in operation?
     answers:
@@ -4249,9 +4279,15 @@ questions:
     hint: Look in Section 534, at the regulation on coordination of SPDs.
     explanation: Coordination between two or more SPDs is achieved by following **the manufacturer's data**. The other options are real design quantities but are not the reference named here.
     reference: BS 7671 Reg 534.4.4.5
+    find:
+      keys: [SPDs, coordination]
+      why: Section 534 covers selecting and installing surge protective devices, including how several of them work together.
+      not_here: "536"
+      not_here_why: Section 536 coordinates protective and switching devices, and leaves surge protective devices to their own section.
+      index: Overvoltage, protection against, devices (SPDs)
     difficulty: 1
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c1e03935
     question: In general, how does the Isccr of an SPD relate to the largest prospective fault current where it connects?
     answers:
@@ -4263,9 +4299,15 @@ questions:
     hint: Look in Section 534, at the regulation on short-circuit current rating, and Figure 534.5.
     explanation: The Isccr stated by the manufacturer must be **no lower** than the largest prospective fault current at the assembly's connection points.
     reference: BS 7671 Reg 534.4.4.6
+    find:
+      keys: [Isccr, SPD]
+      why: Section 534 covers selecting surge protective devices, including their ability to cope with fault current where they are fitted.
+      not_here: "434"
+      not_here_why: Section 434 deals with protecting circuits against fault current, not with rating surge devices.
+      index: Overvoltage, protection against, devices (SPDs)
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0f59a56c
     question: If declared, how does the Ifi of an SPD relate to the largest prospective fault current where it connects?
     answers:
@@ -4277,9 +4319,15 @@ questions:
     hint: Look in Section 534, at the regulation on follow current interrupt rating, and Figure 534.5.
     explanation: Where the manufacturer declares an Ifi, it must be **no lower** than the largest prospective fault current at the assembly's connection points.
     reference: BS 7671 Reg 534.4.4.7
+    find:
+      keys: [Ifi, SPD]
+      why: Section 534 covers selecting surge protective devices, including the follow current rating some of them declare.
+      not_here: "434"
+      not_here_why: Section 434 deals with protecting circuits against fault current, not with rating surge devices.
+      index: Overvoltage, protection against, devices (SPDs)
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-4f4837c1
     question: How must the rating of an external OCPD protecting an SPD assembly be chosen?
     answers:
@@ -4291,9 +4339,15 @@ questions:
     hint: Look in Section 534, at the general regulation on overcurrent protection of SPD installations.
     explanation: The external OCPD is selected under Section 434 at the **highest permissible rating**, giving the assembly a high surge current capability, while staying within the maximum the SPD manufacturer allows.
     reference: BS 7671 Reg 534.4.5.1
+    find:
+      keys: [external OCPD, SPD assembly]
+      why: Section 534 covers surge protective devices, including the overcurrent protection that their installation needs.
+      not_here: "434"
+      not_here_why: Section 434 gives the general fault current rules, not the particular choice for a surge device's protection.
+      index: Overvoltage, protection against, devices (SPDs), overcurrent protection of
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-57c40ec2
     question: An SPD fails and its own external OCPD operates. What is the result?
     answers:
@@ -4305,9 +4359,15 @@ questions:
     hint: Look in Section 534, at the regulation on arrangement of SPDs and overcurrent protection, with Figure 534.6.
     explanation: With the OCPD in the SPD branch, the equipment keeps its **supply**, but there is then no protection for the installation or the equipment against **later surges**.
     reference: BS 7671 Reg 534.4.5.2
+    find:
+      keys: [SPD, external OCPD]
+      why: Section 534 covers surge protective devices, including where their overcurrent protection is placed and what follows from it.
+      not_here: "536"
+      not_here_why: Section 536 is about devices working together in general, not the layout of a surge device's branch.
+      index: Overvoltage, protection against, devices (SPDs), overcurrent protection of
     difficulty: 3
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-656d0b94
     question: Where selectivity between OCPDs is necessary for an SPD installation, what must be taken into account?
     answers:
@@ -4319,9 +4379,15 @@ questions:
     hint: Look in Section 534, at the regulation on selectivity between OCPDs.
     explanation: Where selectivity is needed to prevent danger or for proper functioning, **the manufacturer's instructions** are taken into account.
     reference: BS 7671 Reg 534.4.5.3
+    find:
+      keys: [selectivity, SPD installation]
+      why: Section 534 covers surge protective devices and deals with selectivity where it arises in their installation.
+      not_here: "536"
+      not_here_why: Section 536 gives the general selectivity rules, but the question is about the surge device installation in particular.
+      index: Overvoltage, protection against, devices (SPDs), overcurrent protection of
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-64bf6ef3
     question: In which supply system may an SPD with connection Type CT1 be used only downstream of an RCD?
     answers:
@@ -4333,9 +4399,15 @@ questions:
     hint: Look in Section 534, at the table of SPD connection types against supply system.
     explanation: The table of connection types allows CT1 in a **TT system** only when the SPD is on the load side of the RCD. In TN systems and both kinds of IT system, CT1 has no such restriction.
     reference: BS 7671 Reg 534.4.6
+    find:
+      keys: [SPD, connection Type CT1]
+      why: Section 534 covers surge protective devices, including which connection types suit each supply system while fault protection stays effective.
+      not_here: "531"
+      not_here_why: Section 531 is about devices for automatic disconnection, not how surge devices are connected.
+      index: Overvoltage, protection against, devices (SPDs)
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-df716ad7
     question: What is the least surge current immunity of an RCD on the load side of an SPD?
     answers:
@@ -4347,9 +4419,15 @@ questions:
     hint: Look in Section 534, at the regulation on SPDs installed with RCDs.
     explanation: The RCD on the load side of an SPD needs a surge rating of **3 kA 8/20** or more, or it may trip when the SPD conducts. A Type S RCD meets this.
     reference: BS 7671 Reg 534.4.7
+    find:
+      keys: [RCD, SPD]
+      why: Section 534 covers installing surge protective devices, including what is needed when an RCD shares the circuit with them.
+      not_here: "531"
+      not_here_why: Section 531 covers RCDs for automatic disconnection, not their use alongside surge devices.
+      index: Overvoltage, protection against, devices (SPDs), in conjunction with RCDs
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2cd11a9f
     question: What total wiring length between the connection points of an SPD assembly must in no case be exceeded?
     answers:
@@ -4361,9 +4439,15 @@ questions:
     hint: Look in Section 534, at the regulation on connection of SPDs and Figure 534.8.
     explanation: The preferred total length is 0.5 m, but it must **never exceed 1.0 m**. Above 0.5 m, one of the listed measures has to be taken, such as a lower voltage protection level.
     reference: BS 7671 Reg 534.4.8
+    find:
+      keys: [wiring length, SPD assembly]
+      why: Section 534 covers connecting surge protective devices, including how their leads are run.
+      not_here: "443"
+      not_here_why: Section 443 is about whether surge protection is needed, not how it is wired.
+      index: Overvoltage, protection against, devices (SPDs), connection of
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-4de4e0bb
     question: What is the smallest copper cross-sectional area for the conductor from a Type 1 SPD at the origin to the main earthing terminal?
     answers:
@@ -4375,9 +4459,15 @@ questions:
     hint: Look in Section 534, at the regulation on connecting conductors of SPDs.
     explanation: A Type 1 SPD at or near the origin needs at least **16 mm²** copper to earth. 6 mm² is the figure for a Type 2 SPD, and the live-conductor sizes are smaller again.
     reference: BS 7671 Reg 534.4.10
+    find:
+      keys: [Type 1 SPD, conductor]
+      why: Section 534 covers surge protective devices, including the conductors that connect them.
+      not_here: "54"
+      not_here_why: Chapter 54 sizes earthing and protective conductors generally, not the connections of surge devices.
+      index: Overvoltage, protection against, devices (SPDs), connection of
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-fbc3901d
     question: Which of these devices is one of those whose coordination is covered by Section 536?
     answers:
@@ -4389,9 +4479,15 @@ questions:
     hint: Look at the general regulation at the start of Section 536, which lists the devices.
     explanation: Section 536 lists overcurrent protective devices, control and protective switching devices, RCDs, contactors and starters, and switches and disconnectors. Coordination of monitoring devices is still under consideration, and SPDs are dealt with in Section 534.
     reference: BS 7671 Reg 536.1
+    find:
+      keys: [coordination, Section 536]
+      why: Section 536 deals with devices working together, and its opening sets out which devices it covers.
+      not_here: "530"
+      not_here_why: Section 530 introduces devices generally rather than listing those covered by the coordination rules.
+      index: Co-ordination
     difficulty: 1
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-80b9e727
     question: Which of these is an aspect of coordination between electrical devices?
     answers:
@@ -4403,9 +4499,15 @@ questions:
     hint: Look in Section 536, at the coordination requirements.
     explanation: Coordination looks at **selectivity**, short-circuit protection and overload protection. The other answers are installation values checked elsewhere, not aspects of coordination.
     reference: BS 7671 Reg 536.3
+    find:
+      keys: [coordination, electrical devices]
+      why: Section 536 deals with how devices work together, including what coordinating them has to consider.
+      not_here: "435"
+      not_here_why: Section 435 only covers joining overload and fault current protection.
+      index: Selectivity, coordination requirements for
     difficulty: 1
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e7340656
     question: What must be taken into account when time/current characteristics are used in a desk study to verify selectivity between OCPDs?
     answers:
@@ -4417,9 +4519,15 @@ questions:
     hint: Look in Section 536, at the general requirements for selectivity between OCPDs.
     explanation: Tripping curves are drawn for a reference ambient temperature, and the load before the overcurrent also matters. The voltage matters instead for energy limitation curves, which are used for short-circuit selectivity.
     reference: BS 7671 Reg 536.4.1.2.1
+    find:
+      keys: [selectivity, OCPDs]
+      why: Section 536 deals with devices working together, including how selectivity between overcurrent devices is checked.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing each overcurrent device, not checking how two work together.
+      index: Co-ordination, selectivity, between overcurrent protective devices in series
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c0e834cf
     question: What must be taken into account when energy limitation curves are used in a desk study to verify short-circuit selectivity?
     answers:
@@ -4431,9 +4539,15 @@ questions:
     hint: Look in Section 536, at the general requirements for selectivity under short-circuit conditions.
     explanation: Energy limitation curves depend on the **voltage** they were given for. Ambient temperature and prior load are the points for time/current curves, which are used for overload selectivity.
     reference: BS 7671 Reg 536.4.1.3.1
+    find:
+      keys: [short-circuit selectivity]
+      why: Section 536 deals with devices working together, including selectivity between overcurrent devices under fault conditions.
+      not_here: "434"
+      not_here_why: Section 434 is about protecting against fault current, not about which of two devices operates.
+      index: Co-ordination, selectivity, between overcurrent protective devices in series
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f45a2441
     question: What is the least ratio of rated residual operating current, upstream RCD to downstream RCD, for selectivity?
     answers:
@@ -4445,9 +4559,15 @@ questions:
     hint: Look in Section 536, at selectivity between RCDs.
     explanation: Selectivity needs an upstream RCD of the selective type and a ratio of at least **3:1** between the two rated residual operating currents.
     reference: BS 7671 Reg 536.4.1.4
+    find:
+      keys: [upstream RCD, downstream RCD, selectivity]
+      why: Section 536 deals with devices working together, including selectivity between RCDs in series.
+      not_here: "531"
+      not_here_why: Section 531 is about choosing RCDs for disconnection, not how two in series work together.
+      index: Residual current devices (RCDs), selectivity between
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-44f9bff4
     question: Which device must be used where selectivity is required between an RCD and an upstream OCPD?
     answers:
@@ -4459,9 +4579,15 @@ questions:
     hint: Look in Section 536, at selectivity between RCDs and an upstream OCPD.
     explanation: An earth fault current can be high enough to trip the upstream OCPD instantly, so an **RCBO** is needed. With RCCBs, selectivity cannot be guaranteed.
     reference: BS 7671 Reg 536.4.1.5.1
+    find:
+      keys: [selectivity, upstream OCPD]
+      why: Section 536 deals with devices working together, including selectivity between RCDs and overcurrent devices.
+      not_here: "531"
+      not_here_why: Section 531 is about choosing RCDs for disconnection, not their selectivity with other devices.
+      index: Selectivity, between devices in series
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-abc27da7
     question: Which downstream device must be used for selectivity with an upstream RCD, where earth fault current may be below an OCPD's instantaneous tripping current?
     answers:
@@ -4473,9 +4599,15 @@ questions:
     hint: Look in Section 536, at selectivity between RCDs and downstream OCPDs.
     explanation: When the earth fault current is too low to trip the downstream OCPD at once, the upstream RCD trips first. Using **RCBOs** downstream avoids this.
     reference: BS 7671 Reg 536.4.1.6
+    find:
+      keys: [selectivity, upstream RCD]
+      why: Section 536 deals with devices working together, including selectivity between RCDs and overcurrent devices.
+      not_here: "531"
+      not_here_why: Section 531 is about choosing RCDs for disconnection, not their selectivity with other devices.
+      index: Selectivity, between devices in series
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f1a8c1a4
     question: Two OCPDs in series are to give combined short-circuit protection. Whose instructions must be consulted?
     answers:
@@ -4487,9 +4619,15 @@ questions:
     hint: Look in Section 536, at combined short-circuit protection of OCPDs.
     explanation: What the **downstream** OCPD's maker says governs the pairing, since they come from tests on the combination. Without such information, combined protection is not used.
     reference: BS 7671 Reg 536.4.2.1
+    find:
+      keys: [combined short-circuit protection, OCPDs]
+      why: Section 536 deals with devices working together, including pairs of devices that share short-circuit protection.
+      not_here: "434"
+      not_here_why: Section 434 gives the fault current rules for a single device and circuit, not this pairing.
+      index: Co-ordination
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-eb1d76ea
     question: What must the rated conditional short-circuit current of a contactor be higher than?
     answers:
@@ -4501,9 +4639,15 @@ questions:
     hint: Look in Section 536, at back-up protection of contactors.
     explanation: A contactor does not protect itself against short-circuit, so it is chosen with an OCPD declared by the manufacturer. Its rated conditional short-circuit current must exceed the **prospective short-circuit current** where it is installed.
     reference: BS 7671 Reg 536.4.2.2
+    find:
+      keys: [contactor, conditional short-circuit current]
+      why: Section 536 deals with devices working together, including the back-up protection that contactors need.
+      not_here: "434"
+      not_here_why: Section 434 is about protecting conductors against fault current, not backing up a contactor.
+      index: Contactors, back-up protection of
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9dc96983
     question: Which of these needs no upstream OCPD for short-circuit protection, because the manufacturer declares its capability?
     answers:
@@ -4515,9 +4659,15 @@ questions:
     hint: Look in Section 536, at back-up protection of switches, TSE and impulse relays.
     explanation: Switches, TSE and impulse relays give no short-circuit protection and need an OCPD. A **fuse combination unit** has its own fuses and a declared capability.
     reference: BS 7671 Reg 536.4.2.3
+    find:
+      keys: [upstream OCPD, short-circuit protection]
+      why: Section 536 deals with devices working together, including which switching devices need back-up from another device.
+      not_here: "537"
+      not_here_why: Section 537 is about choosing devices for isolation and switching, not their short-circuit back-up.
+      index: Transfer switching equipment, back-up protection of
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ed12922e
     question: Where does the rated conditional short-circuit current of an RCCB with its OCPD come from?
     answers:
@@ -4529,9 +4679,15 @@ questions:
     hint: Look in Section 536, at back-up protection of RCCBs.
     explanation: The rating for an RCCB with its OCPD comes from the **manufacturer's test results**. The designer then makes sure it is above the prospective short-circuit current where it is installed.
     reference: BS 7671 Reg 536.4.2.4
+    find:
+      keys: [conditional short-circuit current, RCCB]
+      why: Section 536 deals with devices working together, including the back-up protection that RCCBs need.
+      not_here: "531"
+      not_here_why: Section 531 is about RCDs for automatic disconnection, not their short-circuit back-up.
+      index: Selectivity, back-up protection
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-13b501f6
     question: How is the rated current of an OCPD protecting a contactor against overload selected?
     answers:
@@ -4543,9 +4699,15 @@ questions:
     hint: Look in Section 536, at overload protection of contactors.
     explanation: Overload devices are normally chosen to protect cables, but for a contactor the OCPD rating follows the **manufacturers' information**.
     reference: BS 7671 Reg 536.4.3.1
+    find:
+      keys: [contactor, overload]
+      why: Section 536 deals with devices working together, including overload protection for devices that lack their own.
+      not_here: "433"
+      not_here_why: Section 433 is about protecting conductors against overload, not protecting a contactor.
+      index: Co-ordination
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e5df2e84
     question: Which device, used instead of an RCCB, needs no further consideration of its own overload protection?
     answers:
@@ -4557,9 +4719,15 @@ questions:
     hint: Look in Section 536, at overload protection of RCCBs and switches.
     explanation: RCCBs, switches, impulse relays and TSE give no overload protection and need an OCPD. An **RCBO** includes its own overload protection.
     reference: BS 7671 Reg 536.4.3.2
+    find:
+      keys: [RCCB, overload protection]
+      why: Section 536 deals with devices working together, including overload protection for switching devices and RCCBs.
+      not_here: "433"
+      not_here_why: Section 433 is about protecting conductors against overload, not the devices in the circuit.
+      index: Transfer switching equipment, overload protection of
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5aa9c98b
     question: To keep selectivity, what must the operation of an undervoltage relay be time-delayed according to?
     answers:
@@ -4571,9 +4739,15 @@ questions:
     hint: Look in Section 536, at selectivity between OCPDs with undervoltage relays.
     explanation: A fault can cause a voltage drop that trips the relay. The delay is set to the **maximum clearance time** of the fault, so selectivity between the devices is not spoilt.
     reference: BS 7671 Reg 536.4.4
+    find:
+      keys: [selectivity, undervoltage relay]
+      why: Section 536 deals with devices working together, including selectivity where overcurrent devices have undervoltage relays.
+      not_here: "445"
+      not_here_why: Section 445 is about protection against loss or dips of voltage, not keeping devices selective.
+      index: Co-ordination
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5fc6366a
     question: Who declares the characteristics of an assembly conforming to the BS EN 61439 series?
     answers:
@@ -4585,9 +4759,14 @@ questions:
     hint: Look in Section 536, at low voltage assemblies.
     explanation: The **manufacturer** declares the assembly's characteristics. They must be compatible with the circuits it connects to and the installation conditions.
     reference: BS 7671 Reg 536.4.5
+    find:
+      keys: [assembly, BS EN 61439]
+      why: Section 536 deals with devices working together, and includes the requirements for low voltage assemblies.
+      not_here: "511"
+      not_here_why: Section 511 is about equipment meeting standards in general, not the particular rules for assemblies.
     difficulty: 1
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-63687876
     question: What conditional short-circuit test rating must a consumer unit for a 230 V single-phase supply up to 100 A, under ordinary persons' control, include?
     answers:
@@ -4599,9 +4778,15 @@ questions:
     hint: Look in Section 536, at fault current ratings of assemblies, in the part for ordinary persons.
     explanation: Such a consumer unit must include the **16 kA** conditional short-circuit test of BS EN 61439-3. The 19.6 kA figure in the note is a supply value, not the test rating.
     reference: BS 7671 Reg 536.4.201
+    find:
+      keys: [consumer unit, conditional short-circuit]
+      why: Section 536 includes the rules for assemblies such as consumer units, including their fault current ratings.
+      not_here: "421"
+      not_here_why: Section 421 covers the fire precautions for consumer units, not their short-circuit ratings.
+      index: Consumer unit, type specification
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-38d0a1b9
     question: Which of these can be higher than the current rating of a circuit within an assembly?
     answers:
@@ -4613,9 +4798,14 @@ questions:
     hint: Look in Section 536, at current ratings of assemblies.
     explanation: Once a device is fitted inside an assembly its usable rating can fall below the rating given in the device's own standard, because of how devices are arranged and used together. The designer therefore follows the **assembly manufacturer's ratings and instructions**, not just the device rating.
     reference: BS 7671 Reg 536.4.202
+    find:
+      keys: [current rating, assembly]
+      why: Section 536 includes the rules for low voltage assemblies, including the current ratings of the circuits within them.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing overcurrent devices, not their ratings once built into an assembly.
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b12c3c05
     question: Which components may be built into a consumer unit?
     answers:
@@ -4627,9 +4817,15 @@ questions:
     hint: Look in Section 536, at integration of devices and components in assemblies.
     explanation: Components in a low voltage assembly must be those declared suitable by the **assembly manufacturer**. Meeting a component's own product standard does not show it is compatible with the other parts of the assembly.
     reference: BS 7671 Reg 536.4.203
+    find:
+      keys: [components, consumer unit]
+      why: Section 536 includes the rules for low voltage assemblies, including what may be fitted inside them.
+      not_here: "421"
+      not_here_why: Section 421 covers the fire precautions for consumer units, not which parts go inside.
+      index: Consumer unit, type specification
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8fb72f9a
     question: To which document must the device coordination information be added when the initial verification is made?
     answers:
@@ -4641,9 +4837,15 @@ questions:
     hint: Look at the end of Section 536, under documentation.
     explanation: Coordination information may come from manufacturers' catalogues, instruction sheets or software. At initial verification the documentation on device selection is added to the **design documentation**.
     reference: BS 7671 Reg 536.5
+    find:
+      keys: [coordination information, initial verification]
+      why: Section 536 deals with coordinating devices and ends with what has to be recorded about their selection.
+      not_here: "64"
+      not_here_why: Chapter 64 covers inspecting and testing a new installation, not the records of device coordination.
+      index: Selectivity, documentation for device selection
     difficulty: 1
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-fadcc2ba
     question: Which of these does Section 537 give requirements for?
     answers:
@@ -4655,9 +4857,15 @@ questions:
     hint: Look at the opening regulation of Section 537.
     explanation: Section 537 covers non-automatic isolation and switching, local and remote, together with **functional switching and control**. Automatic disconnection, cable protection and earthing are dealt with elsewhere.
     reference: BS 7671 Reg 537.1
+    find:
+      keys: [Section 537]
+      why: Section 537 deals with the devices for isolation and switching, and its opening states what it covers.
+      not_here: "46"
+      not_here_why: Chapter 46 says where isolation and switching are needed, not what Section 537 itself covers.
+      index: Isolation
     difficulty: 1
     tags: [isolation-switching]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0689df25
     question: Which of these devices in Table 537.4 provides functional switching but not isolation?
     answers:
