@@ -2084,9 +2084,15 @@ questions:
     hint: Look in Section 522, at the regulation on seismic hazards (AP2).
     explanation: Particular attention goes to **how the wiring system is fixed to the structure**, and to flexible connections between fixed wiring and essential equipment such as safety services.
     reference: BS 7671 Reg 522.12.2
+    find:
+      keys: [seismic hazards]
+      why: Section 522 deals with how wiring systems are chosen and installed to suit outside influences, and earthquake risk is one of them.
+      not_here: "512"
+      not_here_why: Section 512 has the general rule on surroundings for all equipment, not the detailed wiring measures.
+      index: External influences, selection and erection of equipment in relation to
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7081f6a5
     question: Where structural movement risks (CB3) exist, what must the cable support and protection system permit?
     answers:
@@ -2098,9 +2104,15 @@ questions:
     hint: Look in Section 522, at the regulation on structural movement.
     explanation: The system must allow **relative movement**, so conductors and cables are not put under excessive mechanical stress.
     reference: BS 7671 Reg 522.15.1
+    find:
+      keys: [structural movement, cable support]
+      why: Section 522 covers wiring systems and their surroundings, including how a building's own movement affects cables and supports.
+      not_here: "512"
+      not_here_why: Section 512 has the general rule on surroundings for all equipment, not the detailed wiring measures.
+      index: Wiring systems, mechanical stresses
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6b9be83e
     question: Which wiring system is required for a structure intended to move (CB4)?
     answers:
@@ -2112,9 +2124,15 @@ questions:
     hint: Look in Section 522, at the regulation on flexible or moving structures (CB4).
     explanation: A structure designed to move needs a **flexible wiring system**. Rigid conduit, trunking and buried armoured cable cannot follow the movement.
     reference: BS 7671 Reg 522.15.2
+    find:
+      keys: [wiring system, intended to move]
+      why: Section 522 matches the wiring system to the conditions around it, including structures that move.
+      not_here: "521"
+      not_here_why: Section 521 is about the kinds of wiring system and general installation rules, not the effect of the surroundings.
+      index: Wiring systems, mechanical stresses
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-19790b25
     question: What conductor temperature limit applies to a thermosetting insulated cable?
     answers:
@@ -2126,9 +2144,15 @@ questions:
     hint: Look at the insulation temperature table that Regulation 523.1 refers to.
     explanation: The table in 523.1 gives **90 °C** at the conductor for thermosetting insulation. 70 °C is the figure for thermoplastic, and 105 °C applies to the sheath of a bare mineral cable not exposed to touch.
     reference: BS 7671 Reg 523.1
+    find:
+      keys: [conductor temperature limit, insulated cable]
+      why: Section 523 deals with how much current cables carry, which starts from how hot each kind of insulation may run.
+      not_here: "512"
+      not_here_why: Section 512 is about the conditions equipment must suit, not the heating of cable insulation by its load.
+      index: Temperature, conductor operating
     difficulty: 2
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-341d9deb
     question: How are the current-carrying capacities in the Appendix 4 tables described?
     answers:
@@ -2140,9 +2164,15 @@ questions:
     hint: Look at the regulation and its note on using the Appendix 4 tables in Section 523.
     explanation: The note says the tabulated values are **guidance**, and allows for some tolerance because of the environmental conditions and the exact construction of the cable. They cover non-sheathed and sheathed cables alike.
     reference: BS 7671 Reg 523.2
+    find:
+      keys: [current-carrying capacities, Appendix 4 tables]
+      why: Section 523 deals with cable current-carrying capacity and explains how the appendix tables are to be used.
+      not_here: "433"
+      not_here_why: Section 433 is about overload protection, which uses a cable's capacity but does not describe the tables.
+      index: Cables, current-carrying capacity
     difficulty: 2
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-231a5f06
     question: When calculating the capacity of a buried cable, which property of the soil matters?
     answers:
@@ -2154,9 +2184,15 @@ questions:
     hint: Look in Section 523, at the regulation on other ways of determining current-carrying capacity.
     explanation: Where a cable is buried, how well the soil resists heat flow (its **thermal resistance**) is a factor. Electrical resistivity matters for earthing, not for the heat a cable can lose to the ground.
     reference: BS 7671 Reg 523.3
+    find:
+      keys: [buried cable, soil]
+      why: Section 523 deals with cable current-carrying capacity, including the ways of working it out for particular installation conditions.
+      not_here: "522"
+      not_here_why: Section 522 is about protecting wiring from its surroundings, not working out how much current it can carry.
+      index: Thermal resistance of soil
     difficulty: 3
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-13bffe88
     question: When is the ambient temperature of a cable taken?
     answers:
@@ -2168,9 +2204,15 @@ questions:
     hint: Look in Section 523, at the regulation on ambient temperature.
     explanation: Ambient temperature is that of the **surrounding medium when the cable is not loaded**, not when it is carrying current and heating up.
     reference: BS 7671 Reg 523.4
+    find:
+      keys: [ambient temperature, cable]
+      why: Section 523 deals with cable current-carrying capacity, and sets out what it means by the temperature around a cable.
+      not_here: "522"
+      not_here_why: Section 522 is about choosing wiring to withstand its surroundings, not the basis of current ratings.
+      index: Temperature, current-carrying capacity
     difficulty: 2
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-789543d4
     question: A cable in a group is expected to carry no more than what percentage of its grouped current-carrying capacity, so that it may be ignored when finding the rating factor for the rest?
     answers:
@@ -2182,9 +2224,15 @@ questions:
     hint: Look in Section 523, at the regulation on groups containing more than one circuit.
     explanation: A cable expected to carry no more than **30 %** of its grouped capacity may be left out when working out the group rating factor for the other cables.
     reference: BS 7671 Reg 523.5
+    find:
+      keys: [group, grouped current-carrying capacity, rating factor]
+      why: Section 523 deals with cable current-carrying capacity, including how cables bunched together affect one another.
+      not_here: "433"
+      not_here_why: Section 433 is about overload protection, not how grouping factors are applied.
+      index: Cables, grouping
     difficulty: 3
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d0af386c
     question: Where polyphase currents are balanced, a four-core cable is rated like which cable of equal line conductor size?
     answers:
@@ -2196,9 +2244,15 @@ questions:
     hint: Look in Section 523, at the regulation on the number of conductors to be considered.
     explanation: With balanced line currents the neutral is left out of the count, so the four-core cable is rated as a **three-core cable** of equal line conductor size.
     reference: BS 7671 Reg 523.6.1
+    find:
+      keys: [four-core cable, rated]
+      why: Section 523 deals with current-carrying capacity, including which conductors count as loaded when a cable is rated.
+      not_here: "524"
+      not_here_why: Section 524 is about minimum conductor sizes, not which cores count towards a rating.
+      index: Line conductors, number of loaded conductors
     difficulty: 2
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-53c01b90
     question: A multicore cable has a neutral current caused by imbalance in the line currents. On what is the conductor size chosen?
     answers:
@@ -2210,9 +2264,15 @@ questions:
     hint: Look in Section 523, at the regulation on neutral current due to imbalance.
     explanation: The neutral heating is offset by reduced heating in the line conductors, so the size is chosen from the **highest line current**. The neutral must still be adequate under Regulation 523.1.
     reference: BS 7671 Reg 523.6.2
+    find:
+      keys: [multicore cable, neutral current]
+      why: Section 523 deals with current-carrying capacity, including how current in the neutral affects the heating of a cable.
+      not_here: "524"
+      not_here_why: Section 524 gives rules on the least neutral size, not how imbalance affects a cable's heating.
+      index: Cables, neutrals
     difficulty: 2
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b0079eab
     question: How must the neutral compare with the line conductors if third harmonic distortion exceeds 15 % of line current?
     answers:
@@ -2224,9 +2284,15 @@ questions:
     hint: Look in Section 523, at the regulation on a neutral carrying current with no matching reduction in line load.
     explanation: Past that level of distortion the neutral must be **at least as big as the line conductors**, because its current is not offset by reduced line current.
     reference: BS 7671 Reg 523.6.3
+    find:
+      keys: [neutral, third harmonic distortion]
+      why: Section 523 deals with current-carrying capacity, including harmonic currents that add to the heating through the neutral.
+      not_here: "431"
+      not_here_why: Section 431 is about protecting and switching line and neutral conductors, not how large the neutral is.
+      index: Harmonic currents, neutral conductors
     difficulty: 3
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6cac9b7b
     question: Which conductor is counted in the same way as a neutral conductor when the number of loaded conductors is found?
     answers:
@@ -2238,9 +2304,15 @@ questions:
     hint: Look in Section 523, at the end of the regulation on the number of conductors to be considered.
     explanation: A PEN conductor carries load current, so it is counted like a neutral. A conductor that only serves as a protective conductor carries no load current in normal service and is left out of the count.
     reference: BS 7671 Reg 523.6.4
+    find:
+      keys: [loaded conductors, neutral conductor]
+      why: Section 523 deals with current-carrying capacity, including which conductors are counted as carrying load.
+      not_here: "543"
+      not_here_why: Section 543 is about sizing and types of protective conductors, not counting loaded conductors for a cable rating.
+      index: Line conductors, number of loaded conductors
     difficulty: 1
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1b94c8f6
     question: On which frequency content are the Appendix 4 rating tables based?
     answers:
@@ -2252,9 +2324,15 @@ questions:
     hint: Look in Section 523, at the regulation added for harmonics and the Appendix 4 tables.
     explanation: The Appendix 4 values take **no account of harmonics**. Where harmonics are present the designer must allow for them separately; the tables do not do it.
     reference: BS 7671 Reg 523.6.201
+    find:
+      keys: [frequency, Appendix 4 rating tables]
+      why: Section 523 deals with current-carrying capacity and states the basis on which the appendix ratings stand.
+      not_here: "331"
+      not_here_why: Section 331 is about characteristics of equipment that could cause interference, not the basis of cable ratings.
+      index: Cables, current-carrying capacity
     difficulty: 2
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7b527fb7
     question: Non-twisted single-core copper cables run in parallel in trefoil need the special configuration when their cross-sectional area is greater than what?
     answers:
@@ -2266,9 +2344,15 @@ questions:
     hint: Look in Section 523, at the regulation on conductors in parallel and its equal current sharing conditions.
     explanation: For non-twisted single-core cables in trefoil or flat formation, the special groupings and spacings are needed above **50 mm²** in copper. The 70 mm² figure is the one given for aluminium.
     reference: BS 7671 Reg 523.7
+    find:
+      keys: [single-core, in parallel, trefoil]
+      why: Section 523 deals with current-carrying capacity, including how conductors in parallel are arranged to share the load.
+      not_here: "433"
+      not_here_why: Section 433 covers overload protection of parallel conductors, not how the cables are arranged.
+      index: Parallel cables, selection and erection requirements
     difficulty: 3
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9de682a3
     question: Where heat dissipation varies along a cable route, the current-carrying capacity must suit which conditions?
     answers:
@@ -2280,9 +2364,15 @@ questions:
     hint: Look in Section 523, at the regulation on variation of installation conditions along a route.
     explanation: Each part of the route has to be considered for its own heat dissipation, so the capacity at each part must be appropriate for that part. An average over the whole route is not what the regulation asks for.
     reference: BS 7671 Reg 523.8
+    find:
+      keys: [heat dissipation, cable route]
+      why: Section 523 deals with current-carrying capacity, including conditions that change along the run of a cable.
+      not_here: "522"
+      not_here_why: Section 522 is about protecting wiring from its surroundings, not how its current rating is judged.
+      index: Variation of installation conditions along route
     difficulty: 1
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-89cdf3e5
     question: In the absence of more precise information, what factor applies to the capacity of a cable surrounded by thermal insulation for 0.5 m or more, compared with Reference Method C?
     answers:
@@ -2294,9 +2384,15 @@ questions:
     hint: Look in Section 523, at the regulation on cables in thermal insulation.
     explanation: A single cable totally surrounded by insulation over 0.5 m or more is rated at **0.5 times** its capacity when clipped direct. For shorter lengths the capacity is reduced appropriately, using the derating factors in Appendix 4 for sizes up to 10 mm².
     reference: BS 7671 Reg 523.9
+    find:
+      keys: [thermal insulation, capacity]
+      why: Section 523 deals with current-carrying capacity, including cables that cannot shed heat because insulation surrounds them.
+      not_here: "522"
+      not_here_why: Section 522 covers heat from outside sources and other surroundings, not the derating for insulation around a cable.
+      index: Thermal insulation, cables in
     difficulty: 3
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6f0d766f
     question: Single-core armoured cables may be single-point bonded only when their conductors have a cross-sectional area exceeding what?
     answers:
@@ -2308,9 +2404,15 @@ questions:
     hint: Look in Section 523, at the regulation on armoured single-core cables.
     explanation: Solid bonding at both ends is the normal method. Bonding at one point is the alternative, and it is allowed for conductors exceeding **50 mm²** with a non-conducting outer sheath, with insulation at the unbonded ends.
     reference: BS 7671 Reg 523.201
+    find:
+      keys: [Single-core armoured cables, single-point bonded]
+      why: Section 523 deals with current-carrying capacity, and also with bonding cable armour, where circulating currents matter.
+      not_here: "544"
+      not_here_why: Section 544 is about protective bonding conductors, not the bonding of a cable's own armour.
+      index: Armoured single-core cables
     difficulty: 2
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6f08a397
     question: What is the minimum cross-sectional area of a copper conductor in a sheathed cable for a lighting circuit?
     answers:
@@ -2322,9 +2424,15 @@ questions:
     hint: Look in Section 524, at Table 52.3.
     explanation: Table 52.3 sets **1.0 mm²** for copper in lighting and power circuits wired in sheathed or non-sheathed cables. The 0.5 mm² figure is for signalling and control circuits, and 0.75 mm² is for flexible cables.
     reference: BS 7671 Reg 524.1
+    find:
+      keys: [minimum cross-sectional area, lighting circuit]
+      why: Section 524 deals with conductor sizes, including the smallest allowed for different uses.
+      not_here: "523"
+      not_here_why: Section 523 is about how much current a cable carries, not the smallest size permitted.
+      index: Cross-sectional area of conductors and cables
     difficulty: 1
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-abf91722
     question: In a polyphase circuit with copper line conductors, the neutral must be at least the size of the line conductors up to what line conductor size?
     answers:
@@ -2336,9 +2444,15 @@ questions:
     hint: Look in Section 524, at the regulation on the neutral conductor.
     explanation: For copper line conductors up to and including **16 mm²** the neutral is not smaller than the line conductors. The 25 mm² figure is the equivalent for aluminium.
     reference: BS 7671 Reg 524.2.1
+    find:
+      keys: [polyphase circuit, neutral]
+      why: Section 524 deals with conductor sizes, including how the neutral compares with the line conductors.
+      not_here: "523"
+      not_here_why: Section 523 is about current-carrying capacity, not the basic size rule for a neutral.
+      index: Neutral, conductor, cross-sectional area of
     difficulty: 2
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d63071c9
     question: The neutral may need to be larger when triplen harmonics exceed what proportion of the fundamental line current?
     answers:
@@ -2350,9 +2464,15 @@ questions:
     hint: Look in Section 524, at the regulation on the neutral and harmonic content.
     explanation: Above **33 %** triplen harmonic content an increase in the neutral cross-sectional area may be required. The 15 % figure belongs to the neutral rules in Section 523, not to this one.
     reference: BS 7671 Reg 524.2.2
+    find:
+      keys: [neutral, triplen harmonics]
+      why: Section 524 deals with conductor sizes, including when harmonics affect the size of the neutral.
+      not_here: "523"
+      not_here_why: Section 523 covers how harmonics affect a cable's rating, but this point on enlarging the neutral sits with conductor sizes.
+      index: Harmonic currents, triplen, size of neutral for
     difficulty: 3
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-583ff2ed
     question: A polyphase circuit has copper line conductors larger than 16 mm². What is the smallest size the reduced neutral may have?
     answers:
@@ -2364,9 +2484,15 @@ questions:
     hint: Look in Section 524, at the regulation allowing a smaller neutral, and read all its conditions.
     explanation: A reduced neutral must still be at least **16 mm²** in copper. It must also carry the expected maximum current including harmonics, and be protected against overcurrent.
     reference: BS 7671 Reg 524.2.3
+    find:
+      keys: [polyphase circuit, reduced neutral]
+      why: Section 524 deals with conductor sizes, including when a neutral may be smaller than the line conductors and on what terms.
+      not_here: "431"
+      not_here_why: Section 431 is about protecting line and neutral conductors, not how small the neutral may be.
+      index: Neutral, conductor, reduced size
     difficulty: 3
     tags: [cable-ratings]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-91dbcd0f
     question: Under normal service, the voltage at fixed equipment must exceed a lower limit taken from which document?
     answers:
@@ -2378,9 +2504,15 @@ questions:
     hint: Look in Section 525, the first regulation on voltage drop.
     explanation: The lower voltage limit comes from the **product standard** relevant to the equipment. It is not set by the supply declaration or by the cable.
     reference: BS 7671 Reg 525.1
+    find:
+      keys: [voltage, fixed equipment, lower limit]
+      why: Section 525 deals with voltage drop, which begins with the voltage that equipment must receive.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its operating conditions, not the voltage left after losses in the wiring.
+      index: Voltage, limits
     difficulty: 2
     tags: [voltage-drop]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-381a9582
     question: Fixed equipment has no product standard. What must the voltage at its terminals not impair?
     answers:
@@ -2392,9 +2524,15 @@ questions:
     hint: Look in Section 525, at the regulation for equipment not covered by a product standard.
     explanation: Without a product standard to give a limit, the terminal voltage must be such that the **safe functioning** of the equipment is not impaired.
     reference: BS 7671 Reg 525.201
+    find:
+      keys: [product standard, voltage at its terminals]
+      why: Section 525 deals with voltage drop, including equipment that has no standard to set its voltage limit.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its operating conditions, not the voltage left after losses in the wiring.
+      index: Voltage, limits
     difficulty: 2
     tags: [voltage-drop]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-4c821b16
     question: The voltage drop limit in Appendix 4 is applied between the origin of the installation and which point?
     answers:
@@ -2406,9 +2544,15 @@ questions:
     hint: Look in Section 525, at the regulation that points to Appendix 4 for the voltage drop limits.
     explanation: The drop is measured from the origin, usually the supply terminals, to a **socket-outlet or fixed equipment at its terminals**. If it stays within the Appendix 4 limit, the earlier voltage requirements are deemed met.
     reference: BS 7671 Reg 525.202
+    find:
+      keys: [voltage drop, origin of the installation]
+      why: Section 525 deals with voltage drop and explains how the appendix limits are applied across an installation.
+      not_here: "312"
+      not_here_why: Section 312 is about live conductors and earthing systems, not how far the voltage may fall.
+      index: Voltage, limits
     difficulty: 2
     tags: [voltage-drop]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-11d8bbd5
     question: A greater voltage drop is accepted for a motor while starting. What must be verified?
     answers:
@@ -2420,9 +2564,15 @@ questions:
     hint: Look in Section 525, at the regulation on motors and equipment with high inrush currents.
     explanation: The larger drop is accepted only if the voltage variations stay within the limits of the product standard or, without one, the manufacturer's recommendations.
     reference: BS 7671 Reg 525.203
+    find:
+      keys: [voltage drop, motor, starting]
+      why: Section 525 deals with voltage drop, including the brief extra drop while some equipment starts.
+      not_here: "55"
+      not_here_why: Chapter 55 is about other equipment such as generators and luminaires, not limits on voltage drop.
+      index: Motors, starting, voltage drop
     difficulty: 3
     tags: [voltage-drop]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-3bd3dadb
     question: Which of these must every connection between conductors provide?
     answers:
@@ -2434,9 +2584,15 @@ questions:
     hint: Look in Section 526, at the first regulation on electrical connections.
     explanation: Every connection must give **durable electrical continuity**, with adequate mechanical strength and protection. The other options are not what this regulation asks of a connection.
     reference: BS 7671 Reg 526.1
+    find:
+      keys: [connection between conductors]
+      why: Section 526 deals with electrical connections and opens with what every one of them has to achieve.
+      not_here: "543"
+      not_here_why: Section 543 is about protective conductors in particular, not connections in general.
+      index: Connections, electrical, general
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-83721c8b
     question: Which of these must be taken into account when the means of connection is selected?
     answers:
@@ -2448,9 +2604,15 @@ questions:
     hint: Look in Section 526, at the regulation on selecting the means of connection.
     explanation: "The choice of connector depends on the conductor itself: its material and insulation, its cross-sectional area, the **number and shape of the wires**, and how many conductors are joined. It also depends on terminal temperature and on locking where there is vibration or thermal cycling."
     reference: BS 7671 Reg 526.2
+    find:
+      keys: [means of connection]
+      why: Section 526 deals with electrical connections, including what to weigh up when choosing how to join conductors.
+      not_here: "521"
+      not_here_why: Section 521 is about kinds of wiring system, not the choice of connectors.
+      index: Connections, electrical, general
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-cd60bc8f
     question: A cable is connected to a bare busbar. Its insulation and sheath must be suitable for which of these?
     answers:
@@ -2462,9 +2624,15 @@ questions:
     hint: Look in Section 526, at the regulation on the temperature attained by a connection.
     explanation: The cable's insulation and sheath must withstand the **highest operating temperature of the busbar** or bare conductor, so that heat from the connection does not damage it.
     reference: BS 7671 Reg 526.4
+    find:
+      keys: [connected, bare busbar]
+      why: Section 526 deals with electrical connections, including the effect of heat at a connection on the cables joined there.
+      not_here: "523"
+      not_here_why: Section 523 is about the current a cable carries, not what happens where it joins a hot conductor.
+      index: Cables, connected to bare conductors or busbars
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-3a37ad33
     question: A termination or joint in a live conductor may be made within which of these?
     answers:
@@ -2476,9 +2644,15 @@ questions:
     hint: Look in Section 526, at the regulation listing where joints and terminations are made.
     explanation: Joints and terminations must be inside an accessory or an equipment enclosure that complies with its product standard, or an enclosure formed with non-combustible building material, or a combination. Tape or a loose sleeve is not an enclosure.
     reference: BS 7671 Reg 526.5
+    find:
+      keys: [termination or joint, live conductor]
+      why: Section 526 deals with electrical connections, including where terminations and joints are allowed to be made.
+      not_here: "416"
+      not_here_why: Section 416 is about barriers and enclosures against touching live parts, not where joints are made.
+      index: Joints, enclosure of
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-825ac9fe
     question: What must there be none of, to an appreciable extent, on the connections of conductors?
     answers:
@@ -2490,9 +2664,15 @@ questions:
     hint: Look in Section 526, at the short regulation on strain at connections.
     explanation: Connections must not be subject to appreciable **mechanical strain**, which could loosen them or damage the conductors over time.
     reference: BS 7671 Reg 526.6
+    find:
+      keys: [connections of conductors]
+      why: Section 526 deals with electrical connections and what they must be kept free from.
+      not_here: "522"
+      not_here_why: Section 522 covers stresses on wiring from its surroundings in general, not this rule for the joints themselves.
+      index: Connections, electrical, general
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-47497133
     question: A connection is made inside an enclosure. Besides adequate mechanical protection, what must the enclosure give?
     answers:
@@ -2504,9 +2684,15 @@ questions:
     hint: Look in Section 526, at the regulation on connections made in an enclosure.
     explanation: The enclosure must give mechanical protection and protection against the **external influences** that apply where it is installed.
     reference: BS 7671 Reg 526.7
+    find:
+      keys: [connection, enclosure]
+      why: Section 526 deals with electrical connections, including what an enclosure around one must do.
+      not_here: "416"
+      not_here_why: Section 416 is about enclosures that stop people touching live parts, not the enclosing of connections.
+      index: Enclosures, for joints and terminations
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1788f26a
     question: The sheath is removed from a cable's cores at the end of a trunking. How must the cores be dealt with?
     answers:
@@ -2518,9 +2704,15 @@ questions:
     hint: Look in Section 526, at the regulation on bare cores and the one it refers to for enclosures.
     explanation: Cores with the sheath removed, and non-sheathed cables at the end of conduit, ducting or trunking, must be enclosed in the same way as any termination or joint in a live conductor.
     reference: BS 7671 Reg 526.8
+    find:
+      keys: [sheath is removed, cores, trunking]
+      why: Section 526 deals with electrical connections, including the exposed cores where cables are terminated.
+      not_here: "521"
+      not_here_why: Section 521 is about kinds of wiring system such as trunking, not how ends are dealt with at terminations.
+      index: Cables, terminations
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b809f55d
     question: Which of these helps avoid the wires of a fine wire conductor separating at a connection?
     answers:
@@ -2532,9 +2724,15 @@ questions:
     hint: Look in Section 526, at the regulation on multiwire and fine wire conductors.
     explanation: The wires must not separate or spread, so either **suitable terminals** are used or the conductor ends are suitably treated. Tightening harder or changing the enclosure does not address it.
     reference: BS 7671 Reg 526.9.1
+    find:
+      keys: [fine wire conductor, connection]
+      why: Section 526 deals with electrical connections, including particular care for conductors made of many thin wires.
+      not_here: "524"
+      not_here_why: Section 524 is about conductor sizes, not how their ends are connected.
+      index: Cables, terminations
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b5ee2a1b
     question: With which type of terminal is tinning the whole end of a fine wire conductor not permitted?
     answers:
@@ -2546,9 +2744,15 @@ questions:
     hint: Look in Section 526, at the last regulation on multiwire and fine wire conductors.
     explanation: Soldering the whole end of a multiwire, fine wire or very fine wire conductor is not permitted when **screw terminals** are used.
     reference: BS 7671 Reg 526.9.2
+    find:
+      keys: [terminal, tinning, fine wire conductor]
+      why: Section 526 deals with electrical connections, including how the ends of finely stranded conductors may be prepared.
+      not_here: "521"
+      not_here_why: Section 521 is about kinds of wiring system, not the preparation of conductor ends.
+      index: Soldered connections
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1e71ced3
     question: Where are tinned ends on fine wire conductors not permitted?
     answers:
@@ -2560,9 +2764,15 @@ questions:
     hint: Look in Section 526, at the regulation on soldered ends of fine wire conductors.
     explanation: Tinned ends are not allowed where, in service, the soldered part of the conductor can move against the part that is not soldered. Where a connection is made says nothing about this; the movement is what matters.
     reference: BS 7671 Reg 526.9.3
+    find:
+      keys: [tinned ends, fine wire conductors]
+      why: Section 526 deals with electrical connections, including limits on how finely stranded conductor ends are treated.
+      not_here: "522"
+      not_here_why: Section 522 covers movement and other influences on wiring as a whole, not the preparation of conductor ends.
+      index: Soldered connections
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-20a826c1
     question: How does the note to the first regulation of Section 527 describe a fire-segregated compartment?
     answers:
