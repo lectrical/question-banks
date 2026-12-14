@@ -11,8 +11,13 @@ questions:
     hint: The person responsible for the design takes this on.
     explanation: The **designer** (or person responsible) must verify that any differences from the British or Harmonized Standard do **not result in a lesser degree of safety**.
     reference: BS 7671 Section 133
+    find:
+      keys: [Equipment, foreign national standard]
+      why: Section 133, among the basic principles, sets the fundamental rules on choosing equipment, including the standards it is judged against.
+      not_here: "134"
+      not_here_why: Section 134 is about erecting the installation and checking it, not about which standards equipment may be made to.
     tags: [scope-principles]
-    labels: [equipment-standards, paper-q28]
+    labels: [claude-draft, equipment-standards, paper-q28]
   - id: q-92f270b7
     question: In a two-wire d.c. circuit, what colour identifies the positive (L+) conductor?
     answers:
@@ -24,8 +29,14 @@ questions:
     hint: Think of the usual colour for positive.
     explanation: The positive (**L+**) conductor of a two-wire d.c. circuit is identified by **red**.
     reference: BS 7671 Table 51
+    find:
+      keys: [colour identifies, conductor]
+      why: Chapter 51 holds the rules common to all equipment, and Section 514 within it covers how conductors are identified, for d.c. as well as a.c.
+      not_here: "312"
+      not_here_why: Section 312 is about the arrangements of live conductors and earthing, not how each conductor is marked.
+      index: Colour, identification of cables and conductors
     tags: [common-rules-identification]
-    labels: [identification, dc, paper-q29]
+    labels: [claude-draft, identification, dc, paper-q29]
   - id: q-194ac6c5
     question: A label is fitted next to an RCD in a factory. How often should it say the test button is pressed?
     answers:
@@ -37,8 +48,14 @@ questions:
     hint: The 18th Edition (2018) changed this from quarterly.
     explanation: The RCD notice tells users to test it by pressing the test button **every six months**.
     reference: BS 7671 Reg 514.12.2
+    find:
+      keys: [label, RCD]
+      why: Section 514 covers identification and notices, including the wording of notices that must be fixed near certain devices.
+      not_here: "531"
+      not_here_why: Section 531 is about choosing and installing the devices, not the notices placed beside them.
+      index: Notices, residual current devices, periodic testing
     tags: [common-rules-identification]
-    labels: [rcd, notices, paper-q30]
+    labels: [claude-draft, rcd, notices, paper-q30]
   - id: q-4783a6f3
     question: In which case may identification by colour or marking be left off?
     answers:
@@ -50,8 +67,14 @@ questions:
     hint: Its job is obvious from what it is.
     explanation: Identification is not needed for things like **metal sheaths or armour used as protective conductors**, concentric conductors and bare conductors where identification isn't practicable.
     reference: BS 7671 Section 514
+    find:
+      keys: [identification, marking]
+      why: Section 514 covers identification of conductors, including the cases where it need not be provided.
+      not_here: "543"
+      not_here_why: Section 543 deals with sizes and types of protective conductor, not how conductors are marked.
+      index: Colour, identification of cables and conductors
     tags: [common-rules-identification]
-    labels: [identification, paper-q31]
+    labels: [claude-draft, identification, paper-q31]
   - id: q-aef41836
     question: Trunking holds non-sheathed 230 V cables. What is the lowest degree of protection it must give?
     answers:
@@ -63,8 +86,14 @@ questions:
     hint: Non-sheathed cables need protection against a wire getting in.
     explanation: Non-sheathed cables must be enclosed in conduit, ducting or trunking giving at least **IP4X or IPXXD**, or IP2X/IPXXB where the cover needs a tool to remove.
     reference: BS 7671 Reg 521.10.1
+    find:
+      keys: [Trunking, non-sheathed]
+      why: Section 521 deals with the kinds of wiring system, including how different types of cable may be installed and enclosed.
+      not_here: "416"
+      not_here_why: Section 416 is about barriers and enclosures against touching live parts, not the containment that types of cable need.
+      index: Non-sheathed cables, to be enclosed
     tags: [wiring-systems]
-    labels: [wiring-systems, ip-rating, paper-q32]
+    labels: [claude-draft, wiring-systems, ip-rating, paper-q32]
   - id: q-83fb41f4
     question: A junction box will be fixed where it can't be reached later. What mark must it carry?
     answers:
@@ -76,8 +105,14 @@ questions:
     hint: MF stands for maintenance-free.
     explanation: Joints not accessible for inspection must be in a **maintenance-free** accessory to BS 5733, marked with the **MF symbol (MF in a circle)**.
     reference: BS 7671 Reg 526.3
+    find:
+      keys: [junction box, reached]
+      why: Section 526 covers electrical connections, including which ones may be left without access and on what terms.
+      not_here: "522"
+      not_here_why: Section 522 is about wiring coping with its surroundings, not how joints are made or reached.
+      index: Joints, cable, accessibility of
     tags: [wiring-systems]
-    labels: [connections, paper-q33]
+    labels: [claude-draft, connections, paper-q33]
   - id: q-e4ee5406
     question: A non-armoured cable is buried less than 50 mm deep in a wall, in a prescribed zone along the top of the wall. Up to what distance from the top may it run?
     answers:
@@ -89,8 +124,14 @@ questions:
     hint: The same distance applies to corners.
     explanation: The prescribed zone runs **within 150 mm of the top of the wall** (or of an angle between walls).
     reference: BS 7671 Reg 522.6.202
+    find:
+      keys: [cable, buried, wall]
+      why: Section 522 deals with wiring and its surroundings, including protecting cables hidden in walls from damage.
+      not_here: "512"
+      not_here_why: Section 512 gives general rules on conditions of use for all equipment, not where hidden cables may be routed.
+      index: Concealed cables in walls or partitions
     tags: [rcd-protection]
-    labels: [concealed-cables, paper-q34]
+    labels: [claude-draft, concealed-cables, paper-q34]
   - id: q-179e5066
     question: Where should an AFDD to BS EN 62606 be fitted to protect a circuit against fire?
     answers:
@@ -102,8 +143,14 @@ questions:
     hint: It must see arcs anywhere along the circuit.
     explanation: The AFDD should be placed **at the origin of the circuit** it protects.
     reference: BS 7671 Reg 532.6
+    find:
+      keys: [AFDD, fitted]
+      why: Section 532 covers choosing and installing devices that guard against fire, arc fault detection devices among them.
+      not_here: "421"
+      not_here_why: Section 421 is about when fire precautions such as AFDDs are called for, rather than how the devices are installed.
+      index: Arc fault detection devices (AFDD)
     tags: [fire-protection]
-    labels: [afdd, fire, paper-q35]
+    labels: [claude-draft, afdd, fire, paper-q35]
   - id: q-45734a8e
     question: When may a Type AC RCD be used?
     answers:
@@ -115,8 +162,14 @@ questions:
     hint: Type AC only responds to sinusoidal a.c.
     explanation: Type AC RCDs may only be used for **fixed equipment known not to contain d.c. components**.
     reference: BS 7671 Reg 531.3.3
+    find:
+      keys: [Type AC RCD]
+      why: Section 531 covers choosing devices for automatic disconnection, including which type of RCD suits a load.
+      not_here: "415"
+      not_here_why: Section 415 is about where RCDs give additional protection, not which type to choose.
+      index: Residual current devices (RCDs), types
     tags: [rcd-protection]
-    labels: [rcd, paper-q36]
+    labels: [claude-draft, rcd, paper-q36]
   - id: q-b97e3b56
     question: The steel armour of a 90 °C thermosetting SWA cable is used as the circuit protective conductor. What k value is used to check its csa against fault current?
     answers:
@@ -128,8 +181,13 @@ questions:
     hint: Armour runs hotter in a 90 °C cable, so k is lower than for 70 °C.
     explanation: Table 54.4 gives k = **46** for steel armour of 90 °C thermosetting cables (51 for 70 °C thermoplastic).
     reference: BS 7671 Table 54.4
+    find:
+      keys: [armour, circuit protective conductor, k value]
+      why: Chapter 54 covers earthing and protective conductors, including the data used to check a protective conductor's size against fault current.
+      not_here: "434"
+      not_here_why: Section 434 is about fault current protection of circuit conductors, not the sizing of protective conductors.
     tags: [earthing-arrangements]
-    labels: [protective-conductors, paper-q37]
+    labels: [claude-draft, protective-conductors, paper-q37]
   - id: q-5deacb2c
     question: In a PME (TN-C-S) supply with a 70 mm² PEN conductor, what is the smallest main protective bonding conductor allowed?
     answers:
@@ -141,8 +199,14 @@ questions:
     hint: Size comes from the PEN conductor, not the line conductor.
     explanation: For a PEN conductor over 50 mm² up to 95 mm², Table 54.8 requires **25 mm²** copper.
     reference: BS 7671 Table 54.8
+    find:
+      keys: [PME, main protective bonding conductor]
+      why: Chapter 54 says how earthing and bonding are carried out, and Section 544 within it sizes the bonding conductors.
+      not_here: "411"
+      not_here_why: Section 411 says when main bonding is needed, not how large the conductor must be.
+      index: Bonding, conductors, main
     tags: [earthing-arrangements]
-    labels: [bonding, pme, paper-q38]
+    labels: [claude-draft, bonding, pme, paper-q38]
   - id: q-7afd657f
     question: A supply is chosen for a d.c. auxiliary control circuit. What is the highest voltage it should preferably use?
     answers:
@@ -154,8 +218,14 @@ questions:
     hint: The a.c. figure is 230 V.
     explanation: For d.c. auxiliary circuits, the nominal voltage should preferably **not exceed 220 V**.
     reference: BS 7671 Section 557
+    find:
+      keys: [auxiliary control circuit]
+      why: Section 557 is the one devoted to auxiliary circuits, including how they are supplied.
+      not_here: "414"
+      not_here_why: Section 414 is about SELV and PELV as protective measures, not the supply of control circuits in general.
+      index: Auxiliary circuits, requirements for
     tags: [other-equipment]
-    labels: [auxiliary-circuits, paper-q39]
+    labels: [claude-draft, auxiliary-circuits, paper-q39]
   - id: q-aa3b5e03
     question: A lighting circuit has E14 lampholders. What is the highest protective device rating allowed?
     answers:
@@ -167,8 +237,14 @@ questions:
     hint: The same limit covers B15, B22, E14, E27 and E40 lampholders.
     explanation: A lighting circuit with B15, B22, E14, E27 or E40 lampholders may be protected by a device rated at no more than **16 A**.
     reference: BS 7671 Section 559
+    find:
+      keys: [lighting circuit, lampholders]
+      why: Section 559 covers luminaires and lighting installations, including how circuits feeding lampholders are protected.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing overcurrent devices generally, not the special limits for lighting fittings.
+      index: Lampholders, overcurrent protection of
     tags: [other-equipment]
-    labels: [lighting, paper-q40]
+    labels: [claude-draft, lighting, paper-q40]
   - id: q-a39feadc
     question: A safety service supply is classed as "short break". What is the longest changeover time allowed?
     answers:
@@ -180,8 +256,14 @@ questions:
     hint: Very short break is 0.15 s, medium break is 15 s.
     explanation: Short break means the supply is available within **0.5 s**.
     reference: BS 7671 Reg 560.4.1
+    find:
+      keys: [safety service supply, changeover time]
+      why: Chapter 56, in Section 560, deals with supplies for safety services, including how automatic supplies are classed.
+      not_here: "351"
+      not_here_why: Section 351 only introduces safety services and their sources in the assessment stage, without classing the supplies.
+      index: Safety services, automatic supply, availability of
     tags: [safety-services]
-    labels: [safety-services, paper-q41]
+    labels: [claude-draft, safety-services, paper-q41]
   - id: q-077dc3f7
     question: Which of these must be taken into account when selecting and erecting every item of equipment?
     answers:
@@ -193,9 +275,14 @@ questions:
     hint: Look at Section 510, general requirements for selection and erection.
     explanation: Equipment has to be chosen and put in place so that this chapter and the other relevant parts of BS 7671 are met, and the **manufacturer's instructions** must be considered as well. Cost, building age and preferences are not named.
     reference: BS 7671 Reg 510.3
+    find:
+      keys: [selecting and erecting, every item of equipment]
+      why: Section 510 opens the chapter of rules common to all equipment and states what every selection and erection must take into account.
+      not_here: "511"
+      not_here_why: Section 511 is about the standards equipment must meet, not the general duties when selecting and erecting it.
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-98d25d0a
     question: Which standards must equipment comply with, appropriate to its intended use?
     answers:
@@ -207,9 +294,15 @@ questions:
     hint: Look at Section 511, compliance with standards.
     explanation: Equipment should meet the relevant **British or Harmonized Standard**, in its current edition with amendments agreed between the parties to the contract. A foreign standard based on an IEC Standard is only an alternative once the designer has verified it gives no lesser safety.
     reference: BS 7671 Reg 511.1
+    find:
+      keys: [standards, equipment]
+      why: Section 511 in Chapter 51 deals with equipment's compliance with standards.
+      not_here: "512"
+      not_here_why: Section 512 is about suiting equipment to operating conditions and surroundings, not the standards it is made to.
+      index: Standards, compliance with
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1024da4b
     question: Where equipment is outside the scope of its standard, who must confirm it gives at least the same degree of safety?
     answers:
@@ -221,9 +314,15 @@ questions:
     hint: Look at Section 511, after the rule on equipment standards.
     explanation: The **specifier of the installation design** must confirm the equipment offers at least the same degree of safety, and the use is recorded on the appropriate Part 6 certification. The manufacturer cannot do this for equipment used outside its standard.
     reference: BS 7671 Reg 511.2
+    find:
+      keys: [outside the scope, standard]
+      why: Section 511 deals with compliance with standards, including equipment that a standard does not cover.
+      not_here: "512"
+      not_here_why: Section 512 is about operating conditions and external influences, not equipment falling outside a standard.
+      index: Standards, compliance with
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2b8aeb24
     question: In an IT system, for what voltage must equipment be insulated?
     answers:
@@ -235,9 +334,14 @@ questions:
     hint: Look at Regulation 512.1.1, voltage, in Section 512.
     explanation: Equipment must suit the nominal voltage Uo of the installation. For an IT system the insulation must be suitable for the **nominal voltage between lines**, not just the voltage to earth.
     reference: BS 7671 Reg 512.1.1
+    find:
+      keys: [IT system, voltage, equipment]
+      why: Section 512 sets the operating conditions equipment must suit, starting with voltage.
+      not_here: "312"
+      not_here_why: Section 312 describes the types of system, not what equipment used in them must withstand.
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-dcbdc5be
     question: Besides the design current, equipment must suit which other current?
     answers:
@@ -249,9 +353,15 @@ questions:
     hint: Look at Regulation 512.1.2, current, in Section 512.
     explanation: Besides the design current (allowing for capacitive and inductive effects), the equipment must cope with the **fault or overload current that may flow**, for the time the protective devices take to act.
     reference: BS 7671 Reg 512.1.2
+    find:
+      keys: [design current, equipment]
+      why: Section 512 sets the operating conditions equipment must suit, current being one of them.
+      not_here: "434"
+      not_here_why: Section 434 is about protecting circuits against fault current, not what each item of equipment must be suited to.
+      index: Current, suitability of equipment for
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-90f38002
     question: When must the rated frequency of equipment match the nominal supply frequency?
     answers:
@@ -263,9 +373,15 @@ questions:
     hint: Look at Regulation 512.1.3, frequency, in Section 512.
     explanation: The rated frequency has to correspond to the nominal supply frequency **when frequency affects how the equipment behaves**. It is not tied to phase count, location or current rating.
     reference: BS 7671 Reg 512.1.3
+    find:
+      keys: [rated frequency, equipment]
+      why: Section 512 sets the operating conditions equipment must suit, frequency being one of them.
+      not_here: "331"
+      not_here_why: Section 331 is about assessing characteristics that could upset other equipment, not matching a rating to the supply.
+      index: Frequency, suitability of equipment for
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f9ed69db
     question: Equipment selected on its power characteristics must be suitable for which of these?
     answers:
@@ -277,9 +393,15 @@ questions:
     hint: Look at Regulation 512.1.4, power, in Section 512.
     explanation: Where equipment is chosen for its power characteristics it must suit **the duty demanded of it**. The other options are covered by different regulations.
     reference: BS 7671 Reg 512.1.4
+    find:
+      keys: [power characteristics]
+      why: Section 512 sets the operating conditions equipment must suit, power being one of them.
+      not_here: "524"
+      not_here_why: Section 524 is about conductor sizes, not choosing equipment by its power characteristics.
+      index: Power demand, suitability of equipment for
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a0b6d59c
     question: At what conductor temperature must equipment be suitable for connection, unless the manufacturer confirms otherwise?
     answers:
@@ -291,9 +413,15 @@ questions:
     hint: Look at Regulation 512.1.5, compatibility, in Section 512.
     explanation: Switchgear, protective devices and accessories are not to be connected to conductors operating above **70 °C** at the equipment, unless the manufacturer confirms they are suitable. The limit is met when the conductor size is chosen from the 70 °C current rating.
     reference: BS 7671 Reg 512.1.5
+    find:
+      keys: [conductor temperature, connection]
+      why: Section 512 sets operating conditions for equipment, including its compatibility with what is connected to it.
+      not_here: "523"
+      not_here_why: Section 523 is about how much current cables carry, not what the equipment they join can accept.
+      index: Equipment, compatibility of
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-55477055
     question: Equipment must have an impulse withstand voltage at least equal to the minimum required for what?
     answers:
@@ -305,9 +433,14 @@ questions:
     hint: Look at Regulation 512.1.6, which points to Section 443.
     explanation: The impulse withstand voltage is chosen from the **overvoltage category where it is installed**, which Section 443 defines.
     reference: BS 7671 Reg 512.1.6
+    find:
+      keys: [Equipment, impulse withstand voltage]
+      why: Section 512 lists the operating conditions every item of equipment must suit, including its ability to withstand impulses.
+      not_here: "534"
+      not_here_why: Section 534 is about choosing and fitting surge protective devices, not the withstand rating of equipment in general.
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-4f47f9c3
     question: Equipment must suit its situation, or the way it is installed must allow for what?
     answers:
@@ -319,9 +452,15 @@ questions:
     hint: Look at Regulation 512.2.1, external influences, in Section 512.
     explanation: Either the design suits where it is used or the way it is installed allows for **the conditions likely to be encountered** there.
     reference: BS 7671 Reg 512.2.1
+    find:
+      keys: [Equipment, situation]
+      why: Section 512 covers external influences on equipment of every kind, within the common rules of Chapter 51.
+      not_here: "522"
+      not_here_why: Section 522 applies external influences to wiring systems, not to equipment in general.
+      index: External influences, equipment to be suitable for
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f196d82a
     question: Equipment lacks the right characteristics for its location's external influences. On what condition may it still be used?
     answers:
@@ -333,9 +472,15 @@ questions:
     hint: Look at Regulation 512.2.2, external influences, in Section 512.
     explanation: It may still be used if **appropriate additional protection** is provided during erection, and that protection must not harm the equipment's operation.
     reference: BS 7671 Reg 512.2.2
+    find:
+      keys: [Equipment, external influences]
+      why: Section 512 covers external influences on equipment, including what to do when an item is not built for its surroundings.
+      not_here: "522"
+      not_here_why: Section 522 deals with surroundings as they affect wiring systems, not equipment in general.
+      index: External influences, equipment to be suitable for
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-32051acd
     question: When different external influences occur at the same time, how may they act?
     answers:
@@ -347,9 +492,15 @@ questions:
     hint: Look at Regulation 512.2.3, external influences, in Section 512.
     explanation: Simultaneous influences may have **independent or mutual effects**, so the degree of protection must be provided to suit both possibilities.
     reference: BS 7671 Reg 512.2.3
+    find:
+      keys: [external influences]
+      why: Section 512 sets the general rules on external influences for equipment, including influences occurring together.
+      not_here: "522"
+      not_here_why: Section 522 takes influences one by one as they affect wiring, rather than giving the general rule for equipment.
+      index: External influences, equipment to be suitable for
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9c6334f7
     question: Which of these is conventionally regarded as a normal class of external influence for ambient temperature?
     answers:
@@ -361,9 +512,15 @@ questions:
     hint: Look at the note to Regulation 512.2.4.
     explanation: The note lists **AA4** as the normal class for ambient temperature (and AB4 for atmospheric humidity). Protection built into equipment is only valid for the conditions it was tested in.
     reference: BS 7671 Reg 512.2.4
+    find:
+      keys: [external influence, ambient temperature]
+      why: Section 512 covers external influences on equipment, including which classes count as normal.
+      not_here: "522"
+      not_here_why: Section 522 is about ambient temperature and other influences on wiring, not the normal classes for equipment generally.
+      index: External influences, equipment to be suitable for
     difficulty: 3
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-97ef0864
     question: Which of these must equipment be arranged to facilitate, including access to each connection?
     answers:
@@ -375,9 +532,15 @@ questions:
     hint: Look at Section 513, accessibility.
     explanation: Equipment must be arranged to ease **operation, inspection and maintenance**, with access to every connection, even when mounted in an enclosure or compartment. A cable joint may be inaccessible only where Section 526 permits.
     reference: BS 7671 Reg 513.1
+    find:
+      keys: [equipment, access, connection]
+      why: Section 513, among the common rules, deals with the accessibility of equipment.
+      not_here: "529"
+      not_here_why: Section 529 is about keeping wiring systems maintainable, not access to all items of equipment.
+      index: Equipment, accessibility
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-61219580
     question: Where the operator cannot see the operation of switchgear and danger might result, what must be provided?
     answers:
@@ -389,9 +552,15 @@ questions:
     hint: Look at Regulation 514.1.1, identification of switchgear and controlgear.
     explanation: Where the operator cannot observe the operation and danger could follow, a suitable **indicator in a position visible to the operator** must be fixed. Labels alone identify the purpose of each item.
     reference: BS 7671 Reg 514.1.1
+    find:
+      keys: [operation of switchgear]
+      why: Section 514 covers identification and notices, starting with how switchgear and controlgear are labelled and their operation made known.
+      not_here: "537"
+      not_here_why: Section 537 is about devices for isolating and switching, not the general identification of switchgear.
+      index: Switchgear, labelling of
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9807d6a5
     question: So far as is reasonably practicable, wiring must be arranged or marked so that it can be identified for which purposes?
     answers:
@@ -403,9 +572,14 @@ questions:
     hint: Look at Regulation 514.1.2, identification, in Section 514.
     explanation: Wiring must be identifiable for **inspection, testing, repair or alteration work**, so far as is reasonably practicable.
     reference: BS 7671 Reg 514.1.2
+    find:
+      keys: [wiring, identified]
+      why: Section 514 covers identification, including why wiring needs to be traceable.
+      not_here: "529"
+      not_here_why: Section 529 is about keeping wiring maintainable, not how it is marked so that it can be recognised.
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7909c423
     question: Where old and new cable colours meet in an installation, what must be provided unless confusion is impossible?
     answers:
@@ -417,9 +591,15 @@ questions:
     hint: Look at Regulation 514.1.3, identification, in Section 514.
     explanation: "**Unambiguous marking at the interface** between the old and new conductor identification is needed, unless confusion is not possible."
     reference: BS 7671 Reg 514.1.3
+    find:
+      keys: [old and new cable colours]
+      why: Section 514 covers identification, including installations where different colour schemes meet.
+      not_here: "64"
+      not_here_why: Chapter 64 is about inspecting and testing new work, not how its conductors must be identified.
+      index: Colour, identification of cables and conductors
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-de2233a8
     question: Cable cores are identified by letters and numbers as required by which regulation?
     answers:
@@ -431,9 +611,15 @@ questions:
     hint: Look at Regulation 514.3.1, which lists the two methods of core identification.
     explanation: Cores are identified by colour under Regulation 514.4 and/or by letters and numbers under **Regulation 514.5**. Regulation 514.6 lists where identification is not required.
     reference: BS 7671 Reg 514.3.1
+    find:
+      keys: [Cable cores, letters and numbers]
+      why: Section 514 covers identification, and its rules on identifying conductors set out the methods for cable cores.
+      not_here: "521"
+      not_here_why: Section 521 is about the kinds of wiring system, not how cores are marked.
+      index: Cables, identification of cores
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8ce9dba7
     question: Where must every core of a cable be identifiable?
     answers:
@@ -445,9 +631,15 @@ questions:
     hint: Look at Regulation 514.3.2, core identification, in Section 514.
     explanation: Every core must be identifiable **at its terminations**, and preferably along its whole length. Identification binding and sleeves should comply with BS 3858 where appropriate.
     reference: BS 7671 Reg 514.3.2
+    find:
+      keys: [core of a cable, identifiable]
+      why: Section 514 covers identification of conductors, including where on a cable it has to be provided.
+      not_here: "526"
+      not_here_why: Section 526 is about making sound connections, not how cores are identified.
+      index: Cables, identification of cores
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-49921eef
     question: What colour must be used where a neutral or midpoint conductor is identified by colour?
     answers:
@@ -459,9 +651,15 @@ questions:
     hint: Look at Regulation 514.4.1, neutral or midpoint conductor.
     explanation: A coloured neutral or midpoint conductor must be **blue**. Green-and-yellow is reserved for protective conductors.
     reference: BS 7671 Reg 514.4.1
+    find:
+      keys: [colour, neutral or midpoint conductor]
+      why: Section 514 covers identification of conductors by colour.
+      not_here: "461"
+      not_here_why: Section 461 has general rules on isolating and switching that mention the neutral, but not how it is identified.
+      index: Neutral, conductor, identification of
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-779a0852
     question: What is the largest share of the surface that either colour may cover in green-and-yellow identification of a protective conductor?
     answers:
@@ -473,9 +671,15 @@ questions:
     hint: Look at Regulation 514.4.2, protective conductor.
     explanation: Neither colour may cover less than 30 % or more than **70 %** of the surface; the other colour takes the remainder. The combination must be used for nothing but protective conductors.
     reference: BS 7671 Reg 514.4.2
+    find:
+      keys: [green-and-yellow identification, protective conductor]
+      why: Section 514 covers identification of conductors by colour, including the marking of protective conductors.
+      not_here: "543"
+      not_here_why: Section 543 is about sizes and types of protective conductor, not how they are coloured.
+      index: Protective conductors, colour identification of
     difficulty: 3
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b37cd052
     question: Which marking is added at the terminations of an insulated PEN conductor that is green-and-yellow throughout its length?
     answers:
