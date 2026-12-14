@@ -5577,9 +5577,15 @@ questions:
     hint: Look in Section 538, at general requirements for residual current monitors.
     explanation: Setting the RCM to no more than **half** of the RCD's rated residual operating current means it signals before the RCD would operate. An RCM does not give protection against electric shock.
     reference: BS 7671 Reg 538.4.1
+    find:
+      keys: [RCM, residual actuating current]
+      why: Section 538 deals with insulation and current monitoring devices, including how a residual current monitor is set up.
+      not_here: "531"
+      not_here_why: Section 531 covers devices that disconnect the supply, whereas a monitor of this kind only gives a warning.
+      index: Monitor, residual current
     difficulty: 3
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e24b6f18
     question: Which kind of RCM is recommended in an IT system where high leakage capacitances may exist downstream?
     answers:
@@ -5591,9 +5597,15 @@ questions:
     hint: Look in Section 538, at RCMs installed in IT systems.
     explanation: A **directionally discriminating** RCM avoids unwanted signals caused by leakage current through high capacitances downstream of the RCM.
     reference: BS 7671 Reg 538.4.2
+    find:
+      keys: [RCM, IT system]
+      why: Section 538 covers monitoring devices, with its own guidance on residual current monitors used in IT systems.
+      not_here: "411"
+      not_here_why: Section 411 sets the protection rules for IT systems but not which kind of monitor suits a particular installation.
+      index: Monitor, residual current
     difficulty: 3
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2aaa900e
     question: What must be true of each part when an installation's earthing system is subdivided?
     answers:
@@ -5605,9 +5617,14 @@ questions:
     hint: Look at the general requirements at the start of Chapter 54.
     explanation: "Subdividing the earthing system does not relax anything: every part created is treated as an earthing system in its own right and must meet the chapter's requirements. Nothing in the text demands a separate electrode or separate bonding for each part."
     reference: BS 7671 Reg 541.2
+    find:
+      keys: [earthing system, subdivided]
+      why: Chapter 54 covers earthing arrangements and protective conductors, and Section 541 at its start gives the general rules for them.
+      not_here: "411"
+      not_here_why: Section 411 says what must be earthed for shock protection, not the general rules for how an earthing system is arranged.
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c0d74807
     question: Which standard is referred to where an installation also has a lightning protection system?
     answers:
@@ -5619,9 +5636,15 @@ questions:
     hint: Look at the general requirements at the start of Chapter 54.
     explanation: The regulation sends the designer to **BS EN 62305** for lightning protection systems. BS 7430 is mentioned in this chapter for further information on earth electrodes, not for lightning protection.
     reference: BS 7671 Reg 541.3
+    find:
+      keys: [lightning protection system]
+      why: Section 541 gives the general rules that open the earthing chapter, including what to consult when other protective systems are present.
+      not_here: "443"
+      not_here_why: Section 443 is about protecting against surges, not how lightning protection relates to the earthing arrangements.
+      index: Lightning protection system, reference to standard
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b4a12b49
     question: For what purposes may the earthing arrangements of an installation be used?
     answers:
@@ -5633,9 +5656,15 @@ questions:
     hint: Look at the start of Section 542, on general earthing arrangements.
     explanation: The arrangements may serve both protective and functional purposes, together or apart, as the installation requires. They are not restricted to protection against shock.
     reference: BS 7671 Reg 542.1.1
+    find:
+      keys: [earthing arrangements, purposes]
+      why: Section 542 deals with earthing arrangements and opens with general requirements on what they are used for.
+      not_here: "411"
+      not_here_why: Section 411 deals only with shock protection by disconnection, not the general uses of an earthing arrangement.
+      index: Earthing, combined protective and functional purposes
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5a158361
     question: In a TN-S system, where does the installation's main earthing terminal connect to the supply?
     answers:
@@ -5647,9 +5676,15 @@ questions:
     hint: Look in Section 542, at connection with Earth for each type of system.
     explanation: In a TN-S system the main earthing terminal joins the **source's earthed point**, and the distributor's lines and equipment may form part of that connection. Connection to the neutral is the TN-C-S arrangement, and an electrode is for TT and IT.
     reference: BS 7671 Reg 542.1.2.1
+    find:
+      keys: [TN-S system, main earthing terminal]
+      why: Section 542 sets out how the main earthing terminal is connected with Earth for each type of system.
+      not_here: "312"
+      not_here_why: Section 312 is about identifying the type of earthing system, not making the installation's connection for it.
+      index: TN-S system, connection of installation to earth
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-afa3bdf3
     question: In a TN-C-S system with protective multiple earthing, who connects the installation's main earthing terminal to the neutral of the source?
     answers:
@@ -5661,9 +5696,15 @@ questions:
     hint: Look in Section 542, at connection with Earth for each type of system.
     explanation: With protective multiple earthing, the means of connecting the main earthing terminal to the source neutral is provided **by the distributor**, not by the installation.
     reference: BS 7671 Reg 542.1.2.2
+    find:
+      keys: [TN-C-S system, main earthing terminal]
+      why: Section 542 covers earthing arrangements, including the connection provided for each type of system.
+      not_here: "411"
+      not_here_why: Section 411 covers disconnection in TN systems, not who provides the earthing connection at the supply.
+      index: TN-C-S system, connection of installation earthing terminal to supply neutral
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2e982cdf
     question: To what is the main earthing terminal connected in a TT system?
     answers:
@@ -5675,9 +5716,15 @@ questions:
     hint: Look in Section 542, at connection with Earth for each type of system.
     explanation: TT and IT systems rely on an **earth electrode** joined to the main earthing terminal by an earthing conductor. The other options are the TN-S and TN-C-S arrangements.
     reference: BS 7671 Reg 542.1.2.3
+    find:
+      keys: [main earthing terminal, TT system]
+      why: Section 542 sets out the earthing connection needed for each type of system.
+      not_here: "411"
+      not_here_why: Section 411 gives the shock protection rules for TT systems rather than how the terminal is connected with Earth.
+      index: TT system, connection of installation to Earth
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d34f872d
     question: Which of these must the earthing arrangements be able to do?
     answers:
@@ -5689,9 +5736,15 @@ questions:
     hint: Look in Section 542, at the conditions the earthing arrangements must satisfy.
     explanation: The arrangements must carry earth fault and protective conductor currents without danger from thermal, thermomechanical and electromechanical stresses. They are not required to limit the fault current to a set figure, and disconnection time belongs to protective devices.
     reference: BS 7671 Reg 542.1.3.1
+    find:
+      keys: [earthing arrangements]
+      why: Section 542 lists the conditions that an installation's earthing arrangements have to satisfy.
+      not_here: "411"
+      not_here_why: Section 411 deals with disconnecting a fault for shock protection, not what the earthing arrangements themselves must withstand.
+      index: Earth fault current, adequacy of earthing arrangements for
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-36b845fe
     question: What risk must be guarded against in respect of other metallic parts when earthing arrangements are provided?
     answers:
@@ -5703,9 +5756,15 @@ questions:
     hint: Look in Section 542, at the conditions the earthing arrangements must satisfy.
     explanation: Earthing arrangements must not cause damage to other metalwork through **electrolysis**, so precautions are needed where dissimilar metals or buried parts are involved.
     reference: BS 7671 Reg 542.1.3.2
+    find:
+      keys: [metallic parts, earthing arrangements]
+      why: Section 542 covers installation earthing arrangements, including precautions for other metalwork around them.
+      not_here: "522"
+      not_here_why: Section 522 looks at how surroundings affect wiring systems, not at what earthing arrangements may do to other metal.
+      index: Electrolysis, precautions against
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-54fb57f1
     question: Several installations have separate earthing arrangements and share a protective conductor. What is one acceptable arrangement?
     answers:
@@ -5717,9 +5776,15 @@ questions:
     hint: Look in Section 542, at installations with separate earthing arrangements.
     explanation: The common conductor must either carry the maximum fault current that could flow through it, or be earthed at a single installation with insulation from the other earths. Earthing it at each installation would let fault current flow between their earths.
     reference: BS 7671 Reg 542.1.3.3
+    find:
+      keys: [separate earthing arrangements, protective conductor]
+      why: Section 542 covers earthing arrangements, including the case where several installations each have their own.
+      not_here: "543"
+      not_here_why: Section 543 deals mainly with the size and type of protective conductors, not with sharing one between separate earthing arrangements.
+      index: Protective conductors, between separate installations
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f406c813
     question: What must the design and construction of an earth electrode allow for?
     answers:
@@ -5731,9 +5796,15 @@ questions:
     hint: Look in Section 542, at earth electrodes.
     explanation: The electrode must withstand damage and allow for resistance rising as it **corrodes**. Nothing in the text asks the designer to allow for lightning or rodents.
     reference: BS 7671 Reg 542.2.1
+    find:
+      keys: [earth electrode]
+      why: Section 542 covers earthing arrangements and has its own group of rules on the design of earth electrodes.
+      not_here: "411"
+      not_here_why: Section 411 is concerned with disconnecting faults, not with how an electrode is designed and built.
+      index: Earth electrodes, selection of
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-cfd4b787
     question: Which of these is a recognised type of earth electrode?
     answers:
@@ -5745,9 +5816,15 @@ questions:
     hint: Look in Section 542, at the list of recognised earth electrodes.
     explanation: Welded reinforcement of ordinary concrete embedded in the ground is on the list, but pre-stressed concrete is excluded. Gas pipes and objects immersed in water are not allowed as electrodes.
     reference: BS 7671 Reg 542.2.2
+    find:
+      keys: [earth electrode]
+      why: Section 542 covers earthing arrangements, including which kinds of earth electrode are recognised.
+      not_here: "411"
+      not_here_why: Section 411 relies on an electrode for some systems but does not say what may serve as one.
+      index: Earth electrodes, selection of
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f8502f1e
     question: What must the materials and dimensions of foundation earth electrodes be selected to provide?
     answers:
@@ -5759,9 +5836,15 @@ questions:
     hint: Look in Section 542, at earth electrodes.
     explanation: Foundation electrodes are chosen so that they withstand **corrosion** and have adequate **mechanical strength**.
     reference: BS 7671 Reg 542.2.3
+    find:
+      keys: [foundation earth electrodes]
+      why: Section 542 has the rules on earth electrodes, including those built into foundations.
+      not_here: "522"
+      not_here_why: Section 522 is about wiring systems coping with their surroundings, not the materials of electrodes.
+      index: Foundation earth electrodes
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-20a6650a
     question: What must the type and depth of an earth electrode prevent from raising its resistance too far?
     answers:
@@ -5773,9 +5856,15 @@ questions:
     hint: Look in Section 542, at earth electrodes.
     explanation: The type and depth must be such that **drying** and **freezing** of the soil will not push the resistance above the required value.
     reference: BS 7671 Reg 542.2.4
+    find:
+      keys: [earth electrode, depth]
+      why: Section 542 covers earth electrodes, including what governs their type and how deep they are set.
+      not_here: "411"
+      not_here_why: Section 411 is about disconnection of faults and does not say how an electrode is put in the ground.
+      index: Earth electrodes, selection of
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f1e9911b
     question: Which of these is a condition for using the lead sheath of a cable as an earth electrode?
     answers:
@@ -5787,9 +5876,15 @@ questions:
     hint: Look in Section 542, at the conditions for cable sheaths used as electrodes.
     explanation: The owner of the cable must consent, the sheath must be in effective contact with Earth, corrosion must be prevented, and the installation owner must be warned of any change to the cable that could affect it. The other options are not conditions in the text.
     reference: BS 7671 Reg 542.2.5
+    find:
+      keys: [lead sheath, earth electrode]
+      why: Section 542 covers earth electrodes, including the use of cable coverings for that job.
+      not_here: "543"
+      not_here_why: Section 543 deals with cable sheaths used as protective conductors, not as electrodes in the ground.
+      index: Cables, metal coverings as earth electrodes
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e5fcf6ef
     question: Which of these may be used as an earth electrode if precautions are taken against its removal and its use has been considered?
     answers:
@@ -5801,9 +5896,15 @@ questions:
     hint: Look in Section 542, at metal pipes and earth electrodes.
     explanation: Metallic pipes for gas or flammable liquids and the water utility's own supply pipe are barred outright. Other metallic water pipework may be used only if it cannot be removed unnoticed and its use has been considered.
     reference: BS 7671 Reg 542.2.6
+    find:
+      keys: [earth electrode]
+      why: Section 542 covers earth electrodes, including whether metal pipes can be used as one.
+      not_here: "411"
+      not_here_why: Section 411 is about bonding pipes for shock protection, not using them as an electrode.
+      index: Pipes, earth electrodes formed by
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c449e1bf
     question: Which of these must an earth electrode not consist of?
     answers:
@@ -5815,9 +5916,15 @@ questions:
     hint: Look in Section 542, at earth electrodes.
     explanation: A **metal object immersed in water** is ruled out as an electrode. Plates, tapes and rods are all recognised types.
     reference: BS 7671 Reg 542.2.7
+    find:
+      keys: [earth electrode]
+      why: Section 542 has the rules on what an earth electrode may and may not be.
+      not_here: "411"
+      not_here_why: Section 411 covers disconnection of faults, not what an electrode is made from.
+      index: Earth electrodes, selection of
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-55a7770a
     question: Which of these is an acceptable way to join the parts of an earth electrode?
     answers:
@@ -5829,9 +5936,15 @@ questions:
     hint: Look in Section 542, at earth electrodes.
     explanation: Joints may be welded, made with **pressure connectors**, clamped, or made with another suitable mechanical connector. Twisting, soft solder alone or tape do not give a sound mechanical and electrical joint.
     reference: BS 7671 Reg 542.2.8
+    find:
+      keys: [join, earth electrode]
+      why: Section 542 covers earth electrodes, including how an electrode made of several pieces is put together.
+      not_here: "526"
+      not_here_why: Section 526 deals with electrical connections in wiring, while electrodes have their own rule with the earthing arrangements.
+      index: Earth electrodes, selection of
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-17885396
     question: What is the minimum cross-sectional area of a buried copper earthing conductor with a protective sheath but no protection against mechanical damage?
     answers:
@@ -5843,9 +5956,15 @@ questions:
     hint: Look at Table 54.1, cited in the earthing conductor regulation in Section 542.
     explanation: The table gives **16 mm²** for copper with a sheath but no mechanical protection. 2.5 mm² applies when it is also mechanically protected, and 25 mm² when it has no sheath.
     reference: BS 7671 Reg 542.3.1
+    find:
+      keys: [buried, earthing conductor]
+      why: Section 542 covers earthing conductors, with extra size requirements for those laid in the ground.
+      not_here: "544"
+      not_here_why: Section 544 sizes bonding conductors, not the conductor that runs to the means of earthing.
+      index: Earthing, conductors, selection and erection
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-03e477a8
     question: What is required of the joint between an earthing conductor and an earth electrode?
     answers:
@@ -5857,9 +5976,15 @@ questions:
     hint: Look in Section 542, at earthing conductors.
     explanation: The connection must be sound, electrically and mechanically satisfactory, labelled, and **protected against corrosion**. Welding is one acceptable method of joining, not the only one.
     reference: BS 7671 Reg 542.3.2
+    find:
+      keys: [joint, earthing conductor, earth electrode]
+      why: Section 542 covers earthing conductors, including how they are connected to the means of earthing.
+      not_here: "526"
+      not_here_why: Section 526 gives rules for connections generally, but this particular connection has its own rule with the earthing arrangements.
+      index: Earthing, conductors, selection and erection
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c59491ef
     question: Which of these must be connected to the main earthing terminal?
     answers:
@@ -5871,9 +5996,15 @@ questions:
     hint: Look in Section 542, at the main earthing terminal.
     explanation: The main earthing terminal joins the earthing conductor to the **circuit protective conductors**, the protective bonding conductors, any functional earthing conductors and any lightning protection bonding conductor. Neutral and line conductors are live conductors and are not connected to it.
     reference: BS 7671 Reg 542.4.1
+    find:
+      keys: [connected, main earthing terminal]
+      why: Section 542 covers the main earthing terminal and what has to be joined to it.
+      not_here: "411"
+      not_here_why: Section 411 says what needs earthing and bonding for shock protection, not what is gathered at this terminal.
+      index: Main earthing terminal, selection and erection of
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a2f2f49b
     question: How must the joint be made that lets the earthing conductor be disconnected for measuring earth resistance?
     answers:
@@ -5885,9 +6016,15 @@ questions:
     hint: Look in Section 542, at the main earthing terminal and the means of disconnection.
     explanation: A means of disconnection must be in an accessible position so the earth resistance can be measured. It may share a position with the main earthing terminal or bar, but any joint must be openable **only with a tool**, so it cannot be opened by accident.
     reference: BS 7671 Reg 542.4.2
+    find:
+      keys: [joint, earthing conductor, disconnected]
+      why: Section 542 covers main earthing terminals, including the means of disconnecting the earthing conductor.
+      not_here: "537"
+      not_here_why: Section 537 deals with devices for isolating and switching live supplies, not a test joint in the earthing.
+      index: Joints, earthing arrangements
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8bd67214
     question: What is the smallest copper-equivalent size of a protective conductor that is not part of a cable, conduit or trunking and has no mechanical protection?
     answers:
@@ -5899,9 +6036,15 @@ questions:
     hint: Look at the start of Section 543, at the cross-sectional area of protective conductors.
     explanation: Such a conductor must be at least **4 mm²** copper equivalent when it has no mechanical protection. The smaller figure of 2.5 mm² applies only where mechanical protection is provided.
     reference: BS 7671 Reg 543.1.1
+    find:
+      keys: [protective conductor, mechanical protection]
+      why: Section 543 deals with protective conductors and begins with the rules on their cross-sectional area.
+      not_here: "544"
+      not_here_why: Section 544 covers bonding conductors, which are sized by different rules.
+      index: Protective conductors, cross-sectional areas
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-66864950
     question: A protective conductor is common to several circuits and is selected from Table 54.7. Which line conductor does its size have to match?
     answers:
@@ -5913,9 +6056,15 @@ questions:
     hint: Look at the regulation in Section 543 that deals with a protective conductor shared by circuits.
     explanation: When the table is used, a shared protective conductor is sized from the **largest** line conductor of the circuits it serves. If the size is calculated instead, the most onerous fault current and operating time among the circuits are used.
     reference: BS 7671 Reg 543.1.2
+    find:
+      keys: [protective conductor, common to several circuits]
+      why: Section 543 covers the sizing of protective conductors, including one that serves more than one circuit.
+      not_here: "524"
+      not_here_why: Section 524 gives sizes for conductors generally, not how a shared protective conductor is chosen.
+      index: Protective conductors, cross-sectional areas
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7cd58e26
     question: Up to what disconnection time does the adiabatic equation for protective conductor size apply?
     answers:
@@ -5927,9 +6076,15 @@ questions:
     hint: Look at the note beside the formula in Section 543.
     explanation: The note under the formula says it is an adiabatic equation, applicable for disconnection times not exceeding **5 s**. Beyond that time the heat is no longer assumed to stay in the conductor.
     reference: BS 7671 Reg 543.1.3
+    find:
+      keys: [adiabatic equation, protective conductor]
+      why: Section 543 gives the method for calculating the size of a protective conductor, with the limits on using it.
+      not_here: "434"
+      not_here_why: Section 434 deals with fault current protection of live conductors, not the sizing of protective conductors.
+      index: Protective conductors, cross-sectional areas
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-12607bbc
     question: Using Table 54.7, what is the minimum size of a copper protective conductor for a 25 mm² copper line conductor?
     answers:
@@ -5941,9 +6096,15 @@ questions:
     hint: Look at Table 54.7 and find the row for the line conductor size.
     explanation: For a line conductor above 16 mm² and up to 35 mm², the table gives a protective conductor of **16 mm²** when both are the same material. Half the line size (12.5 mm²) applies only above 35 mm².
     reference: BS 7671 Reg 543.1.4
+    find:
+      keys: [Table 54.7, protective conductor]
+      why: Section 543 in Chapter 54 holds the table for choosing a protective conductor's size from the line conductor.
+      not_here: "524"
+      not_here_why: Section 524 deals with minimum sizes of conductors generally and does not contain this selection table.
+      index: Line conductors, protective conductor sized in relation to
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-502b29ba
     question: Which of these may be used as a protective conductor?
     answers:
@@ -5955,9 +6116,15 @@ questions:
     hint: Look at the list of permitted types in Section 543, and the regulation after it that rules some out.
     explanation: A metal cable covering such as a screen or **armouring** (or the sheath) is one of the listed types. Gas pipes, flexible conduit and support wires are among the things that must not be selected.
     reference: BS 7671 Reg 543.2.1
+    find:
+      keys: [protective conductor]
+      why: Section 543 deals with protective conductors, including the types of item that can be used as one.
+      not_here: "411"
+      not_here_why: Section 411 requires protective conductors but does not list what may form them.
+      index: Protective conductors, types of, description
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-36a5add3
     question: A metal busbar trunking enclosure is used as a protective conductor. What must it allow at each predetermined tap-off point?
     answers:
@@ -5969,9 +6136,15 @@ questions:
     hint: Look in Section 543, at the three requirements for switchgear and trunking enclosures.
     explanation: Besides assured continuity and an adequate cross-sectional area, the enclosure must allow **other protective conductors to be connected** at every predetermined tap-off point.
     reference: BS 7671 Reg 543.2.2
+    find:
+      keys: [busbar trunking, protective conductor, tap-off point]
+      why: Section 543 covers types of protective conductor, including enclosures of switchgear and busbar trunking used that way.
+      not_here: "521"
+      not_here_why: Section 521 is about kinds of wiring system, not what an enclosure must provide when it serves as a protective conductor.
+      index: Busbar trunking systems, enclosure as protective conductor
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b131d662
     question: Which of these must not be selected as a protective conductor?
     answers:
@@ -5983,9 +6156,15 @@ questions:
     hint: Look in Section 543, at what may not be chosen as a protective conductor.
     explanation: Gas pipes and **oil pipes** are excluded, together with flexible or pliable conduit, support wires, other flexible metallic parts and parts under mechanical stress in normal service. Cable sheaths, armouring and conduit can be used if the other requirements are met.
     reference: BS 7671 Reg 543.2.3
+    find:
+      keys: [protective conductor]
+      why: Section 543 covers types of protective conductor, including items that are ruled out.
+      not_here: "411"
+      not_here_why: Section 411 says where protective conductors are needed, not what is unsuitable to use as one.
+      index: Protective conductors, types of, description
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-783da4b1
     question: Up to what cross-sectional area must a protective conductor of the single-core, cable-core, common-enclosure or fixed-conductor types be copper?
     answers:
@@ -5997,9 +6176,15 @@ questions:
     hint: Look in Section 543, at the material of protective conductors.
     explanation: Protective conductors of those types with a cross-sectional area of **10 mm²** or less must be copper. Larger ones are not covered by this requirement.
     reference: BS 7671 Reg 543.2.4
+    find:
+      keys: [protective conductor, copper]
+      why: Section 543 deals with the types of protective conductor and what some of them must be made of.
+      not_here: "524"
+      not_here_why: Section 524 is about conductor sizes generally, not the material of protective conductors.
+      index: Protective conductors, types of, description
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-259ea059
     question: Which of these may be the protective conductor of its own circuit, if its continuity and cross-sectional area are adequate?
     answers:
@@ -6011,9 +6196,15 @@ questions:
     hint: Look in Section 543, at metal coverings and enclosures used as protective conductors.
     explanation: The metal covering of a cable, notably a **mineral insulated cable** sheath, metal trunking, ducting and conduit may be used if the continuity and cross-section requirements of Reg 543.2.2 are met. Flexible conduit, gas pipes and support wires are not allowed.
     reference: BS 7671 Reg 543.2.5
+    find:
+      keys: [protective conductor, its own circuit]
+      why: Section 543 covers types of protective conductor, including metal coverings and enclosures serving their own circuit.
+      not_here: "521"
+      not_here_why: Section 521 describes kinds of wiring system, not which of their metal parts can act as a protective conductor.
+      index: Protective conductors, types of, description
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7b862899
     question: Which of these is a requirement before an extraneous-conductive-part is used as a protective conductor?
     answers:
@@ -6025,9 +6216,15 @@ questions:
     hint: Look in Section 543, at the conditions for using an extraneous-conductive-part.
     explanation: Among the conditions, precautions must be taken against its **removal** unless compensatory measures are provided. Its size must follow Reg 543.1.1, not a fixed 16 mm², and it is not insulated from earth.
     reference: BS 7671 Reg 543.2.6
+    find:
+      keys: [extraneous-conductive-part, protective conductor]
+      why: Section 543 covers types of protective conductor and the conditions for using other metalwork as one.
+      not_here: "544"
+      not_here_why: Section 544 is about bonding extraneous parts, not relying on one as a protective conductor.
+      index: Extraneous-conductive-parts, protective conductors formed by
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-266a0ad3
     question: Conduit forms the protective conductor. How is the earthing terminal of an accessory connected to the earthing terminal of its box?
     answers:
@@ -6039,9 +6236,15 @@ questions:
     hint: Look in Section 543, at protective conductors formed by conduit, trunking, ducting or cable armour.
     explanation: The accessory terminal must be linked to the box terminal by a **separate protective conductor**. Relying on the fixing screws, faceplate or conduit alone is not enough.
     reference: BS 7671 Reg 543.2.7
+    find:
+      keys: [Conduit, protective conductor, accessory]
+      why: Section 543 covers protective conductors, including what is needed at accessories when the wiring enclosure does that job.
+      not_here: "526"
+      not_here_why: Section 526 deals with connections of conductors generally, not earthing accessories where conduit is the protective conductor.
+      index: Conduit and conduit systems, protective conductor formed by
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-828bfb68
     question: How is the circuit protective conductor of a ring final circuit normally run?
     answers:
@@ -6053,9 +6256,15 @@ questions:
     hint: Look in Section 543, at protective conductors in ring final circuits.
     explanation: The protective conductor is run as a **ring**, each end going to the earthing terminal where the circuit starts. The exception is where a metal covering or enclosure holds all the conductors of the ring.
     reference: BS 7671 Reg 543.2.9
+    find:
+      keys: [circuit protective conductor, ring final circuit]
+      why: Section 543 deals with protective conductors, including how they are arranged on ring final circuits.
+      not_here: "433"
+      not_here_why: Section 433 covers overload protection of ring circuits, not the routing of the protective conductor.
+      index: Ring final circuit, circuit protective conductor of
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1514b287
     question: Which of these must not act as a PEN conductor?
     answers:
