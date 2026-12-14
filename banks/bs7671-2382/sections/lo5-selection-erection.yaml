@@ -3479,9 +3479,15 @@ questions:
     hint: Look in Section 531, at the regulation numbered 201 under general RCD requirements.
     explanation: Where the RCD is giving shock protection, the neutral need not be switched in **TT or TN** installations. Otherwise an RCD disconnects all live conductors.
     reference: BS 7671 Reg 531.3.1.201
+    find:
+      keys: [RCD, neutral]
+      why: Section 531 covers the devices used for automatic disconnection, including which conductors an RCD has to switch.
+      not_here: "411"
+      not_here_why: Section 411 sets out the protective measure, not how the poles of the device are arranged.
+      index: Residual current devices (RCDs), conductors to be disconnected by
     difficulty: 2
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-91d1f10c
     question: Which of these is permitted with an RCD?
     answers:
@@ -3493,9 +3499,15 @@ questions:
     hint: Look in Section 531, at the regulation numbered 202 under general RCD requirements.
     explanation: An external connection made to deliberately create a residual current and trip an RCD is not permissible. This does not rule out an **RCD with a functional earth connection**, or the use of a test instrument as in Part 6.
     reference: BS 7671 Reg 531.3.1.202
+    find:
+      keys: [RCD]
+      why: Section 531 gives the general rules for how RCDs are chosen and connected, including what may be wired to them.
+      not_here: "411"
+      not_here_why: Section 411 says when disconnection is needed, not how an RCD may or may not be connected.
+      index: Residual current devices (RCDs), selection and erection of
     difficulty: 2
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2aab11a6
     question: What is the greatest accumulated earth leakage current downstream of an RCD, as a proportion of its rated residual operating current, to avoid unwanted tripping?
     answers:
@@ -3507,9 +3519,15 @@ questions:
     hint: Look in Section 531, at the regulation on unwanted tripping.
     explanation: "Currents in protective conductors and leakage downstream should add up to **30 %** or less of the rated figure. The 50 % in the note is a different matter: the level above which an RCD may operate."
     reference: BS 7671 Reg 531.3.2
+    find:
+      keys: [earth leakage current, unwanted tripping]
+      why: Section 531 deals with selecting RCDs, including what to consider so that normal leakage does not make them operate.
+      not_here: "411"
+      not_here_why: Section 411 is about disconnecting under fault conditions, not avoiding operation in normal use.
+      index: Residual current devices (RCDs), tripping, unwanted
     difficulty: 2
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-69ed95dc
     question: Which of these may be served by a Type AC RCD?
     answers:
@@ -3521,9 +3539,15 @@ questions:
     hint: Look in Section 531, at the regulation on types of RCD, near its end.
     explanation: Type AC may serve only fixed equipment whose load current is known to contain no DC components, such as **heating without electronics** or simple filament lighting. Inverters, electronic drivers and portable equipment on sockets can produce DC components.
     reference: BS 7671 Reg 531.3.3
+    find:
+      keys: [Type AC RCD]
+      why: Section 531 describes the types of RCD and the loads each is suited to.
+      not_here: "415"
+      not_here_why: Section 415 is about where additional protection is given, not which type of RCD suits a load.
+      index: Residual current devices (RCDs), types
     difficulty: 2
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1d4c60af
     question: Which standard applies to a fused connection unit incorporating an RCD that ordinary persons may operate?
     answers:
@@ -3535,9 +3559,15 @@ questions:
     hint: Look in Section 531, at the regulation on RCDs operated by ordinary persons.
     explanation: A fused connection unit with an RCD, or a socket-outlet with one, comes under **BS 7288**, which gives additional protection only. BS EN 61008 is for RCCBs, BS EN 61009 for RCBOs and BS EN 62423 for Types F and B.
     reference: BS 7671 Reg 531.3.4.1
+    find:
+      keys: [fused connection unit, RCD, ordinary persons]
+      why: Section 531 lists the product standards for RCDs according to who is intended to operate them.
+      not_here: "415"
+      not_here_why: Section 415 says when additional protection is used, not which standard the device is made to.
+      index: Residual current devices (RCDs), selection and erection of
     difficulty: 2
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e161932d
     question: Which standard applies to a CBR or MRCD used by instructed or skilled persons?
     answers:
@@ -3549,9 +3579,15 @@ questions:
     hint: Look in Section 531, at the regulation on RCDs operated by instructed or skilled persons.
     explanation: The list for instructed or skilled persons adds **BS EN 60947-2**, which covers CBRs and MRCDs. BS EN 61008 is for RCCBs, BS EN 61009 for RCBOs and BS 7288 for SRCDs and FCURCDs.
     reference: BS 7671 Reg 531.3.4.2
+    find:
+      keys: [CBR, MRCD, skilled persons]
+      why: Section 531 lists the product standards for RCDs according to who is intended to operate them.
+      not_here: "533"
+      not_here_why: Section 533 is about overcurrent devices, while these are being asked about as residual current devices.
+      index: Residual current devices (RCDs), selection and erection of
     difficulty: 2
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0fcb9d9e
     question: Where must the PEN conductor be divided into neutral and protective conductors, relative to the RCDs in a TN system?
     answers:
@@ -3563,9 +3599,15 @@ questions:
     hint: Look in Section 531, at the regulation for TN systems.
     explanation: The split must be made **before** the RCDs, on their supply side. Beyond an RCD, neutral and protective conductors must not be connected together, or the device would not see the fault current correctly.
     reference: BS 7671 Reg 531.3.5.2
+    find:
+      keys: [PEN conductor, RCDs, TN system]
+      why: Section 531 has rules for using RCDs for fault protection in each type of earthing system.
+      not_here: "543"
+      not_here_why: Section 543 covers the conductor itself, not how it is arranged around a residual current device.
+      index: Residual current devices (RCDs), selection and erection of
     difficulty: 2
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-55899874
     question: Where an installation has more than one origin, where must RCDs be erected?
     answers:
@@ -3577,9 +3619,15 @@ questions:
     hint: Look in Section 531, at the regulation on the location of RCDs, and read its note.
     explanation: The note says that where there is more than one origin, the requirement to erect RCDs at the origin of the part being protected applies to **each origin**.
     reference: BS 7671 Reg 531.3.5.3.1
+    find:
+      keys: [more than one origin, RCDs]
+      why: Section 531 covers the choice of RCDs for fault protection, including where they are placed.
+      not_here: "411"
+      not_here_why: Section 411 sets the conditions for disconnection, not where the device is located.
+      index: Residual current devices (RCDs), selection and erection of
     difficulty: 2
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0318e190
     question: What is the maximum rated residual operating current of an RCD where the earth resistance RA is 167 Ω?
     answers:
@@ -3591,9 +3639,15 @@ questions:
     hint: Look in Section 531, at the table linking earth resistance and RCD rating.
     explanation: Table 53.1 pairs 167 Ω with **300 mA**. The next row down (500 Ω) allows only 100 mA, and 500 mA belongs to a lower resistance of 100 Ω.
     reference: BS 7671 Reg 531.3.5.3.2
+    find:
+      keys: [residual operating current, earth resistance]
+      why: Section 531 covers selecting the rating of an RCD to suit the earth resistance of the installation.
+      not_here: "411"
+      not_here_why: Section 411 gives the disconnection conditions, but the selection of the device's rating is dealt with with the device.
+      index: TT system, RCDs
     difficulty: 2
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-46f482a6
     question: Where RCDs are used for the second-fault case with all exposed-conductive-parts interconnected, how many RCDs are required?
     answers:
@@ -3605,9 +3659,15 @@ questions:
     hint: Look in Section 531, at the IT system regulations on a second fault.
     explanation: "When the exposed-conductive-parts are interconnected, each circuit needs its own RCD: **one per circuit**. Grouping applies instead where the parts are not all interconnected."
     reference: BS 7671 Reg 531.3.5.4.2
+    find:
+      keys: [RCDs, second-fault, exposed-conductive-parts]
+      why: Section 531 has rules on how RCDs are arranged in IT systems when a second fault is being dealt with.
+      not_here: "411"
+      not_here_why: Section 411 says what must be achieved in an IT system, not how the RCDs are allocated.
+      index: Residual current devices (RCDs), selection and erection of
     difficulty: 2
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-33335fc9
     question: Where exposed-conductive-parts are not all interconnected, one RCD must protect which of these?
     answers:
@@ -3619,9 +3679,15 @@ questions:
     hint: Look in Section 531, at the IT system regulations on a second fault.
     explanation: The RCD is allocated to each **group of interconnected exposed-conductive-parts**, with its characteristics chosen as for TT systems. The other options are not how the regulation divides the installation.
     reference: BS 7671 Reg 531.3.5.4.3
+    find:
+      keys: [exposed-conductive-parts, RCD]
+      why: Section 531 has rules on how RCDs are arranged in IT systems when a second fault is being dealt with.
+      not_here: "411"
+      not_here_why: Section 411 says what must be achieved in an IT system, not how the RCDs are allocated.
+      index: Residual current devices (RCDs), selection and erection of
     difficulty: 3
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e27166e0
     question: Which of these standards may an RCD for additional protection in an AC installation comply with?
     answers:
@@ -3633,9 +3699,15 @@ questions:
     hint: Look in Section 531, at the regulation on RCDs for additional protection.
     explanation: The list includes **BS EN 62423** alongside BS EN 61008, BS EN 61009 and BS 7288. BS EN 60947-2 is for CBRs and MRCDs, BS EN 60898 is for circuit-breakers and BS EN 62020 is for residual current monitors.
     reference: BS 7671 Reg 531.3.6
+    find:
+      keys: [RCD, additional protection]
+      why: Section 531 covers the RCDs themselves, including the product standards for those used for additional protection.
+      not_here: "415"
+      not_here_why: Section 415 is about additional protection as a measure, but the question asks what standard the device is made to.
+      index: Residual operating current, additional protection
     difficulty: 2
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0e880f4b
     question: Who is named as suitable to evaluate the risk of fire in a location?
     answers:
@@ -3647,9 +3719,15 @@ questions:
     hint: Look in Section 532, at the general regulation and its note.
     explanation: The note says the evaluation should be done by **someone competent in assessing fire risk**. It is not left to the supplier, the occupier or the device manufacturer.
     reference: BS 7671 Reg 532.1
+    find:
+      keys: [risk of fire]
+      why: Section 532 covers devices that protect against fire, and opens with when such measures are needed and how the risk is judged.
+      not_here: "422"
+      not_here_why: Section 422 gives precautions for locations with fire risks, not the general introduction to the protective and monitoring devices.
+      index: Fire, protection against, fire risk assessment
     difficulty: 1
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-dcbbcd40
     question: What is the maximum rated residual operating current of an RCD used for protection against the risk of fire?
     answers:
@@ -3661,9 +3739,15 @@ questions:
     hint: Look in Section 532, at the regulation on RCDs.
     explanation: RCDs for fire protection must not exceed **300 mA** and must be at the origin of the circuit protected. 30 mA is the figure for additional protection, a different purpose.
     reference: BS 7671 Reg 532.2
+    find:
+      keys: [RCD, risk of fire]
+      why: Section 532 covers the devices used to protect against fire, including the RCDs chosen for that job.
+      not_here: "422"
+      not_here_why: Section 422 is about precautions in locations with fire risks, not the general selection of the device.
+      index: Residual current devices (RCDs), fire risk, protection against
     difficulty: 1
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9950c620
     question: Which standard applies to an RCM used for fire protection in an IT system?
     answers:
@@ -3675,9 +3759,15 @@ questions:
     hint: Look in Section 532, at the regulation on residual current monitoring devices.
     explanation: RCMs must comply with **BS EN 62020** and work with switchgear suitable for isolation. BS EN 61008 and BS EN 61009 are for RCCBs and RCBOs, and BS EN 60947-2 is for CBRs and MRCDs.
     reference: BS 7671 Reg 532.3
+    find:
+      keys: [RCM, fire protection, IT system]
+      why: Section 532 covers the protective and monitoring devices used against fire, including monitors in IT systems.
+      not_here: "538"
+      not_here_why: Section 538 covers monitoring devices more generally, not their use as protection against fire.
+      index: Protection against fire
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0d3c468f
     question: Which of these may also be used with an IMD for fire protection in an IT system?
     answers:
@@ -3689,9 +3779,15 @@ questions:
     hint: Look in Section 532, at the regulation on insulation monitoring devices.
     explanation: An IMD may be supported by a **fault location system** that can identify the faulty circuit. The other devices are not mentioned for this purpose.
     reference: BS 7671 Reg 532.4
+    find:
+      keys: [IMD, fire protection, IT system]
+      why: Section 532 covers the protective and monitoring devices used against fire, including insulation monitoring in IT systems.
+      not_here: "538"
+      not_here_why: Section 538 covers monitoring devices more generally, while the question is about their use against fire.
+      index: IT system, insulation monitoring devices for
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-256b4a84
     question: Which of these may be selected in a switchgear assembly to extinguish a fault arc?
     answers:
@@ -3703,9 +3799,15 @@ questions:
     hint: Look in Section 532, at the regulation on internal arc fault protection.
     explanation: Internal arc fault protection such as an **optical detection system** working with a protection system can extinguish the arc. An assembly with arc ignition protected zones is the alternative approach.
     reference: BS 7671 Reg 532.5
+    find:
+      keys: [switchgear assembly, fault arc]
+      why: Section 532 covers devices and arrangements that protect against fire, including arcing faults inside assemblies.
+      not_here: "421"
+      not_here_why: Section 421 deals with fire caused by equipment in general, not the choice of arc protection for an assembly.
+      index: Fire, protection against, devices for
     difficulty: 3
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0d0315a8
     question: Which of these gives short-circuit protection but no overload protection?
     answers:
@@ -3717,9 +3819,15 @@ questions:
     hint: Look in Section 533, at the regulation on compliance with standards.
     explanation: "**aM** fuses, with aR fuses and instantaneous trip circuit-breakers, give short-circuit protection only. The other devices are listed for general overcurrent protection."
     reference: BS 7671 Reg 533.1.1
+    find:
+      keys: [short-circuit protection, overload protection]
+      why: Section 533 is about choosing overcurrent devices, and sets out which standards give which kind of protection.
+      not_here: "434"
+      not_here_why: Section 434 says what protection against fault current must achieve, not what each type of device is made to do.
+      index: Fuses, selection of
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0c104e45
     question: In a fuse base using screw-in fuses, which contact takes the incoming supply conductor?
     answers:
@@ -3731,9 +3839,15 @@ questions:
     hint: Look in Section 533, at the regulation on fuse bases.
     explanation: The **centre contact** takes the supply conductor and the shell contact takes the load conductor, so the exposed shell is not live when the fuse is removed.
     reference: BS 7671 Reg 533.1.2.1
+    find:
+      keys: [fuse base, screw-in fuses]
+      why: Section 533 covers selecting and fitting overcurrent devices, including how fuse bases are arranged and connected.
+      not_here: "432"
+      not_here_why: Section 432 describes what kinds of protective device can do, not how a fuse base is connected.
+      index: Fuses, selection of
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6dc66210
     question: Which standard may a fuse link comply with if an ordinary person is likely to replace it?
     answers:
@@ -3745,9 +3859,15 @@ questions:
     hint: Look in Section 533, at the regulation on fuses replaced by ordinary persons.
     explanation: For fuse links an ordinary person may replace, the options are BS 88-3, the semi-enclosed standard BS 3036, or **BS 1362**. BS 88-2 is a plausible but unlisted choice, and the other two standards cover circuit-breakers and switches.
     reference: BS 7671 Reg 533.1.2.2
+    find:
+      keys: [fuse link, ordinary person]
+      why: Section 533 covers selecting overcurrent devices, including fuses that people without electrical knowledge may replace.
+      not_here: "432"
+      not_here_why: Section 432 is about what protection devices provide, not which fuse standards suit who replaces them.
+      index: Fuses, accessible to ordinary persons
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0b0d9c62
     question: What nominal diameter of tinned copper wire is specified for a 30 A semi-enclosed fuse element?
     answers:
@@ -3759,9 +3879,15 @@ questions:
     hint: Look in Section 533, at the table of wire sizes for semi-enclosed fuses.
     explanation: Table 533.1 gives **0.85 mm** for 30 A. The neighbouring rows give 0.75 mm for 25 A and 1.25 mm for 45 A.
     reference: BS 7671 Reg 533.1.2.3
+    find:
+      keys: [tinned copper wire, semi-enclosed fuse element]
+      why: Section 533 covers selecting overcurrent devices, including the elements fitted in semi-enclosed fuses.
+      not_here: "433"
+      not_here_why: Section 433 is about overload protection requirements, not the wire fitted inside a fuse.
+      index: Fuse elements, for semi-enclosed fuses
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-27a13f31
     question: Where must a circuit-breaker marked with a voltage and a crossed-out IT symbol not be used?
     answers:
@@ -3773,9 +3899,15 @@ questions:
     hint: Look in Section 533, at the regulation on circuit-breakers.
     explanation: Devices with that marking are not for **IT systems** at the marked voltage. The marking comes from Annex H of the BS EN 60947-2 standard.
     reference: BS 7671 Reg 533.1.3
+    find:
+      keys: [circuit-breaker, IT symbol]
+      why: Section 533 covers the selection of overcurrent devices, including limits on where a circuit-breaker may be used.
+      not_here: "432"
+      not_here_why: Section 432 is about the protection a device gives, not the restrictions shown by its markings.
+      index: Overcurrent protective devices, selection and erection of
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-135cdc82
     question: In Regulation 433.1 terms, what is I2?
     answers:
@@ -3787,9 +3919,15 @@ questions:
     hint: Look in Section 533, at the regulation on choosing the rated current of the protective device.
     explanation: I2 is the current that makes the overload device trip effectively inside its conventional time. The design current is Ib, the cable capacity is Iz and the device rating is In.
     reference: BS 7671 Reg 533.2.1
+    find:
+      keys: [Regulation 433.1, I2]
+      why: Section 533 covers choosing devices for overload protection, and explains the symbols used when setting their rating.
+      not_here: "523"
+      not_here_why: Section 523 is about how much current cables can carry, not the symbols used for protective devices.
+      index: Overload, protective devices, selection of
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-416fe77b
     question: Where a standard gives both service and ultimate short-circuit breaking capacities, which may be used to select a device for maximum fault current conditions?
     answers:
@@ -3801,9 +3939,15 @@ questions:
     hint: Look in Section 533, at the regulation on selecting devices against fault current.
     explanation: Selection on the **ultimate** capacity is acceptable for maximum fault current. The service capacity may be preferred in some circumstances, such as a device at the origin.
     reference: BS 7671 Reg 533.3
+    find:
+      keys: [breaking capacities, fault current]
+      why: Section 533 covers selecting devices to protect wiring against fault current, including how their breaking capacity is judged.
+      not_here: "434"
+      not_here_why: Section 434 says what fault current protection must achieve, not which of a device's ratings to select on.
+      index: Breaking capacity, fault current protective devices
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-58cbd582
     question: Which of these is not covered by Section 534?
     answers:
@@ -3815,9 +3959,15 @@ questions:
     hint: Look in Section 534, at the general regulation, near the end.
     explanation: Section 534 deals with selecting and erecting SPDs of Types 1, 2 and 3, but excludes **portable SPDs** and the protective components built into appliances.
     reference: BS 7671 Reg 534.1
+    find:
+      keys: [Section 534]
+      why: Section 534 begins by setting out what it applies to when selecting and fitting surge protective devices.
+      not_here: "443"
+      not_here_why: Section 443 decides whether surge protection is needed, not what the rules on the devices cover.
+      index: Overvoltage, protection against, devices (SPDs)
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-235365b3
     question: Which pair of SPD types may be installed at the origin of an installation?
     answers:
@@ -3829,9 +3979,15 @@ questions:
     hint: Look in Section 534, at where SPDs are required, and compare the origin with the equipment end.
     explanation: At the origin the choice is **Type 1 or Type 2**. Type 2 or Type 3 are the ones fitted close to sensitive equipment, to deal with switching transients from inside the building.
     reference: BS 7671 Reg 534.4.1.1
+    find:
+      keys: [SPD types, origin]
+      why: Section 534 covers which types of surge protective device are used and where in the installation they go.
+      not_here: "443"
+      not_here_why: Section 443 decides whether protection is needed, not which device goes where.
+      index: Overvoltage, protection against, devices (SPDs), selection criteria
     difficulty: 1
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c4b42ea6
     question: Under the LPZ concept, what must be installed where a cable crosses a zonal interface?
     answers:
@@ -3843,9 +3999,15 @@ questions:
     hint: Look in Section 534, at the regulations on where SPDs are required.
     explanation: Where a cable crosses from one lightning protection zone into another, a **further SPD** is fitted so the zone's protection is kept intact. The other options are not what the regulation asks for.
     reference: BS 7671 Reg 534.4.1.2
+    find:
+      keys: [LPZ concept, zonal interface]
+      why: Section 534 covers where surge protective devices are placed, including arrangements based on lightning protection zones.
+      not_here: "443"
+      not_here_why: Section 443 decides whether protection is needed, not what is fitted at a zone boundary.
+      index: Lightning protection zone, concept
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d29d0398
     question: Section 443 requires SPDs and the structure has an external lightning protection system. Which type goes nearest the origin?
     answers:
@@ -3857,9 +4019,15 @@ questions:
     hint: Look in Section 534, at where SPDs are required, and note whether the structure has external lightning protection.
     explanation: A structure with an external lightning protection system, or one guarded against direct strikes, needs **Type 1** SPDs nearest the origin. Type 2 is the choice where there is no such protection.
     reference: BS 7671 Reg 534.4.1.3
+    find:
+      keys: [SPDs, external lightning protection system]
+      why: Section 534 says which surge protective device is fitted near the origin, depending on the lightning protection of the structure.
+      not_here: "443"
+      not_here_why: Section 443 is what requires the protection here, but the choice of device is made elsewhere.
+      index: Overvoltage, protection against, devices (SPDs), selection criteria
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d344eb26
     question: Section 443 requires SPDs and the structure has no external lightning protection system. Which type goes nearest the origin?
     answers:
@@ -3871,9 +4039,15 @@ questions:
     hint: Look in Section 534, at where SPDs are required, and note whether direct lightning protection is needed.
     explanation: With no external lightning protection system and no need for protection against direct lightning, **Type 2** SPDs go nearest the origin. Type 1 is for the structures that do have such protection.
     reference: BS 7671 Reg 534.4.1.4
+    find:
+      keys: [SPDs, external lightning protection system]
+      why: Section 534 says which surge protective device is fitted near the origin, depending on the lightning protection of the structure.
+      not_here: "443"
+      not_here_why: Section 443 is what requires the protection here, but the choice of device is made elsewhere.
+      index: Overvoltage, protection against, devices (SPDs), selection criteria
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d75168fc
     question: Which pair of SPD types suits sub-distribution boards, or a position next to the protected equipment?
     answers:
@@ -3885,9 +4059,15 @@ questions:
     hint: Look in Section 534, at the regulation that refers to Figure 534.2.
     explanation: Downstream of the origin, **Type 2 or Type 3** SPDs are used to reach the voltage protection level needed, and they must be coordinated with the SPDs at the origin.
     reference: BS 7671 Reg 534.4.1.5
+    find:
+      keys: [SPD types, sub-distribution boards]
+      why: Section 534 covers which surge protective devices are used and where, including positions further into the installation.
+      not_here: "443"
+      not_here_why: Section 443 decides whether protection is needed, not which device suits a position.
+      index: Overvoltage, protection against, devices (SPDs), selection criteria
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8017f3ae
     question: Which of these is a source of overvoltage for which the provision of SPDs should be considered?
     answers:
@@ -3899,9 +4079,15 @@ questions:
     hint: Look in Section 534, at the regulation on sources other than the main supply.
     explanation: Overvoltages on **incoming metallic telecommunication and signalling services** are one of the sources named. The other items are installation methods and protective measures, not sources of overvoltage.
     reference: BS 7671 Reg 534.4.1.6
+    find:
+      keys: [overvoltage, SPDs]
+      why: Section 534 covers fitting surge protective devices, including other routes by which surges can reach an installation.
+      not_here: "443"
+      not_here_why: Section 443 assesses the need for protection against surges, not the other sources to think about when fitting devices.
+      index: Overvoltage, protection against, devices (SPDs), selection criteria
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-54199391
     question: Between which conductors does common mode protection against transient overvoltages act?
     answers:
@@ -3913,9 +4099,15 @@ questions:
     hint: Look in Section 534, at the connection modes of SPDs.
     explanation: "**Common mode** protection acts between the live conductors and PE. Protection between the live conductors themselves is differential mode."
     reference: BS 7671 Reg 534.4.2
+    find:
+      keys: [common mode protection, transient overvoltages]
+      why: Section 534 explains the ways surge protective devices can be connected and what each mode of protection covers.
+      not_here: "443"
+      not_here_why: Section 443 decides whether protection is needed, not how the devices are connected.
+      index: Overvoltage, protection against, devices (SPDs)
     difficulty: 1
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8232c9f2
     question: What does an SPD assembly of connection Type CT1 provide?
     answers:
@@ -3927,9 +4119,15 @@ questions:
     hint: Look in Section 534, at the connection types and Figure 534.3.
     explanation: "**CT1** (the 4+0 configuration) gives a mode of protection from every live conductor, line and neutral, to PE. The arrangement with line-to-neutral plus neutral-to-PE is CT2."
     reference: BS 7671 Reg 534.4.3.1
+    find:
+      keys: [SPD assembly, connection Type CT1]
+      why: Section 534 describes the connection types for surge protective device assemblies.
+      not_here: "443"
+      not_here_why: Section 443 decides whether protection is needed, not how an assembly is wired.
+      index: Overvoltage, protection against, devices (SPDs)
     difficulty: 3
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-417b335a
     question: What does an SPD assembly of connection Type CT2 provide?
     answers:
@@ -3941,9 +4139,15 @@ questions:
     hint: Look in Section 534, at the connection types and Figure 534.4.
     explanation: "**CT2** (the 3+1 configuration) has protection between each line conductor and neutral, and between neutral and PE. Protection from each live conductor to PE is CT1."
     reference: BS 7671 Reg 534.4.3.2
+    find:
+      keys: [SPD assembly, connection Type CT2]
+      why: Section 534 describes the connection types for surge protective device assemblies.
+      not_here: "443"
+      not_here_why: Section 443 decides whether protection is needed, not how an assembly is wired.
+      index: Overvoltage, protection against, devices (SPDs)
     difficulty: 3
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6d15fb48
     question: Which of these parameters must be considered for SPD protection?
     answers:
@@ -3955,9 +4159,15 @@ questions:
     hint: Look in Section 534, at the general regulation on selecting SPDs.
     explanation: The list includes the voltage protection level, the **continuous operating voltage (Uc)**, discharge current, coordination, short-circuit current rating and follow current interrupt rating. The other options are not listed.
     reference: BS 7671 Reg 534.4.4.1
+    find:
+      keys: [SPD protection]
+      why: Section 534 covers selecting surge protective devices, beginning with the parameters to be taken into account.
+      not_here: "443"
+      not_here_why: Section 443 is about the need for surge protection, not the characteristics of the device.
+      index: Overvoltage, protection against, devices (SPDs), selection criteria
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-96fc1fb5
     question: What is the highest Up allowed for an SPD assembly on a 230/400 V installation?
     answers:
