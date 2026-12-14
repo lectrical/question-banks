@@ -6276,9 +6276,15 @@ questions:
     hint: Look in Section 543, near the end of the list of protective conductor types.
     explanation: A separate **metal enclosure**, such as conduit or trunking, must not serve as a PEN conductor.
     reference: BS 7671 Reg 543.2.10
+    find:
+      keys: [PEN conductor]
+      why: Section 543 deals with protective conductors, including which things may or may not serve as one combined with the neutral.
+      not_here: "411"
+      not_here_why: Section 411 covers disconnecting a fault, not what a conductor may be made from.
+      index: PEN conductors, cable enclosure prohibited as
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-005fa583
     question: Against which of these must a protective conductor be suitably protected?
     answers:
@@ -6290,9 +6296,15 @@ questions:
     hint: Look in Section 543, at the protection and connections of protective conductors.
     explanation: A protective conductor must be protected against **mechanical** and chemical deterioration and against electrodynamic effects. Overvoltage, overload and interference are not named.
     reference: BS 7671 Reg 543.3.1
+    find:
+      keys: [protective conductor, suitably protected]
+      why: Section 543 covers protective conductors themselves, including what they need to withstand so that they stay continuous.
+      not_here: "411"
+      not_here_why: Section 411 says when a protective conductor is needed for disconnection, not how to look after it.
+      index: Protective conductors, preservation of continuity
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-77867f38
     question: What voltage rating must the covering of a protective conductor of up to 6 mm² have, if it is not part of a multicore cable?
     answers:
@@ -6304,9 +6316,15 @@ questions:
     hint: Look in Section 543, at the protection of small protective conductors.
     explanation: Such a conductor needs a covering at least equal to that of a single-core non-sheathed cable rated **450/750 V**. Protective conductors in a multicore cable, and metal conduit or similar used as a protective conductor, are excepted.
     reference: BS 7671 Reg 543.3.2
+    find:
+      keys: [covering, protective conductor]
+      why: Section 543 deals with protective conductors, including the physical protection that keeps the smaller ones sound.
+      not_here: "411"
+      not_here_why: Section 411 is about disconnecting faults, not the covering a conductor needs.
+      index: Protective conductors, insulation of
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ed8e5a35
     question: Which of these may be inserted in a protective conductor?
     answers:
@@ -6318,9 +6336,15 @@ questions:
     hint: Look in Section 543, at switching devices in protective conductors.
     explanation: Joints for test purposes may be inserted if they can be disconnected **only with a tool**. Switching devices are allowed only in the listed cases, such as a linked multipole device that does not break the protective conductor before the live conductors.
     reference: BS 7671 Reg 543.3.3.101
+    find:
+      keys: [inserted, protective conductor]
+      why: Section 543 covers keeping protective conductors continuous, so it limits what may be placed in them.
+      not_here: "411"
+      not_here_why: Section 411 relies on the protective conductor but does not say what may be put into it.
+      index: Protective conductors, switching prohibited in
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-daa10b1b
     question: With electrical earth monitoring, what must not be wired in line with the protective conductor?
     answers:
@@ -6332,9 +6356,15 @@ questions:
     hint: Look in Section 543, at the regulation that mentions earth monitoring.
     explanation: No dedicated devices, such as operating **sensors or coils**, may be placed in series with the protective conductor.
     reference: BS 7671 Reg 543.3.4
+    find:
+      keys: [earth monitoring, protective conductor]
+      why: Section 543 covers the continuity of protective conductors, including what applies when they are monitored.
+      not_here: "538"
+      not_here_why: Section 538 is about insulation and current monitoring devices, not how a protective conductor is wired.
+      index: Earth monitoring
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c2921e31
     question: Which of these may form a protective conductor for other equipment?
     answers:
@@ -6346,9 +6376,15 @@ questions:
     hint: Look in Section 543, at exposed-conductive-parts and the regulations they refer to.
     explanation: An exposed-conductive-part of equipment, such as a motor casing, luminaire frame or boiler, must not be used as a protective conductor for other equipment. The exceptions are the types permitted in the earlier regulations of Section 543, which include the **metal sheath of a cable**.
     reference: BS 7671 Reg 543.3.5
+    find:
+      keys: [protective conductor, other equipment]
+      why: Section 543 sets out what may and may not be used as a protective conductor.
+      not_here: "411"
+      not_here_why: Section 411 says which parts must be earthed, not what may carry the earth path for something else.
+      index: Exposed-conductive-parts, of equipment, not as protective conductor
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-623fd7d0
     question: What must every joint in metallic conduit be?
     answers:
@@ -6360,9 +6396,15 @@ questions:
     hint: Look at the end of the connections regulations in Section 543.
     explanation: Every joint in metallic conduit must be **mechanically and electrically continuous**, so the conduit can carry fault current where it serves as a protective conductor.
     reference: BS 7671 Reg 543.3.6
+    find:
+      keys: [joint, metallic conduit]
+      why: Metal conduit can serve as a protective conductor, so Section 543 says what its joints must achieve.
+      not_here: "526"
+      not_here_why: Section 526 deals with connections of conductors in general, not the joints of conduit used for earthing.
+      index: Conduit and conduit systems, joints
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-3464d30e
     question: When may the later PEN conductor rules in Section 543 be applied?
     answers:
@@ -6374,9 +6416,15 @@ questions:
     hint: Look at the start of the PEN conductor regulations in Section 543, at the conditions for using them.
     explanation: The later PEN rules apply only with the right authorisation, with a private transformer or convertor that has no metallic connection to the distributor's network apart from the earthing connection, or with a **private generating plant**. A metallic link to the distributor's network or an RCD does not qualify, and nor does the size of the conductor.
     reference: BS 7671 Reg 543.4.2
+    find:
+      keys: [PEN conductor rules]
+      why: Section 543 holds the rules for combined protective and neutral conductors, starting with when they may be used at all.
+      not_here: "312"
+      not_here_why: Section 312 describes the types of earthing system, not the conditions for using a combined conductor.
+      index: PEN conductors, selection and erection of
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-620874bc
     question: Once neutral and earth are carried on separate conductors, what must not be done further along the circuit?
     answers:
@@ -6388,9 +6436,15 @@ questions:
     hint: Look at the PEN conductor regulations in Section 543, on the point where the two functions split.
     explanation: Once the neutral and protective functions are carried by separate conductors they must **not be reconnected** further on. At the split, separate terminals or bars are provided, and the PEN conductor lands on the bar serving both the earthing conductor and the neutral. The other options are things the regulation asks for.
     reference: BS 7671 Reg 543.4.3
+    find:
+      keys: [neutral and earth, separate conductors]
+      why: Section 543 covers combined protective and neutral conductors, including what applies once the two functions are split.
+      not_here: "312"
+      not_here_why: Section 312 names and describes earthing systems but does not give the wiring rules after the split.
+      index: PEN conductors, selection and erection of
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5a426942
     question: How many circuits may share one concentric cable's outer conductor?
     answers:
@@ -6402,9 +6456,15 @@ questions:
     hint: Look at the PEN conductor regulations in Section 543, on concentric cables.
     explanation: "Sharing the outer conductor between circuits is not allowed: the limit is **one circuit**. A twin or multicore cable may still serve several points, provided they are all in one final circuit."
     reference: BS 7671 Reg 543.4.4
+    find:
+      keys: [concentric cable, outer conductor]
+      why: A concentric cable's outer conductor can be a combined protective and neutral conductor, which Section 543 deals with.
+      not_here: "521"
+      not_here_why: Section 521 is about kinds of wiring system, not how an outer conductor may be used for earthing.
+      index: Concentric cable, installation of
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0c93aeed
     question: A multicore cable serves several points of one final circuit. What must the outer conductor's conductance at least match?
     answers:
@@ -6416,9 +6476,15 @@ questions:
     hint: Look in Section 543, among the PEN conductor rules for concentric cables.
     explanation: With this kind of multicore cable, the outer conductor must be at least as conductive (at 20 °C) as the **internal conductors connected in parallel**. For a single-core cable it is the internal conductor that is the comparison.
     reference: BS 7671 Reg 543.4.5
+    find:
+      keys: [outer conductor, conductance]
+      why: Section 543 covers concentric cables used with a combined protective and neutral conductor, including how good the outer conductor must be.
+      not_here: "524"
+      not_here_why: Section 524 gives conductor sizes in general, not the comparison for a concentric cable's outer conductor.
+      index: Concentric cable, installation of
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b93ea880
     question: What must back up the continuity of a concentric cable's outer conductor at a joint, besides sealing and clamping?
     answers:
@@ -6430,9 +6496,15 @@ questions:
     hint: Look at the PEN conductor regulations in Section 543, on joints and terminations of concentric cables.
     explanation: At each joint and termination the continuity must be backed up by an **additional conductor**, whose conductance is not less than that required for the outer conductor. Sealing and clamping do not count towards it.
     reference: BS 7671 Reg 543.4.6
+    find:
+      keys: [concentric cable, joint]
+      why: Section 543 covers the continuity of a concentric cable's outer conductor where it serves as a combined protective and neutral conductor.
+      not_here: "526"
+      not_here_why: Section 526 deals with connections in general, not the extra measure for this outer conductor.
+      index: Concentric cable, installation of
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-24072ce6
     question: Which of these must not be fitted in a concentric cable's outer conductor?
     answers:
@@ -6444,9 +6516,15 @@ questions:
     hint: Look at the PEN conductor regulations in Section 543, on concentric cables.
     explanation: No means of **isolation or switching** may be put in the outer conductor. Joints and terminations are allowed if they are supplemented by an additional conductor.
     reference: BS 7671 Reg 543.4.7
+    find:
+      keys: [fitted, outer conductor]
+      why: Section 543 covers the outer conductor of a concentric cable as a combined protective and neutral conductor, including what may go in it.
+      not_here: "537"
+      not_here_why: Section 537 is about choosing isolating and switching devices, not the limits on this conductor.
+      index: Concentric cable, installation of
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-bc276ac4
     question: Which cable type is excused from insulating its PEN conductor, when installed as the maker directs?
     answers:
@@ -6458,9 +6536,15 @@ questions:
     hint: Look at the PEN conductor regulations in Section 543, at the exception to the insulation requirement.
     explanation: A PEN conductor must be insulated for the highest voltage it may meet. The exception is a **BS EN 60702-1** cable fitted to the manufacturer's instructions.
     reference: BS 7671 Reg 543.4.8
+    find:
+      keys: [insulating, PEN conductor]
+      why: Section 543 holds the rules for combined protective and neutral conductors, including their insulation.
+      not_here: "521"
+      not_here_why: Section 521 covers kinds of wiring system, not the insulation of a combined conductor.
+      index: Insulation, PEN conductors
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b9050133
     question: What is the smallest copper conductor allowed as a PEN conductor in a fixed installation, in a cable not subject to flexing and not supplied through an RCD?
     answers:
@@ -6472,9 +6556,15 @@ questions:
     hint: Look at the PEN conductor regulations in Section 543, on conductors in fixed installations.
     explanation: A cable conductor not subject to flexing may serve as a PEN conductor in a fixed installation if it is at least **10 mm²** in copper (16 mm² in aluminium) and the part concerned is not supplied through an RCD. 16 mm² is the aluminium figure.
     reference: BS 7671 Reg 543.4.201
+    find:
+      keys: [PEN conductor, fixed installation]
+      why: Section 543 covers combined protective and neutral conductors, including which cable conductors may serve as one.
+      not_here: "524"
+      not_here_why: Section 524 gives minimum sizes for conductors in general, not for combined protective and neutral ones.
+      index: PEN conductors, selection and erection of
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a887b2ee
     question: Where earthing is needed for both protective and functional purposes, which requirements take precedence?
     answers:
@@ -6486,9 +6576,15 @@ questions:
     hint: Look at the end of Section 543, on earthing for combined purposes.
     explanation: "Safety comes first: the requirements for **protective measures** take precedence over the functional ones."
     reference: BS 7671 Reg 543.5.1
+    find:
+      keys: [protective and functional purposes]
+      why: Section 543 has a part on earthing that does both a safety job and a working job.
+      not_here: "444"
+      not_here_why: Section 444 is about electromagnetic interference, not which requirements rank first for shared earthing.
+      index: Earthing, combined protective and functional purposes
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-90d3d39d
     question: Fault protection is by overcurrent device. Where must the protective conductor be?
     answers:
@@ -6500,9 +6596,15 @@ questions:
     hint: Look at the regulation on the protective conductor and overcurrent devices in Section 543.
     explanation: When fault protection depends on an overcurrent device, the protective conductor must travel **with the live conductors, in their wiring system or right beside it**, so the fault current path stays low in impedance.
     reference: BS 7671 Reg 543.6.1
+    find:
+      keys: [overcurrent device, protective conductor]
+      why: Section 543 covers protective conductors, including how they are run when they serve protective purposes.
+      not_here: "411"
+      not_here_why: Section 411 gives the disconnection requirements, not where the protective conductor is to be run.
+      index: Protective conductors, installation of
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-26bc9e62
     question: Equipment has a protective conductor current above 10 mA. What is the smallest protective conductor in the flexible cable of a BS EN 60309-2 plug rated above 16 A?
     answers:
@@ -6514,9 +6616,15 @@ questions:
     hint: Look at the regulation on connecting high protective conductor current equipment, in Section 543.
     explanation: For plugs rated above 16 A the flexible cable's protective conductor must be at least **4 mm²**. The 2.5 mm² figure is the one for plugs rated at 16 A.
     reference: BS 7671 Reg 543.7.1.202
+    find:
+      keys: [protective conductor current, flexible cable]
+      why: Section 543 has its own rules for equipment with high protective conductor currents, including how it is connected.
+      not_here: "531"
+      not_here_why: Section 531 is about disconnecting devices, not the conductors this equipment needs.
+      index: High protective conductor currents, earthing requirements
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8adf1d0d
     question: For a high integrity protective connection, what is the smallest single copper protective conductor when it is enclosed against mechanical damage?
     answers:
@@ -6528,9 +6636,15 @@ questions:
     hint: Look at the regulation on high integrity protective connections in Section 543.
     explanation: A single copper protective conductor of **4 mm²** is acceptable if it is enclosed to protect against mechanical damage, for example in flexible conduit. Without that enclosure, a single conductor must be at least 10 mm².
     reference: BS 7671 Reg 543.7.1.203
+    find:
+      keys: [high integrity, protective conductor]
+      why: High integrity protective connections belong to Section 543, in its part on high protective conductor currents.
+      not_here: "411"
+      not_here_why: Section 411 covers disconnection for faults, not the extra security of this connection.
+      index: High protective conductor currents, earthing requirements
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ab5abf8f
     question: Where must information on circuits with a high protective conductor current be provided?
     answers:
@@ -6542,9 +6656,15 @@ questions:
     hint: Look at the regulations on high protective conductor current in Section 543.
     explanation: The information goes **at the distribution board**, placed so that anyone modifying or extending a circuit will see it.
     reference: BS 7671 Reg 543.7.1.205
+    find:
+      keys: [information, high protective conductor current]
+      why: Section 543 deals with circuits having high protective conductor currents, including what must be recorded about them.
+      not_here: "514"
+      not_here_why: Section 514 covers general labels and notices, but this one sits with the circuits it concerns.
+      index: High protective conductor currents, information to be provided
     difficulty: 1
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-dc9a554e
     question: Which of these is an acceptable arrangement for a final circuit of socket-outlets with a total protective conductor current above 10 mA?
     answers:
@@ -6556,9 +6676,15 @@ questions:
     hint: Look at the regulation on final circuits with several socket-outlets in Section 543.
     explanation: A radial circuit may be accepted if its protective conductor is **connected as a ring** (or if a separate protective conductor is provided at the final socket-outlet). A ring circuit needs a ring protective conductor, and any spurs need high integrity protective connections.
     reference: BS 7671 Reg 543.7.2.201
+    find:
+      keys: [final circuit, socket-outlets, protective conductor current]
+      why: Section 543 covers socket-outlet circuits expected to carry high protective conductor currents.
+      not_here: "411"
+      not_here_why: Section 411 covers disconnection and extra protection for sockets, not how their protective conductors are arranged.
+      index: Socket-outlets, high protective conductor current equipment
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a4d2ddab
     question: Where PME conditions apply and the supply PEN conductor is 50 mm² copper equivalent, what is the smallest main protective bonding conductor?
     answers:
@@ -6570,9 +6696,15 @@ questions:
     hint: Look at the table for main protective bonding conductors in Section 544.
     explanation: Table 54.8 gives **16 mm²** for a PEN conductor over 35 mm² up to and including 50 mm². 10 mm² is the figure for 35 mm² or less, and 25 mm² is for PEN conductors over 50 mm² up to 95 mm².
     reference: BS 7671 Reg 544.1.1
+    find:
+      keys: [PME conditions, main protective bonding conductor]
+      why: Section 544 is where the sizes of protective bonding conductors are set, including for supplies with PME.
+      not_here: "411"
+      not_here_why: Section 411 says what must be bonded, not how large the bonding conductor is.
+      index: Protective multiple earthing (PME), main bonding conductors for
     difficulty: 2
     tags: [protective-bonding]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-46908c17
     question: How close to the meter outlet union should a main bonding connection to the pipework be, where practicable?
     answers:
@@ -6584,9 +6716,15 @@ questions:
     hint: Look at the regulation on where main bonding connections are made, in Section 544.
     explanation: The connection should be as near as practicable to where the pipe enters, and, where practicable, within **600 mm** of the meter's outlet union, on the consumer's hard metal pipe before any branch.
     reference: BS 7671 Reg 544.1.2
+    find:
+      keys: [meter, main bonding connection]
+      why: Section 544 covers bonding conductors, including where on incoming services the main connection is made.
+      not_here: "411"
+      not_here_why: Section 411 says which services need bonding, not where along the pipe to connect.
+      index: Gas meters
     difficulty: 2
     tags: [protective-bonding]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c6b538c2
     question: What is the smallest size of unprotected supplementary bonding conductor linking two exposed-conductive-parts?
     answers:
@@ -6598,9 +6736,15 @@ questions:
     hint: Look at the regulations on supplementary bonding conductors in Section 544.
     explanation: Without sheathing or other mechanical protection the conductor must be at least **4 mm²**. With protection, it only needs to match the conductance of the lesser of the protective conductors involved.
     reference: BS 7671 Reg 544.2.1
+    find:
+      keys: [supplementary bonding conductor, exposed-conductive-parts]
+      why: Section 544 sets the sizes of supplementary bonding conductors, according to what they join.
+      not_here: "415"
+      not_here_why: Section 415 says when supplementary bonding gives additional protection, not what size the conductor is.
+      index: Supplementary bonding conductors, selection and erection of
     difficulty: 2
     tags: [protective-bonding]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b62d2870
     question: A protected supplementary bonding conductor links an exposed part and an extraneous part. What fraction of the exposed part's protective conductor conductance must it have at least?
     answers:
@@ -6612,9 +6756,15 @@ questions:
     hint: Look at the regulations on supplementary bonding conductors in Section 544.
     explanation: Between an exposed and an extraneous part a protected conductor needs **half** the conductance of the protective conductor to the exposed part. The full conductance applies between two exposed parts.
     reference: BS 7671 Reg 544.2.2
+    find:
+      keys: [supplementary bonding conductor, conductance]
+      why: Section 544 sets how good a supplementary bonding conductor must be for each pairing of parts.
+      not_here: "415"
+      not_here_why: Section 415 covers when supplementary bonding is used, not the conductor's conductance.
+      index: Supplementary bonding conductors, selection and erection of
     difficulty: 2
     tags: [protective-bonding]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-38719520
     question: What is the smallest cross-sectional area of a sheathed supplementary bonding conductor between two extraneous-conductive-parts, where neither is bonded to an exposed part?
     answers:
@@ -6626,9 +6776,15 @@ questions:
     hint: Look at the regulations on supplementary bonding conductors in Section 544.
     explanation: A conductor between two extraneous parts that has sheathing or mechanical protection can be **2.5 mm²**. Without protection it must be 4 mm².
     reference: BS 7671 Reg 544.2.3
+    find:
+      keys: [supplementary bonding conductor, extraneous-conductive-parts]
+      why: Section 544 gives the sizes for supplementary bonding conductors, including those between two extraneous parts.
+      not_here: "415"
+      not_here_why: Section 415 is about when this bonding is applied, not the size of the conductor.
+      index: Supplementary bonding conductors, selection and erection of
     difficulty: 2
     tags: [protective-bonding]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-bfaf10bd
     question: Which of these can supply supplementary bonding instead of a bonding conductor?
     answers:
@@ -6640,9 +6796,15 @@ questions:
     hint: Look at the regulations on supplementary bonding in Section 544.
     explanation: Supplementary bonding may be made by a supplementary conductor, by a **permanent, reliable conductive part**, or by both together.
     reference: BS 7671 Reg 544.2.4
+    find:
+      keys: [supplementary bonding, bonding conductor]
+      why: Section 544 covers bonding conductors, including what may provide supplementary bonding.
+      not_here: "415"
+      not_here_why: Section 415 says when supplementary bonding is used, not what it may be made of.
+      index: Supplementary protective equipotential bonding, conductors, selection and sizing
     difficulty: 2
     tags: [protective-bonding]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-fdbf1ff4
     question: A fixed appliance has a short flex from a nearby connection unit with a flex outlet. What counts as its supplementary bonding?
     answers:
@@ -6654,9 +6816,15 @@ questions:
     hint: Look at the end of the regulations on supplementary bonding in Section 544.
     explanation: For such an appliance the **circuit protective conductor in the flexible cable** counts as the supplementary bonding to its exposed-conductive-parts, starting at the connection unit's earth terminal.
     reference: BS 7671 Reg 544.2.5
+    find:
+      keys: [fixed appliance, supplementary bonding]
+      why: Section 544 covers how supplementary bonding is provided, with a case for appliances fed by a short flex.
+      not_here: "415"
+      not_here_why: Section 415 says when supplementary bonding is used, not how it is made for an appliance.
+      index: Supplementary protective equipotential bonding, conductors, selection and sizing
     difficulty: 2
     tags: [protective-bonding]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d473008f
     question: For a generating set above what output, in parallel with the public supply, should the distributor's requirements be found out before connecting?
     answers:
@@ -6668,9 +6836,15 @@ questions:
     hint: Look at the note under the scope of Section 551.
     explanation: The note separates sets up to **16 A**, which follow the notification procedures, from larger sets, where the distributor's own requirements should be ascertained before the set is connected.
     reference: BS 7671 Reg 551.1
+    find:
+      keys: [generating set, public supply]
+      why: Section 551 deals with low voltage generating sets, and its opening covers running them alongside the public supply.
+      not_here: "313"
+      not_here_why: Section 313 is about assessing the supplies, not the steps before connecting a generator.
+      index: Generating sets, scope
     difficulty: 2
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-aaa918b7
     question: Which of these is named as a power source for the generating sets considered in Section 551?
     answers:
@@ -6682,9 +6856,15 @@ questions:
     hint: Look at the list of power sources near the start of Section 551.
     explanation: Photovoltaic cells appear in the list of power sources considered. The other options are not named in it.
     reference: BS 7671 Reg 551.1.1
+    find:
+      keys: [power source, generating sets]
+      why: Section 551 covers generating sets and begins by saying which kinds it takes in.
+      not_here: "82"
+      not_here_why: Chapter 82 is about installations that make and use their own power, not what counts as a generating set.
+      index: Power sources for generating sets
     difficulty: 1
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7b566dde
     question: Which of these electrical characteristics of generating set is named in Section 551?
     answers:
@@ -6696,9 +6876,15 @@ questions:
     hint: Look at the list of electrical characteristics near the start of Section 551.
     explanation: Asynchronous generators are listed as mains-excited or self-excited, and synchronous generators as mains-excited or separately excited. So self-excited asynchronous is listed, but self-excited synchronous and separately excited asynchronous are not.
     reference: BS 7671 Reg 551.1.2
+    find:
+      keys: [electrical characteristics, generating set]
+      why: Section 551 covers generating sets and its scope describes the electrical kinds it considers.
+      not_here: "331"
+      not_here_why: Section 331 is about characteristics that could interfere with other equipment, not types of generator.
+      index: Generating sets, scope
     difficulty: 3
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-66e90213
     question: Which of these uses of generating sets is considered in Section 551?
     answers:
@@ -6710,9 +6896,15 @@ questions:
     hint: Look at the list of purposes near the start of Section 551.
     explanation: The uses listed are supplies to permanent and temporary installations and to mobile equipment or mobile units. Feeding a distributor's or transmission network is not one of them.
     reference: BS 7671 Reg 551.1.3
+    find:
+      keys: [uses, generating sets]
+      why: Section 551 covers generating sets and its scope says which purposes it has in mind.
+      not_here: "313"
+      not_here_why: Section 313 is about assessing supplies for a particular installation, not what the generator rules cover.
+      index: Generating sets, scope
     difficulty: 1
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-27170ad5
     question: What must a generating set's operation not impair?
     answers:
@@ -6724,9 +6916,15 @@ questions:
     hint: Look at the first requirements for generating sets in Section 551.
     explanation: The set must suit its intended use, and it must not harm how safely and correctly **the other supply sources** work.
     reference: BS 7671 Reg 551.2.1
+    find:
+      keys: [generating set, operation]
+      why: Section 551 starts its requirements for generating sets with general ones on how a set must behave.
+      not_here: "331"
+      not_here_why: Section 331 is a general assessment of compatibility, not the specific duties of a generating set.
+      index: Generating sets, general requirements
     difficulty: 1
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0135409d
     question: What must the designer assess for every independent source, or group of sources working together?
     answers:
@@ -6738,9 +6936,15 @@ questions:
     hint: Look at the general requirements for generating sets in Section 551.
     explanation: The designer assesses the **short-circuit and earth fault currents** that could flow, so no protective device is asked to handle more than its short-circuit rating in any planned mode of running.
     reference: BS 7671 Reg 551.2.2
+    find:
+      keys: [independent source, sources working together]
+      why: Section 551 has general requirements for installations with generating sets, including what must be assessed for each source.
+      not_here: "434"
+      not_here_why: Section 434 covers protection against fault current in general, not the extra assessment for several sources.
+      index: Generating sets, general requirements
     difficulty: 2
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f369c844
     question: A generating set supplies an installation not connected to the public system. What must happen if the capacity of the set is exceeded?
     answers:
@@ -6752,9 +6956,15 @@ questions:
     hint: Look at the requirements for sets supplying an installation separate from the public system.
     explanation: Means must be provided to **disconnect automatically** the parts of the installation that need to be shed, so that deviation of voltage or frequency does not cause danger or damage.
     reference: BS 7671 Reg 551.2.3
+    find:
+      keys: [generating set, capacity]
+      why: Section 551 covers generating sets, including what is needed where one must carry an installation without the public system.
+      not_here: "311"
+      not_here_why: Section 311 is about assessing demand, not what a generator installation must do when overloaded.
+      index: Generating sets, disconnection to prevent danger or damage
     difficulty: 2
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f9fdd4df
     question: For which sources must provision for isolation be made in an installation with a generating set?
     answers:
