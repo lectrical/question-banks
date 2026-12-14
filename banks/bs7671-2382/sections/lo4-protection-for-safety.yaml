@@ -3577,9 +3577,15 @@ questions:
     hint: Look at Regulation 434.2.2.
     explanation: The device must have an operating characteristic that **protects the wiring on the load side** against fault current, as set out in 434.5.2. The length and socket-outlet conditions belong to 434.2.1.
     reference: BS 7671 Reg 434.2.2
+    find:
+      keys: [fault current device, supply side, change in cable type]
+      why: Section 434 deals with protection against fault current, including where along a circuit the protective device may be placed.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing the protective devices, not where one may sit relative to a change in the wiring.
+      index: Fault current, protection against, position of devices for
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-fa49310c
     question: For which of these may a fault current device be omitted, if the stated conditions are met?
     answers:
@@ -3591,9 +3597,15 @@ questions:
     hint: Look at the list in Regulation 434.3.
     explanation: A lead from a generator, transformer, rectifier or battery to its **control panel** needs no device of its own when the panel holds the protection. Ordinary circuits do not qualify.
     reference: BS 7671 Reg 434.3
+    find:
+      keys: [fault current device, omitted]
+      why: Section 434 covers protection against fault current, including the cases where a separate device for it need not be fitted.
+      not_here: "533"
+      not_here_why: Section 533 is about selecting overcurrent devices, not about when one can be left out.
+      index: Fault current, protection against, omission of devices for
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d5ac5f9d
     question: For more than two conductors in parallel, where one device may not be effective, where are fault current devices needed?
     answers:
@@ -3605,9 +3617,15 @@ questions:
     hint: Look at the measures listed in Regulation 434.4.
     explanation: With three or more conductors a device is needed at **both ends** of each. With two, the supply end of each is enough.
     reference: BS 7671 Reg 434.4
+    find:
+      keys: [parallel, fault current devices]
+      why: Section 434 deals with fault current protection, and it treats conductors run in parallel separately.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing the devices, not where they are needed on parallel conductors.
+      index: Parallel conductors, fault current protection of
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5ca4c848
     question: The rated short-circuit breaking capacity of a fault current device must normally be not less than what?
     answers:
@@ -3619,9 +3637,15 @@ questions:
     hint: Look at Regulation 434.5.1.
     explanation: The breaking capacity must be at least the **maximum prospective fault current at the device's own position**. A lower value is allowed only with a suitably rated, co-ordinated device on the supply side.
     reference: BS 7671 Reg 434.5.1
+    find:
+      keys: [breaking capacity, fault current device]
+      why: Section 434 sets out what a fault current protective device must be able to do, including how it copes with the current it may have to break.
+      not_here: "533"
+      not_here_why: Section 533 is about selecting and fitting devices; the basic performance demanded of fault protection is set in Chapter 43.
+      index: Breaking capacity, fault current protective devices
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8eeaa216
     question: Which busbar trunking rating is compared with the rms prospective fault current?
     answers:
@@ -3633,9 +3657,15 @@ questions:
     hint: Look at Regulation 434.5.3.
     explanation: The rated short-time withstand current (Icw) is compared with the **rms** prospective fault current. The peak withstand current is compared with the peak value instead.
     reference: BS 7671 Reg 434.5.3
+    find:
+      keys: [busbar trunking, prospective fault current]
+      why: Section 434 deals with fault current protection, and it has its own requirement for busbar trunking and powertrack systems.
+      not_here: "536"
+      not_here_why: Section 536 is about devices working together, not the ratings a trunking system needs against fault current.
+      index: Busbar trunking systems, rating under fault conditions
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2c55434e
     question: When may an overload device be assumed to give fault current protection to the conductors on its load side?
     answers:
@@ -3647,9 +3677,15 @@ questions:
     hint: Look at Regulation 435.1.
     explanation: An overload device meeting 433.1 may be assumed to give fault protection if its breaking capacity is **not less than the maximum prospective fault current** where it is installed. The assumption is checked where there is doubt, such as for conductors in parallel.
     reference: BS 7671 Reg 435.1
+    find:
+      keys: [overload device, fault current protection]
+      why: Section 435 deals with how overload and fault current protection fit together, including one device doing both jobs.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing particular devices, not when one kind of protection can be taken to cover the other.
+      index: Co-ordination, of overload and fault current protection
     difficulty: 2
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-caa19495
     question: With separate overload and fault current devices, what must the fault device's let-through energy not exceed?
     answers:
@@ -3661,9 +3697,15 @@ questions:
     hint: Look at Regulation 435.2.
     explanation: The two devices are co-ordinated so the energy let through by the fault device is **no more than the overload device can withstand** without damage.
     reference: BS 7671 Reg 435.2
+    find:
+      keys: [separate, overload, let-through energy]
+      why: Section 435 deals with combining overload and fault current protection, including when two different devices share the work.
+      not_here: "536"
+      not_here_why: Section 536 covers co-ordination between devices in more detail, but the basic rule for this pairing is set in Chapter 43.
+      index: Co-ordination, of overload and fault current protection
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-90867dab
     question: Chapter 44 deals with voltage and electromagnetic disturbances. The requirements of which other chapter apply as well?
     answers:
@@ -3675,9 +3717,14 @@ questions:
     hint: Look at the scope at the start of Chapter 44.
     explanation: The scope of Chapter 44 says Chapter 43 **still applies alongside** it. The two sets of requirements are added together, not swapped. The chapter is also not meant for public distribution or generation systems.
     reference: BS 7671 Reg 440.1
+    find:
+      keys: [Chapter 44, electromagnetic disturbances]
+      why: Section 440 introduces Chapter 44 and sets out its scope, including how it relates to other parts of the book.
+      not_here: "332"
+      not_here_why: Section 332 is part of assessing the installation and does not set the scope of Chapter 44.
     difficulty: 1
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ede10702
     question: Which of these events is covered by the requirements of Regulation 442.1?
     answers:
@@ -3689,9 +3736,15 @@ questions:
     hint: Look at the scope of Section 442.
     explanation: Section 442 deals with temporary overvoltages. Its scope lists a high voltage fault to Earth at the substation, **loss of the supply neutral**, a line-to-neutral short-circuit in the installation and accidental earthing of a line conductor in an IT system. Lightning, overloads and ordinary final circuit earth faults are dealt with elsewhere.
     reference: BS 7671 Reg 442.1
+    find:
+      keys: [events, Regulation 442.1]
+      why: Section 442 deals with temporary overvoltages in low voltage installations, and its opening sets out which events it covers.
+      not_here: "443"
+      not_here_why: Section 443 is about short transient surges, not temporary overvoltages caused by faults.
+      index: Temporary, overvoltages, protection of low voltage installations against
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-caf9fd39
     question: Which piece of information on the high voltage system does Section 442 say is needed?
     answers:
@@ -3703,9 +3756,15 @@ questions:
     hint: Look at the general regulation opening Section 442.
     explanation: The designer and installer of the substation need to know the quality of the system earthing, the **maximum earth fault current** and the resistance of the earthing arrangement. The other options are not in that list.
     reference: BS 7671 Reg 442.1.1
+    find:
+      keys: [high voltage system, Section 442]
+      why: Section 442 covers the effect of high voltage faults on low voltage installations, and begins by saying what must be known about the high voltage side.
+      not_here: "313"
+      not_here_why: Section 313 is about assessing the supply to the installation, not the high voltage data needed for overvoltage protection.
+      index: Transformer substation
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-fb3a6c2b
     question: In Section 442, which earthing arrangement does the symbol RB stand for?
     answers:
@@ -3717,9 +3776,15 @@ questions:
     hint: Look at the list of symbols in Regulation 442.1.2 and Figure 44.1.
     explanation: RB is the earth resistance at the **neutral point of the low voltage system**. RE belongs to the transformer substation and RA to the installation's own exposed-conductive-parts, which are easy to mix up.
     reference: BS 7671 Reg 442.1.2
+    find:
+      keys: [Section 442, earthing arrangement, symbol]
+      why: Section 442 deals with temporary overvoltages from earth faults and defines the symbols it uses near its start.
+      not_here: "542"
+      not_here_why: Section 542 is about fitting earthing arrangements, not the symbols used in overvoltage calculations.
+      index: Temporary, overvoltages, protection of low voltage installations against
     difficulty: 3
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-833a682b
     question: When must the high voltage and low voltage earthing systems be interconnected?
     answers:
@@ -3731,9 +3796,15 @@ questions:
     hint: Look at the end of Regulation 442.2, after Figure 44.1.
     explanation: Interconnection is the general method, but it is **required** when the low voltage system lies entirely inside the area of the high voltage earth. Being close to each other only means either interconnection or separation may be used.
     reference: BS 7671 Reg 442.2
+    find:
+      keys: [high voltage, low voltage earthing systems, interconnected]
+      why: Section 442 deals with high voltage earth faults, including how the earthing on the two sides of the substation is arranged.
+      not_here: "542"
+      not_here_why: Section 542 covers earthing within the installation, not the link between high and low voltage earthing.
+      index: Temporary, overvoltages, protection of low voltage installations against
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b486b5f8
     question: For an installation outside a global earthing system, which additional connection to Earth must be made?
     answers:
@@ -3745,9 +3816,15 @@ questions:
     hint: Look at the end of Regulation 442.2.1.
     explanation: Outside a global earthing system, an additional connection is made between the **PEN conductor** and Earth. Within a global earthing system the interconnected local earths already prevent dangerous touch voltages.
     reference: BS 7671 Reg 442.2.1
+    find:
+      keys: [global earthing system, connection to Earth]
+      why: Section 442 deals with fault voltages arising from high voltage earth faults, and says what is needed to keep them from being dangerous.
+      not_here: "542"
+      not_here_why: Section 542 is about earthing arrangements in general, not this measure against high voltage fault voltages.
+      index: Global earthing system
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b68be733
     question: What is the permissible power frequency stress voltage on equipment when a high voltage earth fault goes on for more than 5 s?
     answers:
@@ -3759,9 +3836,15 @@ questions:
     hint: Look at Table 44.2.
     explanation: Table 44.2 gives **Uo + 250 V** for a fault longer than 5 s. Uo + 1200 V is the figure for a fault of 5 s or less. The other two values are the stress voltages for neutral loss and for a line-to-neutral short-circuit, in other regulations.
     reference: BS 7671 Reg 442.2.2
+    find:
+      keys: [power frequency stress voltage, high voltage earth fault]
+      why: Section 442 deals with temporary overvoltages, including how much stress equipment may see during a fault on the high voltage side.
+      not_here: "443"
+      not_here_why: Section 443 is about brief surges and impulse ratings, not power frequency stress during a fault.
+      index: Temporary, overvoltages, protection of low voltage installations against
     difficulty: 3
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ab34593a
     question: For overvoltages from an earth fault in the high voltage system, who mainly carries responsibility for compliance?
     answers:
@@ -3773,9 +3856,15 @@ questions:
     hint: Look at Regulation 442.2.3.
     explanation: Compliance mainly falls to the **substation installer, owner or operator**, working with the high voltage operator. For this reason the calculation of U1, U2 and Uf is normally not needed by the low voltage installer.
     reference: BS 7671 Reg 442.2.3
+    find:
+      keys: [high voltage system, earth fault, compliance]
+      why: Section 442 deals with high voltage earth faults, and also says how the limits are met and who is involved.
+      not_here: "114"
+      not_here_why: Section 114 is about how the regulations stand with the law, not who meets these particular limits.
+      index: Transformer substation
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0db69a1f
     question: When a three-phase TN or TT supply loses its neutral conductor, up to what value can the stress voltage on equipment rated for line-to-neutral voltage reach?
     answers:
@@ -3787,9 +3876,15 @@ questions:
     hint: Look at Regulation 442.3.
     explanation: With the neutral lost, equipment rated for line-to-neutral voltage can be stressed with the line-to-line voltage, up to **√3 x Uo**. The 1.45 x Uo figure belongs to a line-to-neutral short-circuit.
     reference: BS 7671 Reg 442.3
+    find:
+      keys: [loses its neutral, stress voltage]
+      why: Section 442 deals with temporary overvoltages, including those caused by faults in the low voltage system itself.
+      not_here: "431"
+      not_here_why: Section 431 is about overcurrent protection of line and neutral conductors, not the voltage stress on equipment.
+      index: Temporary, overvoltages, protection of low voltage installations against
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8e1b0d41
     question: Which event in an IT system with a distributed neutral can temporarily stress equipment rated for line-to-neutral voltage at the line-to-line voltage?
     answers:
@@ -3801,9 +3896,15 @@ questions:
     hint: Look at Regulation 442.4.
     explanation: When a line conductor in an IT system becomes **earthed by accident**, insulation and components rated for line-to-neutral voltage can be stressed at the line-to-line voltage. Loss of the neutral is the similar case for TN and TT systems.
     reference: BS 7671 Reg 442.4
+    find:
+      keys: [IT system, temporarily stress]
+      why: Section 442 deals with temporary overvoltages, and considers IT systems with a distributed neutral among its cases.
+      not_here: "411"
+      not_here_why: Section 411 is about disconnection for shock protection in IT systems, not temporary overvoltage stress.
+      index: Temporary, overvoltages, protection of low voltage installations against
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-60d0aa7d
     question: Following a line-to-neutral short-circuit in the installation, what can the voltage from the remaining lines to neutral reach for up to 5 s?
     answers:
@@ -3815,9 +3916,15 @@ questions:
     hint: Look at Regulation 442.5.
     explanation: The remaining lines can rise to **1.45 x Uo** relative to neutral, lasting as long as 5 s. The √3 x Uo figure applies to loss of the neutral and to accidental earthing in an IT system.
     reference: BS 7671 Reg 442.5
+    find:
+      keys: [line-to-neutral short-circuit, voltage]
+      why: Section 442 deals with temporary overvoltages, including those that follow a fault within the low voltage installation.
+      not_here: "434"
+      not_here_why: Section 434 is about protecting conductors against fault current, not the voltage rise on the other lines.
+      index: Temporary, overvoltages, protection of low voltage installations against
     difficulty: 3
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1ff6e6d0
     question: For which overvoltages does Section 443 not specify protection requirements?
     answers:
@@ -3829,9 +3936,15 @@ questions:
     hint: Look at the opening regulation of Section 443.
     explanation: Section 443 covers overvoltages arriving through the supply, even from lightning hitting the network itself, and switching overvoltages from the installation's own equipment. **Lightning on the building itself** is left to a separate risk assessment standard.
     reference: BS 7671 Reg 443.1.1
+    find:
+      keys: [overvoltages, Section 443]
+      why: Section 443 deals with transient overvoltages, and its opening states what it does and does not cover.
+      not_here: "534"
+      not_here_why: Section 534 is about choosing and fitting surge protective devices, not the scope of the protection requirements.
+      index: Lightning strikes, direct
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8c37cad9
     question: In a low-risk installation, when may protection against transient overvoltages be left out?
     answers:
@@ -3843,9 +3956,15 @@ questions:
     hint: Look at Regulation Group 443.4.
     explanation: Where the consequences are not those listed, protection is still required **unless the owner declares it is not needed**, accepting the risk of damage and consequential loss. The type of supply or equipment category does not remove the requirement.
     reference: BS 7671 Reg 443.4.1
+    find:
+      keys: [transient overvoltages, left out]
+      why: Section 443 decides when protection against transient overvoltages is needed.
+      not_here: "534"
+      not_here_why: Section 534 says how to select and install the devices, not whether protection is needed.
+      index: Overvoltages, transient, control against
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ac6f5798
     question: Protection against switching overvoltages shall be considered for which of these?
     answers:
@@ -3857,9 +3976,15 @@ questions:
     hint: Look at Regulation 443.4.2.
     explanation: Switching overvoltages come from equipment that is inductive or capacitive in nature, for example **motors**, transformers and capacitor banks. Resistive loads do not give the same effect.
     reference: BS 7671 Reg 443.4.2
+    find:
+      keys: [switching overvoltages]
+      why: Section 443 covers transient overvoltages, including those produced by equipment inside the installation.
+      not_here: "534"
+      not_here_why: Section 534 is about the surge protective devices themselves, not which equipment calls for protection to be considered.
+      index: Switching, overvoltage due to, protection against
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5756fc95
     question: On what basis is equipment energised from the low voltage installation placed in an overvoltage category?
     answers:
@@ -3871,9 +3996,15 @@ questions:
     hint: Look at the start of Regulation Group 443.6.
     explanation: Equipment is sorted into **overvoltage categories** by its rated impulse voltage, which supports insulation coordination (see Table 443.2). The other ratings are real but are not the basis of the categories.
     reference: BS 7671 Reg 443.6.1
+    find:
+      keys: [overvoltage category]
+      why: Section 443 deals with transient overvoltages and explains the categories used to grade equipment against them.
+      not_here: "534"
+      not_here_why: Section 534 is about selecting surge protective devices, not how equipment is put into categories.
+      index: Overvoltage, protection against, categories of equipment
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8d1cc36d
     question: What is the required rated impulse voltage for category III equipment in a 230/400 V installation?
     answers:
@@ -3885,9 +4016,15 @@ questions:
     hint: Look at Table 443.2, in the row for the nominal voltage.
     explanation: In the 230/400 V row, category III is **4 kV**. Category II is 2.5 kV, category IV is 6 kV and category I is 1.5 kV, so a neighbouring column is the usual mistake.
     reference: BS 7671 Reg 443.6.2
+    find:
+      keys: [rated impulse voltage, category III]
+      why: Section 443 covers overvoltage categories and tabulates what equipment in each must be able to withstand.
+      not_here: "534"
+      not_here_why: Section 534 deals with surge protective devices and their selection, not the ratings required of equipment in general.
+      index: Rated impulse voltage of equipment
     difficulty: 2
     tags: [surge-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9504cf74
     question: Which of these makes the effects of electromagnetic disturbances potentially more severe?
     answers:
@@ -3899,9 +4036,15 @@ questions:
     hint: Look at the scope of Section 444.
     explanation: The effects are potentially more severe where **large metal loops** exist, or where different wiring systems share common routes. The induced voltage depends on the size of the loop and the rate of change of current.
     reference: BS 7671 Reg 444.1
+    find:
+      keys: [electromagnetic disturbances]
+      why: Section 444 deals with measures against electromagnetic disturbances, and its scope explains what makes their effects worse.
+      not_here: "332"
+      not_here_why: Section 332 is about assessing compatibility at the design stage, not the detail of what worsens disturbances.
+      index: Electromagnetic disturbances, measures against, scope
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9f6640ea
     question: Which of these is listed as a typical source of electromagnetic disturbances in an installation?
     answers:
@@ -3913,9 +4056,15 @@ questions:
     hint: Look at Regulation 444.4.1.
     explanation: Frequency convertors and regulators, including **variable speed drives**, are on the list. Others include motors, welding machines, lifts and switchgear.
     reference: BS 7671 Reg 444.4.1
+    find:
+      keys: [typical source, electromagnetic disturbances]
+      why: Section 444 covers electromagnetic disturbances, including where they typically come from.
+      not_here: "331"
+      not_here_why: Section 331 is about assessing characteristics that could interfere, not this list of disturbance sources.
+      index: Electromagnetic disturbances, measures against, sources of disturbance
     difficulty: 1
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f2b384ee
     question: Which measure is to be considered, where appropriate, to reduce the effects of electromagnetic interference?
     answers:
@@ -3927,9 +4076,15 @@ questions:
     hint: Look at the list of measures in Regulation 444.4.2.1.
     explanation: Running the power conductors **close together** keeps cable loop areas small. Separating power and signal cables, and installing an equipotential bonding network, are also listed.
     reference: BS 7671 Reg 444.4.2.1
+    find:
+      keys: [electromagnetic interference, measure]
+      why: Section 444 deals with electromagnetic disturbances and sets out ways of reducing interference.
+      not_here: "528"
+      not_here_why: Section 528 is about wiring near other services, not the general measures against interference.
+      index: Electromagnetic disturbances, measures against, EMI, measures to reduce
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-3e785738
     question: Which type of conductor is banned after the origin of an installation?
     answers:
@@ -3941,9 +4096,15 @@ questions:
     hint: Look at Regulation 444.4.3.1 in Section 444.
     explanation: A combined protective and neutral (**PEN**) conductor may not be installed beyond the origin. The note refers to the ESQCR, which prohibit PEN conductors in consumers' installations. Separate neutral and protective conductors are used instead.
     reference: BS 7671 Reg 444.4.3.1
+    find:
+      keys: [conductor, banned, origin]
+      why: Section 444 deals with electromagnetic disturbances, and its rules for TN systems limit which conductor arrangements may be used within an installation.
+      not_here: "543"
+      not_here_why: Section 543 is about protective conductor types and sizes; this ban is given among the measures against disturbances.
+      index: Electromagnetic disturbances, measures against, TN system
     difficulty: 1
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7b2ea9fb
     question: In a TN-C-S installation, what is required downstream of the origin to avoid neutral currents in the bonded structure?
     answers:
@@ -3955,9 +4116,15 @@ questions:
     hint: Look at Regulation 444.4.3.2 and Figure 44.5.
     explanation: Downstream of the origin the neutral and protective conductors are kept **separate**, so neutral current cannot return through the structure. A bypass conductor and an isolating transformer belong to the TT arrangements in 444.4.4.
     reference: BS 7671 Reg 444.4.3.2
+    find:
+      keys: [TN-C-S installation, neutral currents, bonded structure]
+      why: Section 444 deals with electromagnetic disturbances, including how TN installations are arranged to keep stray currents out of the structure.
+      not_here: "543"
+      not_here_why: Section 543 is about protective and combined conductors themselves, not avoiding disturbance from currents in the structure.
+      index: Electromagnetic disturbances, measures against, TN system
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a6756e38
     question: Where the whole low voltage installation including its transformer is operated only by the user, which system should be installed?
     answers:
@@ -3969,9 +4136,15 @@ questions:
     hint: Look at Regulation 444.4.3.3 and Figure 44.6.
     explanation: When the user operates everything, including the private supply transformer, a **TN-S** system is installed, as shown in Figure 44.6. This again avoids neutral conductor currents in the bonded structure.
     reference: BS 7671 Reg 444.4.3.3
+    find:
+      keys: [transformer, operated only by the user]
+      why: Section 444 deals with electromagnetic disturbances, and its TN system rules cover installations with a private transformer.
+      not_here: "312"
+      not_here_why: Section 312 is about identifying the earthing arrangement, not which one to install against disturbances.
+      index: Electromagnetic disturbances, measures against, TN system
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8d34a6f6
     question: What is the minimum cross-sectional area of copper for a bypass bonding conductor used with screened signal cables common to several buildings in a TT system?
     answers:
@@ -3983,9 +4156,15 @@ questions:
     hint: Look at Regulation 444.4.4 and Figure 44.8.
     explanation: The bypass conductor must be at least **16 mm²** copper or an equivalent size. Where the supply live conductors to any building exceed 35 mm², the size comes from Table 54.8 instead.
     reference: BS 7671 Reg 444.4.4
+    find:
+      keys: [bypass bonding conductor, screened signal cables, TT system]
+      why: Section 444 deals with electromagnetic disturbances, including protecting signal cable screens between buildings on TT systems.
+      not_here: "544"
+      not_here_why: Section 544 sizes the usual protective bonding conductors, not this extra conductor for signal cable screens.
+      index: Electromagnetic disturbances, measures against, TT system
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1bc75c95
     question: How many points may the system be earthed at where a TN or TT installation has multiple-source power supplies?
     answers:
@@ -3997,9 +4176,15 @@ questions:
     hint: Look at Regulation 444.4.6 and Figures 44.9 and 44.10.
     explanation: The system is earthed at **one point only**. Earthing at several points lets neutral current flow in the protective conductor, so the currents no longer sum to zero and a stray magnetic field results.
     reference: BS 7671 Reg 444.4.6
+    find:
+      keys: [earthed, multiple-source power supplies]
+      why: Section 444 deals with electromagnetic disturbances, including how systems fed from more than one source are earthed to avoid stray currents.
+      not_here: "551"
+      not_here_why: Section 551 is about generating sets as equipment, not the earthing of multiple sources against disturbances.
+      index: Electromagnetic disturbances, measures against, power supplies, multiple source TN or TT, earthing of
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-bdffffdd
     question: In a TN system, which conductors must the multipole device switch when transferring to an alternative supply?
     answers:
@@ -4011,9 +4196,14 @@ questions:
     hint: Look at Regulation 444.4.7, Transfer of supply.
     explanation: Transfer is by a multipole device that switches the **line conductors and the neutral, if any**. This prevents electromagnetic fields caused by stray currents in the supply system.
     reference: BS 7671 Reg 444.4.7
+    find:
+      keys: [multipole device, alternative supply]
+      why: Section 444 deals with electromagnetic disturbances, including how a change from one supply to another is switched.
+      not_here: "537"
+      not_here_why: Section 537 is about isolating and switching devices generally, not this measure against stray currents.
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-005347ab
     question: For signal and data links between buildings with separate equipotential bonding systems, which medium is preferred?
     answers:
@@ -4025,9 +4215,14 @@ questions:
     hint: Look at Regulation 444.4.9, Separate buildings.
     explanation: Where buildings have separate bonding systems, **metal-free optical fibre** or other non-conducting links are preferred, so no metallic path carries fault or stray currents between them.
     reference: BS 7671 Reg 444.4.9
+    find:
+      keys: [signal and data links, separate equipotential bonding systems]
+      why: Section 444 deals with electromagnetic disturbances, and considers communication links that run between buildings.
+      not_here: "528"
+      not_here_why: Section 528 is about keeping wiring apart from other services, not the choice of link between buildings.
     difficulty: 1
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6985a6c7
     question: Which standard is to be applied within a building for telecommunications bonding networks?
     answers:
@@ -4039,9 +4234,14 @@ questions:
     hint: Look at the list of standards in Regulation 444.4.10.
     explanation: Regulation 444.4.10 lists the standards for control, signalling and communication circuits inside buildings. **BS EN 50310** covers bonding networks. BS EN 62305 relates to lightning protection, and the 61558 and 62368 standards are mentioned for isolation transformers between buildings.
     reference: BS 7671 Reg 444.4.10
+    find:
+      keys: [standard, telecommunications bonding networks]
+      why: Section 444 deals with electromagnetic disturbances and names the standards to apply to communication circuits inside buildings.
+      not_here: "544"
+      not_here_why: Section 544 is about protective bonding conductors, not the standards for telecommunications bonding.
     difficulty: 2
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d2d4d796
     question: To which point must all protective and functional earthing conductors within a single building be connected?
     answers:
@@ -4053,9 +4253,15 @@ questions:
     hint: Look at Regulation 444.5.1.1, Within a single building.
     explanation: The conductors are connected to the **main earthing terminal**, as Regulation 542.4.1 requires, unless legislation or Part 7 precludes it.
     reference: BS 7671 Reg 444.5.1.1
+    find:
+      keys: [functional earthing conductors, single building]
+      why: Section 444 deals with electromagnetic disturbances, including how earthing and bonding are joined up within and between buildings.
+      not_here: "542"
+      not_here_why: Section 542 covers earthing arrangements generally; this question's wording follows the measures against disturbances.
+      index: Electromagnetic disturbances, measures against, earthing and equipotential bonding
     difficulty: 1
     tags: [voltage-disturbances-emc]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-773e81be
     question: Which regulation sets the earthing requirements for data links joining several buildings?
     answers:
