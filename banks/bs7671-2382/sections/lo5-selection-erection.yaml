@@ -2784,9 +2784,15 @@ questions:
     hint: Look at the start of Section 527, under the first regulation and its note.
     explanation: The note describes a fire-segregated compartment as an enclosed space, which may be divided further, separated from the spaces next to it in the building by construction with a specified fire resistance. Detection, cable type and lighting do not define it.
     reference: BS 7671 Reg 527.1.1
+    find:
+      keys: [Section 527, fire-segregated compartment]
+      why: Section 527 deals with choosing and installing wiring so that fire does not spread, and it opens with precautions inside a compartment.
+      not_here: "422"
+      not_here_why: Section 422 is about locations with particular fire risks, not the general rules for wiring and fire spread.
+      index: Fire, protection against, fire-segregated compartment, precautions within
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f3e8bb24
     question: Which of these must not be reduced by the way a wiring system is installed?
     answers:
@@ -2798,9 +2804,15 @@ questions:
     hint: Look in Section 527, at the general requirements.
     explanation: A wiring system must be installed so that the general structural performance of the building and its **fire safety** are not reduced. The other three are electrical properties, not the building's performance.
     reference: BS 7671 Reg 527.1.2
+    find:
+      keys: [wiring system, installed]
+      why: Section 527 covers how wiring is installed so that it does not add to the danger from fire in a building.
+      not_here: "422"
+      not_here_why: Section 422 deals with places of particular fire risk, not the general effect of wiring on a building.
+      index: Fire, protection against
     difficulty: 1
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-da1bb727
     question: Which standard must cables meet where the fire-segregated compartment is a means of evacuation in an emergency?
     answers:
@@ -2812,9 +2824,15 @@ questions:
     hint: Look in Section 527, at the regulation on cables installed without special precautions.
     explanation: Cables meeting at least BS EN 60332-1-2 can be installed without special precautions, but where the compartment is a means of evacuation they must meet the appropriate part of the **BS EN 60332-3** series. BS EN 61386 covers conduit systems and BS EN 60529 covers IP codes.
     reference: BS 7671 Reg 527.1.3
+    find:
+      keys: [cables, fire-segregated compartment]
+      why: Section 527 limits the spread of fire, including which cables are suitable inside a fire-segregated compartment.
+      not_here: "422"
+      not_here_why: Section 422 covers locations with fire risks, whereas the question is about the general rules for cables in a compartment.
+      index: Cables, fire-segregated compartment, within
     difficulty: 3
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1e6afe95
     question: To what use are cables that do not meet the flame requirements of Reg 527.1.3 limited?
     answers:
@@ -2826,9 +2844,15 @@ questions:
     hint: Look in Section 527, at the regulation after the one on cables installed without special precautions.
     explanation: Such cables are limited to **short lengths connecting appliances** to the permanent wiring, and must not cross from one fire-segregated compartment into the next. Current rating and room size do not decide it.
     reference: BS 7671 Reg 527.1.4
+    find:
+      keys: [cables, flame requirements]
+      why: Section 527 deals with fire spreading along wiring, including what may be done with cables of lower flame performance.
+      not_here: "422"
+      not_here_why: Section 422 is about particular high-risk locations, not the general limits on such cables.
+      index: Cables, fire-segregated compartment, within
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7d8ea3e6
     question: Which of these may be installed without special precautions because it has the necessary resistance to flame propagation?
     answers:
@@ -2840,9 +2864,15 @@ questions:
     hint: Look in Section 527, at the regulation on products other than cables and their standards.
     explanation: A conduit system to the **BS EN 61386** series is one of the listed products. The other three are real products but are not among those named for flame propagation in this regulation.
     reference: BS 7671 Reg 527.1.5
+    find:
+      keys: [flame propagation, special precautions]
+      why: Section 527 covers the spread of fire along wiring systems, including which products need no extra measures.
+      not_here: "521"
+      not_here_why: Section 521 is about the kinds of wiring system, not their behaviour in a fire.
+      index: Conduit and conduit systems, flame propagation requirements
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f6a5d9fb
     question: A non-cable part of a wiring system does not meet the flame propagation requirements but meets its product standard in other respects. What must be done if it is used?
     answers:
@@ -2854,9 +2884,15 @@ questions:
     hint: Look in Section 527, at the regulation on parts of wiring systems other than cables.
     explanation: Such parts must be **fully surrounded by suitable non-combustible building material**. Short lengths apply to cables not meeting Reg 527.1.3, and metal conduit or end sealing is not what this regulation asks for.
     reference: BS 7671 Reg 527.1.6
+    find:
+      keys: [non-cable part, flame propagation]
+      why: Section 527 deals with limiting fire spread and covers parts of wiring systems besides the cables.
+      not_here: "422"
+      not_here_why: Section 422 covers locations with fire risks, not how a part of low flame resistance is treated generally.
+      index: Fire, protection against
     difficulty: 3
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ab524e73
     question: A wiring system passes through a fire-resisting wall. To what degree must the remaining opening be sealed?
     answers:
@@ -2868,9 +2904,15 @@ questions:
     hint: Look in Section 527, at the regulation on penetration of building elements.
     explanation: The opening is sealed to the fire resistance **prescribed for the element before it was penetrated**. The cable's own properties or the rest of the building do not set the level.
     reference: BS 7671 Reg 527.2.1
+    find:
+      keys: [passes through, fire-resisting wall, sealed]
+      why: Section 527 includes the sealing of openings where wiring goes through parts of the building.
+      not_here: "422"
+      not_here_why: Section 422 is about locations with fire risks, not sealing openings around wiring.
+      index: Walls, fire-resistant, cables passing through
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b2820f3d
     question: When must temporary sealing arrangements be provided as appropriate?
     answers:
@@ -2882,9 +2924,15 @@ questions:
     hint: Look in Section 527, at the sub-regulations under the one on sealing openings.
     explanation: Temporary sealing is provided **during erection** of the wiring system, as appropriate. Reinstating disturbed sealing is a separate requirement for alteration work.
     reference: BS 7671 Reg 527.2.1.1
+    find:
+      keys: [temporary sealing]
+      why: Section 527 covers sealing where wiring penetrates the building, including arrangements made while work is going on.
+      not_here: "422"
+      not_here_why: Section 422 deals with places of particular fire risk, not sealing during installation work.
+      index: Temporary, sealing arrangements, fire barriers
     difficulty: 1
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d98114c5
     question: Sealing has been disturbed during alteration work. When must it be reinstated?
     answers:
@@ -2896,9 +2944,15 @@ questions:
     hint: Look in Section 527, at the sub-regulations under the one on sealing openings.
     explanation: Disturbed sealing must be reinstated **as soon as practicable**, not left until a later inspection or the end of the contract.
     reference: BS 7671 Reg 527.2.1.2
+    find:
+      keys: [Sealing, alteration work]
+      why: Section 527 deals with sealing around wiring, including seals affected by later work.
+      not_here: "529"
+      not_here_why: Section 529 is about keeping wiring maintainable, not restoring fire seals.
+      index: Fire, protection against
     difficulty: 1
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-823b5b32
     question: In addition to external sealing, how must a trunking system be sealed where it passes through a fire-resisting wall?
     answers:
@@ -2910,9 +2964,15 @@ questions:
     hint: Look in Section 527, at the regulation on conduit, trunking and ducting that penetrate building elements.
     explanation: Such a system must be sealed **internally** to the fire resistance of the element, as well as externally. IP33 and cleat spacing belong to other requirements in this section.
     reference: BS 7671 Reg 527.2.2
+    find:
+      keys: [trunking system, fire-resisting wall, sealed]
+      why: Section 527 covers sealing where containment passes through fire-resisting parts of a building.
+      not_here: "521"
+      not_here_why: Section 521 is about which kinds of wiring system to use, not sealing them against fire.
+      index: Trunking systems, fire barriers in
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-31e06c6b
     question: What is the largest internal cross-sectional area of a non-flame-propagating conduit that need not be internally sealed, if the other conditions are met?
     answers:
@@ -2924,9 +2984,15 @@ questions:
     hint: Look in Section 527, at the regulation allowing internal sealing to be left out.
     explanation: A non-flame-propagating system of up to **710 mm²** internal area need not be sealed internally, provided it and its terminations satisfy the IP33 test.
     reference: BS 7671 Reg 527.2.3
+    find:
+      keys: [conduit, internally sealed]
+      why: Section 527 deals with sealing wiring penetrations, including when the inside of a containment system is concerned.
+      not_here: "522"
+      not_here_why: Section 522 is about protecting wiring from its surroundings, not stopping fire passing through it.
+      index: Conduit and conduit systems, sealing
     difficulty: 3
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-de5bdd41
     question: Which of these must a sealing arrangement achieve?
     answers:
@@ -2938,9 +3004,15 @@ questions:
     hint: Look in Section 527, at the list of requirements for sealing arrangements.
     explanation: The seal must **permit thermal movement** of the wiring without reducing its sealing quality. It need only match the element for combustion products and water protection, not exceed it.
     reference: BS 7671 Reg 527.2.4
+    find:
+      keys: [sealing arrangement]
+      why: Section 527 sets out what the seals around wiring penetrations have to be able to do.
+      not_here: "522"
+      not_here_why: Section 522 is about external influences on wiring generally, not the performance of fire seals.
+      index: Barriers, fire
     difficulty: 2
     tags: [fire-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-89d4014b
     question: Band I and Band II circuits are to share a trunking system. Which arrangement is acceptable?
     answers:
@@ -2952,9 +3024,15 @@ questions:
     hint: Look in Section 528, at the regulation on proximity to electrical services.
     explanation: One accepted method is cables insulated for their system voltage installed in **separate compartments** of the trunking. Sleeving, RCD protection or spacing inside one compartment is not on the list.
     reference: BS 7671 Reg 528.1
+    find:
+      keys: [Band I, Band II, trunking system]
+      why: Section 528 deals with wiring near other services, including circuits of different voltage bands near each other.
+      not_here: "515"
+      not_here_why: Section 515 covers harmful interaction in general and does not give the arrangements for shared containment.
+      index: Band I circuits, segregation of, from other circuits
     difficulty: 3
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d6b65fc3
     question: What is the minimum clearance between underground telecommunication cables and underground power cables that cross or run close, if no other precaution is taken?
     answers:
@@ -2966,9 +3044,15 @@ questions:
     hint: Look in Section 528, at the regulation on communications cables.
     explanation: A clearance of **100 mm** is the minimum, unless a fire-retardant partition or, for crossings, mechanical protection is provided.
     reference: BS 7671 Reg 528.2
+    find:
+      keys: [underground, telecommunication cables, power cables]
+      why: Section 528 deals with wiring close to other services and has its own rule for communications cables.
+      not_here: "444"
+      not_here_why: Section 444 is about electromagnetic interference, not the physical separation of buried cables.
+      index: Telecommunication circuits, segregation from other circuits
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ced659a4
     question: Shielding protects a wiring system from nearby services producing heat. What must the shielding not affect?
     answers:
@@ -2980,9 +3064,15 @@ questions:
     hint: Look in Section 528, at the regulation on heat, smoke and fumes from other services.
     explanation: The shielding must be arranged so that it does not affect how heat is **dissipated from the wiring**. Otherwise the shield would trap heat and cause the harm it is meant to prevent.
     reference: BS 7671 Reg 528.3.1
+    find:
+      keys: [Shielding, nearby services, heat]
+      why: Section 528 deals with wiring near other services, including those that give off heat, smoke or fumes.
+      not_here: "522"
+      not_here_why: Section 522 covers surroundings such as ambient temperature, not the rule for neighbouring services.
+      index: Mutual detrimental influence, wiring systems and non-electrical services
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-45f3de0f
     question: Wiring is routed below which of these services, which is liable to cause condensation, so that precautions are needed?
     answers:
@@ -2994,9 +3084,15 @@ questions:
     hint: Look in Section 528, at the regulation on condensation.
     explanation: Services liable to cause condensation include water, **steam** and gas. The other three are electrical or conductor services that do not produce condensation.
     reference: BS 7671 Reg 528.3.2
+    find:
+      keys: [routed below, services, condensation]
+      why: Section 528 deals with wiring near non-electrical services, including what may drip from them.
+      not_here: "522"
+      not_here_why: Section 522 is about water and other surroundings generally, not the rule about services above wiring.
+      index: Water, wiring system in proximity to
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2c96fcc9
     question: Which of these is a way of ensuring work on a non-electrical service cannot damage a nearby electrical service?
     answers:
@@ -3008,9 +3104,15 @@ questions:
     hint: Look in Section 528, at the note to the regulation on proximity to non-electrical services.
     explanation: The note suggests suitable spacing or **mechanical or thermal shielding**. Bonding, overcurrent protection and cable size do not guard against damage from work on the other service.
     reference: BS 7671 Reg 528.3.3
+    find:
+      keys: [non-electrical service, nearby]
+      why: Section 528 deals with proximity to other services, including the effect of work done on them.
+      not_here: "529"
+      not_here_why: Section 529 is about maintaining the wiring itself, not protecting it from work on other services.
+      index: Segregation, non-electrical services
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ff32b450
     question: An electrical service is in close proximity to a non-electrical service. Which protection must also be afforded in line with Section 411?
     answers:
@@ -3022,9 +3124,15 @@ questions:
     hint: Look in Section 528, at the two conditions for services in close proximity.
     explanation: One of the two conditions is that **fault protection** is provided in line with Section 411; the other is protection of the wiring against hazards from the other service.
     reference: BS 7671 Reg 528.3.4
+    find:
+      keys: [close proximity, non-electrical service]
+      why: Section 528 lists the conditions for electrical services close to non-electrical ones.
+      not_here: "411"
+      not_here_why: Section 411 describes automatic disconnection itself, not the conditions that apply near other services.
+      index: Mutual detrimental influence, wiring systems and non-electrical services
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ed5882ba
     question: Which cable may be run in a lift well?
     answers:
@@ -3036,9 +3144,15 @@ questions:
     hint: Look in Section 528, at the last regulation on non-electrical services.
     explanation: A lift or hoist well may contain only a cable forming **part of the lift installation**. Armouring, fire resistance or conduit does not change that.
     reference: BS 7671 Reg 528.3.5
+    find:
+      keys: [cable, lift well]
+      why: Section 528 deals with wiring near non-electrical services, and lifts are covered there.
+      not_here: "521"
+      not_here_why: Section 521 is about types of wiring system, not where cables may run near other services.
+      index: Lift wells, cables in
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-bbab954e
     question: A protective measure has to be removed for maintenance. What must be provided?
     answers:
@@ -3050,9 +3164,15 @@ questions:
     hint: Look in Section 529, at the regulation on removing protective measures.
     explanation: Provision must be made so the measure can be **reinstated without reducing the degree of protection** originally intended.
     reference: BS 7671 Reg 529.2
+    find:
+      keys: [protective measure, removed, maintenance]
+      why: Section 529 deals with choosing and installing wiring so that it can be maintained.
+      not_here: "341"
+      not_here_why: Section 341 is about assessing maintenance when planning, not the wiring rules for removed protection.
+      index: Wiring systems, maintainability
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-980c073e
     question: What must be provided for all parts of a wiring system that may need maintenance?
     answers:
@@ -3064,9 +3184,15 @@ questions:
     hint: Look in Section 529, at the regulation on access.
     explanation: "**Safe and adequate access** must be provided to all parts that may need maintenance, which in some situations means permanent ladders or walkways."
     reference: BS 7671 Reg 529.3
+    find:
+      keys: [wiring system, maintenance]
+      why: Section 529 covers the maintainability of wiring systems.
+      not_here: "513"
+      not_here_why: Section 513 is about access to equipment in general, while this asks about wiring systems.
+      index: Wiring systems, maintainability
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-db724a49
     question: In Chapter 53, what does a reference to short-circuit include where relevant?
     answers:
@@ -3078,9 +3204,14 @@ questions:
     hint: Look at the note under the scope of Chapter 53.
     explanation: The note to the scope says that, where relevant, short-circuit in this chapter includes **earth fault**. Overload, overvoltage and undervoltage are separate matters.
     reference: BS 7671 Reg 530.1
+    find:
+      keys: [Chapter 53, short-circuit]
+      why: Section 530 opens Chapter 53 by setting out its scope and how its terms are to be read.
+      not_here: "434"
+      not_here_why: Section 434 is about protection against fault current, not how Chapter 53 uses its words.
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-74c11b8c
     question: In a multipole switching device, which contact may close before and open after the others?
     answers:
@@ -3092,9 +3223,15 @@ questions:
     hint: Look in Section 530, at the regulations on switching devices.
     explanation: Only the moving contact marked for connection of the **neutral or midpoint** is allowed to make first and break last. The line contacts must not do this.
     reference: BS 7671 Reg 530.3.2
+    find:
+      keys: [multipole switching device, contact]
+      why: Section 530 gives the common requirements for switching and protective devices, including how their poles behave.
+      not_here: "537"
+      not_here_why: Section 537 is about devices for isolating and switching jobs, not this general rule on their contacts.
+      index: Switch, linked, selection of type
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5922b408
     question: In which conductor must a switching device not be inserted on its own?
     answers:
@@ -3106,9 +3243,15 @@ questions:
     hint: Look in Section 530, at the general requirements for switching devices.
     explanation: A switching device must not be placed in the **neutral conductor alone**. A device in the neutral only would leave the line conductors live when it is open.
     reference: BS 7671 Reg 530.3.3
+    find:
+      keys: [switching device, on its own]
+      why: Section 530 sets the general requirements that every switching device has to meet.
+      not_here: "537"
+      not_here_why: Section 537 covers devices for particular isolating and switching tasks, not this general rule.
+      index: Switches, single-pole, prohibited in neutral
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8cc2622f
     question: What must equipment intended for protection only not be used for?
     answers:
@@ -3120,9 +3263,14 @@ questions:
     hint: Look in Section 530, at the regulation that follows the one on multi-function devices.
     explanation: A device provided only for protection must not also be used for **functional switching**. A note refers to the guidance table on selecting protective, isolation and switching devices.
     reference: BS 7671 Reg 530.3.5
+    find:
+      keys: [equipment, protection only]
+      why: Section 530 gives common requirements for devices, including what each may be used for.
+      not_here: "537"
+      not_here_why: Section 537 describes devices for switching tasks, while this is a general limit on protective equipment.
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2236bca6
     question: Which marking on a protective device shows that it is unidirectional?
     answers:
@@ -3134,9 +3282,14 @@ questions:
     hint: Look in Section 530, at the regulation on unidirectional and bidirectional devices.
     explanation: Product standards require some protective devices to be marked to show direction, for example **line and load**, in and out, or arrows. The designer must take the device's direction into account when selecting and erecting it.
     reference: BS 7671 Reg 530.3.201
+    find:
+      keys: [marking, protective device, unidirectional]
+      why: Section 530 gives the common requirements for devices, including the direction in which some may be connected.
+      not_here: "514"
+      not_here_why: Section 514 is about identification and notices for the installation, not the direction of a device.
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ce3ed4b5
     question: What must erecting equipment avoid putting on the connections between the wiring and the equipment?
     answers:
@@ -3148,9 +3301,14 @@ questions:
     hint: Look in Section 530, at the regulations on erection of equipment.
     explanation: Equipment must be erected, following the manufacturer's instructions where there are any, so that the connections do not suffer **undue stress or strain from normal use**.
     reference: BS 7671 Reg 530.4.1
+    find:
+      keys: [erecting equipment, connections]
+      why: Section 530 includes the general rules for fixing devices and accessories.
+      not_here: "526"
+      not_here_why: Section 526 is about making electrical connections, not how the equipment is fixed.
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b29c0787
     question: Which standard applies to the mounting box that a socket-outlet is fitted to?
     answers:
@@ -3162,9 +3320,14 @@ questions:
     hint: Look in Section 530, at the regulation on mounting boxes and enclosures.
     explanation: Socket-outlets, connection units and plate switches are fitted to a mounting box that complies with **BS 4662** (or BS 5733), alongside BS EN 60670. BS 7288 is for RCD socket-outlets and BS EN 61008 is for RCCBs.
     reference: BS 7671 Reg 530.4.2
+    find:
+      keys: [mounting box, socket-outlet]
+      why: Section 530 covers the fixing of equipment, including the boxes and enclosures it is mounted in.
+      not_here: "511"
+      not_here_why: Section 511 is the general rule about meeting standards and does not deal with mounting accessories.
     difficulty: 2
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-406ccc03
     question: Where equipment is fixed on cable trunking, what must it not be fixed to?
     answers:
@@ -3176,9 +3339,15 @@ questions:
     hint: Look in Section 530, at the regulation on equipment installed on trunking.
     explanation: Equipment on or in trunking, skirting trunking or mouldings must not be fixed to **covers that can be removed inadvertently**, as it would then come away with the cover.
     reference: BS 7671 Reg 530.4.3
+    find:
+      keys: [equipment, fixed, cable trunking]
+      why: Section 530 includes rules for fixing devices and accessories on or in trunking.
+      not_here: "521"
+      not_here_why: Section 521 is about the kinds of wiring system, not mounting equipment on them.
+      index: Trunking systems, equipment fixed on or in
     difficulty: 1
     tags: [common-rules-identification]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6844b52b
     question: Automatic reclosing devices may be installed only where access is restricted to which persons?
     answers:
@@ -3190,9 +3359,15 @@ questions:
     hint: Look in Section 531, at the opening general regulation.
     explanation: Automatic reclosing belongs only where entry is limited to **instructed persons or skilled persons**. A warning notice must also be displayed near the point of access.
     reference: BS 7671 Reg 531.1.1
+    find:
+      keys: [Automatic reclosing devices, access]
+      why: Section 531 covers the devices used for automatic disconnection, and begins with general conditions on them.
+      not_here: "537"
+      not_here_why: Section 537 is about isolating and switching devices, not where automatic reclosing is allowed.
+      index: Auto-reclosing devices
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5e239d82
     question: In a TN-S system, which conductor need not be disconnected if it can be considered reliably at earth potential?
     answers:
@@ -3204,9 +3379,15 @@ questions:
     hint: Look in Section 531, at the regulation on overcurrent devices in TN systems.
     explanation: The **neutral** of a TN-S system may stay connected when the supply makes it dependably sit at earth potential. The PEN conductor of a TN-C system must not be disconnected.
     reference: BS 7671 Reg 531.2.2
+    find:
+      keys: [TN-S system, disconnected]
+      why: Section 531 has rules on using overcurrent devices for disconnection in each earthing system, TN among them.
+      not_here: "411"
+      not_here_why: Section 411 says what disconnection must achieve, not which conductors these devices need to open.
+      index: TN system, isolation and switching of neutral
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0f66be67
     question: Outside special locations, in which systems is there no requirement to disconnect the neutral under overcurrent conditions?
     answers:
@@ -3218,9 +3399,15 @@ questions:
     hint: Look in Section 531, at the regulation numbered 201 after the TN system one.
     explanation: Except in certain special installations or locations in Part 7, the neutral need not be disconnected or switched for overcurrent in **TT or TN** systems. IT systems differ, as the neutral may have to be disconnected in the event of a second fault.
     reference: BS 7671 Reg 531.2.2.201
+    find:
+      keys: [special locations, neutral, overcurrent]
+      why: Section 531 covers overcurrent devices used for automatic disconnection, including how they treat the neutral.
+      not_here: "431"
+      not_here_why: Section 431 is about protecting line and neutral conductors against overcurrent, not this rule on disconnecting devices.
+      index: TN system, isolation and switching of neutral
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-23bb32e3
     question: What must be permanently and reliably assured for an overcurrent device to give fault protection in a TT system?
     answers:
@@ -3232,9 +3419,15 @@ questions:
     hint: Look in Section 531, at the regulation on TT systems.
     explanation: Overcurrent devices may give fault protection in TT systems only when a suitably **low Zs** is permanently and reliably assured, so that disconnection occurs within the required times.
     reference: BS 7671 Reg 531.2.3
+    find:
+      keys: [overcurrent device, fault protection, TT system]
+      why: Section 531 sets the conditions for using overcurrent devices to disconnect in the different earthing systems.
+      not_here: "411"
+      not_here_why: Section 411 sets the protective measure as a whole, while the question is about relying on a particular kind of device.
+      index: Overcurrent protective devices, shock protection, as
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-14ba3e56
     question: In an IT system, what must provide fault protection if an overcurrent device cannot disconnect on a second earth fault?
     answers:
@@ -3246,9 +3439,15 @@ questions:
     hint: Look in Section 531, at the regulation on IT systems.
     explanation: Where the overcurrent device cannot achieve the required disconnection, **one or more RCDs** must provide the fault protection. Monitoring devices only detect insulation faults and do not disconnect.
     reference: BS 7671 Reg 531.2.4
+    find:
+      keys: [IT system, overcurrent device, second earth fault]
+      why: Section 531 covers the disconnecting devices for each earthing system, including IT.
+      not_here: "538"
+      not_here_why: Section 538 is about monitoring devices, not the devices that provide disconnection.
+      index: IT system, shock protective devices in
     difficulty: 2
     tags: [automatic-disconnection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-19eb3599
     question: In general, what must an RCD disconnect?
     answers:
@@ -3260,9 +3459,15 @@ questions:
     hint: Look in Section 531, at the general requirements for RCDs.
     explanation: Unless the exception for TT and TN systems applies, an RCD must disconnect **all live conductors** of the circuit it protects.
     reference: BS 7671 Reg 531.3.1
+    find:
+      keys: [RCD, disconnect]
+      why: Section 531 covers the devices for automatic disconnection and has general requirements for RCDs.
+      not_here: "415"
+      not_here_why: Section 415 is about when RCDs give additional protection, not how the device itself must operate.
+      index: Residual current devices (RCDs), conductors to be disconnected by
     difficulty: 1
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-78d81108
     question: In which systems need an RCD giving protection against electric shock not disconnect the neutral?
     answers:
