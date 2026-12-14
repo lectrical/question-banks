@@ -1385,9 +1385,15 @@ questions:
     hint: Look at Regulation 522.1.2, installing and handling temperatures.
     explanation: Components must only be installed or handled within the temperature limits in the **product specification** or given by the manufacturer.
     reference: BS 7671 Reg 522.1.2
+    find:
+      keys: [temperatures, cables, installed or handled]
+      why: Section 522 matches wiring to its surroundings, and its first part is about ambient temperature, including conditions while cables are being worked with.
+      not_here: "512"
+      not_here_why: Section 512 sets general rules on conditions for all equipment, while the detail for cables is in Section 522.
+      index: Cables, ambient temperature
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-04abcca3
     question: Which of these protects a wiring system from the effects of heat from external sources?
     answers:
@@ -1399,9 +1405,15 @@ questions:
     hint: Look at Regulation 522.2.1, external heat sources.
     explanation: The methods are shielding, **distance** from the heat, selecting a system that allows for the extra temperature rise, or local reinforcement or substitution of the insulation.
     reference: BS 7671 Reg 522.2.1
+    find:
+      keys: [wiring system, heat, external sources]
+      why: Section 522 deals with how wiring copes with its surroundings, and heat coming from outside the wiring is one of those influences.
+      not_here: "512"
+      not_here_why: Section 512 covers surroundings for equipment in general, not the measures for protecting wiring from them.
+      index: External influences, selection and erection of equipment in relation to
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8b81c4b8
     question: What must be true of the cable parts inside a luminaire, unless extra insulation is added?
     answers:
@@ -1413,9 +1425,14 @@ questions:
     hint: Look at Regulation 522.2.201, cable parts inside accessories, appliances and luminaires.
     explanation: Cable parts inside an accessory, appliance or luminaire must cope with the **heat expected** there, as assessed under Regulation 522.1.1. The alternative is to fit additional insulation suitable for those temperatures.
     reference: BS 7671 Reg 522.2.201
+    find:
+      keys: [cable parts, luminaire, insulation]
+      why: Section 522 covers wiring and its surroundings, and its part on heat also looks at the lengths of cable that sit inside equipment.
+      not_here: "512"
+      not_here_why: Section 512 gives general rules for equipment and its conditions, not rules for the cable ends inside it.
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9ecc7df8
     question: What must the completed wiring system comply with for its particular location, to deal with water?
     answers:
@@ -1427,9 +1444,15 @@ questions:
     hint: Look at Regulation 522.3.1, external influences from water.
     explanation: The completed wiring system must meet the **IP degree of protection** relevant to the location. The selection and erection must also avoid damage from condensation or water ingress during installation, use and maintenance.
     reference: BS 7671 Reg 522.3.1
+    find:
+      keys: [completed wiring system, water]
+      why: Section 522 takes the outside influences on wiring one at a time, and water and damp are among the first.
+      not_here: "512"
+      not_here_why: Section 512 deals with external influences on equipment generally, while wiring systems have their own section.
+      index: Wiring systems, water in
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b82220c0
     question: If a wiring system could trap water or let condensation build up, what must be provided?
     answers:
@@ -1441,9 +1464,15 @@ questions:
     hint: Look at Regulation 522.3.2, water and condensation.
     explanation: Provision must be made for the water to **escape** from the wiring system, so it does not collect and cause damage.
     reference: BS 7671 Reg 522.3.2
+    find:
+      keys: [wiring system, water, condensation]
+      why: Section 522 covers the effect of surroundings on wiring, including moisture that gathers inside it.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions in general, not about moisture within wiring.
+      index: Condensation in wiring systems
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1064e5c6
     question: A wiring system is exposed to waves (AD6). How is it protected against mechanical damage?
     answers:
@@ -1455,9 +1484,15 @@ questions:
     hint: Look at Regulation 522.3.3, waves, and the mechanical stress regulations it refers to.
     explanation: With waves (AD6) expected, protection against mechanical damage must come from one or more of the **mechanical protection methods** in Regulations 522.6 to 522.8. Electrical measures such as an RCD or conductor size do not address mechanical damage.
     reference: BS 7671 Reg 522.3.3
+    find:
+      keys: [wiring system, waves, mechanical damage]
+      why: Section 522 deals with wiring and its surroundings, and waves are considered in its part on water.
+      not_here: "512"
+      not_here_why: Section 512 states the general need to suit conditions, not how wiring is protected from a particular one.
+      index: Wiring systems, water in
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-4b56fb02
     question: What must the completed wiring system comply with for its location, to limit danger from solid foreign bodies?
     answers:
@@ -1469,9 +1504,15 @@ questions:
     hint: Look at Regulation 522.4.1, external influences from solid foreign bodies.
     explanation: The wiring system must be selected and erected to minimise danger from solid foreign bodies, and the completed system must meet the **IP degree of protection** relevant to the location.
     reference: BS 7671 Reg 522.4.1
+    find:
+      keys: [completed wiring system, solid foreign bodies]
+      why: Section 522 takes the outside influences on wiring one at a time, and objects or particles getting in are one of them.
+      not_here: "512"
+      not_here_why: Section 512 deals with external influences on equipment generally, while wiring systems have their own section.
+      index: External influences, selection and erection of equipment in relation to
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c370fe8a
     question: Where dust is present in significant quantity (AE4), what extra precaution must be taken for the wiring system?
     answers:
@@ -1483,9 +1524,15 @@ questions:
     hint: Look at Regulation 522.4.2, dust, and its note.
     explanation: In a dusty location (AE4), precautions must stop dust or other substances **accumulating in quantities that harm heat dissipation** from the wiring system. A system that makes dust removal easy may be needed.
     reference: BS 7671 Reg 522.4.2
+    find:
+      keys: [dust, wiring system]
+      why: Section 522 covers how surroundings affect wiring, and its part on solid foreign bodies takes in dusty places.
+      not_here: "512"
+      not_here_why: Section 512 covers conditions for equipment in general, not the extra care wiring needs in dust.
+      index: Dust, presence of
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b7ebe3f0
     question: Which of these must be done where corrosive or polluting substances are likely to cause deterioration?
     answers:
@@ -1497,9 +1544,15 @@ questions:
     hint: Look at Regulation 522.5.1, corrosive or polluting substances.
     explanation: Parts likely to be affected must be **suitably protected, or made from a material resistant** to the substances. Protection applied during erection may include tapes, paints or grease.
     reference: BS 7671 Reg 522.5.1
+    find:
+      keys: [corrosive or polluting substances, deterioration]
+      why: Section 522 deals with wiring and its surroundings, including substances that attack the materials it is made of.
+      not_here: "512"
+      not_here_why: Section 512 gives the general rule on conditions for equipment, not the detail for wiring.
+      index: Wiring systems, corrosive or polluting substances, exposed to
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-27cdcbfb
     question: Which of these may touch each other only if special arrangements deal with the consequences?
     answers:
@@ -1511,9 +1564,15 @@ questions:
     hint: Look at Regulation 522.5.2, corrosion and metals.
     explanation: "**Dissimilar metals** in contact can start electrolytic action, so they must be kept apart unless special arrangements avoid the consequences."
     reference: BS 7671 Reg 522.5.2
+    find:
+      keys: [touch each other, consequences]
+      why: Section 522 has a part on corrosion of wiring systems, which covers what may safely be in contact with what.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions, not about materials in contact within wiring.
+      index: Metals, prevention of electrolytic action
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-671ac130
     question: Which pair of materials must be kept apart in a wiring system?
     answers:
@@ -1525,9 +1584,15 @@ questions:
     hint: Look at Regulation 522.5.3, harmful contact between materials.
     explanation: Materials that **harm each other**, or break down dangerously, must not touch. Colour, length or manufacturer alone is not the concern.
     reference: BS 7671 Reg 522.5.3
+    find:
+      keys: [materials, kept apart, wiring system]
+      why: Section 522 has a part on corrosion of wiring systems, which covers harm that materials can do to one another.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions, not about materials in contact within wiring.
+      index: Mutual detrimental influence, materials, between
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c824d12c
     question: What is a wiring system chosen and installed to keep to a minimum, where impact or abrasion is possible?
     answers:
@@ -1539,9 +1604,15 @@ questions:
     hint: Look at Regulation 522.6.1, mechanical stress.
     explanation: Wiring systems must minimise the **damage arising from mechanical stress**, from knocks, rubbing, being pierced, pulling or squashing, whether during the installation, in service or when maintained.
     reference: BS 7671 Reg 522.6.1
+    find:
+      keys: [wiring system, impact or abrasion]
+      why: Section 522 covers wiring and its surroundings, and much of it is about physical knocks and wear.
+      not_here: "512"
+      not_here_why: Section 512 speaks of conditions for equipment generally, not of physical harm to wiring.
+      index: Mechanical stresses, cables and conductors
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-db92b162
     question: Medium or high impact severity (AG2 or AG3) can occur in a fixed installation. Which gives protection?
     answers:
@@ -1553,9 +1624,15 @@ questions:
     hint: Look at Regulation 522.6.2, impact severity AG2 and AG3.
     explanation: Protection can come from the mechanical characteristics of the system, the **location selected**, additional local or general mechanical protection, or any combination. Electrical measures do not protect against impact.
     reference: BS 7671 Reg 522.6.2
+    find:
+      keys: [impact severity, fixed installation]
+      why: Section 522 deals with wiring and its surroundings, and has a part given to impact.
+      not_here: "512"
+      not_here_why: Section 512 states the general need to suit conditions, not the ways of guarding wiring against blows.
+      index: Impact, damage to wiring systems due to
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c1ac65c1
     question: What must be maintained after the cables and conductors have been installed in electrical equipment?
     answers:
@@ -1567,9 +1644,15 @@ questions:
     hint: Look at Regulation 522.6.4, mechanical stress.
     explanation: The **degree of protection** of the equipment must be maintained once cables and conductors are installed, for example by sealing cable entries properly.
     reference: BS 7671 Reg 522.6.4
+    find:
+      keys: [cables and conductors, installed, electrical equipment]
+      why: Section 522 covers wiring and its surroundings, including the effect that bringing cables into equipment can have on it.
+      not_here: "512"
+      not_here_why: Section 512 is about choosing equipment for its conditions, not about what happens when cables are put into it.
+      index: Mechanical stresses, cables and conductors
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9fa822ad
     question: A cable passes through a joist under floorboards. What is the minimum distance from the top of the joist, measured vertically, if no other measure is used?
     answers:
@@ -1581,9 +1664,15 @@ questions:
     hint: Look at Regulation 522.6.201, cables under floors and above ceilings.
     explanation: The cable must be at least **50 mm** from the top or bottom of the joist, measured vertically, unless it meets the protection options in Regulation 522.6.204.
     reference: BS 7671 Reg 522.6.201
+    find:
+      keys: [joist, under floorboards]
+      why: Section 522 deals with damage to wiring from its surroundings, including where cables run hidden in floors and ceilings.
+      not_here: "512"
+      not_here_why: Section 512 covers conditions for equipment in general, not where cables may be run.
+      index: Joists, cables passing through
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-086f07eb
     question: Which of these gives a cable concealed in a wall containing metallic parts additional protection, unless Regulation 522.6.204 is met?
     answers:
@@ -1595,9 +1684,15 @@ questions:
     hint: Look at Regulation 522.6.203, cables in walls and partitions with metallic parts.
     explanation: Irrespective of depth, such a cable needs additional protection by an **RCD** with the characteristics in Regulation 415.1.1, or must comply with Regulation 522.6.204. Metallic fixings such as nails and screws are not counted as metallic parts.
     reference: BS 7671 Reg 522.6.203
+    find:
+      keys: [concealed in a wall, metallic parts]
+      why: Section 522 covers damage to wiring from its surroundings, including cables hidden in walls and partitions.
+      not_here: "512"
+      not_here_why: Section 512 covers conditions for equipment in general, not the protection of hidden cables.
+      index: Walls, cables concealed in
     difficulty: 2
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0b2a72b0
     question: Which of these is an accepted way of protecting a cable where an RCD is not relied on?
     answers:
@@ -1609,9 +1704,15 @@ questions:
     hint: Look at Regulation 522.6.204, ways of meeting 522.6.201, 522.6.202 and 522.6.203.
     explanation: The options include a cable with an earthed metallic covering, **earthed conduit** or earthed trunking or ducting that meets protective conductor requirements, mechanical protection against nails and screws, or a SELV or PELV circuit.
     reference: BS 7671 Reg 522.6.204
+    find:
+      keys: [protecting a cable, RCD]
+      why: Section 522 covers damage to wiring from its surroundings, and sets out the choices for guarding hidden cables.
+      not_here: "512"
+      not_here_why: Section 512 covers conditions for equipment in general, not the protection of hidden cables.
+      index: Cables, concealed in walls or partitions
     difficulty: 2
     tags: [rcd-protection]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-cdbc4670
     question: A wiring system is fixed to a structure subject to vibration of medium or high severity (AH2 or AH3). What must it be suitable for?
     answers:
@@ -1623,9 +1724,15 @@ questions:
     hint: Look at Regulation 522.7.1, vibration.
     explanation: The wiring system must suit the vibration, with particular attention to **cables and cable connections**.
     reference: BS 7671 Reg 522.7.1
+    find:
+      keys: [wiring system, vibration]
+      why: Section 522 deals with wiring and its surroundings, and has a part given to vibration.
+      not_here: "512"
+      not_here_why: Section 512 states the general need to suit conditions, not what wiring must withstand on a shaking structure.
+      index: Vibration, wiring systems subject to
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0b71772e
     question: How is a fixed, suspended luminaire normally connected?
     answers:
@@ -1637,9 +1744,15 @@ questions:
     hint: Look at Regulation 522.7.2, suspended equipment and vibration.
     explanation: Suspended equipment is connected by cable with **flexible cores**. Cable with non-flexible cores is acceptable if the equipment will not vibrate or move.
     reference: BS 7671 Reg 522.7.2
+    find:
+      keys: [fixed, suspended luminaire]
+      why: Section 522 covers wiring and its surroundings, and its part on vibration takes in equipment that hangs and may move.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions, not the kind of cable that connects a hanging item.
+      index: Cables, flexible, luminaires
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9e13156f
     question: Which of these is not permitted during installation of a wiring system?
     answers:
@@ -1651,9 +1764,15 @@ questions:
     hint: Look at Regulation 522.8.1, installation damage to cables and terminations.
     explanation: Lubricants that could **harm** the cable or system are banned. The system must also avoid damage to cable sheaths, insulation and terminations.
     reference: BS 7671 Reg 522.8.1
+    find:
+      keys: [installation, wiring system]
+      why: Section 522 covers wiring and its surroundings, and its part on other mechanical stresses includes harm done while wiring is put in.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions, not about what may be done while installing wiring.
+      index: Mechanical stresses, cables and conductors
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d95dce91
     question: Conduit is buried in the structure. When must it be fully erected between access points?
     answers:
@@ -1665,9 +1784,15 @@ questions:
     hint: Look at Regulation 522.8.2, erection of buried conduit and ducting.
     explanation: Buried conduit or ducting must be fully erected from one access point to the next **before drawing in any cable**. A pre-wired conduit assembly designed for the installation is the exception.
     reference: BS 7671 Reg 522.8.2
+    find:
+      keys: [Conduit, buried in the structure]
+      why: Section 522 covers wiring and its surroundings, and its part on mechanical stresses says how enclosed systems are put up to avoid harming cables.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions, not the order of work on a conduit system.
+      index: Conduit and conduit systems, erection to be completed before drawing in
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d22e6373
     question: What must a bend radius in a wiring system be large enough to achieve?
     answers:
@@ -1679,9 +1804,15 @@ questions:
     hint: Look at Regulation 522.8.3, bends in wiring systems.
     explanation: Bends must be gentle enough that the cables **come to no harm** and the terminations are **not put under strain**.
     reference: BS 7671 Reg 522.8.3
+    find:
+      keys: [bend radius, wiring system]
+      why: Section 522 covers wiring and its surroundings, and its part on mechanical stresses includes the shaping of wiring runs.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions, not how cables are routed round corners.
+      index: Bends in wiring systems
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-36bf3027
     question: Cables are not continuously supported. How must they be supported?
     answers:
@@ -1693,9 +1824,15 @@ questions:
     hint: Look at Regulation 522.8.4, support of cables.
     explanation: Suitable supports must be fitted at **appropriate intervals**, so the weight of the cable itself cannot harm it. No fixed spacing is given in this regulation.
     reference: BS 7671 Reg 522.8.4
+    find:
+      keys: [not continuously supported, Cables]
+      why: Section 522 covers wiring and its surroundings, and its part on mechanical stresses includes how cables are held up.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions, not the support of cables.
+      index: Supports for cables for fixed wiring
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f0116a8f
     question: Which of these is included in the requirements for supporting cables so they are not under undue strain?
     answers:
@@ -1707,9 +1844,15 @@ questions:
     hint: Look at Regulation 522.8.5, support of cables and its note.
     explanation: The note says that **consumer unit meter tails** are included, so they must be supported without appreciable strain on their terminations, taking the weight of the cable into account.
     reference: BS 7671 Reg 522.8.5
+    find:
+      keys: [supporting cables, undue strain]
+      why: Section 522 covers wiring and its surroundings, and its part on mechanical stresses includes the pull on cables and their ends.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions, not the support of cables.
+      index: Supports for cables for fixed wiring
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-947063da
     question: What must a wiring system intended for drawing in or out of cables have?
     answers:
@@ -1721,9 +1864,15 @@ questions:
     hint: Look at Regulation 522.8.6, access for drawing in and out.
     explanation: The system must have **adequate means of access** so that cables can be drawn in or out. Without access the operation cannot be done without damage.
     reference: BS 7671 Reg 522.8.6
+    find:
+      keys: [wiring system, drawing in or out]
+      why: Section 522 covers wiring and its surroundings, and its part on mechanical stresses includes avoiding harm when cables are pulled through.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions, not how a wiring system is laid out for pulling cables.
+      index: Mechanical stresses, cables and conductors
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-66b28f14
     question: What must a wiring system buried in a floor be protected against?
     answers:
@@ -1735,9 +1884,15 @@ questions:
     hint: Look in Section 522, mechanical stresses, at the regulation on floors.
     explanation: The cable or other wiring must be protected so that the **normal use of the floor** cannot damage it.
     reference: BS 7671 Reg 522.8.7
+    find:
+      keys: [wiring system, buried in a floor]
+      why: Section 522 covers wiring and its surroundings, including the physical stresses on wiring set into the building.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions, not the protection of buried wiring.
+      index: Floors, wiring system buried in
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1654a300
     question: Which cable may be buried directly in the ground without a conduit or duct?
     answers:
@@ -1749,9 +1904,15 @@ questions:
     hint: Look in Section 522, mechanical stresses, at the regulation on buried cables.
     explanation: Without a conduit or duct giving equal protection, a buried cable needs an **earthed armour or metal sheath** that can serve as a protective conductor. The other cables have no such armour or sheath.
     reference: BS 7671 Reg 522.8.10
+    find:
+      keys: [buried directly in the ground, cable]
+      why: Section 522 covers wiring and its surroundings, including the physical stresses on cables laid underground.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions, not which cables may go underground.
+      index: Cables, buried
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e6e046bf
     question: Which feature must cable supports and enclosures not have?
     answers:
@@ -1763,9 +1924,15 @@ questions:
     hint: Look in Section 522, mechanical stresses, at the regulation on supports and enclosures.
     explanation: Supports and enclosures must not have **sharp edges** that could cut into or wear the wiring system.
     reference: BS 7671 Reg 522.8.11
+    find:
+      keys: [cable supports, enclosures]
+      why: Section 522 covers wiring and its surroundings, and its part on mechanical stresses includes the things that hold and surround cables.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions, not the hardware that carries wiring.
+      index: Mechanical stresses, cables and conductors
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2ced4f42
     question: What must be true of the means used to fix a cable?
     answers:
@@ -1777,9 +1944,15 @@ questions:
     hint: Look in Section 522, mechanical stresses, at the regulation on fixings.
     explanation: A fixing such as a clip or staple must be chosen and fitted so the cable or its conductors are **not damaged** by it. The regulation gives no requirement for material, visibility or spacing.
     reference: BS 7671 Reg 522.8.12
+    find:
+      keys: [fix a cable]
+      why: Section 522 covers wiring and its surroundings, and its part on mechanical stresses includes how cables are fastened.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions, not the fastening of cables.
+      index: Mechanical stresses, cables and conductors
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-dba99b29
     question: What must be allowed for where a cable passes across an expansion joint?
     answers:
@@ -1791,9 +1964,15 @@ questions:
     hint: Look in Section 522, mechanical stresses, at the regulation on expansion joints.
     explanation: The cable, busbar or other conductor must be chosen or installed so that the **movement expected** at the joint cannot damage the electrical equipment.
     reference: BS 7671 Reg 522.8.13
+    find:
+      keys: [cable, expansion joint]
+      why: Section 522 covers wiring and its surroundings, and its part on mechanical stresses includes stresses that come from the building itself.
+      not_here: "512"
+      not_here_why: Section 512 is about equipment suiting its conditions, not how cables are run across parts of a structure.
+      index: Mechanical stresses, cables and conductors
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0c59c9a2
     question: What must be assured where a wiring system passes through a load-bearing part of a building?
     answers:
@@ -1805,9 +1984,15 @@ questions:
     hint: Look in Section 522, mechanical stresses, at the regulation on building construction.
     explanation: A wiring system may go through a load-bearing element only if its **integrity can still be assured** after the hole is made.
     reference: BS 7671 Reg 522.8.14
+    find:
+      keys: [passes through, load-bearing]
+      why: Section 522 covers wiring and its surroundings, and its part on mechanical stresses also considers the building the wiring goes through.
+      not_here: "527"
+      not_here_why: Section 527 is about stopping fire spreading where wiring goes through a building, which is a different concern.
+      index: Penetration of building, load bearing integrity to be assured
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ee00fe23
     question: Which of these is a possible preventive measure where a wiring system faces the AK2 hazard?
     answers:
@@ -1819,9 +2004,15 @@ questions:
     hint: Look in Section 522, at the regulation on the AK2 hazard and its notes.
     explanation: The notes list closed installation methods, **keeping distance from plants** and regular cleaning as possible measures. A larger conductor, an extra RCD or a higher mounting height are not among them.
     reference: BS 7671 Reg 522.9.1
+    find:
+      keys: [wiring system, AK2]
+      why: Section 522 takes the outside influences on wiring one at a time, and growing things are one of them.
+      not_here: "512"
+      not_here_why: Section 512 deals with external influences on equipment generally, not the measures for wiring.
+      index: Flora, hazard to wiring system
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d8e8b5ae
     question: Which of these is a way of dealing with the AL2 hazard?
     answers:
@@ -1833,9 +2024,15 @@ questions:
     hint: Look in Section 522, at the regulation on the AL2 hazard.
     explanation: The wiring system can deal with the hazard by its **mechanical strength**, its **location**, extra protection against knocks (local or general), or a mix of these. The other choices do not address it.
     reference: BS 7671 Reg 522.10.1
+    find:
+      keys: [AL2 hazard]
+      why: Section 522 takes the outside influences on wiring one at a time, and the AL code is one of those it deals with.
+      not_here: "512"
+      not_here_why: Section 512 deals with external influences on equipment generally, not the measures for wiring.
+      index: Fauna, hazard to wiring system
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-aa212744
     question: Where significant solar radiation (AN2) is expected, which action may be taken if the wiring system is not suitable as it stands?
     answers:
@@ -1847,9 +2044,15 @@ questions:
     hint: Look in Section 522, at the regulation on solar and ultraviolet radiation.
     explanation: Either a wiring system **suitable for the conditions** is chosen and erected, or **adequate shielding** is provided.
     reference: BS 7671 Reg 522.11.1
+    find:
+      keys: [solar radiation, wiring system]
+      why: Section 522 takes the outside influences on wiring one at a time, and sunlight is one of them.
+      not_here: "512"
+      not_here_why: Section 512 deals with external influences on equipment generally, not the measures for wiring.
+      index: Solar radiation, wiring system to be suitable for or protected against
     difficulty: 2
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-3cd43bca
     question: Which hazard of the location must be considered when choosing and installing a wiring system?
     answers:
@@ -1861,9 +2064,15 @@ questions:
     hint: Look in Section 522, at the regulation on seismic hazards (AP).
     explanation: Seismic hazards at the location must be taken into account in choosing and erecting the wiring system.
     reference: BS 7671 Reg 522.12.1
+    find:
+      keys: [hazard of the location, wiring system]
+      why: Section 522 takes the outside influences on wiring one at a time, so it is the place to find which hazards it names.
+      not_here: "512"
+      not_here_why: Section 512 deals with external influences on equipment generally, while wiring systems have their own section.
+      index: External influences, selection and erection of equipment in relation to
     difficulty: 1
     tags: [wiring-systems]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2c9f594a
     question: Which of these needs particular attention where seismic hazards are of low severity (AP2) or higher?
     answers:
