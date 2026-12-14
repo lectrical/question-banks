@@ -6976,9 +6976,15 @@ questions:
     hint: Look at the general requirements for generating sets in Section 551, which refer on to Chapter 46.
     explanation: Isolation is needed for **every source, and every combination of sources**, not just one of them.
     reference: BS 7671 Reg 551.2.4
+    find:
+      keys: [isolation, generating set]
+      why: Section 551 covers generating sets, and its general requirements deal with how isolation is handled where there is one.
+      not_here: "537"
+      not_here_why: Section 537 covers isolating devices in general, while the point particular to generating sets is made in Section 551.
+      index: Generating sets, general requirements
     difficulty: 1
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-575f601b
     question: A SELV system is fed from several sources and one source does not meet the source requirements for SELV and PELV. How is the system treated?
     answers:
@@ -6990,9 +6996,15 @@ questions:
     hint: Look at the additional requirements for SELV and PELV with more than one source.
     explanation: If any source fails the requirements, the whole system is treated as **FELV**. PELV rules apply only where one or more of the sources that do comply is earthed.
     reference: BS 7671 Reg 551.3.1
+    find:
+      keys: [SELV, several sources]
+      why: Section 551 covers generating sets and other sources, including extra rules for extra-low voltage systems that have more than one of them.
+      not_here: "414"
+      not_here_why: Section 414 sets out the basic rules for SELV and PELV, but the case of several sources is taken up in Section 551.
+      index: Generating sets, extra-low voltage, systems
     difficulty: 2
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-acf8ac29
     question: An extra-low voltage system must keep its supply after the loss of a source. What must each independently operating source be able to supply?
     answers:
@@ -7004,9 +7016,15 @@ questions:
     hint: Look at the additional requirements for extra-low voltage supplied from several sources.
     explanation: Each source, or combination able to run independently, must be able to carry **the load the extra-low voltage system was designed for**.
     reference: BS 7671 Reg 551.3.2
+    find:
+      keys: [extra-low voltage, loss of a source]
+      why: Section 551 covers installations fed by generating sets and other sources, including what happens to extra-low voltage systems when a source is lost.
+      not_here: "560"
+      not_here_why: Section 560 is about supplies for safety services, whereas this is a rule for any extra-low voltage system with several sources.
+      index: Generating sets, extra-low voltage, systems
     difficulty: 2
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1773d9c0
     question: Parts of an installation use different earthing arrangements depending on the active source. What might be needed to avoid one affecting the other?
     answers:
@@ -7018,9 +7036,15 @@ questions:
     hint: Look at the fault protection requirements for generating sets, including the note.
     explanation: The note gives an isolating transformer as an example, providing **electrical separation** between parts that use different earthing systems.
     reference: BS 7671 Reg 551.4.1
+    find:
+      keys: [earthing arrangements, active source]
+      why: Section 551 deals with installations whose source can change, including how fault protection has to cope with each one.
+      not_here: "54"
+      not_here_why: Chapter 54 covers earthing and protective conductors in general, not the clash between arrangements used with different sources.
+      index: Generating sets, fault protection
     difficulty: 2
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b22510e0
     question: For which sources must the RCD protection in an installation with a generating set stay effective?
     answers:
@@ -7032,9 +7056,15 @@ questions:
     hint: Look at the fault protection requirements for generating sets.
     explanation: The connection of the set must leave RCD protection working in **every planned combination of sources**. The note warns that a live part of the generator connected to Earth could upset the protective measure.
     reference: BS 7671 Reg 551.4.2
+    find:
+      keys: [RCD protection, generating set]
+      why: Section 551 covers generating sets, and its fault protection rules deal with how connecting one affects the protection already in the installation.
+      not_here: "531"
+      not_here_why: Section 531 is about choosing and fitting the devices, not what connecting a generating set must leave working.
+      index: Generating sets, fault protection
     difficulty: 2
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-58e9bc5b
     question: A generator is a switched alternative to a TN public supply. What must automatic disconnection not rely upon?
     answers:
@@ -7046,9 +7076,15 @@ questions:
     hint: Look at the requirements for standby systems under automatic disconnection.
     explanation: When running as a switched alternative, protection must not depend on the **earthed point of the public system**, so a suitable means of earthing has to be provided.
     reference: BS 7671 Reg 551.4.3.2.1
+    find:
+      keys: [generator, switched alternative]
+      why: Section 551 covers generators, with extra automatic disconnection rules for those that stand in for the public supply.
+      not_here: "411"
+      not_here_why: Section 411 gives the general disconnection rules, while the changes for a standby generator are in Section 551.
+      index: Generating sets, earthing arrangements for
     difficulty: 2
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5c4ca788
     question: What is the condition for the resistance R of supplementary bonding on the load side of a static convertor relying on its bypass switch?
     answers:
@@ -7060,9 +7096,15 @@ questions:
     hint: Look at the requirements for static convertors under automatic disconnection.
     explanation: The limit is **R ≤ 50/Ia**, with Ia being the largest earth fault current the convertor can deliver while its bypass switch is closed.
     reference: BS 7671 Reg 551.4.3.3.1
+    find:
+      keys: [static convertor, bypass switch]
+      why: Section 551 treats static convertors as a kind of generating set and has its own fault protection rules for them.
+      not_here: "415"
+      not_here_why: Section 415 covers supplementary bonding in general, but the condition for a convertor relying on its bypass is in Section 551.
+      index: Static convertors
     difficulty: 3
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-edbf7194
     question: What must not be impaired by DC currents or filters associated with a static convertor?
     answers:
@@ -7074,9 +7116,15 @@ questions:
     hint: Look at the requirements for static convertors under automatic disconnection.
     explanation: Equipment must be chosen, or precautions taken, so that DC from the convertor or the presence of filters cannot stop **protective devices working correctly**.
     reference: BS 7671 Reg 551.4.3.3.2
+    find:
+      keys: [DC currents, static convertor]
+      why: Section 551 covers static convertors among generating sets, including side effects they can have on the rest of the installation.
+      not_here: "531"
+      not_here_why: Section 531 is about devices for disconnection generally, while the concern raised by a convertor is dealt with in Section 551.
+      index: Static convertors
     difficulty: 2
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-04bcc5bc
     question: A means of isolation is needed on both sides of a static convertor. Where is it not required?
     answers:
@@ -7088,9 +7136,15 @@ questions:
     hint: Look at the requirements for static convertors under automatic disconnection.
     explanation: The exception covers the **power source side** of a convertor built into the same housing as the source. The load side always needs isolation.
     reference: BS 7671 Reg 551.4.3.3.3
+    find:
+      keys: [isolation, static convertor]
+      why: Section 551 covers static convertors as a kind of generating set, including where they need to be capable of isolation.
+      not_here: "537"
+      not_here_why: Section 537 deals with isolating devices in general, not the particular arrangement around a convertor.
+      index: Static convertors
     difficulty: 3
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-098e5e13
     question: To which generating sets do the extra requirements for automatic disconnection apply?
     answers:
@@ -7102,9 +7156,15 @@ questions:
     hint: Look at the heading and scope of the regulation on installations that are not permanently fixed.
     explanation: They apply to **portable sets**, and sets moved to unspecified locations for temporary use. They do not apply to permanent fixed installations.
     reference: BS 7671 Reg 551.4.4
+    find:
+      keys: [generating sets, automatic disconnection]
+      why: Section 551 covers generating sets, and its fault protection rules say which kinds of set carry further requirements.
+      not_here: "411"
+      not_here_why: Section 411 gives the general disconnection rules and does not sort generating sets into kinds.
+      index: Generating sets, portable or movable
     difficulty: 1
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5b5b7ef4
     question: How must protective conductors between separate items of equipment be provided for a portable generating set?
     answers:
@@ -7116,9 +7176,15 @@ questions:
     hint: Look at the requirements for installations that are not permanently fixed.
     explanation: The conductors must be **part of a suitable cable** and meet the requirements of Chapter 54 for protective conductors.
     reference: BS 7671 Reg 551.4.4.1
+    find:
+      keys: [protective conductors, portable generating set]
+      why: Section 551 covers generating sets, with further rules on fault protection for those that are not fixed in one place.
+      not_here: "543"
+      not_here_why: Section 543 sizes and lists protective conductors in general, not how they run between the items of a movable set-up.
+      index: Portable generating sets
     difficulty: 2
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f24883dc
     question: What additional protection must every final circuit have where the installation and generating set are not permanently fixed?
     answers:
@@ -7130,9 +7196,15 @@ questions:
     hint: Look at the requirements for installations that are not permanently fixed.
     explanation: Whether the system is TN, TT or IT, each final circuit needs additional protection from an **RCD**. The note adds that in an IT system the device may not trip unless the fault is upstream of it.
     reference: BS 7671 Reg 551.4.4.2
+    find:
+      keys: [generating set, not permanently fixed]
+      why: Section 551 covers generating sets, and it has extra protection rules where the set and its installation can be moved.
+      not_here: "415"
+      not_here_why: Section 415 describes the kinds of additional protection, but not that a movable generating set calls for one.
+      index: Generating sets, portable or movable
     difficulty: 2
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-fccdfd8a
     question: Where a generating set needs overcurrent protection, where is it placed?
     answers:
@@ -7144,6 +7216,12 @@ questions:
     hint: Look at the overcurrent protection requirements in Section 551.
     explanation: It goes **close to the generator terminals**, as far as practicable. The note adds that a set's contribution to short-circuit current can vary with time and be far less than the public supply's.
     reference: BS 7671 Reg 551.5.1
+    find:
+      keys: [generating set, overcurrent protection]
+      why: Section 551 covers generating sets and has its own short part on protecting the set against overcurrent.
+      not_here: "43"
+      not_here_why: Chapter 43 sets the general overcurrent rules for circuits, while the point about a generating set itself is in Section 551.
+      index: Generating sets, overcurrent protection
     difficulty: 1
     tags: [other-equipment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
