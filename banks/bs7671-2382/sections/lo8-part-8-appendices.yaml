@@ -3156,7 +3156,7 @@ questions:
       - 50 %
     hint: Look in Appendix 4, at what is said about cable tray systems under other installation methods.
     explanation: A perforated tray has a regular pattern of holes covering **at least 30 %** of its base. With less, it is rated as unperforated.
-    reference: BS 7671 Appendix 4 (7.2 other methods, second fact)
+    reference: BS 7671 Appendix 4 (7.2 other installation methods)
     find:
       keys: [cable tray, perforated]
       why: Appendix 4 describes tray systems when saying which Reference Method they take.

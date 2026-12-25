@@ -10372,7 +10372,7 @@ questions:
       - The operating temperature of its thermal cut-out
     hint: Look at the table of luminaire symbols in Section 559.
     explanation: The ta marking gives the **rated maximum ambient** temperature for the luminaire. Heat-resistant supply cable has a separate symbol marked t.
-    reference: BS 7671 Section 559, Table 55.3 (second symbol)
+    reference: BS 7671 Section 559, Table 55.3 (temperature symbol)
     find:
       keys: [luminaire, ta, temperature]
       why: Section 559 covers luminaires and lighting installations, and has a table explaining the symbols used on luminaires and controlgear.
