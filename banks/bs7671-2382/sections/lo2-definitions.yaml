@@ -1444,3 +1444,478 @@ questions:
     difficulty: 1
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1941b206
+    question: What does a Distribution System Operator (DSO) operate?
+    answers:
+      - A transmission system
+      - text: A distribution system
+        correct: true
+      - An energy management system
+      - A prosumer's installation
+    hint: Look up the term in Part 2.
+    explanation: A DSO is the party that **operates a distribution system**, as opposed to a system of another kind.
+    reference: "BS 7671 Part 2 (Definitions): Distribution System Operator (DSO)"
+    find:
+      keys: [Distribution System Operator]
+      why: Part 2 says what each party named in the book does.
+      not_here: "82"
+      not_here_why: Part 8 deals with prosumer installations and their links to networks, not with what each party's name means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-de210735
+    question: Which of these parties is a distributor?
+    answers:
+      - One that sells power to consumers over lines another party runs
+      - One that generates power for consumers on their own premises
+      - text: One that takes power to consumers over lines it owns or runs
+        correct: true
+      - One that fits electrical lines for consumers to own and run
+    hint: Look up the term in Part 2.
+    explanation: A distributor gets electricity to consumers using lines and equipment that **it owns or operates** itself.
+    reference: "BS 7671 Part 2 (Definitions): Distributor"
+    find:
+      keys: [distributor]
+      why: Part 2 defines the parties involved in getting electricity to a consumer.
+      not_here: "313"
+      not_here_why: Section 313 is about assessing the supply to an installation, not who counts as this party.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-392dda34
+    question: Which two kinds of insulation together make up double insulation?
+    answers:
+      - Basic and reinforced
+      - text: Basic and supplementary
+        correct: true
+      - Supplementary and reinforced
+      - Functional and supplementary
+    hint: Look up the term in Part 2.
+    explanation: Double insulation is **basic plus supplementary** insulation. Reinforced insulation is a different thing from this pairing.
+    reference: "BS 7671 Part 2 (Definitions): Double insulation"
+    find:
+      keys: [double insulation]
+      why: Part 2 defines each kind of insulation, including how this one is built up.
+      not_here: "412"
+      not_here_why: Section 412 gives the rules for using it as a protective measure rather than the meaning of the term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-961bf8b0
+    question: By convention, what electric potential does any point in the conductive mass of the Earth have?
+    answers:
+      - text: Zero
+        correct: true
+      - 25 V
+      - 50 V
+      - 230 V
+    hint: Look up the term in Part 2.
+    explanation: By convention the Earth's potential is **zero** everywhere, which makes it a reference.
+    reference: "BS 7671 Part 2 (Definitions): Earth"
+    find:
+      keys: [electric potential, Earth]
+      why: Part 2 defines Earth itself, including the potential given to it.
+      not_here: "54"
+      not_here_why: Chapter 54 is about connecting an installation to Earth, not about what Earth means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-321a3ce8
+    question: A conductive part is embedded in coke and is in electrical contact with the Earth. What is it?
+    answers:
+      - An earthing conductor
+      - A main earthing terminal
+      - An earth electrode network
+      - text: An earth electrode
+        correct: true
+    hint: Look up the term in Part 2.
+    explanation: An **earth electrode** is a conductive part in contact with the Earth, which may sit in soil or in a medium such as concrete or coke.
+    reference: "BS 7671 Part 2 (Definitions): Earth electrode"
+    find:
+      keys: [conductive part, embedded, Earth]
+      why: Part 2 defines the separate parts of an earthing arrangement.
+      not_here: "542"
+      not_here_why: Section 542 sets the types and installation of these parts rather than naming one from its description.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f1995770
+    question: Which parts of an earthing arrangement make up the earth electrode network?
+    answers:
+      - The electrodes and the earthing conductor
+      - text: The electrodes and their interconnections
+        correct: true
+      - The electrodes and the main earthing terminal
+      - The electrodes and the bonding conductors
+    hint: Look up the term in Part 2.
+    explanation: The network is **just the electrodes and the connections between them**, not the rest of the earthing arrangement.
+    reference: "BS 7671 Part 2 (Definitions): Earth electrode network"
+    find:
+      keys: [earth electrode network]
+      why: Part 2 says which parts of an earthing arrangement this term takes in.
+      not_here: "444"
+      not_here_why: Section 444 gives measures against electromagnetic disturbances, not the meaning of the term.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ff670609
+    question: Earth electrode resistance is the resistance between an earth electrode and what?
+    answers:
+      - The main earthing terminal
+      - The neutral point of the source
+      - text: Earth
+        correct: true
+      - The exposed-conductive-parts
+    hint: Look up the term in Part 2.
+    explanation: It is the resistance of the electrode **to Earth**, not to any point in the installation or the source.
+    reference: "BS 7671 Part 2 (Definitions): Earth electrode resistance"
+    find:
+      keys: [Earth electrode resistance]
+      why: Part 2 defines the term near its other entries on earthing.
+      not_here: "643"
+      not_here_why: Section 643 is about the tests made at first verification, not the meaning of this quantity.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4e8c8daf
+    question: An earth fault current results from a fault of negligible impedance between which two conductors?
+    answers:
+      - Two line conductors
+      - A line and a neutral conductor
+      - A neutral and a protective conductor
+      - text: A line and a protective conductor
+        correct: true
+    hint: Look up the term in Part 2.
+    explanation: An earth fault is between a line conductor and a **protective conductor** or an exposed metal part. A fault between live conductors is not an earth fault.
+    reference: "BS 7671 Part 2 (Definitions): Earth fault current"
+    find:
+      keys: [earth fault current]
+      why: Part 2 defines the kinds of current by the fault or path that causes them.
+      not_here: "434"
+      not_here_why: Section 434 is about protection against fault current, not what sets this kind of fault apart.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b86fd847
+    question: In a TN system, which of these forms part of the earth fault loop?
+    answers:
+      - The Earth return path
+      - text: The metallic return path
+        correct: true
+      - The load fed by the faulty circuit
+      - The neutral of the faulty circuit
+    hint: Look up the term in Part 2.
+    explanation: A TN system's loop returns through the **metallic return path**. The Earth return path belongs to TT and IT systems.
+    reference: "BS 7671 Part 2 (Definitions): Earth fault loop impedance"
+    find:
+      keys: [TN system, earth fault loop]
+      why: Part 2 lists what the loop is made of, under the impedance named after it.
+      not_here: "411"
+      not_here_why: Section 411 sets limits on the loop's impedance rather than listing its parts.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d5a195cb
+    question: In which wiring system do insulated conductors lie wholly within a sheath that acts as a PEN conductor?
+    answers:
+      - Busbar trunking system
+      - Prefabricated wiring system
+      - text: Earthed concentric wiring
+        correct: true
+      - Cable trunking system
+    hint: Look up the term in Part 2.
+    explanation: In **earthed concentric wiring** the surrounding conductor, such as a metal sheath, serves as the PEN conductor along the whole length.
+    reference: "BS 7671 Part 2 (Definitions): Earthed concentric wiring"
+    find:
+      keys: [wiring system, PEN conductor]
+      why: Part 2 defines the named kinds of wiring system.
+      not_here: "543"
+      not_here_why: Section 543 covers protective and PEN conductors, not the names of wiring systems.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1833dd0e
+    question: Which point are exposed-conductive-parts connected to when they are earthed?
+    answers:
+      - The neutral bar of the consumer unit
+      - The neutral point of the transformer
+      - The nearest extraneous-conductive-part
+      - text: The main earthing terminal
+        correct: true
+    hint: Look up the term in Part 2.
+    explanation: Earthing takes exposed metal parts to the installation's **main earthing terminal**.
+    reference: "BS 7671 Part 2 (Definitions): Earthing"
+    find:
+      keys: [exposed-conductive-parts, earthed]
+      why: Part 2 defines the term as a particular connection.
+      not_here: "54"
+      not_here_why: Chapter 54 says how earthing arrangements are chosen and installed, not what the word means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-737d8bc1
+    question: Which conductor runs from the main earthing terminal to the means of earthing?
+    answers:
+      - Circuit protective conductor
+      - Protective bonding conductor
+      - text: Earthing conductor
+        correct: true
+      - PEN conductor
+    hint: Look up the term in Part 2.
+    explanation: The **earthing conductor** links that terminal to an earth electrode or another means of earthing.
+    reference: "BS 7671 Part 2 (Definitions): Earthing conductor"
+    find:
+      keys: [main earthing terminal, means of earthing]
+      why: Part 2 defines each protective conductor by what it connects.
+      not_here: "542"
+      not_here_why: Section 542 sets requirements for this conductor rather than naming it from its connections.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4b7f0314
+    question: What does the term efficiency measures (EM) refer to?
+    answers:
+      - The amount of energy an installation loses in its wiring
+      - text: The level to which energy-saving measures are applied
+        correct: true
+      - The share of energy an installation produces for itself
+      - The ratio of output power to input power of equipment
+    hint: Look up the term in Part 2.
+    explanation: The term is about the **level of implementation** of measures that improve an installation's energy efficiency.
+    reference: "BS 7671 Part 2 (Definitions): Efficiency measures (EM)"
+    find:
+      keys: [efficiency measures]
+      why: Part 2 defines the term, which is about the energy efficiency of an installation.
+      not_here: "825"
+      not_here_why: Section 825 is about energy management systems, not the meaning of this term.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c3fe6afa
+    question: Electric shock is a dangerous effect of current passing through which of these?
+    answers:
+      - A person or a metal part
+      - A person or earthed metal
+      - A person or a live part
+      - text: A person or livestock
+        correct: true
+    hint: Look up the term in Part 2.
+    explanation: It is a physiological effect of current through **a human body or livestock**, so conductive parts do not come into it.
+    reference: "BS 7671 Part 2 (Definitions): Electric shock"
+    find:
+      keys: [Electric shock]
+      why: Part 2 defines the term, including who can suffer it.
+      not_here: "41"
+      not_here_why: Chapter 41 sets out the protection against it rather than saying what it is.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0616e2bc
+    question: For which use must a vehicle be mainly made to count as an electric vehicle (EV)?
+    answers:
+      - Use on construction sites
+      - Use inside industrial premises
+      - text: Use on public roads
+        correct: true
+      - Use on railway tracks
+    hint: Look up the term in Part 2.
+    explanation: An EV has to be made mainly for **public roads** and highways, and be driven by an electric motor on portable stored energy.
+    reference: "BS 7671 Part 2 (Definitions): Electric vehicle (EV)"
+    find:
+      keys: [electric vehicle]
+      why: Part 2 sets out what counts as an electric vehicle, followed by related charging terms.
+      not_here: "722"
+      not_here_why: Section 722 gives the requirements for supplying these vehicles, not the test of what counts as one.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9a1ef2bb
+    question: An electrical circuit for safety services is intended to be part of what?
+    answers:
+      - A standby electrical system
+      - text: A safety services supply system
+        correct: true
+      - An energy management system
+      - A functional extra-low voltage system
+    hint: Look up the term in Part 2.
+    explanation: Such a circuit is meant to form part of the **supply system** that serves safety services.
+    reference: "BS 7671 Part 2 (Definitions): Electrical circuit for safety services"
+    find:
+      keys: [circuit, safety services]
+      why: Part 2 defines the terms used for safety services, including this circuit.
+      not_here: "56"
+      not_here_why: Chapter 56 gives requirements for these supplies rather than the meaning of each term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ddd93f71
+    question: For what purpose is the equipment of an Electrical Energy Management System (EEMS) provided?
+    answers:
+      - Automatic disconnection
+      - Overvoltage protection
+      - Continuity of safety services
+      - text: Energy management
+        correct: true
+    hint: Look up the term in Part 2.
+    explanation: An EEMS is made up of equipment and devices in the installation whose purpose is **energy management**, not protection.
+    reference: "BS 7671 Part 2 (Definitions): Electrical Energy Management System (EEMS)"
+    find:
+      keys: [Electrical Energy Management System]
+      why: Part 2 defines the system and says what it is for.
+      not_here: "825"
+      not_here_why: Section 825 gives requirements for these systems, while the meaning of the term is with the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c74ef26c
+    question: What term covers any item used to generate, distribute or use electrical energy?
+    answers:
+      - Current-using equipment
+      - Electrical installation
+      - text: Electrical equipment
+        correct: true
+      - Switchgear
+    hint: Look up the term in Part 2.
+    explanation: "**Electrical equipment** is the widest of these, taking in items from machines and transformers to accessories and wiring systems."
+    reference: "BS 7671 Part 2 (Definitions): Electrical equipment (abbr: Equipment)"
+    find:
+      keys: [any item, electrical energy]
+      why: Part 2 defines the general terms for items and assemblies.
+      not_here: "51"
+      not_here_why: Chapter 51 gives common rules for choosing and fitting items rather than the general name for them.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c323f79c
+    question: What is an assembly of associated equipment, with coordinated characteristics for specific purposes, called?
+    answers:
+      - A system
+      - A wiring system
+      - text: An electrical installation
+        correct: true
+      - Current-using equipment
+    hint: Look up the term in Part 2.
+    explanation: An **electrical installation** is such an assembly. A wiring system covers cables or busbars with what secures or encloses them.
+    reference: "BS 7671 Part 2 (Definitions): Electrical installation (abbr: Installation)"
+    find:
+      keys: [assembly, coordinated characteristics]
+      why: Part 2 defines the general terms for items and assemblies.
+      not_here: "30"
+      not_here_why: Chapter 30 is about assessing an installation's characteristics, not about what the word means.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f7837def
+    question: What makes a source an electrical source for safety services?
+    answers:
+      - Being separate from the public supply network
+      - text: Being intended for use in a safety services supply system
+        correct: true
+      - Being able to start automatically within a set time
+      - Being able to run for a stated minimum duration
+    hint: Look up the term in Part 2.
+    explanation: What counts is the **intended use** of the source within a supply system for safety services, not its start-up time or duration.
+    reference: "BS 7671 Part 2 (Definitions): Electrical source for safety services"
+    find:
+      keys: [source, safety services]
+      why: Part 2 defines the terms used for safety services, including this source.
+      not_here: "56"
+      not_here_why: Chapter 56 says which sources may be used and how, not what makes one fit the term.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b4f09875
+    question: How far does an electrical supply system for safety services extend?
+    answers:
+      - From the source to the source's own output terminals
+      - From the source to the first distribution board
+      - text: From the source up to the terminals of the equipment
+        correct: true
+      - From the source to the internal parts of the equipment
+    hint: Read the note to this definition in Part 2.
+    explanation: The system takes in the source and the circuits, as far as the **equipment terminals**.
+    reference: "BS 7671 Part 2 (Definitions): Electrical supply system for safety services"
+    find:
+      keys: [supply system, safety services]
+      why: Part 2 defines the system, and its note says what the system takes in.
+      not_here: "351"
+      not_here_why: Section 351 is about assessing the need for safety services, not where such a system ends.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-60b831f0
+    question: When are earth electrodes electrically independent of one another?
+    answers:
+      - When no conductor of any kind runs between them above the ground
+      - text: When current in one does not much affect the others' potential
+        correct: true
+      - When each one has about the same resistance to Earth as the others
+      - When each one serves a different installation from the others
+    hint: Look up the term in Part 2.
+    explanation: They are far enough apart that the largest likely current in one has **no significant effect** on the potential of the others.
+    reference: "BS 7671 Part 2 (Definitions): Electrically independent earth electrodes"
+    find:
+      keys: [earth electrodes, electrically independent]
+      why: Part 2 defines the term, in terms of the effect one electrode has on another.
+      not_here: "542"
+      not_here_why: Section 542 deals with choosing and installing electrodes, not when they count as independent.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a7d92f17
+    question: How does an electrode water heater heat the water?
+    answers:
+      - By a sheathed element immersed in the water
+      - By a bare element that the water flows over
+      - text: By current passing between electrodes in the water
+        correct: true
+      - By induction from a coil around the tank
+    hint: Look up the term in Part 2.
+    explanation: Heating comes from **current between immersed electrodes** passing through the water, with no separate heating element.
+    reference: "BS 7671 Part 2 (Definitions): Electrode boiler (or electrode water heater)"
+    find:
+      keys: [electrode water heater]
+      why: Part 2 defines this equipment by the way it heats.
+      not_here: "554"
+      not_here_why: Section 554 gives requirements for fitting these heaters rather than saying how they work.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-90b98882
+    question: What sets a static convertor apart from other convertors?
+    answers:
+      - It has no connection to Earth
+      - It has no semiconductor parts
+      - text: It has no moving parts
+        correct: true
+      - It has no separate windings
+    hint: Look up the term in Part 2.
+    explanation: A static convertor has **no moving parts** and notably uses semiconductor rectifiers.
+    reference: "BS 7671 Part 2 (Definitions): Electronic convertor (static convertor)"
+    find:
+      keys: [static convertor]
+      why: Part 2 defines the term, also listed as an electronic convertor.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets, including some with convertors, not what the term means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ac1047a3
+    question: What is emergency switching that is meant to stop an operation called?
+    answers:
+      - Emergency switching off
+      - text: Emergency stopping
+        correct: true
+      - Functional switching
+      - Switching off for mechanical maintenance
+    hint: Look up the term in Part 2.
+    explanation: "**Emergency stopping** is emergency switching aimed at halting an operation. Emergency switching off removes electric power to deal with a hazard."
+    reference: "BS 7671 Part 2 (Definitions): Emergency stopping"
+    find:
+      keys: [emergency switching, stop an operation]
+      why: Part 2 defines the different kinds of switching by what each is meant to do.
+      not_here: "465"
+      not_here_why: Section 465 sets requirements for emergency switching rather than naming each form of it.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
