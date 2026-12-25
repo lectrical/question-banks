@@ -10051,7 +10051,7 @@ questions:
     tags: [voltage-disturbances-emc]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0627cf98
-    question: What is the maximum operating temperature, at the conductor, for thermoplastic cable insulation?
+    question: In the table of temperature limits for cable insulation, what is the highest conductor temperature for thermoplastic?
     answers:
       - text: 70 °C
         correct: true
@@ -10062,7 +10062,7 @@ questions:
     explanation: Thermoplastic insulation is limited to **70 °C** at the conductor. 90 °C is the thermosetting limit.
     reference: BS 7671 Table 52.1 (thermoplastic and thermosetting)
     find:
-      keys: [maximum operating temperature, thermoplastic cable insulation]
+      keys: [thermoplastic, highest conductor temperature]
       why: Chapter 52 covers wiring systems, and Section 523 tabulates the highest operating temperature for each type of cable insulation.
       not_here: "512"
       not_here_why: Section 512 is about the conditions equipment must suit, not how hot cable insulation may run under load.
@@ -10109,21 +10109,21 @@ questions:
     tags: [surge-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-aaf347b0
-    question: Which of these devices gives short-circuit protection but not overload protection?
+    question: Going by the guidance on device functions, what does a contactor provide on its own?
     answers:
-      - A type gG fuse
-      - text: A type aM fuse
+      - Overload protection only
+      - Overload and short-circuit protection
+      - text: Switching functions only
         correct: true
-      - A circuit-breaker
-      - An overload relay
+      - Short-circuit protection only
     hint: Look at the table of device functions in the annex to Section 536.
-    explanation: An aM fuse has **partial range breaking capacity**, so it protects against short circuit only. A gG fuse and a circuit-breaker do both, and an overload relay covers overload only.
+    explanation: A contactor is for **switching only**. It gives no protection, so other devices are needed for overload and short circuit.
     reference: BS 7671 Section 536, Annex A53, Table A53.1
     find:
-      keys: [short-circuit protection, overload protection]
+      keys: [device functions, contactor]
       why: Annex A53 in Section 536 is guidance on what devices do and how they are coordinated. It has a table of the functions of each device.
       not_here: "432"
-      not_here_why: Section 432 describes kinds of protective device by what they protect against, but does not tabulate these products and fuse types.
+      not_here_why: Section 432 is about devices that protect against overcurrent, not what a contactor does.
     difficulty: 2
     tags: [isolation-switching]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
@@ -10148,22 +10148,21 @@ questions:
     tags: [overcurrent-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0ed1b6ff
-    question: Which of these kinds of coordination affects safety due to continuity of service?
+    question: An overcurrent protective device gives back-up protection to a contactor. What does this kind of coordination affect?
     answers:
-      - text: Selectivity between an upstream and a downstream RCD
+      - Safety due to continuity of service
+      - Safety during inspection and testing
+      - Safety in evacuating the building
+      - text: Safety of the installation itself
         correct: true
-      - Combined short-circuit protection of two OCPDs
-      - Back-up protection between an OCPD and a contactor
-      - Overload protection between an OCPD and an RCCB
     hint: Look at the table of device coordination in the annex to Section 536.
-    explanation: "**Selectivity** affects safety due to continuity of service. Combined short-circuit, back-up and overload protection affect the safety of the installation itself."
+    explanation: Back-up protection affects the **safety of the installation**. Selectivity is the kind of coordination that affects continuity of service.
     reference: BS 7671 Section 536, Annex A53, Table A53.2
     find:
-      keys: [coordination, continuity of service]
+      keys: [coordination, back-up protection]
       why: Annex A53 in Section 536 is guidance on what devices do and how they are coordinated. Its coordination table shows which kind of safety each mode affects.
-      not_here: "36"
-      not_here_why: Chapter 36 asks for continuity of service to be assessed, but does not sort modes of device coordination.
-      index: Selectivity, between RCDs
+      not_here: "434"
+      not_here_why: Section 434 covers protection against fault current, not a comparison of what each kind of coordination is for.
     difficulty: 2
     tags: [overcurrent-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]

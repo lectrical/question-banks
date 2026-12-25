@@ -4889,7 +4889,7 @@ questions:
       - text: The fire resistance of the structure is not reduced
         correct: true
     hint: Look in Appendix 13, at the part on cables in escape routes.
-    explanation: Accessories are acceptable if **the fire resistance** of the structure is kept. Fire resisting pads fitted to the maker's guidance may be needed.
+    explanation: Accessories are acceptable if **the fire resistance** of the structure is kept. Fire resisting pads fitted to the maker's guidance may be needed. Section 422 also limits socket-outlets there to those for cleaning or maintenance.
     reference: BS 7671 Appendix 13 (1 accessories in protected escape routes)
     find:
       keys: [socket-outlet, protected escape route]
@@ -5230,7 +5230,7 @@ questions:
       - Both, connected in parallel
     hint: Look in Appendix 16, at the key to the figures showing how SPDs are connected.
     explanation: The figures show two possible earthing connections and call for **the shorter route** of the two. Where the connection ends does not decide it.
-    reference: BS 7671 Appendix 16 (TN and TT connection figures)
+    reference: BS 7671 Appendix 16 (Figures 16A2 to 16A4)
     find:
       keys: [SPD, TT system, earthed]
       why: Appendix 16 has the connection figures for SPDs in each type of system, with a key to the numbered parts.
