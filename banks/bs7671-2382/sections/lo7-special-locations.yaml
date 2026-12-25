@@ -2113,3 +2113,241 @@ questions:
     difficulty: 1
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3500742d
+    question: To which of these do the particular requirements for marinas apply?
+    answers:
+      - The internal wiring of a houseboat in a marina
+      - The internal wiring of a yacht berthed in a marina
+      - text: A circuit meant to supply a houseboat in a marina
+        correct: true
+      - A houseboat supply taken straight from the public network
+    hint: Look at the scope of the Part 7 section for marinas.
+    explanation: They cover **circuits that feed** pleasure craft or houseboats. The wiring inside the vessels, and houseboats connected directly to the public network, are outside them.
+    reference: BS 7671 Reg 709.1
+    find:
+      keys: [particular requirements, marinas]
+      why: Section 709 covers marinas, and it opens by saying which circuits it is concerned with.
+      not_here: "708"
+      not_here_why: Section 708 deals with caravan and camping parks, not places where boats are berthed.
+      index: Marinas and similar locations, application, scope of
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cdfccda7
+    question: Which nominal AC voltages must be used for the supply to pleasure craft in a marina?
+    answers:
+      - 110 V single-phase or 400 V three-phase
+      - text: 230 V single-phase or 400 V three-phase
+        correct: true
+      - 230 V single-phase or 415 V three-phase
+      - 240 V single-phase or 415 V three-phase
+    hint: Look at what the Part 7 section for marinas says about supplies.
+    explanation: The installation supplying pleasure craft or houseboats uses **230 V single-phase or 400 V three-phase**.
+    reference: BS 7671 Reg 709.313.1.2
+    find:
+      keys: [nominal, pleasure craft, marina]
+      why: Section 709 covers marinas and states the voltages for the supply to craft berthed there.
+      not_here: "708"
+      not_here_why: Section 708 deals with caravan and camping parks, not places where boats are berthed.
+      index: Marinas and similar locations, supplies, nominal voltage for
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-59bd1d62
+    question: Which of these measures for basic protection must not be used in a marina?
+    answers:
+      - Insulation of live parts
+      - Barriers
+      - Enclosures
+      - text: Placing out of reach
+        correct: true
+    hint: Look at the shock protection rules in the Part 7 section for marinas.
+    explanation: In marinas, **obstacles and placing out of reach** are not permitted. Insulation, barriers and enclosures are not ruled out.
+    reference: BS 7671 Reg 709.410.3.5
+    find:
+      keys: [basic protection, marina]
+      why: Section 709 covers marinas and says which protective measures are ruled out there.
+      not_here: "417"
+      not_here_why: Section 417 describes obstacles and placing out of reach in general, not which special locations rule them out.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-233195ee
+    question: Which of these protective measures is ruled out in a marina?
+    answers:
+      - text: Earth-free local equipotential bonding
+        correct: true
+      - Automatic disconnection of supply
+      - Double or reinforced insulation
+      - Electrical separation for one item of equipment
+    hint: Look at the shock protection rules in the Part 7 section for marinas.
+    explanation: A marina must not use a non-conducting location or **earth-free local equipotential bonding**.
+    reference: BS 7671 Reg 709.410.3.6
+    find:
+      keys: [protective measures, marina]
+      why: Section 709 covers marinas and lists the shock protection measures that may not be used there.
+      not_here: "418"
+      not_here_why: Section 418 describes measures for supervised installations, not which of them a marina may use.
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-520de0c1
+    question: A marina is fed from a PME supply. To which of these must the PME earthing facility not be connected?
+    answers:
+      - The metalwork of a permanent workshop
+      - The earthing terminal of the harbour office
+      - text: The metalwork of a moored boat
+        correct: true
+      - The protective conductors of a clubhouse
+    hint: Look at what the Part 7 section for marinas says about TN systems.
+    explanation: The ESQCR do not allow PME earthing to be joined to **any metal parts of a boat**. Elsewhere, for instance in permanent buildings, it may still provide the earth.
+    reference: BS 7671 Reg 709.411.4
+    find:
+      keys: [marina, PME]
+      why: Section 709 covers marinas and has a rule on TN systems that says where PME earthing may not go.
+      not_here: "708"
+      not_here_why: Section 708 deals with caravan and camping parks, not places where boats are berthed.
+      index: Protective multiple earthing (PME), marinas
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a27d0d2c
+    question: Besides water and contact with Earth potential, what increases the risk of electric shock in a marina?
+    answers:
+      - text: Reduced body resistance
+        correct: true
+      - Restricted body movement
+      - Stored electrostatic charge
+      - Exposed metal enclosures
+    hint: Look at the introduction to external influences in the Part 7 section for marinas.
+    explanation: The three causes given are water, **reduced body resistance** and contact of the body with Earth potential.
+    reference: BS 7671 Reg 709.512.2
+    find:
+      keys: [electric shock, marina]
+      why: Section 709 covers marinas and its part on external influences names the hazards that need particular attention.
+      not_here: "708"
+      not_here_why: Section 708 deals with caravan and camping parks, not places where boats are berthed.
+      index: Body resistance, reduced, marinas
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ba41de58
+    question: What degree of protection must equipment on a marina pontoon have where it is exposed to water waves?
+    answers:
+      - IPX4
+      - IPX5
+      - text: IPX6
+        correct: true
+      - IPX7
+    hint: Look at the external influences in the Part 7 section for marinas.
+    explanation: Water waves (AD6) call for **IPX6**. IPX4 is for splashes and IPX5 for water jets.
+    reference: BS 7671 Reg 709.512.2.1.1
+    find:
+      keys: [pontoon, water waves]
+      why: Section 709 covers marinas and gives the degrees of protection against water for equipment on jetties and pontoons.
+      not_here: "708"
+      not_here_why: Section 708 deals with caravan and camping parks, not places where boats are berthed.
+      index: Degree of protection (IP), marinas
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-911d95cb
+    question: What is the minimum degree of protection against small objects for equipment installed on a marina jetty?
+    answers:
+      - IP2X
+      - text: IP3X
+        correct: true
+      - IP4X
+      - IP5X
+    hint: Look at the rule on solid foreign bodies in the Part 7 section for marinas.
+    explanation: Equipment there needs at least **IP3X** to keep out small objects (AE2).
+    reference: BS 7671 Reg 709.512.2.1.2
+    find:
+      keys: [small objects, marina jetty]
+      why: Section 709 covers marinas and has its own rule on solid foreign bodies for equipment there.
+      not_here: "708"
+      not_here_why: Section 708 deals with caravan and camping parks, not places where boats are berthed.
+      index: Degree of protection (IP), marinas
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f297f320
+    question: Which class of corrosive or polluting substances applies to equipment on a marina pontoon where hydrocarbons are present?
+    answers:
+      - AF1
+      - AF2
+      - text: AF3
+        correct: true
+      - AF4
+    hint: Look at the external influences in the Part 7 section for marinas.
+    explanation: Equipment there must suit atmospheric corrosive substances (AF2), but where there are hydrocarbons **AF3** applies.
+    reference: BS 7671 Reg 709.512.2.1.3
+    find:
+      keys: [marina pontoon, hydrocarbons]
+      why: Section 709 covers marinas and says which corrosion class its equipment must suit.
+      not_here: "708"
+      not_here_why: Section 708 deals with caravan and camping parks, not places where boats are berthed.
+      index: Marinas and similar locations, external influences
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b7f270e8
+    question: Impact protection for equipment on a jetty is to rely on the equipment's own rating. What is the minimum rating?
+    answers:
+      - IK05
+      - IK07
+      - IK10
+      - text: IK08
+        correct: true
+    hint: Look at the rule on impact in the Part 7 section for marinas.
+    explanation: Equipment relied on for this needs at least **IK08**. A safe position or added mechanical protection are the other ways.
+    reference: BS 7671 Reg 709.512.2.1.4
+    find:
+      keys: [impact protection, jetty]
+      why: Section 709 covers marinas and sets out how equipment on a jetty is protected against mechanical damage.
+      not_here: "708"
+      not_here_why: Section 708 deals with caravan and camping parks, not places where boats are berthed.
+      index: Marinas, selection of equipment
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-23db6b8f
+    question: Which of these is a suitable wiring system for a distribution circuit in a marina?
+    answers:
+      - Bare overhead conductors on insulators
+      - text: Armoured cable with a thermoplastic serving
+        correct: true
+      - Non-sheathed cables in cable trunking
+      - Cable hung from a support wire along a pontoon
+    hint: Look at the types of wiring system in the Part 7 section for marinas.
+    explanation: "**Armoured cables** with a thermoplastic or elastomeric serving are listed as suitable. Overhead conductors must be insulated, and the other two are not allowed on jetties or pontoons."
+    reference: BS 7671 Reg 709.521.1.4
+    find:
+      keys: [wiring system, distribution circuit, marina]
+      why: Section 709 covers marinas and lists the wiring systems suited to its distribution circuits.
+      not_here: "708"
+      not_here_why: Section 708 deals with caravan and camping parks, not places where boats are berthed.
+      index: Marinas and similar locations, wiring systems, distribution circuits
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-95d16bd4
+    question: Which of these wiring systems must not be used on or above a marina pontoon?
+    answers:
+      - text: Mineral insulated cable
+        correct: true
+      - Armoured cable with an elastomeric serving
+      - Sheathed copper cable in conduit
+      - Sheathed copper cable on a cable tray
+    hint: Look at the types of wiring system in the Part 7 section for marinas.
+    explanation: "**Mineral insulated cables** are barred from pontoons, jetties and similar structures, although with a PVC covering they are listed for distribution circuits."
+    reference: BS 7671 Reg 709.521.1.5
+    find:
+      keys: [wiring systems, marina pontoon]
+      why: Section 709 covers marinas and names the wiring systems that are barred from jetties and pontoons.
+      not_here: "708"
+      not_here_why: Section 708 deals with caravan and camping parks, not places where boats are berthed.
+      index: Marinas and similar locations, wiring systems, not on or above jetties, etc
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
