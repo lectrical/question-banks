@@ -7645,3 +7645,443 @@ questions:
     difficulty: 2
     tags: [other-equipment]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9e5758a5
+    question: Where must an earthed auxiliary circuit supplied through a transformer be connected to earth?
+    answers:
+      - text: At one point on the secondary side, close to the transformer
+        correct: true
+      - At one point on the secondary side, close to the furthest load
+      - At both ends of the circuit on the secondary side
+      - At one point on the primary side, close to the transformer
+    hint: Look at the requirements for auxiliary circuits with or without a connection to earth.
+    explanation: There is a single earth connection, on the **secondary side** near the transformer. It must be easy to reach and able to be disconnected so that insulation can be measured.
+    reference: BS 7671 Reg 557.3.4.2
+    find:
+      keys: [earthed auxiliary circuit, transformer]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including how they are earthed.
+      not_here: "542"
+      not_here_why: Section 542 deals with the earthing arrangement of the installation, not where a control circuit is earthed.
+      index: Auxiliary circuits, control
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dc792fc2
+    question: An auxiliary circuit, not SELV or PELV, is run unearthed from a transformer. What must be installed on the secondary side?
+    answers:
+      - A residual current monitor
+      - text: An insulation monitoring device
+        correct: true
+      - A residual current device
+      - An arc fault detection device
+    hint: Look at the requirements for auxiliary circuits with or without a connection to earth.
+    explanation: An unearthed circuit of this kind needs an **insulation monitoring device**. A risk assessment should help decide whether it raises an alarm or reports to a monitoring system.
+    reference: BS 7671 Reg 557.3.4.3
+    find:
+      keys: [auxiliary circuit, unearthed, transformer]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including those run without an earth connection.
+      not_here: "538"
+      not_here_why: Section 538 describes monitoring devices and how to fit them, not which control circuits must have one.
+      index: Unearthed auxiliary circuit
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b4041b25
+    question: When the effects of voltage drop on the equipment of an auxiliary circuit are considered, which currents must be included?
+    answers:
+      - Short-circuit and earth fault currents
+      - Leakage and protective conductor currents
+      - text: Inrush and starting currents
+        correct: true
+      - Harmonic and neutral currents
+    hint: Look at the general requirements for the power supplies of auxiliary circuits.
+    explanation: Voltage drop has to allow for **inrush and starting currents**. A motor starting on the main circuit can pull the control voltage below what the switchgear needs to operate.
+    reference: BS 7671 Reg 557.3.5.1
+    find:
+      keys: [voltage drop, auxiliary circuit]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including what their power supplies must be able to cope with.
+      not_here: "525"
+      not_here_why: Section 525 sets voltage drop limits for consumers' installations in general, not the behaviour of control equipment.
+      index: Auxiliary circuits, general
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a4ad15cf
+    question: Auxiliary circuits are fed from a standby supply or a generating set. What must be taken into account?
+    answers:
+      - The direction of phase rotation
+      - The level of harmonic voltages
+      - The capacitance of the cables
+      - text: The variation in frequency
+        correct: true
+    hint: Look at the requirements for the power supplies of auxiliary circuits.
+    explanation: With a standby supply or generating set feeding the control circuits, **frequency variation** has to be allowed for.
+    reference: BS 7671 Reg 557.3.5.2
+    find:
+      keys: [auxiliary circuits, standby supply, generating set]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including the sources that feed them.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets themselves, not what a control circuit fed by one must allow for.
+      index: Auxiliary circuits, requirements for
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f71c3476
+    question: What should the nominal voltage of an AC control circuit with a frequency of 60 Hz preferably not exceed?
+    answers:
+      - 230 V
+      - 250 V
+      - text: 277 V
+        correct: true
+      - 400 V
+    hint: Look at the requirements for the power supplies of auxiliary circuits.
+    explanation: The preferred limit at 60 Hz is **277 V**, allowing for voltage tolerances. The 230 V figure is the one for 50 Hz circuits.
+    reference: BS 7671 Reg 557.3.5.3
+    find:
+      keys: [nominal voltage, control circuit]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including the voltages preferred for control circuits.
+      not_here: "46"
+      not_here_why: Chapter 46 says where switching for control is needed, not what voltage a control circuit should use.
+      index: Control circuits
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b4a697bd
+    question: What should the nominal voltage of a DC control circuit supplied by a power system preferably not exceed?
+    answers:
+      - 120 V
+      - text: 220 V
+        correct: true
+      - 230 V
+      - 277 V
+    hint: Look at the DC supply requirements for auxiliary circuits.
+    explanation: For a DC control circuit fed from a power system the preferred limit is **220 V**. The 230 V and 277 V figures belong to AC circuits.
+    reference: BS 7671 Reg 557.3.5.4.1
+    find:
+      keys: [DC control circuit, power system]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including the DC supplies that feed them.
+      not_here: "414"
+      not_here_why: Section 414 sets the voltage limits of SELV and PELV as a protective measure, not a preferred voltage for control circuits.
+      index: Control circuits
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3463736c
+    question: Batteries supply an auxiliary circuit that is not designed to compensate for changes in voltage. What must voltage fluctuation from charging or discharging stay within?
+    answers:
+      - text: The voltage tolerances given in BS EN 60038
+        correct: true
+      - A limit of 3 % of the nominal battery voltage
+      - A limit of 5 % of the nominal battery voltage
+      - The voltage drop limits for lighting circuits
+    hint: Look at the DC supply requirements for auxiliary circuits.
+    explanation: The swing must not go beyond the **tolerances in BS EN 60038**, unless the circuit is specially designed to make up for it.
+    reference: BS 7671 Reg 557.3.5.4.2
+    find:
+      keys: [Batteries, auxiliary circuit]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including those supplied by batteries.
+      not_here: "525"
+      not_here_why: Section 525 is about voltage drop along conductors, not the rise and fall of a battery as it charges and discharges.
+      index: Auxiliary circuits, requirements for
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d7b07cf5
+    question: In an auxiliary circuit, when can the transformer do without a protective device on its secondary side?
+    answers:
+      - When the primary device is rated for the full load of the transformer
+      - When the auxiliary circuit is unearthed on the secondary side
+      - text: When the primary device also protects against a secondary short circuit
+        correct: true
+      - When the secondary conductors are longer than those on the primary
+    hint: Look at the protective measures for the wiring of auxiliary circuits.
+    explanation: The secondary device can be left out if the **primary side device** has been chosen so that it also deals with a short circuit on the secondary side. A rating that suits the load does not show this.
+    reference: BS 7671 Reg 557.3.6.1
+    find:
+      keys: [auxiliary circuit, transformer, secondary side]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including how their wiring is protected.
+      not_here: "434"
+      not_here_why: Section 434 gives the general rules on fault current protection, not this arrangement for a control transformer.
+      index: Control circuits, design, arrangement and protection of
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-98a2d952
+    question: How must the switching contacts of switching devices in an auxiliary circuit be protected against short-circuit damage?
+    answers:
+      - By a device rated the same as that of the main circuit
+      - text: In line with what the manufacturer instructs
+        correct: true
+      - By a device in the conductor connected directly to earth
+      - By a device that also provides overload protection
+    hint: Look at the protective measures for auxiliary circuits.
+    explanation: The contacts are protected as the **manufacturer's instructions** say. A device sized for the main circuit could be far too large for them.
+    reference: BS 7671 Reg 557.3.6.2
+    find:
+      keys: [switching contacts, auxiliary circuit, short-circuit]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including protecting the contacts that switch them.
+      not_here: "536"
+      not_here_why: Section 536 covers co-ordination between protective and switching devices in general, not contacts in control circuits.
+      index: Auxiliary circuits, requirements for
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7a9ca47b
+    question: What is the minimum cross-sectional area of a single-core copper conductor used in a control circuit?
+    answers:
+      - 0.1 mm²
+      - text: 0.5 mm²
+        correct: true
+      - 0.75 mm²
+      - 1.0 mm²
+    hint: Look at the table of minimum conductor sizes for auxiliary circuits.
+    explanation: For mechanical strength a single-core conductor in a control circuit is at least **0.5 mm²**, whether solid or stranded. The 0.1 mm² figure is for multicore cable.
+    reference: BS 7671 Reg 557.4.1
+    find:
+      keys: [single-core, control circuit]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including the smallest conductors allowed for them.
+      not_here: "524"
+      not_here_why: Section 524 gives the general conductor sizes, while control circuits have their own table with the auxiliary circuit rules.
+      index: Auxiliary circuits, conductor cross-sectional area for
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2b6be429
+    question: In a circuit for direct measurement, a fault current protective device could cause danger by operating. What must its operation also do?
+    answers:
+      - Give an audible and visual alarm
+      - Disconnect the measuring instrument
+      - text: Disconnect the main circuit
+        correct: true
+      - Earth the measuring conductors
+    hint: Look at the requirements for auxiliary circuits used for measurement.
+    explanation: If the device working could leave a hazard, it must also **disconnect the main circuit**. An alarm alone would leave the main circuit running without its measurement.
+    reference: BS 7671 Reg 557.5.2
+    find:
+      keys: [direct measurement, protective device]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including circuits that measure directly from the main circuit.
+      not_here: "434"
+      not_here_why: Section 434 covers the fault current device in general, not what else must happen when it is in a measuring circuit.
+      index: Auxiliary circuits, for measurement
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8c9deb6f
+    question: A current transformer links a measuring device to the main circuit. Which of these is not allowed on its secondary winding?
+    answers:
+      - A terminal for making temporary measurements
+      - text: A protective device that breaks the circuit
+        correct: true
+      - A conductor insulated for the highest voltage of live parts
+      - An earth connection needed to take the measurement
+    hint: Look at the requirements for measuring circuits supplied through a transformer.
+    explanation: No **protective device that interrupts the circuit** goes on the secondary side. Terminals for temporary measurements are required, and earthing is allowed where the measurement cannot be made without it.
+    reference: BS 7671 Reg 557.5.3.1
+    find:
+      keys: [current transformer, measuring device]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including measurement through a current transformer.
+      not_here: "538"
+      not_here_why: Section 538 deals with insulation and current monitoring devices, not how a measuring current transformer is wired.
+      index: Auxiliary circuits, for measurement
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2b993225
+    question: What must protect the secondary side of a voltage transformer used in a measuring circuit?
+    answers:
+      - An overload protective device
+      - A residual current device
+      - A surge protective device
+      - text: A short-circuit protective device
+        correct: true
+    hint: Look at the requirements for measuring circuits supplied through a transformer.
+    explanation: A voltage transformer needs **short-circuit protection** on its secondary side. This differs from a current transformer, where an interrupting protective device is not allowed.
+    reference: BS 7671 Reg 557.5.3.2
+    find:
+      keys: [voltage transformer, measuring circuit]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including measurement through a voltage transformer.
+      not_here: "555"
+      not_here_why: Section 555 covers transformers used in the installation, not those that feed measuring circuits.
+      index: Auxiliary circuits, for measurement
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d78861ac
+    question: Loss of voltage could stop an auxiliary circuit doing its job. What must be provided?
+    answers:
+      - A way of disconnecting the main circuit
+      - text: A way of keeping the circuit operating
+        correct: true
+      - A way of earthing the control conductors
+      - A way of isolating the auxiliary supply
+    hint: Look at the functional considerations for auxiliary circuits.
+    explanation: Where voltage dips, rises or fluctuations could stop it working, means of **securing its continued operation** must be provided.
+    reference: BS 7671 Reg 557.6.1
+    find:
+      keys: [Loss of voltage, auxiliary circuit]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including what keeps them working.
+      not_here: "445"
+      not_here_why: Section 445 is about protecting people and equipment when voltage falls or returns, not keeping a control circuit working.
+      index: Auxiliary circuits, functional considerations
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-377bc520
+    question: Which arrangement is recommended for an extensive auxiliary circuit, where cable characteristics can affect operation?
+    answers:
+      - An AC power supply or a ring system
+      - An unearthed supply or a radial system
+      - text: A DC power supply or a bus system
+        correct: true
+      - A separated supply or a star system
+    hint: Look at the functional considerations for auxiliary circuits, on signals and cables.
+    explanation: Long control circuits are better on a **DC supply or a bus system**, since cable impedance and capacitance can upset their operation.
+    reference: BS 7671 Reg 557.6.2
+    find:
+      keys: [extensive auxiliary circuit, cable characteristics]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including how cable length affects signals.
+      not_here: "525"
+      not_here_why: Section 525 limits voltage drop but does not recommend how to supply a long control circuit.
+      index: Auxiliary circuits, functional considerations
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7720794d
+    question: Non-metallic-sheathed cables are used so an auxiliary circuit is inherently short-circuit and earth fault proof. What rated voltage Uo/U do they need at least for this arrangement?
+    answers:
+      - 300/500 V
+      - 450/750 V
+      - text: 0.6/1 kV
+        correct: true
+      - 1.9/3.3 kV
+    hint: Look at the measures for avoiding loss of function in auxiliary circuits.
+    explanation: One listed arrangement uses non-metallic-sheathed cables rated at least **0.6/1 kV**. A 450/750 V rating falls short of it.
+    reference: BS 7671 Reg 557.6.3
+    find:
+      keys: [auxiliary circuit, short-circuit and earth fault proof]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including wiring arranged so that faults are unlikely.
+      not_here: "521"
+      not_here_why: Section 521 covers kinds of wiring system in general, not what makes control wiring proof against faults.
+      index: Auxiliary circuits, functional considerations
+    difficulty: 3
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-39a8c25b
+    question: An auxiliary circuit has a current-limiting signal output, and a hazard could arise. Within what time must the signal circuit be disconnected when the limiting operates?
+    answers:
+      - 0.4 s
+      - 1 s
+      - text: 5 s
+        correct: true
+      - 10 s
+    hint: Look at the functional considerations for auxiliary circuits, on signal outputs.
+    explanation: The signal circuit is disconnected within **5 s**, and special cases may need it sooner. It may be left connected only where a hazard is not likely.
+    reference: BS 7671 Reg 557.6.4
+    find:
+      keys: [auxiliary circuit, current-limiting signal output]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including outputs that limit their own current.
+      not_here: "411"
+      not_here_why: Section 411 gives disconnection times for protection against electric shock, not for a limited signal output.
+      index: Auxiliary circuits, functional considerations
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a6d75d2a
+    question: In an earthed auxiliary circuit with no direct connection to the main circuit, to which conductor are actuators such as contactor coils generally connected?
+    answers:
+      - text: The earthed common conductor
+        correct: true
+      - The switched conductor
+      - The circuit protective conductor
+      - The unearthed supply conductor
+    hint: Look at how actuators are connected in auxiliary circuits.
+    explanation: Actuators connect to the **earthed common conductor**, with switching in the other leg. Some protective relay contacts are allowed as an exception.
+    reference: BS 7671 Reg 557.6.5.1
+    find:
+      keys: [earthed auxiliary circuit, actuators]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including how relays, contactors and signal lamps are connected.
+      not_here: "537"
+      not_here_why: Section 537 deals with devices for isolation and switching, not how coils are wired into a control circuit.
+      index: Auxiliary circuits, functional considerations
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dfb8445e
+    question: An auxiliary circuit is supplied between two line conductors of the main circuit. What kind of switching contacts must be used?
+    answers:
+      - Single-pole contacts
+      - text: Two-pole contacts
+        correct: true
+      - Three-pole contacts
+      - Four-pole contacts
+    hint: Look at auxiliary circuits that connect directly to the main circuit.
+    explanation: With the supply taken between two lines, both are live, so **two-pole** switching is required.
+    reference: BS 7671 Reg 557.6.5.2
+    find:
+      keys: [auxiliary circuit, two line conductors, switching contacts]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including those connected straight to the main circuit.
+      not_here: "537"
+      not_here_why: Section 537 covers isolating and switching devices generally, not the number of poles for a control contact.
+      index: Auxiliary circuits, functional considerations
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d87b2999
+    question: When may several plug-in connections in an auxiliary circuit be interchangeable with one another?
+    answers:
+      - When the connectors are secured against coming apart unintentionally
+      - When an instructed person is the one who makes the connections
+      - When the circuit is supplied by a source separate from the mains
+      - text: When a mix-up cannot cause damage, fire, shock or injury
+        correct: true
+    hint: Look at the requirements for plug-in connections in auxiliary circuits.
+    explanation: Interchangeability is allowed only if swapping the plugs brings **no mechanical damage or risk** of fire, shock or injury. Securing connectors is a separate requirement that applies anyway.
+    reference: BS 7671 Reg 557.6.6
+    find:
+      keys: [plug-in connections, auxiliary circuit, interchangeable]
+      why: Section 557 covers auxiliary circuits, such as those for control and measurement, including the plugs and sockets used within them.
+      not_here: "553"
+      not_here_why: Section 553 covers plugs and socket-outlets for supplying equipment, not connectors that carry control signals.
+      index: Auxiliary circuits, functional considerations
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2ef7fe7f
+    question: Which of these falls outside the general requirements for luminaires and lighting installations?
+    answers:
+      - Track lighting fixed to a wall
+      - Luminaires recessed into a ceiling
+      - text: Temporary festoon lighting
+        correct: true
+      - Pendant luminaires in a dwelling
+    hint: Look at the scope of the section on luminaires and lighting installations.
+    explanation: "**Temporary festoon lighting** is excluded, along with certain high voltage signs and discharge tube installations. The others are parts of a fixed installation."
+    reference: BS 7671 Reg 559.1
+    find:
+      keys: [luminaires, lighting installations]
+      why: Section 559 covers luminaires and lighting installations, and opens by saying what it leaves out.
+      not_here: "714"
+      not_here_why: Section 714 adds rules for outdoor lighting but does not set what the general lighting requirements leave out.
+      index: Lighting installations, temporary festoon, excluded
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-52bee927
+    question: Besides meeting its product standard, what must be taken into account when a luminaire is selected and erected?
+    answers:
+      - The distributor's conditions
+      - text: The manufacturer's instructions
+        correct: true
+      - The lamp supplier's catalogue
+      - The user's maintenance records
+    hint: Look at the general requirements for luminaires.
+    explanation: Each luminaire must meet its standard, and its selection and erection must follow what the **manufacturer's instructions** say.
+    reference: BS 7671 Reg 559.3.1
+    find:
+      keys: [luminaire, selected and erected]
+      why: Section 559 covers luminaires, starting with the general requirements each one must meet.
+      not_here: "511"
+      not_here_why: Section 511 is about equipment meeting standards in general, while luminaires have their own requirement.
+      index: Luminaires, general requirements
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
