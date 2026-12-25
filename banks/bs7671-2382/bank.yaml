@@ -81,7 +81,7 @@ topics:
     title: Voltage disturbances and electromagnetic influences
     weight: 1
   - id: other-appendix-tables
-    title: Other appendix tables
+    title: Other appendices
     weight: 1
 book:
   - id: "1"
