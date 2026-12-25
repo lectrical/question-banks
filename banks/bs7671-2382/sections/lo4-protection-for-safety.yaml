@@ -3983,13 +3983,13 @@ questions:
   - id: q-ac6f5798
     question: Protection against switching overvoltages shall be considered for which of these?
     answers:
-      - Resistive heating elements
+      - Small resistive heaters
       - text: Motors
         correct: true
       - Incandescent lamps
       - Isolating switches
     hint: Look at Regulation 443.4.2.
-    explanation: Switching overvoltages come from equipment that is inductive or capacitive in nature, for example **motors**, transformers and capacitor banks. Resistive loads do not give the same effect.
+    explanation: Switching overvoltages come from equipment that is inductive or capacitive in nature, for example **motors**, transformers and capacitor banks. Storage units and high current loads are also named.
     reference: BS 7671 Reg 443.4.2
     find:
       keys: [switching overvoltages]
@@ -4043,7 +4043,7 @@ questions:
   - id: q-9504cf74
     question: Which of these makes the effects of electromagnetic disturbances potentially more severe?
     answers:
-      - text: Large metal loops
+      - text: Large metal loops in the installation
         correct: true
       - Cables of large cross-sectional area
       - Power and data cables run in separate routes
@@ -4114,8 +4114,8 @@ questions:
     find:
       keys: [conductor, banned, origin]
       why: Section 444 deals with electromagnetic disturbances, and its rules for TN systems limit which conductor arrangements may be used within an installation.
-      not_here: "543"
-      not_here_why: Section 543 is about protective conductor types and sizes; this ban is given among the measures against disturbances.
+      not_here: "312"
+      not_here_why: Section 312 shows how the earthing arrangements are made up, including where a PEN conductor appears, rather than banning one.
       index: Electromagnetic disturbances, measures against, TN system
     difficulty: 1
     tags: [voltage-disturbances-emc]
@@ -4129,13 +4129,13 @@ questions:
       - A bypass bonding conductor
       - An isolating transformer
     hint: Look at Regulation 444.4.3.2 and Figure 44.5.
-    explanation: Downstream of the origin the neutral and protective conductors are kept **separate**, so neutral current cannot return through the structure. A bypass conductor and an isolating transformer belong to the TT arrangements in 444.4.4.
+    explanation: Downstream of the origin the neutral and protective conductors are kept **separate**, so neutral current cannot return through the structure. A bypass conductor or an isolating transformer is a different measure and does not replace this separation.
     reference: BS 7671 Reg 444.4.3.2
     find:
       keys: [TN-C-S installation, neutral currents, bonded structure]
       why: Section 444 deals with electromagnetic disturbances, including how TN installations are arranged to keep stray currents out of the structure.
-      not_here: "543"
-      not_here_why: Section 543 is about protective and combined conductors themselves, not avoiding disturbance from currents in the structure.
+      not_here: "312"
+      not_here_why: Section 312 shows how TN-C-S and the other arrangements are made up, not how to keep neutral current out of the structure.
       index: Electromagnetic disturbances, measures against, TN system
     difficulty: 2
     tags: [voltage-disturbances-emc]
@@ -4161,7 +4161,7 @@ questions:
     tags: [voltage-disturbances-emc]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8d34a6f6
-    question: What is the minimum cross-sectional area of copper for a bypass bonding conductor used with screened signal cables common to several buildings in a TT system?
+    question: What is the minimum cross-sectional area of copper for a bypass bonding conductor used with screened signal cables common to several buildings in a TT system, where no building's supply live conductors exceed 35 mm²?
     answers:
       - 10 mm²
       - 25 mm²
@@ -4271,8 +4271,8 @@ questions:
     find:
       keys: [functional earthing conductors, single building]
       why: Section 444 deals with electromagnetic disturbances, including how earthing and bonding are joined up within and between buildings.
-      not_here: "542"
-      not_here_why: Section 542 covers earthing arrangements generally; this question's wording follows the measures against disturbances.
+      not_here: "544"
+      not_here_why: Section 544 is about protective bonding conductors, not where all the earthing conductors are brought together.
       index: Electromagnetic disturbances, measures against, earthing and equipotential bonding
     difficulty: 1
     tags: [voltage-disturbances-emc]
@@ -4301,12 +4301,12 @@ questions:
     question: What must be done when the screens of signal or data cables are earthed?
     answers:
       - Insulate the screens from the bonding network
-      - Earth the screens at one end only
+      - Earth each screen at one end and leave the other open
       - text: Restrict power-system fault current in the screens
         correct: true
       - Use screens of at least 16 mm²
     hint: Look at the list in Regulation 444.5.2.
-    explanation: Care is needed to **limit fault current from the power system flowing through screens and cores** of signal or data cables. Screens of cables are normally bonded to the common bonding network unless safety requires otherwise.
+    explanation: Care is needed to **limit fault current** from the power system flowing through screens and cores of signal or data cables. Screens of cables are normally bonded to the common bonding network unless safety requires otherwise.
     reference: BS 7671 Reg 444.5.2
     find:
       keys: [screens, data cables]
@@ -4344,7 +4344,7 @@ questions:
         correct: true
       - Cable sheaths of extra-low voltage lighting
       - Exposed-conductive-parts of Class II equipment
-      - Metal pipes of an unrelated plumbing system
+      - The signal cores of data transmission cables
     hint: Look at the list in Regulation 444.5.3.1.
     explanation: The list includes metallic containment, screens and armouring of data cables, the earthed pole of DC supplies to ICT equipment, functional earthing conductors (including those of **antenna systems**) and protective conductors.
     reference: BS 7671 Reg 444.5.3.1
@@ -4440,13 +4440,13 @@ questions:
   - id: q-8438f39d
     question: Where damage from a drop in voltage is unlikely to cause danger, which action is acceptable?
     answers:
-      - Fit an overvoltage protective device
-      - Ignore the possibility of damage
-      - Install a residual current device
+      - Fit an overvoltage protective device to each item that could be damaged
+      - Record that no action is needed, without asking the person responsible
+      - Provide a residual current device on each circuit supplying such items
       - text: Verify with the responsible person that the damage is an acceptable risk
         correct: true
     hint: Look at Regulation 445.1.1.
-    explanation: Either precautions against the damage are provided, or it is verified, **in consultation with the person responsible for the installation**, that the damage is an acceptable risk.
+    explanation: Either precautions against the damage are provided, or it is verified, in consultation with the person responsible for the installation, that the damage is an **acceptable risk**.
     reference: BS 7671 Reg 445.1.1
     find:
       keys: [drop in voltage]
@@ -4460,11 +4460,11 @@ questions:
   - id: q-0b8ec76d
     question: When may a time delay be incorporated in an undervoltage protective device?
     answers:
-      - When the equipment is a motor
+      - When the protected equipment is driven by a motor
       - text: When a brief loss of voltage is safe for the equipment
         correct: true
-      - When the supply is TT
-      - When the device is a contactor
+      - When the installation forms part of a TT system
+      - When the undervoltage device operates a contactor
     hint: Look at Regulation 445.1.2.
     explanation: A suitable delay may be used if the equipment allows a **brief reduction or loss of voltage without danger**.
     reference: BS 7671 Reg 445.1.2
@@ -4472,7 +4472,7 @@ questions:
       keys: [time delay, undervoltage protective device]
       why: Section 445 deals with protection against undervoltage, including how the protective devices for it may behave.
       not_here: "536"
-      not_here_why: Section 536 is about devices working together, such as selectivity, not delays for loss of voltage.
+      not_here_why: Section 536 delays undervoltage relays to keep selectivity; it does not say when the protected equipment allows a delay.
       index: Time delay, for undervoltage protective devices
     difficulty: 2
     tags: [voltage-disturbances-emc]
@@ -4482,9 +4482,9 @@ questions:
     answers:
       - text: Instantaneous disconnection by a control or protective device
         correct: true
-      - Starting of the motor
-      - Operation of the undervoltage relay
-      - Reclosure after a fault
+      - Automatic starting of the motor once the voltage returns
+      - Time-delayed operation of the undervoltage protective device
+      - Automatic reclosure of the circuit after a fault is cleared
     hint: Look at Regulation 445.1.3.
     explanation: A contactor delay must not prevent **instantaneous disconnection** by a control or protective device.
     reference: BS 7671 Reg 445.1.3
@@ -4500,13 +4500,13 @@ questions:
   - id: q-565ff18f
     question: With what must the characteristics of an undervoltage protective device be compatible?
     answers:
-      - The maximum prospective fault current
+      - The maximum prospective fault current where it is installed
       - text: The starting and use requirements of the protected equipment
         correct: true
-      - The earthing arrangement of the supply
-      - The cable current-carrying capacity
+      - The type of earthing arrangement of the incoming supply
+      - The current-carrying capacity of the circuit's cables
     hint: Look at Regulation 445.1.4.
-    explanation: They must suit the **starting and use requirements of the equipment** protected, as stated in the relevant British or Harmonized Standard.
+    explanation: They must suit the **starting and use requirements of the equipment** protected, as stated in the relevant British or Harmonised Standard.
     reference: BS 7671 Reg 445.1.4
     find:
       keys: [undervoltage protective device]
@@ -4532,7 +4532,7 @@ questions:
       keys: [reclosure, protective device]
       why: Section 445 deals with undervoltage and the return of voltage afterwards, so it covers how devices may close again.
       not_here: "531"
-      not_here_why: Section 531 is about devices for automatic disconnection against shock, not how a device recloses after loss of voltage.
+      not_here_why: Section 531 limits where auto-reclosing may be fitted for shock protection; it does not give the rule about reclosing that causes danger.
       index: Undervoltage, protection against
     difficulty: 2
     tags: [voltage-disturbances-emc]
@@ -4560,8 +4560,8 @@ questions:
   - id: q-445019b5
     question: What must a main switch for ordinary persons in a single-phase household installation interrupt?
     answers:
-      - The line conductor only
-      - The neutral conductor only
+      - The line conductor alone
+      - The neutral conductor alone
       - text: Both live conductors
         correct: true
       - The line and protective conductors
@@ -4580,11 +4580,11 @@ questions:
   - id: q-cf85558d
     question: Which circuits must have a means of isolation for all live conductors?
     answers:
-      - text: Every circuit
+      - text: Every circuit in the installation
         correct: true
-      - Only circuits above 32 A
-      - Only circuits in special locations
-      - Only the final circuits
+      - Circuits rated above 32 A
+      - Circuits in special locations
+      - Final circuits but not distribution circuits
     hint: Look in Section 462, the requirements for isolation of circuits.
     explanation: "**Every circuit** needs isolation of all its live conductors, apart from the case dealt with in Regulation 461.2. A group of circuits may share one isolating device where service conditions allow."
     reference: BS 7671 Reg 462.2
@@ -4611,8 +4611,8 @@ questions:
     find:
       keys: [unintentional closure, isolating device]
       why: Section 462 covers isolation, including how an isolator is kept from being closed while someone relies on it.
-      not_here: "537"
-      not_here_why: Section 537 is mainly about which devices may be used and their features, while the precautions asked about belong with the isolation rules.
+      not_here: "464"
+      not_here_why: Section 464 is about stopping equipment restarting during mechanical maintenance, not the ways of keeping an isolator open.
       index: Isolation
     difficulty: 2
     tags: [isolation-switching]
@@ -4626,7 +4626,7 @@ questions:
       - A residual current device
       - Earth electrodes at each outlet
     hint: Look at the last regulation of Section 462.
-    explanation: Where energy may remain, a way of **discharging it** must be provided. Where relevant, a label should give the discharge time needed before the enclosure is opened.
+    explanation: Where energy may remain, a way of **discharging it** must be provided. Where relevant, a label must give the discharge time needed before the enclosure is opened.
     reference: BS 7671 Reg 462.4
     find:
       keys: [residual electrical energy, isolation]
@@ -4640,11 +4640,11 @@ questions:
   - id: q-369e1088
     question: For which parts of a circuit must functional switching be provided?
     answers:
-      - Parts above 16 A only
-      - Parts supplying socket-outlets
+      - Parts rated at more than 16 A
+      - Parts that supply socket-outlets
       - text: Parts that may need independent control
         correct: true
-      - Parts fed from the main switch
+      - Parts fed directly from the main switch
     hint: Look in Section 463, the first regulation on functional switching.
     explanation: Functional switching goes wherever part of a circuit may need to be **controlled independently** of the rest of the installation.
     reference: BS 7671 Reg 463.1.1
@@ -4660,8 +4660,8 @@ questions:
   - id: q-6f39d38f
     question: Where may a single-pole functional switching device be placed in the neutral conductor?
     answers:
-      - In any socket-outlet circuit
-      - In a circuit supplying a motor
+      - In a socket-outlet circuit supplying portable equipment
+      - In a circuit supplying a motor through a starter
       - In the supply to a distribution board
       - text: For connecting the control device in a lighting circuit
         correct: true
@@ -4702,7 +4702,7 @@ questions:
     answers:
       - text: Switch off all of them
         correct: true
-      - Switch off the line conductors only
+      - Switch off just the line conductors
       - Leave the neutral connected
       - Bond them together
     hint: Look in Section 463 for changeover between sources.
@@ -4802,7 +4802,7 @@ questions:
     answers:
       - A residual current device
       - Additional protective bonding
-      - A warning label only
+      - A warning label at the equipment
       - text: Means for switching off
         correct: true
     hint: Look in Section 464, switching off for mechanical maintenance.
@@ -4818,15 +4818,15 @@ questions:
     tags: [isolation-switching]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-cb606773
-    question: What is needed to stop equipment reactivating during maintenance, unless the switch stays under the control of the person doing the work?
+    question: When may separate means of preventing equipment from reactivating during mechanical maintenance be left out?
     answers:
-      - text: Suitable means to prevent reactivation
+      - text: When the person doing the work has continuous control of the switching off
         correct: true
-      - A second person at the switch
-      - A time-delay on the supply
-      - A residual current device
+      - When a warning notice is fixed beside the device used for switching off
+      - When the equipment is supplied through a residual current device
+      - When the maintenance work is expected to take a very short time
     hint: Look in Section 464 after the switching off requirement.
-    explanation: "**Suitable means** must prevent equipment starting again unintentionally while maintenance is under way, unless the switching off device remains continuously under the control of the person doing the work."
+    explanation: Suitable means must prevent equipment starting again unintentionally while maintenance is under way, unless the switching off device remains **continuously under the control** of the person doing the work.
     reference: BS 7671 Reg 464.2
     find:
       keys: [reactivating, maintenance]
@@ -4860,8 +4860,8 @@ questions:
   - id: q-6e451561
     question: What must emergency switching off disconnect where there is a risk of electric shock?
     answers:
-      - The line conductors only
-      - The neutral conductor only
+      - The line conductors alone
+      - The neutral conductor alone
       - text: All live conductors
         correct: true
       - The protective conductor
@@ -4891,25 +4891,25 @@ questions:
     find:
       keys: [emergency switching off]
       why: Section 465 deals with emergency switching off, including how quickly and directly a person must be able to work it.
-      not_here: "537"
-      not_here_why: Section 537 is about selecting the devices, while the performance asked of the arrangement is set in Chapter 46.
+      not_here: "464"
+      not_here_why: Section 464 is about switching off for mechanical maintenance, not switching off in an emergency.
       index: Switching, emergency switching off
     difficulty: 1
     tags: [isolation-switching]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d32d6295
-    question: What must operating an emergency switching device avoid?
+    question: What must the operation of an emergency switching arrangement not do?
     answers:
       - text: Introduce a further danger
         correct: true
-      - Re-energise the circuit
+      - Break the full load current of the circuit
       - Disconnect all live conductors
       - Act directly on the supply conductors
     hint: Look at the end of Section 465.
     explanation: Using the emergency switching must not **create another hazard** or get in the way of the action needed to end the danger. It must also not impair protective devices or other safety functions.
     reference: BS 7671 Reg 465.4
     find:
-      keys: [emergency switching device]
+      keys: [emergency switching arrangement]
       why: Section 465 deals with emergency switching off, including conditions on what happens when it is used.
       not_here: "537"
       not_here_why: Section 537 covers the construction and choice of devices, not the effects the arrangement as a whole must not have.
