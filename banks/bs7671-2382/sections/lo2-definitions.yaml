@@ -4769,3 +4769,478 @@ questions:
     difficulty: 1
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ae61998e
+    question: Equipment that is not fixed and has no carrying handle counts as stationary if its mass is more than what?
+    answers:
+      - 10 kg
+      - text: 18 kg
+        correct: true
+      - 25 kg
+      - 32 kg
+    hint: Look up this kind of equipment in Part 2.
+    explanation: Equipment is stationary if it is fixed, or if it has no carrying handle and weighs **more than 18 kg**.
+    reference: "BS 7671 Part 2 (Definitions): Stationary equipment"
+    find:
+      keys: [stationary, carrying handle]
+      why: Part 2 defines the classes of equipment by how they are secured or moved.
+      not_here: "55"
+      not_here_why: Chapter 55 gives rules for particular equipment, not the mass that decides this class.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8b987429
+    question: What does the term street furniture cover?
+    answers:
+      - Movable equipment placed on a highway
+      - Fixed equipment located in any outdoor area
+      - text: Fixed equipment located on a highway
+        correct: true
+      - Equipment feeding several highway circuits
+    hint: Look up the term in Part 2.
+    explanation: Street furniture is **fixed equipment on a highway**. An item that feeds more than one circuit is treated as a highway distribution board.
+    reference: "BS 7671 Part 2 (Definitions): Street furniture"
+    find:
+      keys: [street furniture]
+      why: Part 2 defines the terms used for equipment on highways.
+      not_here: "714"
+      not_here_why: Section 714 gives rules for outdoor lighting installations, not the meaning of this term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c961e8a6
+    question: What is the name for independent insulation added to basic insulation to give fault protection?
+    answers:
+      - Reinforced insulation
+      - text: Supplementary insulation
+        correct: true
+      - Double insulation
+      - Basic insulation
+    hint: Compare the kinds of insulation defined in Part 2.
+    explanation: "**Supplementary insulation** is the extra, independent layer. Double insulation is the basic and supplementary layers taken together."
+    reference: "BS 7671 Part 2 (Definitions): Supplementary insulation"
+    find:
+      keys: [independent insulation, fault protection]
+      why: Part 2 defines each kind of insulation and how they differ.
+      not_here: "412"
+      not_here_why: Section 412 sets out the protective measure that uses these insulations, rather than naming each layer.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2e439f1b
+    question: Which term means a transient wave, seen as an overcurrent, that a lightning electromagnetic impulse causes?
+    answers:
+      - Impulse current
+      - Short-circuit current
+      - text: Surge current
+        correct: true
+      - Overload current
+    hint: Look through the terms about surges in Part 2.
+    explanation: This is a **surge current**. Impulse current is a parameter used in the classification test for SPDs.
+    reference: "BS 7671 Part 2 (Definitions): Surge current"
+    find:
+      keys: [transient wave, lightning electromagnetic impulse]
+      why: Part 2 defines the terms used for surges and their protection.
+      not_here: "443"
+      not_here_why: Section 443 decides when surge protection is needed, not what each term means.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f4475e7e
+    question: What does a surge protective device (SPD) always contain?
+    answers:
+      - text: At least one non-linear component
+        correct: true
+      - At least one fusible element
+      - A residual current sensing coil
+      - A pair of linked isolating contacts
+    hint: Look up the device's definition in Part 2.
+    explanation: An SPD limits transient overvoltages and diverts surge currents, using **at least one non-linear component**.
+    reference: "BS 7671 Part 2 (Definitions): Surge protective device (SPD)"
+    find:
+      keys: [surge protective device]
+      why: Part 2 defines the device, including what it is made to do and what is in it.
+      not_here: "534"
+      not_here_why: Section 534 covers choosing and installing these devices rather than defining them.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0d1ba302
+    question: How are the contacts of a linked switch arranged to make or break its poles?
+    answers:
+      - One at a time, each by its own handle
+      - text: All at once, or in a definite sequence
+        correct: true
+      - Line poles first, with neutral left closed
+      - In any order, depending on the load
+    hint: Look under the entries for switches in Part 2.
+    explanation: A linked switch works its contacts so that all poles make or break **simultaneously or in a definite sequence**.
+    reference: "BS 7671 Part 2 (Definitions): Switch, linked"
+    find:
+      keys: [linked switch, contacts]
+      why: Part 2 defines the different kinds of switch.
+      not_here: "537"
+      not_here_why: Section 537 says which devices can isolate or switch, not how this term is defined.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0a8672b9
+    question: What is the term for a device whose job is to make or break current in a circuit?
+    answers:
+      - Disconnector
+      - Switchgear
+      - text: Switch
+        correct: true
+      - Switchboard
+    hint: Compare the switching terms in Part 2.
+    explanation: A **switch** makes or breaks current. A disconnector is defined by meeting the isolating function when open.
+    reference: "BS 7671 Part 2 (Definitions): Switch"
+    find:
+      keys: [make or break current]
+      why: Part 2 defines each switching device and assembly.
+      not_here: "46"
+      not_here_why: Chapter 46 says where switching is needed, not what each device is called.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-40402d41
+    question: What sets a switch-disconnector apart from an ordinary switch?
+    answers:
+      - text: When open, it meets the isolating requirements
+        correct: true
+      - When closed, it trips on a residual current
+      - It breaks its poles one after another
+      - It interrupts fault current automatically
+    hint: Read the definitions of the switching devices in Part 2.
+    explanation: In the open position a switch-disconnector **meets the isolating requirements** of a disconnector. It is also called an isolating switch.
+    reference: "BS 7671 Part 2 (Definitions): Switch-disconnector"
+    find:
+      keys: [switch-disconnector]
+      why: Part 2 defines this device alongside the switch and the disconnector.
+      not_here: "537"
+      not_here_why: Section 537 covers selecting and installing isolating devices rather than what the term means.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-78d68aaa
+    question: Which of these is left out of the meaning of the term switchboard?
+    answers:
+      - Switchgear assembled without any instruments
+      - Switchgear assembled together with instruments
+      - text: Groups of local switches in final circuits
+        correct: true
+      - Assemblies that feed several distribution circuits
+    hint: Look up the term in Part 2 and read to the end.
+    explanation: A switchboard may or may not include instruments. **Groups of local switches** in final circuits do not count.
+    reference: "BS 7671 Part 2 (Definitions): Switchboard"
+    find:
+      keys: [switchboard]
+      why: Part 2 defines the term and says what it does not apply to.
+      not_here: "537"
+      not_here_why: Section 537 deals with isolating and switching devices, not the scope of this term.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0b28aadd
+    question: Which term means assembled switching equipment, main and auxiliary, used to control or protect an installation?
+    answers:
+      - Switchboard
+      - text: Switchgear
+        correct: true
+      - Distribution board
+      - Consumer unit
+    hint: Compare the assemblies defined in Part 2.
+    explanation: "**Switchgear** is the assembly of switching equipment itself. A switchboard is an assembly of switchgear, and a consumer unit is one type of distribution board."
+    reference: "BS 7671 Part 2 (Definitions): Switchgear"
+    find:
+      keys: [switching equipment, control or protect]
+      why: Part 2 defines the various assemblies of switching and protective equipment.
+      not_here: "53"
+      not_here_why: Chapter 53 gives rules for choosing devices, not the names of assemblies.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1343829a
+    question: In BS 7671, what does an electrical system consist of?
+    answers:
+      - The distributor's network and its earth electrodes
+      - One source of energy and its protective devices
+      - text: Sources of energy and an installation
+        correct: true
+      - An installation and its current-using equipment
+    hint: Look up the term in Part 2, before the earthing system types.
+    explanation: A system is **one or more sources and an installation**, where multiple sources run in parallel.
+    reference: "BS 7671 Part 2 (Definitions): System"
+    find:
+      keys: [electrical system]
+      why: Part 2 defines the term and then the system types by their earthing.
+      not_here: "312"
+      not_here_why: Section 312 covers the arrangements of conductors and earthing, rather than what a system is made of.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-07ac84e3
+    question: What makes an electrical installation a temporary one?
+    answers:
+      - It is supplied from a mobile generating set
+      - text: It is dismantled once its particular purpose ends
+        correct: true
+      - It is in service for less than three months
+      - It is moved about while it is in operation
+    hint: Look up the term in Part 2.
+    explanation: A temporary installation is put up for a particular purpose and **taken down when no longer required** for it. No time limit is given.
+    reference: "BS 7671 Part 2 (Definitions): Temporary electrical installation"
+    find:
+      keys: [temporary]
+      why: Part 2 defines what counts as this kind of installation.
+      not_here: "740"
+      not_here_why: Section 740 gives rules for fairgrounds and circuses, not the general meaning of the term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-22a19dec
+    question: What is a fundamental frequency overvoltage of relatively long duration on a network called?
+    answers:
+      - Transient overvoltage
+      - Impulse withstand voltage
+      - text: Temporary overvoltage
+        correct: true
+      - Voltage protection level
+    hint: Look through the voltage terms about surges in Part 2.
+    explanation: A **temporary overvoltage** (UTOV) is at fundamental frequency and lasts relatively long, unlike a brief transient.
+    reference: "BS 7671 Part 2 (Definitions): Temporary overvoltage (UTOV)"
+    find:
+      keys: [fundamental frequency overvoltage, long duration]
+      why: Part 2 defines the voltage terms used for surge protection.
+      not_here: "442"
+      not_here_why: Section 442 deals with protection against overvoltages from HV earth faults, not the naming of the term.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-45eb8c13
+    question: Which term covers a unit, indoors or outdoors, that is designed to be assembled and dismantled?
+    answers:
+      - Temporary electrical installation
+      - Temporary supply unit
+      - text: Temporary structure
+        correct: true
+      - Mobile home
+    hint: Compare the neighbouring entries in Part 2.
+    explanation: A **temporary structure** is the unit itself, including mobile portable units. A temporary electrical installation is the wiring and equipment erected for a purpose.
+    reference: "BS 7671 Part 2 (Definitions): Temporary structure"
+    find:
+      keys: [assembled and dismantled]
+      why: Part 2 defines the terms for temporary units and installations.
+      not_here: "711"
+      not_here_why: Section 711 gives rules for exhibitions and stands, not the meaning of this term.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fc8c8a9f
+    question: What is an enclosure of equipment for safely taking a temporary supply from street furniture called?
+    answers:
+      - Highway distribution board
+      - text: Temporary supply unit
+        correct: true
+      - Consumer unit
+      - Temporary structure
+    hint: Look for the term in Part 2.
+    explanation: A **temporary supply unit** takes a temporary supply from street furniture. A highway distribution board is a distribution point for highway circuits.
+    reference: "BS 7671 Part 2 (Definitions): Temporary supply unit"
+    find:
+      keys: [temporary supply, street furniture]
+      why: Part 2 defines the enclosures and boards used with highway equipment.
+      not_here: "714"
+      not_here_why: Section 714 covers outdoor lighting installations rather than naming this enclosure.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d2ada1b6
+    question: Which activity includes using instruments to obtain values that inspection cannot detect?
+    answers:
+      - Certification
+      - text: Testing
+        correct: true
+      - Isolation
+      - Selectivity
+    hint: Look up the checking activities in Part 2.
+    explanation: "**Testing** proves how effective an installation is, including by measuring what cannot be seen. Inspection is examination using the senses."
+    reference: "BS 7671 Part 2 (Definitions): Testing"
+    find:
+      keys: [instruments, inspection]
+      why: Part 2 defines the activities involved in checking an installation.
+      not_here: "64"
+      not_here_why: Chapter 64 sets out which tests to make on new work, not what the activity means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-047688d6
+    question: How does a thermal storage floor heating system use electrical energy?
+    answers:
+      - text: It takes energy in a limited period and gives heat later
+        correct: true
+      - It takes energy all day and gives out heat at once
+      - It takes energy all day and gives out heat later
+      - It takes energy in a limited period and gives heat at once
+    hint: Look up this kind of heating system in Part 2.
+    explanation: Energy is available for a **limited charging period**, and the heat leaves mainly through the floor surface after an intended delay.
+    reference: "BS 7671 Part 2 (Definitions): Thermal storage floor heating system"
+    find:
+      keys: [thermal storage floor heating system]
+      why: Part 2 defines this system by when it is charged and how it gives off heat.
+      not_here: "753"
+      not_here_why: Section 753 gives the installation rules for heating cables, not the meaning of this term.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-16932ce0
+    question: Total selectivity means selectivity for all overcurrents up to which value?
+    answers:
+      - The breaking capacity of the upstream device
+      - text: The breaking capacity of the downstream device
+        correct: true
+      - The rated current of the upstream device
+      - The rated current of the downstream device
+    hint: Compare the kinds of selectivity defined in Part 2.
+    explanation: It is total when it holds up to the **breaking capacity of the downstream device**. If it stops at a lower overcurrent, it is partial selectivity.
+    reference: "BS 7671 Part 2 (Definitions): Total selectivity"
+    find:
+      keys: [Total selectivity, overcurrents]
+      why: Part 2 defines selectivity and its total and partial forms.
+      not_here: "536"
+      not_here_why: Section 536 covers how devices are co-ordinated, not the wording of this definition.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dbfe01ba
+    question: Which of these lists is made up of triplen harmonics?
+    answers:
+      - 3rd, 6th and 9th
+      - 3rd, 5th and 7th
+      - text: 3rd, 9th and 15th
+        correct: true
+      - 6th, 12th and 18th
+    hint: Look up the term in Part 2.
+    explanation: Triplens are the **odd multiples of the 3rd harmonic**, so 6th, 12th and 18th are not included.
+    reference: "BS 7671 Part 2 (Definitions): Triplen harmonics"
+    find:
+      keys: [triplen harmonics]
+      why: Part 2 defines this group of harmonics.
+      not_here: "523"
+      not_here_why: Section 523 deals with current-carrying capacity, where harmonics matter but are not defined.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-83baedfc
+    question: Under BS 7671, verification is made up of which activities?
+    answers:
+      - Design, inspection and testing
+      - Inspection, testing and maintenance
+      - text: Inspection, testing and certification
+        correct: true
+      - Testing, certification and maintenance
+    hint: Look up the term in Part 2.
+    explanation: Verification is every measure that checks compliance, made up of **inspection, testing and certification**.
+    reference: "BS 7671 Part 2 (Definitions): Verification"
+    find:
+      keys: [verification]
+      why: Part 2 defines the term and lists what it takes in.
+      not_here: "64"
+      not_here_why: Chapter 64 describes how to carry out the checks on new work rather than defining the term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9ad9ec48
+    question: What is the highest AC nominal voltage between conductors and Earth that still counts as low voltage?
+    answers:
+      - 500 V
+      - text: 600 V
+        correct: true
+      - 900 V
+      - 1000 V
+    hint: Look up nominal voltage and its ranges in Part 2.
+    explanation: Low voltage goes up to **600 V AC** to Earth. 1000 V is the AC limit between conductors, and 900 V is the DC limit to Earth.
+    reference: "BS 7671 Part 2 (Definitions): Voltage, nominal"
+    find:
+      keys: [nominal voltage, low voltage]
+      why: Part 2 sets out the ranges of nominal voltage under its entry for the term.
+      not_here: "41"
+      not_here_why: Chapter 41 uses voltages for protection against shock but does not set out these ranges.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eab5a831
+    question: How does the voltage protection level of an SPD compare with its measured limiting voltages?
+    answers:
+      - It equals the average of them
+      - It equals the highest of them
+      - text: It is greater than the highest of them
+        correct: true
+      - It is lower than the lowest of them
+    hint: Look up this SPD parameter in Part 2.
+    explanation: The level is picked from a list of preferred values and is **greater than the highest** measured limiting voltage.
+    reference: "BS 7671 Part 2 (Definitions): Voltage protection level (Up)"
+    find:
+      keys: [voltage protection level, measured limiting voltages]
+      why: Part 2 defines the parameters that describe how an SPD performs.
+      not_here: "534"
+      not_here_why: Section 534 is about selecting SPDs by this level, not how the level relates to test values.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-90eae4d7
+    question: What makes up a wiring system?
+    answers:
+      - Cable or busbars with the protective devices feeding them
+      - text: Cable or busbars with the parts that secure or enclose them
+        correct: true
+      - Cable or busbars with the accessories and loads they supply
+      - Cable or busbars with the earthing terminal and electrode
+    hint: Look up the term in Part 2.
+    explanation: A wiring system is cable or busbars plus the **parts which secure and, if necessary, enclose** them.
+    reference: "BS 7671 Part 2 (Definitions): Wiring system"
+    find:
+      keys: [wiring system]
+      why: Part 2 defines what the term takes in.
+      not_here: "521"
+      not_here_why: Section 521 covers the types of wiring system and their installation, not what the term includes.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a6bbdf22
+    question: To which connection terminals does a maker intend a supply to be connected on a bidirectional protective device?
+    answers:
+      - One defined set of them
+      - Either set of them, but not both
+      - text: Either set of them, or both
+        correct: true
+      - Both sets of them at all times
+    hint: Look up the term in Part 2.
+    explanation: A bidirectional device is intended to take a supply on **either or both** sets of terminals.
+    reference: "BS 7671 Part 2 (Definitions): Bidirectional protective device"
+    find:
+      keys: [bidirectional protective device, connection terminals]
+      why: Part 2 defines protective devices by where a supply may be connected.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets, not what this term means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f77daac7
+    question: What is a protective device called if its maker intends a supply on one defined set of terminals?
+    answers:
+      - Bidirectional protective device
+      - text: Unidirectional protective device
+        correct: true
+      - Switch-disconnector
+      - Linked switch
+    hint: Look for the terms about direction of supply in Part 2.
+    explanation: A **unidirectional** device takes its supply on one defined set of terminals. A bidirectional one may take it on either or both.
+    reference: "BS 7671 Part 2 (Definitions): Unidirectional protective device"
+    find:
+      keys: [protective device, set of terminals]
+      why: Part 2 defines protective devices by where a supply may be connected.
+      not_here: "530"
+      not_here_why: Section 530 gives general rules for devices rather than naming this kind.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
