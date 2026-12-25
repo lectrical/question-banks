@@ -24,3 +24,59 @@ sections:
       - id: it-test-sequence
         title: Test sequence
         file: sections/it-test-sequence.yaml
+topics:
+  - id: automatic-disconnection
+    title: Automatic disconnection and earth fault loop impedance
+  - id: rcd-protection
+    title: RCD protection
+  - id: basic-protection
+    title: Basic protection
+  - id: testing
+    title: Testing
+  - id: inspection-certification
+    title: Inspection, certification and periodic inspection
+  - id: safe-isolation
+    title: Safe isolation and test equipment
+book:
+  - id: "4"
+    title: Keeping people and property safe
+    children:
+      - id: "41"
+        title: Electric shock protection
+        children:
+          - id: "411"
+            title: Automatic disconnection (ADS)
+            confused_with: ["531", "643"]
+          - id: "415"
+            title: RCDs and supplementary bonding
+          - id: "416"
+            title: Insulation, barriers and enclosures
+  - id: "5"
+    title: Choosing and installing equipment
+    children:
+      - id: "53"
+        title: Protective, switching and monitoring devices
+        children:
+          - id: "531"
+            title: Devices for automatic disconnection
+  - id: "6"
+    title: Inspecting and testing
+    children:
+      - id: "64"
+        title: Checking a new installation
+        confused_with: ["65"]
+        children:
+          - id: "643"
+            title: Tests at first verification
+          - id: "644"
+            title: Certificates for new work
+            confused_with: ["653"]
+      - id: "65"
+        title: Inspecting and testing in service
+        children:
+          - id: "653"
+            title: Reports on installations in service
+guide:
+  - title: New or in service?
+    text: Chapter 64 covers inspecting and testing a new installation, or an addition or alteration, before it is put into service. Chapter 65 covers periodic inspection and testing of an installation that is already in use.
+    places: ["64", "65"]

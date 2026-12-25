@@ -10,9 +10,15 @@ questions:
       - 200 MΩ
     hint: Table 64 lists the minimum values by circuit voltage.
     explanation: For circuits up to and including 500 V (other than SELV and PELV), Table 64 sets a test voltage of 500 V d.c. and a minimum insulation resistance of **1.0 MΩ**.
-    reference: Reg 643.3, Table 64
+    reference: BS 7671 Reg 643.3.2, Table 64
+    find:
+      keys: [insulation resistance]
+      why: Section 643 lists the tests for a new installation, with the values their results must meet.
+      not_here: "65"
+      not_here_why: Chapter 65 covers installations already in service, not the values for each test.
     difficulty: 1
-    tags: [insulation-resistance]
+    tags: [testing]
+    labels: [claude-draft, insulation-resistance, "source: A2:2022+A3:2024"]
   - id: q-0a38d750
     question: What test voltage is used for insulation resistance testing on a 400 V three-phase circuit?
     answers:
@@ -21,10 +27,17 @@ questions:
         correct: true
       - 1000 V d.c.
       - 400 V a.c.
+    hint: One table gives the test voltage and the lowest reading allowed for each circuit voltage.
     explanation: Circuits up to and including 500 V nominal are tested at **500 V d.c.** (Table 64). 1000 V d.c. is for circuits above 500 V.
-    reference: Table 64
+    reference: BS 7671 Reg 643.3.2, Table 64
+    find:
+      keys: [test voltage, insulation resistance testing]
+      why: Section 643 lists the tests for a new installation, with the values their results must meet.
+      not_here: "65"
+      not_here_why: Chapter 65 covers installations already in service, not the voltage for each test.
     difficulty: 2
-    tags: [insulation-resistance]
+    tags: [testing]
+    labels: [claude-draft, insulation-resistance, "source: A2:2022+A3:2024"]
   - id: q-099cbf64
     question: Which certificate is issued for a new electrical installation?
     answers:
@@ -33,10 +46,17 @@ questions:
       - Electrical Installation Condition Report (EICR)
       - Minor Electrical Installation Works Certificate
       - Periodic Inspection Report
+    hint: Another of these documents reports on an installation already in use.
     explanation: A new installation, or a new circuit, gets an **Electrical Installation Certificate**. An EICR records the condition of an existing installation, and a Minor Works certificate covers additions or alterations that don't include a new circuit.
-    reference: Chapter 64
+    reference: BS 7671 Reg 644.1
+    find:
+      keys: [certificate, new electrical installation]
+      why: Section 644 covers what is issued once new work has been verified.
+      not_here: "653"
+      not_here_why: Section 653 covers the report on an installation already in service.
     difficulty: 1
-    tags: [certification]
+    tags: [inspection-certification]
+    labels: [claude-draft, certification, "source: A2:2022+A3:2024"]
   - id: q-96ed4738
     question: Which document records the result of a periodic inspection and test?
     answers:
@@ -44,8 +64,15 @@ questions:
       - text: Electrical Installation Condition Report (EICR)
         correct: true
       - Minor Electrical Installation Works Certificate
-      - Schedule of circuit details only
+      - Schedule of test results for each circuit
+    hint: It describes the state of an installation already in use.
     explanation: Periodic inspection and testing is recorded on an **Electrical Installation Condition Report**, with its schedules of inspections and test results.
-    reference: Chapter 65
+    reference: BS 7671 Reg 653.1
+    find:
+      keys: [periodic inspection]
+      why: Section 653 covers what is produced after inspecting an installation in service.
+      not_here: "644"
+      not_here_why: Section 644 covers what is issued for new work, additions and alterations.
     difficulty: 1
-    tags: [certification, periodic]
+    tags: [inspection-certification]
+    labels: [claude-draft, certification, periodic, "source: A2:2022+A3:2024"]

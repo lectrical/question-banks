@@ -5,14 +5,20 @@ questions:
     answers:
       - text: Continuity of protective conductors
         correct: true
-      - Insulation resistance
-      - Earth fault loop impedance
-      - RCD operation
+      - Insulation resistance between conductors
+      - Earth fault loop impedance of each circuit
+      - Operation of each RCD
     hint: Dead tests come before live tests.
     explanation: Testing starts with the dead tests, and **continuity of protective conductors** comes first. It confirms the earth path exists before any other test relies on it.
-    reference: Section 643
+    reference: BS 7671 Reg 643.1
+    find:
+      keys: [first, new installation]
+      why: Section 643 lists the tests for a new installation, and the order to do them in.
+      not_here: "65"
+      not_here_why: Chapter 65 covers installations already in service, not the order of tests on a new one.
     difficulty: 1
-    tags: [test-sequence]
+    tags: [testing]
+    labels: [claude-draft, test-sequence, "source: A2:2022+A3:2024"]
   - id: q-9949eca9
     question: Which of these are dead tests?
     answers:
@@ -22,10 +28,17 @@ questions:
       - text: All of the above
         correct: true
     keep_order: true
+    hint: Think about which of them need the supply to be off.
     explanation: Continuity, insulation resistance and polarity (checked with a continuity tester) are all done with the installation **isolated**.
-    reference: Section 643
+    reference: BS 7671 Reg 643.1
+    find:
+      keys: [dead tests]
+      why: Section 643 says which tests come before the installation is energised.
+      not_here: "65"
+      not_here_why: Chapter 65 covers installations already in service, not the order of tests on a new one.
     difficulty: 1
-    tags: [test-sequence]
+    tags: [testing]
+    labels: [claude-draft, test-sequence, "source: A2:2022+A3:2024"]
   - id: q-76a4c67f
     question: Which of these is a live test?
     answers:
@@ -34,10 +47,17 @@ questions:
       - text: Earth fault loop impedance
         correct: true
       - Continuity of protective bonding
+    hint: Which one needs the supply to be on?
     explanation: The **earth fault loop impedance** test is measured with the supply connected, so it is a live test. It is done after the dead tests have confirmed the installation is safe to energise.
-    reference: Section 643
+    reference: BS 7671 Reg 643.1
+    find:
+      keys: [live test]
+      why: Section 643 says which tests come before the installation is energised, which leaves the live ones.
+      not_here: "65"
+      not_here_why: Chapter 65 covers installations already in service, not the order of tests on a new one.
     difficulty: 1
-    tags: [test-sequence, zs]
+    tags: [testing]
+    labels: [claude-draft, test-sequence, zs, "source: A2:2022+A3:2024"]
   - id: q-d4b18c35
     question: At its rated residual operating current (IΔn), a general-type 30 mA RCD must trip within what time?
     answers:
@@ -46,8 +66,14 @@ questions:
       - text: 300 ms
         correct: true
       - 1 s
-    hint: The 40 ms figure belongs to a different test current.
-    explanation: A general (non-delay) RCD must operate within **300 ms** at its rated residual current. 40 ms applies when tested at 5 × IΔn.
-    reference: Section 643, GN3
+    hint: Look under additional protection in Section 643.
+    explanation: A general, non-delay RCD must operate within **300 ms** at its rated residual operating current.
+    reference: BS 7671 Reg 643.8
+    find:
+      keys: [residual operating current, RCD]
+      why: Section 643 covers testing, including how to check that additional protection works.
+      not_here: "531"
+      not_here_why: Section 531 covers choosing and fitting RCDs, not testing them.
     difficulty: 2
-    tags: [rcd, test-sequence]
+    tags: [testing]
+    labels: [claude-draft, rcd, test-sequence, "source: A2:2022+A3:2024"]
