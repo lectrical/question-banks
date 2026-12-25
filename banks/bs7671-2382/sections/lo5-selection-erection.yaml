@@ -2389,7 +2389,7 @@ questions:
     tags: [cable-ratings]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-89cdf3e5
-    question: In the absence of more precise information, what factor applies to the capacity of a cable surrounded by thermal insulation for 0.5 m or more, compared with Reference Method C?
+    question: In the absence of more precise information, what factor applies to the capacity of a single cable totally surrounded by thermal insulation for 0.5 m or more, compared with Reference Method C?
     answers:
       - "0.75"
       - "0.89"
@@ -2473,7 +2473,7 @@ questions:
     answers:
       - text: 33 %
         correct: true
-      - 15 %
+      - 10 %
       - 25 %
       - 50 %
     hint: Look in Section 524, at the regulation on the neutral and harmonic content.
@@ -2573,9 +2573,9 @@ questions:
     answers:
       - text: The voltage variations are within the limits for the equipment
         correct: true
-      - The starting current is below the device rating
-      - The cable is one size larger than calculated
-      - The motor has a reduced-voltage starter
+      - The starting current is below the rating of the protective device
+      - The cable is one size larger than the calculation requires
+      - The motor is supplied through a reduced-voltage starter
     hint: Look in Section 525, at the regulation on motors and equipment with high inrush currents.
     explanation: The larger drop is accepted only if the voltage variations stay **within the limits of the product standard** or, without one, the manufacturer's recommendations.
     reference: BS 7671 Reg 525.203
@@ -2583,7 +2583,7 @@ questions:
       keys: [voltage drop, motor, starting]
       why: Section 525 deals with voltage drop, including the brief extra drop while some equipment starts.
       not_here: "55"
-      not_here_why: Chapter 55 is about other equipment such as generators and luminaires, not limits on voltage drop.
+      not_here_why: Chapter 55 covers motors and other equipment, but not how much voltage drop is allowed while they start.
       index: Motors, starting, voltage drop
     difficulty: 3
     tags: [voltage-drop]
@@ -2611,11 +2611,11 @@ questions:
   - id: q-83721c8b
     question: Which of these must be taken into account when the means of connection is selected?
     answers:
-      - The length of the circuit
-      - The rating of the protective device
+      - The total length of the circuit that is being connected
+      - The rating of the circuit's overcurrent protective device
       - text: How many wires make up the conductor, and their shape
         correct: true
-      - The colour of the sheath
+      - The colour of the outer sheath on the incoming cable
     hint: Look in Section 526, at the regulation on selecting the means of connection.
     explanation: "The choice of connector depends on the conductor itself: its material and insulation, its cross-sectional area, the **number and shape of the wires**, and how many conductors are joined. It also depends on terminal temperature and on locking where there is vibration or thermal cycling."
     reference: BS 7671 Reg 526.2
@@ -2629,11 +2629,11 @@ questions:
     tags: [wiring-systems]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-cd60bc8f
-    question: A cable is connected to a bare busbar. Its insulation and sheath must be suitable for which of these?
+    question: In the rules on electrical connections, a cable connected to a bare busbar must have insulation and sheath suitable for which of these?
     answers:
-      - The prospective fault current at the busbar
-      - The nominal voltage of the busbar
-      - The ambient temperature of the enclosure
+      - The prospective fault current available at the busbar
+      - The nominal voltage between the busbar and Earth
+      - The ambient temperature inside the busbar's enclosure
       - text: The highest temperature the busbar reaches in operation
         correct: true
     hint: Look in Section 526, at the regulation on the temperature attained by a connection.
@@ -2651,9 +2651,9 @@ questions:
   - id: q-3a37ad33
     question: A termination or joint in a live conductor may be made within which of these?
     answers:
-      - A wrapping of insulating tape
-      - A sleeve slid over the joint
-      - A cavity formed by combustible timber
+      - A tight wrapping of several layers of insulating tape
+      - A heat-resistant sleeve slid over the finished joint
+      - A closed cavity formed by combustible timber boards
       - text: A suitable accessory complying with its product standard
         correct: true
     hint: Look in Section 526, at the regulation listing where joints and terminations are made.
@@ -2682,8 +2682,8 @@ questions:
     find:
       keys: [connections of conductors]
       why: Section 526 deals with electrical connections and what they must be kept free from.
-      not_here: "522"
-      not_here_why: Section 522 covers stresses on wiring from its surroundings in general, not this rule for the joints themselves.
+      not_here: "543"
+      not_here_why: Section 543 is about protective conductors in particular, not the connections of conductors in general.
       index: Connections, electrical, general
     difficulty: 1
     tags: [wiring-systems]
@@ -2714,7 +2714,7 @@ questions:
       - text: Enclosed as for any joint in a live conductor
         correct: true
       - Sleeved individually and left exposed
-      - Covered with insulating tape only
+      - Wrapped together in layers of insulating tape
       - Left open if inside the trunking
     hint: Look in Section 526, at the regulation on bare cores and the one it refers to for enclosures.
     explanation: Cores with the sheath removed, and non-sheathed cables at the end of conduit, ducting or trunking, must be enclosed in the same way as any termination or **joint in a live conductor**.
@@ -2842,8 +2842,8 @@ questions:
     find:
       keys: [cables, fire-segregated compartment]
       why: Section 527 limits the spread of fire, including which cables are suitable inside a fire-segregated compartment.
-      not_here: "422"
-      not_here_why: Section 422 covers locations with fire risks, whereas the question is about the general rules for cables in a compartment.
+      not_here: "560"
+      not_here_why: Section 560 gives cable standards for safety service circuits, not for cables generally in an escape compartment.
       index: Cables, fire-segregated compartment, within
     difficulty: 3
     tags: [fire-protection]
@@ -2871,9 +2871,9 @@ questions:
   - id: q-7d8ea3e6
     question: Which of these may be installed without special precautions because it has the necessary resistance to flame propagation?
     answers:
-      - A circuit-breaker to BS EN 60898
-      - A luminaire to BS EN 60598
-      - A socket-outlet to BS 1363
+      - An overcurrent circuit-breaker to BS EN 60898
+      - A fixed luminaire to the BS EN 60598 series
+      - A switched socket-outlet to BS 1363-2
       - text: A conduit system to the BS EN 61386 series
         correct: true
     hint: Look in Section 527, at the regulation on products other than cables and their standards.
@@ -2891,13 +2891,13 @@ questions:
   - id: q-f6a5d9fb
     question: A non-cable part of a wiring system does not meet the flame propagation requirements but meets its product standard in other respects. What must be done if it is used?
     answers:
-      - Limit it to short lengths between fire barriers
-      - Fit intumescent sealing at each end
-      - Enclose it in metal conduit
+      - Limit it to short lengths between the building's fire barriers
+      - Fit intumescent sealing at each end where it meets the structure
+      - Enclose the whole of it in earthed metallic conduit or trunking
       - text: Fully surround it with suitable non-combustible building material
         correct: true
     hint: Look in Section 527, at the regulation on parts of wiring systems other than cables.
-    explanation: Such parts must be **fully surrounded by suitable non-combustible building material**. Short lengths apply to cables not meeting Reg 527.1.3, and metal conduit or end sealing is not what this regulation asks for.
+    explanation: Such parts must be fully surrounded by suitable **non-combustible** building material. Short lengths apply to cables not meeting Reg 527.1.3, and metal conduit or end sealing is not what this regulation asks for.
     reference: BS 7671 Reg 527.1.6
     find:
       keys: [non-cable part, flame propagation]
@@ -2913,9 +2913,9 @@ questions:
     answers:
       - text: The fire resistance the wall had before the penetration
         correct: true
-      - The fire resistance of the cable sheath
-      - The IP rating of the wiring system
-      - The highest fire resistance in the building
+      - The fire resistance rating given for the cable sheath
+      - The IP rating that applies to the wiring system used
+      - The highest fire resistance found anywhere in the building
     hint: Look in Section 527, at the regulation on penetration of building elements.
     explanation: The opening is sealed to the fire resistance **prescribed for the element before it was penetrated**. The cable's own properties or the rest of the building do not set the level.
     reference: BS 7671 Reg 527.2.1
@@ -2934,7 +2934,7 @@ questions:
       - During testing of the installation
       - text: During erection of the wiring system
         correct: true
-      - During alteration work only
+      - During maintenance of other services
       - During periodic inspection
     hint: Look in Section 527, at the sub-regulations under the one on sealing openings.
     explanation: Temporary sealing is provided **during erection** of the wiring system, as appropriate. Reinstating disturbed sealing is a separate requirement for alteration work.
@@ -3151,9 +3151,9 @@ questions:
   - id: q-ed5882ba
     question: Which cable may be run in a lift well?
     answers:
-      - A steel-wire armoured cable
-      - A fire-resistant cable
-      - A cable enclosed in steel conduit
+      - A steel-wire armoured cable with earthed armour
+      - A fire-resistant cable fixed with metal clips
+      - A cable enclosed throughout in steel conduit
       - text: One that forms part of the lift installation
         correct: true
     hint: Look in Section 528, at the last regulation on non-electrical services.
