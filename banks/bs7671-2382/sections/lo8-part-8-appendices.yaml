@@ -1890,3 +1890,362 @@ questions:
     difficulty: 2
     tags: [automatic-disconnection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a315fb42
+    question: An employer makes a risk assessment under the 1999 regulations on managing health and safety. For the purposes of BS 7671, who should be involved in it?
+    answers:
+      - An electrically instructed person
+      - An ordinary person who uses the equipment
+      - text: An electrically skilled person
+        correct: true
+      - A representative of the distributor
+    hint: Look in Appendix 2, which summarises the statutory regulations.
+    explanation: Where BS 7671 is concerned, an **electrically skilled person** should take part. Being instructed or using the equipment is not the same as being skilled.
+    reference: BS 7671 Appendix 2 (11. management of health and safety)
+    find:
+      keys: [risk assessment, health and safety]
+      why: Appendix 2 summarises the statutory regulations that bear on electrical installations, including those on assessing risks at work.
+      not_here: "114"
+      not_here_why: Section 114 deals with how BS 7671 stands in law, not who helps with a risk assessment.
+      index: Management of health and safety at work regulations
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-73d3f70a
+    question: The 1998 regulations on providing and using work equipment require it to be suitable for its purpose and properly maintained. What else must the employer ensure?
+    answers:
+      - That a test record is kept for each item
+      - text: That appropriate training is given
+        correct: true
+      - That an annual inspection is carried out
+      - That a permit to work is issued
+    hint: Look in Appendix 2, which summarises the statutory regulations.
+    explanation: These regulations call for suitable, properly maintained equipment and **appropriate training**.
+    reference: BS 7671 Appendix 2 (12. work equipment)
+    find:
+      keys: [work equipment, employer]
+      why: Appendix 2 summarises the statutory regulations that bear on electrical installations, including the one on equipment used at work.
+      not_here: "134"
+      not_here_why: Section 134 deals with good workmanship and first checks of an installation, not an employer's duties over work equipment.
+      index: Provision and use of work equipment regulations
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4c7ac4bc
+    question: The Electromagnetic Compatibility Regulations 2016 set electromagnetic compatibility requirements for which of these?
+    answers:
+      - Workplaces with strong magnetic fields
+      - Employees exposed to electromagnetic fields
+      - Operators of licensed radio transmitters
+      - text: Electrical and electronic products
+        correct: true
+    hint: Look in Appendix 2, which summarises the statutory regulations.
+    explanation: The regulations are aimed at **electrical and electronic products**, not at workplaces, employees or radio licences.
+    reference: BS 7671 Appendix 2 (13. electromagnetic compatibility)
+    find:
+      keys: [Electromagnetic Compatibility Regulations]
+      why: Appendix 2 summarises the statutory regulations that bear on electrical installations, including the one on electromagnetic compatibility.
+      not_here: "332"
+      not_here_why: Section 332 deals with compatibility within an installation design, not the scope of the statutory regulations.
+      index: Electromagnetic compatibility regulations
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6c11b4f5
+    question: Which HSE publication relates to the Construction (Design and Management) Regulations 2015?
+    answers:
+      - L23
+      - L24
+      - text: L153
+        correct: true
+      - L25
+    hint: Look in Appendix 2, at the list of other relevant regulations.
+    explanation: The publication for these construction regulations is **L153**. L23 goes with manual handling, L24 with the workplace regulations and L25 with personal protective equipment.
+    reference: BS 7671 Appendix 2 (14. other regulations)
+    find:
+      keys: [HSE publication, Design and Management]
+      why: Appendix 2 summarises the statutory regulations that bear on electrical installations, including a list of others with their HSE publications.
+      not_here: "704"
+      not_here_why: Section 704 gives the wiring requirements for building sites, not the HSE publications for statutory regulations.
+      index: Regulations, statutory, list of
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fe938cd5
+    question: Since 1 January 1995, what tolerance has been permitted on the 230 V nominal voltage of a low voltage public supply?
+    answers:
+      - +6 % / -6 %
+      - text: +10 % / -6 %
+        correct: true
+      - +10 % / -10 %
+      - +6 % / -10 %
+    hint: Look in Appendix 2, at the stages of voltage harmonisation.
+    explanation: The 230 V supply may be up to **10 % above or 6 % below** nominal. ±6 % applied to the earlier 240 V supply.
+    reference: BS 7671 Appendix 2 (15. supply voltage)
+    find:
+      keys: [tolerance, 230 V, public supply]
+      why: Appendix 2 summarises the statutory position on supplies, including how the nominal voltage was harmonised.
+      not_here: "313"
+      not_here_why: Section 313 asks for the supply's characteristics to be assessed but does not set out the permitted tolerance.
+      index: Voltage, harmonization
+    difficulty: 1
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e672e7b1
+    question: Apart from the Distribution Network Operator (DNO) itself, which of these has to comply with the Distribution Code?
+    answers:
+      - text: A generator seeking connection to the DNO's system
+        correct: true
+      - A manufacturer of equipment sold to the DNO's customers
+      - A certification body that registers electrical installers
+      - A maker of test instruments used by the DNO's staff
+    hint: Look in Appendix 2, at what it says about the code distributors produce.
+    explanation: The code binds the DNO and the **generators, suppliers and customers** who are connected to its system or want to be.
+    reference: BS 7671 Appendix 2 (16. Distribution Code)
+    find:
+      keys: [Distribution Code, DNO]
+      why: Appendix 2 summarises the statutory position, including the code that distributors' licences require.
+      not_here: "313"
+      not_here_why: Section 313 is about assessing the supply to an installation, not who is bound by the distributors' code.
+      index: Distribution Code
+    difficulty: 2
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-48a5bdd3
+    question: For which electrical products does the Construction Products Regulation deal with reaction to fire?
+    answers:
+      - Consumer units and distribution boards
+      - Cable trunking and conduit systems
+      - text: Power, control and communication cables
+        correct: true
+      - Socket-outlets and wiring accessories
+    hint: Look in Appendix 2, which summarises the statutory regulations.
+    explanation: The electrical products it covers are **cables** for power, control and communication, judged on how they react to fire.
+    reference: BS 7671 Appendix 2 (17. construction products)
+    find:
+      keys: [Construction Products Regulation, reaction to fire]
+      why: Appendix 2 summarises the statutory regulations that bear on electrical installations, including the one on products built permanently into buildings.
+      not_here: "527"
+      not_here_why: Section 527 deals with limiting the spread of fire along wiring, not which products the statutory regulation covers.
+      index: Construction products regulation
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4ae5ef3f
+    question: Which of these must a distributor give a relevant person, free of charge, under the ESQCR?
+    answers:
+      - The type and rating of the main switch in the consumer's installation
+      - The earth fault loop impedance of each of the consumer's final circuits
+      - The size of the main protective bonding conductors the consumer needs
+      - text: The type and rating of its protective device nearest the supply terminals
+        correct: true
+    hint: Look in Appendix 2, at what a distributor has to tell people about the supply.
+    explanation: The free information describes the supply, including the **distributor's own protective device** nearest the supply terminals. The other items are part of the installation, not the supply.
+    reference: BS 7671 Appendix 2 (what the distributor must tell you)
+    find:
+      keys: [distributor, free of charge, ESQCR]
+      why: Appendix 2 summarises the statutory regulations, including the supply details a distributor has to provide.
+      not_here: "313"
+      not_here_why: Section 313 lists what the designer must find out about the supply, not what the law obliges the distributor to provide.
+    difficulty: 1
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-596d0654
+    question: Which operating times are the time/current curves for fuses and circuit-breakers in BS 7671 based on?
+    answers:
+      - The fastest that still comply
+      - text: The slowest that still comply
+        correct: true
+      - The average of those measured
+      - The typical ones makers publish
+    hint: Look in Appendix 3, at the start, where the curves are introduced.
+    explanation: The curves use the **slowest operating times** that still meet the requirements, and the limits for earth fault loop impedance in Chapter 41 were worked out from them.
+    reference: BS 7671 Appendix 3 (what the curves are based on)
+    find:
+      keys: [time/current curves, operating times]
+      why: Appendix 3 gives the time/current characteristics of overcurrent devices and says how they were drawn up.
+      not_here: "411"
+      not_here_why: Section 411 sets the disconnection times to be met but does not say how the curves were drawn.
+      index: Time/current characteristics, overcurrent devices
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7ae170f2
+    question: What current is needed for a 63 A fuse to BS 88-3 (fuse system C) to operate within 0.4 s?
+    answers:
+      - 460 A
+      - text: 600 A
+        correct: true
+      - 700 A
+      - 800 A
+    hint: Look in Appendix 3, at the table printed with the curves for this device.
+    explanation: For the 63 A fuse the 0.4 s value is **600 A**. 700 A is for 0.2 s, 460 A for 1 s, and 800 A belongs to the 80 A fuse.
+    reference: BS 7671 Appendix 3, Figure 3A1
+    find:
+      keys: [63 A fuse, BS 88-3, 0.4 s]
+      why: Appendix 3 gives the time/current characteristics of fuses and circuit-breakers, with a table of operating currents.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing overcurrent devices, not the current that operates each rating in a given time.
+      index: Overcurrent protective devices, time/current characteristics for
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a26c5937
+    question: What current is needed for a 30 A semi-enclosed fuse to BS 3036 to operate within 5 s?
+    answers:
+      - 43 A
+      - 140 A
+      - text: 87 A
+        correct: true
+      - 205 A
+    hint: Look in Appendix 3, at the table printed with the curves for this device.
+    explanation: For 30 A at 5 s the current is **87 A**. 140 A is for 1 s, while 43 A and 205 A are the 5 s values for 15 A and 60 A fuses.
+    reference: BS 7671 Appendix 3, Figure 3A2(a)
+    find:
+      keys: [30 A semi-enclosed fuse, BS 3036, 5 s]
+      why: Appendix 3 gives the time/current characteristics of fuses and circuit-breakers, with a table of operating currents.
+      not_here: "411"
+      not_here_why: Section 411 sets disconnection times and loop impedance limits, not the current that operates each rating.
+      index: Overcurrent protective devices, time/current characteristics for
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-53d1ffea
+    question: What current is needed for a 45 A semi-enclosed fuse to BS 3036 to operate within 0.4 s?
+    answers:
+      - text: 390 A
+        correct: true
+      - 250 A
+      - 580 A
+      - 1200 A
+    hint: Look in Appendix 3, at the table printed with the curves for this device.
+    explanation: For 45 A at 0.4 s the current is **390 A**. 580 A is for 0.2 s, 250 A for 1 s, and 1200 A belongs to the 100 A fuse.
+    reference: BS 7671 Appendix 3, Figure 3A2(b)
+    find:
+      keys: [45 A semi-enclosed fuse, BS 3036, 0.4 s]
+      why: Appendix 3 gives the time/current characteristics of fuses and circuit-breakers, with a table of operating currents.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing overcurrent devices, not the current that operates each rating in a given time.
+      index: Overcurrent protective devices, time/current characteristics for
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d2f0855e
+    question: What current is needed for a 32 A fuse to BS 88-2 (fuse system E or G) to operate within 5 s?
+    answers:
+      - 78 A
+      - text: 125 A
+        correct: true
+      - 180 A
+      - 220 A
+    hint: Look in Appendix 3, at the table printed with the curves for this device.
+    explanation: For 32 A at 5 s the current is **125 A**. 180 A is for 1 s, while 78 A and 220 A are the 5 s values for 20 A and 50 A fuses.
+    reference: BS 7671 Appendix 3, Figure 3A3(a)
+    find:
+      keys: [32 A fuse, BS 88-2, 5 s]
+      why: Appendix 3 gives the time/current characteristics of fuses and circuit-breakers, with a table of operating currents.
+      not_here: "411"
+      not_here_why: Section 411 sets disconnection times and loop impedance limits, not the current that operates each rating.
+      index: Overcurrent protective devices, time/current characteristics for
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a6f0a5b4
+    question: What current is needed for a 100 A fuse to BS 88-2 (fuse system E or G) to operate within 5 s?
+    answers:
+      - 280 A
+      - 780 A
+      - text: 520 A
+        correct: true
+      - 820 A
+    hint: Look in Appendix 3, at the table printed with the curves for this device.
+    explanation: For 100 A at 5 s the current is **520 A**. 780 A is for 1 s, while 280 A and 820 A are the 5 s values for 63 A and 160 A fuses.
+    reference: BS 7671 Appendix 3, Figure 3A3(b)
+    find:
+      keys: [100 A fuse, BS 88-2, 5 s]
+      why: Appendix 3 gives the time/current characteristics of fuses and circuit-breakers, with a table of operating currents.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing overcurrent devices, not the current that operates each rating in a given time.
+      index: Overcurrent protective devices, time/current characteristics for
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e9b25f72
+    question: What current is needed for a 400 A fuse to BS 88-2 (fuse system E, bolted) to operate within 5 s?
+    answers:
+      - text: 2580 A
+        correct: true
+      - 2000 A
+      - 3590 A
+      - 3850 A
+    hint: Look in Appendix 3, at the table printed with the curves for this device.
+    explanation: For 400 A at 5 s the current is **2580 A**. 3850 A is for 1 s, while 2000 A and 3590 A are the 5 s values for 315 A and 500 A fuses.
+    reference: BS 7671 Appendix 3, Figure 3A3(c)
+    find:
+      keys: [400 A fuse, BS 88-2, 5 s]
+      why: Appendix 3 gives the time/current characteristics of fuses and circuit-breakers, with a table of operating currents.
+      not_here: "411"
+      not_here_why: Section 411 sets disconnection times and loop impedance limits, not the current that operates each rating.
+      index: Overcurrent protective devices, time/current characteristics for
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-582cb64b
+    question: What current is needed for a 40 A Type B circuit-breaker to BS EN 60898 to operate within 5 s?
+    answers:
+      - 160 A
+      - 250 A
+      - 400 A
+      - text: 200 A
+        correct: true
+    hint: Look in Appendix 3, at the table printed with the curves for this device.
+    explanation: A 40 A Type B device needs **200 A** for any time from 0.1 s to 5 s. 160 A and 250 A belong to the 32 A and 50 A ratings, and 400 A is the Type C figure.
+    reference: BS 7671 Appendix 3, Figure 3A4
+    find:
+      keys: [40 A, Type B circuit-breaker, 5 s]
+      why: Appendix 3 gives the time/current characteristics of fuses and circuit-breakers, with a table of operating currents.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing overcurrent devices, not the current that operates each rating in a given time.
+      index: Overcurrent protective devices, time/current characteristics for
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0a0c090c
+    question: What current is needed for a 50 A Type C circuit-breaker to BS EN 60898 to operate within 0.4 s?
+    answers:
+      - 250 A
+      - 400 A
+      - text: 500 A
+        correct: true
+      - 630 A
+    hint: Look in Appendix 3, at the table printed with the curves for this device.
+    explanation: A 50 A Type C device needs **500 A**. 400 A and 630 A belong to the 40 A and 63 A ratings, and 250 A is the Type B figure.
+    reference: BS 7671 Appendix 3, Figure 3A5
+    find:
+      keys: [50 A, Type C circuit-breaker, 0.4 s]
+      why: Appendix 3 gives the time/current characteristics of fuses and circuit-breakers, with a table of operating currents.
+      not_here: "411"
+      not_here_why: Section 411 sets disconnection times and loop impedance limits, not the current that operates each rating.
+      index: Overcurrent protective devices, time/current characteristics for
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-566567bd
+    question: What current is needed for a 20 A Type D circuit-breaker to BS EN 60898 to operate within 5 s?
+    answers:
+      - 160 A
+      - text: 200 A
+        correct: true
+      - 250 A
+      - 400 A
+    hint: Look in Appendix 3, at the table printed with the curves for this device.
+    explanation: For 20 A at 5 s the current is **200 A**. 400 A is for 0.4 s, while 160 A and 250 A are the 5 s values for 16 A and 25 A devices.
+    reference: BS 7671 Appendix 3, Figure 3A6
+    find:
+      keys: [20 A, Type D circuit-breaker, 5 s]
+      why: Appendix 3 gives the time/current characteristics of fuses and circuit-breakers, with a table of operating currents.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing overcurrent devices, not the current that operates each rating in a given time.
+      index: Overcurrent protective devices, time/current characteristics for
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
