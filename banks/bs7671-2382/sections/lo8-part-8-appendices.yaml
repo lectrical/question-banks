@@ -3646,6 +3646,364 @@ questions:
     difficulty: 2
     tags: [common-rules-identification]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b74a8c73
+    question: People who sign electrical certificates should know the relevant standards and test procedures. What else is expected of them?
+    answers:
+      - That they belong to a registration scheme
+      - text: That they use adequate testing equipment
+        correct: true
+      - That they hold indemnity insurance
+      - That they are independent of the installer
+    hint: Look at the introduction to the model forms in Appendix 6.
+    explanation: Besides knowledge, experience and familiarity with the procedures, skilled persons signing the forms should **employ adequate testing equipment**. The introduction does not ask for scheme membership, insurance or independence.
+    reference: BS 7671 Appendix 6 (who signs the forms)
+    find:
+      keys: [sign electrical certificates]
+      why: Appendix 6 introduces the model forms and says who should make them out and what those people need.
+      not_here: "644"
+      not_here_why: Section 644 says which certificates and reports are issued, while the introduction to the forms describes the people signing them.
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c5226150
+    question: When may a single-signature declaration replace the multiple signatures on an Electrical Installation Certificate?
+    answers:
+      - When one company employs the designer and the constructor
+      - When the client agrees in writing to one signature
+      - text: When one person is responsible for all the work certified
+        correct: true
+      - When the work adds no more than one new circuit
+    hint: Look at the introduction to the model forms in Appendix 6.
+    explanation: A single signature serves where **one person is responsible** for designing, building, inspecting and testing the work. One employer is not enough if different people hold those roles.
+    reference: BS 7671 Appendix 6 (responsibility on the certificate)
+    find:
+      keys: [single-signature declaration, Electrical Installation Certificate]
+      why: Appendix 6 introduces the model forms and explains how responsibility is shown on each one.
+      not_here: "644"
+      not_here_why: Section 644 sets out when a certificate is issued, not the alternative layouts for signing it.
+      index: Electrical installation certificate, form of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6772fe28
+    question: A person signs a certification form on behalf of a company. What should they state?
+    answers:
+      - text: Whom they are acting for
+        correct: true
+      - When they last qualified
+      - Which insurer covers them
+      - Which instruments they own
+    hint: Look at the introduction to the model forms in Appendix 6.
+    explanation: Someone signing for a company or other business should state **for whom they are acting**.
+    reference: BS 7671 Appendix 6 (signing for a company)
+    find:
+      keys: [certification form, on behalf of a company]
+      why: Appendix 6 gives general points about making out and signing the model forms.
+      not_here: "644"
+      not_here_why: Section 644 says what certification is needed, not how someone signs for a business.
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-693f8198
+    question: On the model Electrical Installation Certificate, which supply detail may be found by measurement as well as by enquiry?
+    answers:
+      - Nominal voltage between the line conductors
+      - Nominal frequency of the public supply
+      - Number and type of the live conductors
+      - text: External earth fault loop impedance
+        correct: true
+    hint: Look at the supply characteristics on the certificate form in Appendix 6, and its small notes.
+    explanation: The form's notes let **the external loop impedance, Ze**, and the prospective fault current be found by enquiry or measurement. Nominal voltage and frequency are marked as found by enquiry.
+    reference: BS 7671 Appendix 6 (EIC form)
+    find:
+      keys: [model Electrical Installation Certificate, supply detail]
+      why: Appendix 6 has the certificate form, including its boxes for supply characteristics and the notes on how each is found.
+      not_here: "313"
+      not_here_why: Section 313 says which supply characteristics must be determined, while the form's notes show how each entry may be obtained.
+      index: Electrical installation certificate, form of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-55cf7032
+    question: For which of these is an Electrical Installation Certificate not to be used?
+    answers:
+      - Replacement of a consumer unit
+      - text: Periodic inspection of an installation
+        correct: true
+      - An alteration that introduces new circuits
+      - Several alterations adding no new circuits
+    hint: Look at the notes that go with the certificate form in Appendix 6.
+    explanation: Periodic inspection and testing calls for an **Electrical Installation Condition Report** instead. The certificate can cover the other three, including several alterations in place of several minor works certificates.
+    reference: "BS 7671 Appendix 6 (EIC note 1: when to use it)"
+    find:
+      keys: [Electrical Installation Certificate]
+      why: Appendix 6 follows the certificate form with notes on what it is and is not used for.
+      not_here: "65"
+      not_here_why: Chapter 65 covers how periodic inspection is done and reported, not the list of jobs this certificate covers.
+      index: Electrical installation certificate, form of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3d047d12
+    question: Who should keep a duplicate of an Electrical Installation Certificate?
+    answers:
+      - The distributor of the supply
+      - text: The person issuing the certificate
+        correct: true
+      - The local building control body
+      - The manufacturer of the consumer unit
+    hint: Look at the notes that go with the certificate form in Appendix 6.
+    explanation: The original goes to the person ordering the work, and **the person issuing it** should keep a duplicate.
+    reference: "BS 7671 Appendix 6 (EIC note 1: who gets the original)"
+    find:
+      keys: [duplicate, Electrical Installation Certificate]
+      why: Appendix 6 follows the certificate form with notes on who receives it and who keeps a copy.
+      not_here: "644"
+      not_here_why: Section 644 requires the certificate to go to whoever ordered the work, while the note on keeping a duplicate is with the model form.
+      index: Electrical installation certificate, form of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-93b73d37
+    question: One signatory is authorised to certify both the design and the construction on an Electrical Installation Certificate. What should they do?
+    answers:
+      - Sign once, in the space for design
+      - text: Sign in each of the appropriate places
+        correct: true
+      - Sign once, in the space for inspection
+      - Sign a separate certificate for each role
+    hint: Look at the notes on signatures that go with the certificate form in Appendix 6.
+    explanation: Someone authorised to certify two kinds of work should **sign in each appropriate place**. A single signature belongs to the separate single-signature form, used where one person covers all the work.
+    reference: "BS 7671 Appendix 6 (EIC note 3: signatures)"
+    find:
+      keys: [signatory, Electrical Installation Certificate]
+      why: Appendix 6 has notes with the certificate form on whose signatures it carries.
+      not_here: "644"
+      not_here_why: Section 644 deals with issuing certification, not where each signatory signs the form.
+      index: Electrical installation certificate, form of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-671d372b
+    question: What should be taken into account when proposing the date of an installation's first periodic inspection?
+    answers:
+      - The maximum demand expected at the origin
+      - The number of circuits fed from each board
+      - text: The maintenance it can be expected to receive
+        correct: true
+      - The prospective fault current at the origin
+    hint: Look at the notes that go with the certificate form in Appendix 6.
+    explanation: The date should reflect **likely frequency and quality of maintenance** over the installation's life. The designer, installer and other interested parties should settle the interval together.
+    reference: "BS 7671 Appendix 6 (EIC note 4: next inspection)"
+    find:
+      keys: [first periodic inspection]
+      why: Appendix 6 has notes with the certificate form on the recommended interval to the next inspection.
+      not_here: "652"
+      not_here_why: Section 652 deals with the frequency of periodic inspection generally, while this note is about filling in the date on the new certificate.
+      index: Electrical installation certificate, form of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ac99fb19
+    question: The prospective short-circuit current is 3.2 kA and the prospective earth fault current is 1.8 kA. Which value of Ipf should the certificate record?
+    answers:
+      - 1.8 kA
+      - 2.5 kA
+      - text: 3.2 kA
+        correct: true
+      - 5.0 kA
+    hint: Look at the notes on completing the certificate form in Appendix 6.
+    explanation: Ipf is recorded as **the greater of the two** prospective currents, here 3.2 kA. They are not averaged or added.
+    reference: "BS 7671 Appendix 6 (EIC note 6: fault current)"
+    find:
+      keys: [short-circuit current, earth fault current, Ipf]
+      why: Appendix 6 has notes on completing the certificate, including which fault current to enter.
+      not_here: "434"
+      not_here_why: Section 434 deals with protection against fault current, not which figure is written on the certificate.
+      index: Electrical installation certificate, form of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2e2dd3bc
+    question: Someone who is not the owner ordered the work and has received the Electrical Installation Certificate. What should they do?
+    answers:
+      - Keep it and send the owner the schedules
+      - text: Pass it, or a full copy, to the owner at once
+        correct: true
+      - Return it to the person who carried out the work
+      - Keep it until the first periodic inspection is due
+    hint: Look at the guidance for recipients attached to the certificate in Appendix 6.
+    explanation: A recipient who is not the owner should hand the certificate, or a full copy with its schedules, to the owner **immediately**.
+    reference: "BS 7671 Appendix 6 (EIC guidance: keeping the certificate)"
+    find:
+      keys: [not the owner, Electrical Installation Certificate]
+      why: Appendix 6 includes guidance to be attached to the certificate for the person receiving it.
+      not_here: "644"
+      not_here_why: Section 644 says who the certificate is issued to, not what that person then does with it.
+      index: Electrical installation certificate, form of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-47830ea4
+    question: According to the guidance given to certificate recipients, how should a surge protective device be checked?
+    answers:
+      - By pressing its test button every six months
+      - By switching the main switch off and on again
+      - text: By looking at its status indicator
+        correct: true
+      - By measuring its insulation resistance
+    hint: Look at the guidance for recipients in Appendix 6.
+    explanation: The user should check that the **status indicator shows it is operational**, following the manufacturer's information. The six-monthly button test is for RCDs, and for AFDDs that have a manual test facility.
+    reference: "BS 7671 Appendix 6 (EIC guidance: RCDs, AFDDs and SPDs)"
+    find:
+      keys: [certificate recipients, surge protective device]
+      why: Appendix 6 includes guidance for recipients on looking after protective devices.
+      not_here: "534"
+      not_here_why: Section 534 covers selecting and installing surge protective devices, not what the user is told to check.
+      index: Electrical installation certificate, form of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e45dd293
+    question: The Minor Electrical Installation Works Certificate records an earth fault loop impedance with the earthing and bonding details. Where is that value for?
+    answers:
+      - The origin of the installation
+      - text: The distribution board supplying the circuit
+        correct: true
+      - The farthest point of the altered circuit
+      - The accessory added by the work
+    hint: Look at the minor works form in Appendix 6, at the part on earthing and bonding.
+    explanation: With the earthing and bonding details the form asks for **Zdb, at the distribution board** supplying the final circuit. The circuit's maximum measured Zs is recorded separately with the test results.
+    reference: BS 7671 Appendix 6 (minor works form)
+    find:
+      keys: [Minor Electrical Installation Works Certificate, earth fault loop impedance]
+      why: Appendix 6 has the minor works form, showing what each of its parts records.
+      not_here: "643"
+      not_here_why: Section 643 covers how loop impedance is verified, not which reading goes in each box of this form.
+      index: Minor electrical installation works certificate, form of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c64ba503
+    question: Which of these jobs should not be certified with a Minor Electrical Installation Works Certificate?
+    answers:
+      - Replacing a luminaire
+      - Relocating a light switch
+      - text: Replacing a distribution board
+        correct: true
+      - Adding a lighting point to a circuit
+    hint: Look at the notes for the person producing the minor works certificate in Appendix 6.
+    explanation: The certificate may cover replacing accessories or luminaires, but **not replacing distribution boards** or similar items.
+    reference: "BS 7671 Appendix 6 (minor works: when to use it)"
+    find:
+      keys: [Minor Electrical Installation Works Certificate]
+      why: Appendix 6 has notes with the minor works form on the work it is meant for.
+      not_here: "644"
+      not_here_why: Section 644 sets the general certification rules, while the examples of suitable work are in the notes with the form.
+      index: Minor electrical installation works certificate, form of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-83479138
+    question: Minor works have been carried out on three existing circuits and are certified on minor works certificates. What should the recipient receive?
+    answers:
+      - One certificate listing all three circuits
+      - text: A certificate for each of the three circuits
+        correct: true
+      - A certificate for each distribution board
+      - A certificate for each visit to the site
+    hint: Look at the guidance for recipients of the minor works certificate in Appendix 6.
+    explanation: Every existing circuit that was worked on should have **its own certificate**, so three circuits mean three certificates.
+    reference: "BS 7671 Appendix 6 (minor works: guidance)"
+    find:
+      keys: [minor works certificates, three existing circuits]
+      why: Appendix 6 includes guidance to be attached to the minor works certificate for whoever receives it.
+      not_here: "644"
+      not_here_why: Section 644 covers issuing certification generally, not what the recipient is told to expect.
+      index: Minor electrical installation works certificate, form of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-64772b6c
+    question: Under which heading does the example initial verification checklist put the distributor's earthing arrangement?
+    answers:
+      - Consumer's intake equipment
+      - text: Automatic disconnection of supply
+        correct: true
+      - Additional protection
+      - Alternative sources of supply
+    hint: Look at the example checklist of items for inspection in Appendix 6.
+    explanation: The distributor's earthing arrangement is listed under **automatic disconnection of supply**, along with earth electrodes, the earthing conductor and main bonding. The intake heading covers the consumer's isolator and meter tails.
+    reference: "BS 7671 Appendix 6 (checklist: intake and earthing)"
+    find:
+      keys: [initial verification checklist, distributor's earthing arrangement]
+      why: Appendix 6 has an example checklist that groups the items to inspect under headings.
+      not_here: "542"
+      not_here_why: Section 542 gives the requirements for earthing arrangements, not the checklist heading they are inspected under.
+      index: Verification, initial, examples of items requiring inspection, lists of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-580391af
+    question: Which of these does the example inspection checklist list under additional protection?
+    answers:
+      - text: Supplementary bonding
+        correct: true
+      - Main protective bonding
+      - Double insulation
+      - Earth-free local bonding
+    hint: Look at the example checklist of items for inspection in Appendix 6.
+    explanation: Additional protection covers RCDs not exceeding 30 mA and **supplementary bonding**. Main bonding comes under automatic disconnection, and the other two under protective measures other than it.
+    reference: "BS 7671 Appendix 6 (checklist: distribution equipment)"
+    find:
+      keys: [inspection checklist, additional protection]
+      why: Appendix 6 has an example checklist that groups the items to inspect under headings.
+      not_here: "415"
+      not_here_why: Section 415 sets the requirements for additional protection, while the question asks how the checklist groups its items.
+      index: Verification, initial, examples of items requiring inspection, lists of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9f72c609
+    question: The example checklist for circuits includes segregating Band I from Band II circuits. From what else does it check that cables are segregated?
+    answers:
+      - Structural steelwork
+      - text: Non-electrical services
+        correct: true
+      - Thermal insulation
+      - Protective conductors
+    hint: Look at the circuits items of the example inspection checklist in Appendix 6.
+    explanation: As well as the two voltage bands, the inspector checks that cables are separated from **non-electrical services**.
+    reference: "BS 7671 Appendix 6 (checklist: circuits)"
+    find:
+      keys: [checklist for circuits, segregated]
+      why: Appendix 6 has an example checklist with the items to inspect on distribution and final circuits.
+      not_here: "528"
+      not_here_why: Section 528 gives the proximity rules themselves, while the question is about what the example checklist lists.
+      index: Verification, initial, examples of items requiring inspection, lists of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-45321433
+    question: An installation includes a special location, covered by Part 7, that the example inspection checklist does not detail. What should be done with the checklist?
+    answers:
+      - Record the location under bathrooms and showers
+      - text: Add inspection items for that location
+        correct: true
+      - Leave it unchanged and extend the testing
+      - Replace it with a condition report
+    hint: Look at the end of the example checklist in Appendix 6.
+    explanation: Where Part 7 applies, the checklist needs **extra items** for that installation or location, and the results of those inspections are recorded separately.
+    reference: "BS 7671 Appendix 6 (checklist: special locations and the rest)"
+    find:
+      keys: [special location, inspection checklist]
+      why: Appendix 6 has the example checklist, which says how to deal with special installations it does not spell out.
+      not_here: "642"
+      not_here_why: Section 642 sets out initial inspection in general, not how to adapt this example checklist.
+      index: Verification, initial, examples of items requiring inspection, lists of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-517ec52e
     question: What is dealt with in Section D of the model Electrical Installation Condition Report?
     answers:
