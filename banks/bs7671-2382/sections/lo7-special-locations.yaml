@@ -1793,3 +1793,323 @@ questions:
     difficulty: 2
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d2a86ed4
+    question: Which of these is covered by the particular requirements for caravan and camping parks?
+    answers:
+      - The wiring inside a motor caravan
+      - text: Circuits feeding tents on their pitches
+        correct: true
+      - Circuits feeding boats at their berths
+      - Circuits feeding rides at a fairground
+    hint: Look at the scope at the start of the Part 7 section for caravan and camping parks.
+    explanation: They deal with **circuits feeding** touring vehicles, tents or park homes on these sites. Wiring inside a motor caravan is dealt with elsewhere.
+    reference: BS 7671 Reg 708.1
+    find:
+      keys: [caravan and camping parks]
+      why: Section 708 opens by saying which circuits its particular requirements apply to.
+      not_here: "721"
+      not_here_why: Section 721 deals with the installations inside caravans and motor caravans, not the circuits of the park.
+      index: Caravan/camping park installations, scope
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5225af90
+    question: What is the highest nominal DC supply voltage permitted for the installation of a caravan park?
+    answers:
+      - 12 V
+      - 24 V
+      - text: 48 V
+        correct: true
+      - 120 V
+    hint: Look at the rule on supplies in the Part 7 section for caravan parks.
+    explanation: The nominal DC supply voltage must not exceed **48 V**. The AC limits are 230 V single-phase and 400 V three-phase.
+    reference: BS 7671 Reg 708.313
+    find:
+      keys: [DC supply voltage, caravan park]
+      why: Section 708 covers caravan and camping parks, including limits on the supply to them.
+      not_here: "721"
+      not_here_why: Section 721 deals with the installation inside a caravan, not the supply the park provides.
+      index: Caravan/camping park installations, supplies
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-43afa061
+    question: Which of these protective measures against electric shock must not be used in a caravan park?
+    answers:
+      - Double insulation
+      - Electrical separation
+      - Extra-low voltage (SELV)
+      - text: Obstacles
+        correct: true
+    hint: Look at the general shock protection rules in the Part 7 section for caravan parks.
+    explanation: "**Obstacles** must not be used, and nor may placing out of reach. The other measures are not ruled out by this requirement."
+    reference: BS 7671 Reg 708.410.3.5
+    find:
+      keys: [protective measures, caravan park]
+      why: Section 708 covers caravan and camping parks and lists the protective measures ruled out there.
+      not_here: "411"
+      not_here_why: Section 411 gives the rules for automatic disconnection, not which measures a caravan park forbids.
+      index: Caravan/camping park installations, protective measures, prohibited
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-de999eec
+    question: Which of these protective measures is ruled out for the installation of a camping park?
+    answers:
+      - Automatic disconnection of supply
+      - Reinforced insulation
+      - text: Earth-free local equipotential bonding
+        correct: true
+      - Protective extra-low voltage (PELV)
+    hint: Look at the general shock protection rules in the Part 7 section for camping parks.
+    explanation: "**Earth-free local equipotential bonding** must not be used, and nor may a non-conducting location."
+    reference: BS 7671 Reg 708.410.3.6
+    find:
+      keys: [protective measures, camping park]
+      why: Section 708 covers caravan and camping parks and lists the protective measures ruled out there.
+      not_here: "411"
+      not_here_why: Section 411 gives the rules for automatic disconnection, not which measures a camping park forbids.
+      index: Caravan/camping park installations, protective measures, prohibited
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2d4023f2
+    question: A caravan park has a PME supply. For which of these may the PME earthing facility still be used?
+    answers:
+      - The metalwork of a touring caravan
+      - text: The installation of a permanent building
+        correct: true
+      - The chassis of a motor caravan
+      - The metal frame of a trailer tent on a pitch
+    hint: Look at what the Part 7 section for caravan parks says about TN systems.
+    explanation: The ban covers the metalwork of leisure accommodation vehicles. It does not stop the PME facility being used for other purposes, such as **permanent buildings**.
+    reference: BS 7671 Reg 708.411.4
+    find:
+      keys: [caravan park, PME earthing facility]
+      why: Section 708 covers caravan and camping parks and says how far the PME restriction goes there.
+      not_here: "411"
+      not_here_why: Section 411 gives the general rules for TN systems, not the restriction that applies in a caravan park.
+      index: Protective multiple earthing (PME), on caravan parks
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0701c67d
+    question: What RCD protection is required for the socket-outlets on caravan pitches?
+    answers:
+      - text: One RCD of up to 30 mA for each socket-outlet
+        correct: true
+      - One RCD of up to 30 mA for each four socket-outlets
+      - One RCD of up to 100 mA for each socket-outlet
+      - One RCD of up to 100 mA for each four socket-outlets
+    hint: Look at the additional protection rules in the Part 7 section for caravan parks.
+    explanation: Every socket-outlet needs **its own RCD**, rated at no more than 30 mA, that disconnects all live conductors.
+    reference: BS 7671 Reg 708.415.1
+    find:
+      keys: [RCD protection, socket-outlets, caravan pitches]
+      why: Section 708 covers caravan and camping parks, including the additional protection its socket-outlets need.
+      not_here: "415"
+      not_here_why: Section 415 describes additional protection in general, not how it is shared out between pitch socket-outlets.
+      index: Caravan/camping park installations, additional protection by RCD
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-371e5dcc
+    question: What is the minimum degree of protection against water splashes for equipment installed in a caravan park?
+    answers:
+      - IPX3
+      - text: IPX4
+        correct: true
+      - IPX5
+      - IPX7
+    hint: Look at the external influences rules in the Part 7 section for caravan parks.
+    explanation: Against splashing water (AD4), equipment needs at least **IPX4**.
+    reference: BS 7671 Reg 708.512.1.1
+    find:
+      keys: [water splashes, caravan park]
+      why: Section 708 covers caravan and camping parks, including the external influences their equipment must withstand.
+      not_here: "709"
+      not_here_why: Section 709 deals with marinas, where the water conditions and ratings are set separately.
+      index: Degree of protection (IP), caravan parks
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b88074cd
+    question: Which degree of protection guards equipment in a camping park against the entry of very small objects?
+    answers:
+      - IP2X
+      - IP3X
+      - text: IP4X
+        correct: true
+      - IP5X
+    hint: Look at the external influences rules in the Part 7 section for camping parks.
+    explanation: For very small foreign bodies (AE3), equipment needs at least **IP4X**.
+    reference: BS 7671 Reg 708.512.1.2
+    find:
+      keys: [very small objects, camping park]
+      why: Section 708 covers caravan and camping parks, including the external influences their equipment must withstand.
+      not_here: "709"
+      not_here_why: Section 709 gives the ratings for marinas, not for camping parks.
+      index: Degree of protection (IP), caravan parks
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-50d1d3f8
+    question: Why is the protection of people given special consideration in a caravan park?
+    answers:
+      - text: People may be in contact with Earth potential
+        correct: true
+      - People may be immersed in water for long periods
+      - People may be working inside conducting enclosures
+      - People may be exposed to a higher supply voltage
+    hint: Look at the note on external influences in the Part 7 section for caravan parks.
+    explanation: People on a caravan or camping site may well be **touching Earth potential**.
+    reference: BS 7671 Reg 708.512.2
+    find:
+      keys: [protection of people, caravan park]
+      why: Section 708 covers caravan and camping parks, and its external influences part explains the particular risks there.
+      not_here: "411"
+      not_here_why: Section 411 sets out automatic disconnection and does not discuss the conditions found in a caravan park.
+      index: Caravan/camping park installations, external influences
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0558c08f
+    question: Where equipment on a campsite relies on its own construction against impact, what is the minimum rating?
+    answers:
+      - IK05
+      - IK07
+      - text: IK08
+        correct: true
+      - IK10
+    hint: Look at the impact requirements in the Part 7 section for camping parks.
+    explanation: Equipment used as the protection against impact must be at least **IK08**. Choosing a safe position or adding mechanical protection are the other options.
+    reference: BS 7671 Reg 708.512.2.1.3
+    find:
+      keys: [campsite, impact]
+      why: Section 708 covers caravan and camping parks, including protection of their equipment against mechanical damage.
+      not_here: "522"
+      not_here_why: Section 522 deals with impact on wiring systems in general and does not give the rating for campsite equipment.
+      index: Caravan/camping park installations, external influences
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-db92f698
+    question: What is the preferred way to run distribution circuits to the supply equipment at caravan pitches?
+    answers:
+      - As overhead insulated conductors
+      - text: As underground cables
+        correct: true
+      - As cables fixed along fences
+      - As cables on catenary wires
+    hint: Look at the wiring systems rules in the Part 7 section for caravan parks.
+    explanation: "**Underground distribution circuits** are the preferred method. Overhead conductors are dealt with too, but are not the first choice."
+    reference: BS 7671 Reg 708.521.7.1
+    find:
+      keys: [distribution circuits, caravan pitches]
+      why: Section 708 covers caravan and camping parks, including the types of wiring system used to feed pitches.
+      not_here: "521"
+      not_here_why: Section 521 covers kinds of wiring system in general and states no preference for caravan pitches.
+      index: Underground cables, preferred
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-66519046
+    question: What is the minimum height of an overhead conductor where vehicles move about in a caravan park?
+    answers:
+      - 3.5 m
+      - 5.2 m
+      - 5.8 m
+      - text: 6 m
+        correct: true
+    hint: Look at the overhead wiring rules in the Part 7 section for caravan parks.
+    explanation: Where vehicles move, overhead conductors must be at least **6 m** above ground. The 3.5 m figure applies to other areas.
+    reference: BS 7671 Reg 708.521.7.3
+    find:
+      keys: [overhead conductor, vehicles, caravan park]
+      why: Section 708 covers caravan and camping parks, including overhead wiring across the site.
+      not_here: "521"
+      not_here_why: Section 521 covers types of wiring system in general, not heights above a caravan park.
+      index: Caravan/camping park installations, wiring system, types of
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-adca2d16
+    question: How must overcurrent protection be provided for the socket-outlets on a camping park?
+    answers:
+      - text: A device for each socket-outlet
+        correct: true
+      - A device for each pair of socket-outlets
+      - A device for each enclosure
+      - A device for each distribution circuit
+    hint: Look at the protective device rules in the Part 7 section for camping parks.
+    explanation: "**Every socket-outlet** needs its own overcurrent protective device, meeting the requirements of Chapter 43."
+    reference: BS 7671 Reg 708.533
+    find:
+      keys: [overcurrent protection, socket-outlets, camping park]
+      why: Section 708 covers caravan and camping parks and says how their socket-outlets are to be protected.
+      not_here: "43"
+      not_here_why: Chapter 43 sets what overcurrent protection must achieve, not how it is shared between pitch socket-outlets.
+      index: Caravan/camping park installations, overcurrent protection, devices for
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bac75912
+    question: Which arrangement for isolation is required in the distribution enclosures of a caravan park?
+    answers:
+      - text: One device per enclosure, switching all live conductors
+        correct: true
+      - One device per enclosure, switching the line conductors
+      - One device per group of enclosures, switching all live conductors
+      - One device per group of enclosures, switching the line conductors
+    hint: Look at the isolation rules in the Part 7 section for caravan parks.
+    explanation: "**Each distribution enclosure** needs at least one means of isolation, and it must disconnect all live conductors, so the neutral too."
+    reference: BS 7671 Reg 708.537.2.1.1
+    find:
+      keys: [isolation, distribution enclosures, caravan park]
+      why: Section 708 covers caravan and camping parks, including where isolation is to be provided.
+      not_here: "537"
+      not_here_why: Section 537 deals with isolating devices in general, not how many a caravan park needs.
+      index: Caravan/camping park installations, isolation
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-668a02c0
+    question: What minimum degree of protection must a socket-outlet and its enclosure have at a caravan pitch?
+    answers:
+      - IP34
+      - text: IP44
+        correct: true
+      - IP54
+      - IP55
+    hint: Look at the plugs and socket-outlets rules in the Part 7 section for caravan parks.
+    explanation: The socket-outlet and its enclosure need at least **IP44**, and must comply with BS EN 60309-2.
+    reference: BS 7671 Reg 708.553.1.8
+    find:
+      keys: [socket-outlet, enclosure, caravan pitch]
+      why: Section 708 covers caravan and camping parks, including the socket-outlets of the pitch supply equipment.
+      not_here: "553"
+      not_here_why: Section 553 covers plugs and socket-outlets in general, not the rating needed at a pitch.
+      index: Caravan/camping park installations, socket-outlets
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-72d8e386
+    question: To which of these must the protective conductor of a caravan pitch socket-outlet not be connected?
+    answers:
+      - An earth electrode installed for the pitches
+      - text: The earthing facility of a PME supply
+        correct: true
+      - The earthing facility of a TN-S supply
+      - The main earthing terminal of a TT system
+    hint: Look at the plugs and socket-outlets rules in the Part 7 section for caravan parks.
+    explanation: A pitch socket-outlet must not take its earth from a **PME** supply.
+    reference: BS 7671 Reg 708.553.1.14
+    find:
+      keys: [protective conductor, caravan pitch, socket-outlet]
+      why: Section 708 covers caravan and camping parks, including how pitch socket-outlets may be earthed.
+      not_here: "411"
+      not_here_why: Section 411 gives the general rules for TN and TT systems, not the restriction for pitch socket-outlets.
+      index: Protective conductors, caravan parks
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
