@@ -10357,8 +10357,8 @@ questions:
     find:
       keys: [luminaire, letter D, inverted triangle]
       why: Section 559 covers luminaires and lighting installations, and has a table explaining the symbols used on luminaires and controlgear.
-      not_here: "422"
-      not_here_why: Section 422 deals with fire-risk locations, but does not explain the markings on luminaires.
+      not_here: "421"
+      not_here_why: Section 421 deals with fire caused by electrical equipment, but does not explain the markings on luminaires.
       index: Luminaires, symbols
     difficulty: 2
     tags: [other-equipment]
