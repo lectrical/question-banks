@@ -82,12 +82,12 @@ questions:
   - id: q-018861dc
     question: A single-phase domestic installation has a main switch at the origin. Which conductors must it break when switched off?
     answers:
-      - The line conductor only
+      - The line conductor, leaving the neutral connected
       - text: The line and neutral conductors
         correct: true
       - The line and protective conductors
       - Line, neutral and the earthing conductor
-    hint: Ordinary people use it, so it must isolate all live conductors.
+    hint: Look in Chapter 46 at the main switch, and think about who will be operating it.
     explanation: In a single-phase installation for use by ordinary persons, the main switch must disconnect **both live conductors, line and neutral**. The protective conductor is never switched.
     reference: BS 7671 Chapter 46 and Section 537
     find:
@@ -367,13 +367,13 @@ questions:
       - Ordinary persons under supervision
       - Skilled persons and ordinary persons
     hint: Look at the restricted protective measures near the start of Chapter 41.
-    explanation: These measures from Section 417 depend on who has access, so they are limited to **skilled persons, or instructed persons supervised by skilled persons**. Ordinary persons must not have access.
+    explanation: These measures from Section 417 depend on who has access, so they are limited to skilled persons, or instructed persons **supervised by skilled persons**. Ordinary persons must not have access.
     reference: BS 7671 Reg 410.3.5
     find:
       keys: [Obstacles, placing out of reach]
       why: Section 410 sets the general conditions on where these measures may be used, including who may have access to the installation.
       not_here: "417"
-      not_here_why: Section 417 describes how obstacles and placing out of reach work, not who may be in the installation.
+      not_here_why: Section 417 describes how obstacles and placing out of reach work, and refers back to Section 410 for the conditions of supervision.
       index: Restricted access, obstacles and placing out of reach
     difficulty: 2
     tags: [other-shock-protection]
@@ -4720,11 +4720,11 @@ questions:
   - id: q-ed630ba3
     question: What must the design of auxiliary circuits keep to a minimum?
     answers:
-      - Voltage drop in the main circuit
+      - Voltage drop in the conductors of the main circuit
       - text: Danger from a fault in the auxiliary circuit
         correct: true
-      - Harmonic currents in the neutral
-      - Heat from the controlled apparatus
+      - Harmonic currents flowing in the neutral conductor
+      - Heat given off by the controlled apparatus in use
     hint: Look at the regulation on auxiliary circuits in Section 463; it points to Section 557.
     explanation: The layout and protection of auxiliary circuits must keep the **risk from faults** low, including insulation faults to other conductive parts that could make the controlled apparatus misbehave.
     reference: BS 7671 Reg 463.2
@@ -4783,8 +4783,8 @@ questions:
       - text: Reverse operation from a reversal of phases
         correct: true
       - Operation on a single-phase supply
-      - Starting under load
-      - Operation above rated speed
+      - Starting while still connected to a heavy load
+      - Operation above the rated speed of the driven load
     hint: Look in Section 463 under the requirements for motors.
     explanation: If safety relies on turning one way, the motor must not **run backwards because the phases are swapped**. A note also warns of the danger from loss of one phase.
     reference: BS 7671 Reg 463.3.3

@@ -1491,10 +1491,10 @@ questions:
   - id: q-1064e5c6
     question: A wiring system is exposed to waves (AD6). How is it protected against mechanical damage?
     answers:
-      - By fitting an RCD to the circuit
-      - By increasing the conductor cross-sectional area
-      - By using only a flexible cable
-      - text: By one or more of the methods for impact, shock and vibration
+      - By fitting an RCD with a low residual operating current to the circuit
+      - By increasing the cross-sectional area of the circuit conductors
+      - By using a flexible cable so that it can move with the water
+      - text: By one or more of the methods for impact, vibration and other stresses
         correct: true
     hint: Look at Regulation 522.3.3, waves, and the mechanical stress regulations it refers to.
     explanation: With waves (AD6) expected, protection against mechanical damage must come from one or more of the **mechanical protection methods** in Regulations 522.6 to 522.8. Electrical measures such as an RCD or conductor size do not address mechanical damage.
@@ -2851,11 +2851,11 @@ questions:
   - id: q-1e6afe95
     question: To what use are cables that do not meet the flame requirements of Reg 527.1.3 limited?
     answers:
-      - Final circuits not exceeding 16 A
-      - Wiring inside a single room
+      - Final circuits rated at not more than 16 A each
+      - Wiring which stays inside a single room of the building
       - text: Short lengths connecting appliances to the permanent wiring
         correct: true
-      - Temporary installations
+      - Temporary installations which are removed after use
     hint: Look in Section 527, at the regulation after the one on cables installed without special precautions.
     explanation: Such cables are limited to **short lengths connecting appliances** to the permanent wiring, and must not cross from one fire-segregated compartment into the next. Current rating and room size do not decide it.
     reference: BS 7671 Reg 527.1.4
@@ -3348,9 +3348,9 @@ questions:
     answers:
       - text: A cover that could be removed inadvertently
         correct: true
-      - A trunking base
-      - A bracket supporting the trunking
-      - A partition inside the trunking
+      - A trunking base that is fixed to the wall
+      - A bracket which supports the run of trunking
+      - A partition fitted inside the trunking run
     hint: Look in Section 530, at the regulation on equipment installed on trunking.
     explanation: Equipment on or in trunking, skirting trunking or mouldings must not be fixed to **covers that can be removed inadvertently**, as it would then come away with the cover.
     reference: BS 7671 Reg 530.4.3

@@ -341,9 +341,9 @@ questions:
   - id: q-524428f5
     question: Who must be consulted when assessing the frequency and quality of maintenance an installation will receive?
     answers:
-      - The distributor
-      - The equipment manufacturer
-      - The building control body
+      - The distributor who provides the supply to the premises
+      - The manufacturer of the main items of equipment installed
+      - The building control body for the area concerned
       - text: The person or body responsible for operation or maintenance
         correct: true
     hint: Look at the start of Chapter 34.

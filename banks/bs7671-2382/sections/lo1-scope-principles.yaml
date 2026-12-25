@@ -837,11 +837,11 @@ questions:
   - id: q-40eabc68
     question: How may equipment that is not designed for the conditions at its location be used?
     answers:
-      - With a note on the schedule of test results
-      - With the agreement of the supply distributor
+      - With a note of the shortfall on the schedule of test results
+      - With the written agreement of the electricity distributor
       - text: With adequate further protection provided by the installation
         correct: true
-      - With a reduced current rating applied
+      - With a reduced current rating applied to the equipment
     hint: Look at Section 133, under the heading for conditions of installation.
     explanation: Equipment can be used only if the finished installation gives it **extra protection** suited to the location.
     reference: BS 7671 Reg 133.3
