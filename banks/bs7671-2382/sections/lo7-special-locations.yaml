@@ -8526,7 +8526,7 @@ questions:
       - A firefighter's switch outside the unit
       - A 30 mA RCD at the generator terminals
     hint: Look in Part 7, in the section for mobile or transportable units.
-    explanation: The set should switch off automatically if the unit has an accident. Where that is difficult, an **easily accessible emergency switch** is fitted.
+    explanation: The set must switch off automatically if the unit has an accident. Where that is difficult, an **easily accessible emergency switch** is fitted.
     reference: BS 7671 Reg 717.55.3
     find:
       keys: [mobile unit, generating set, accident]
