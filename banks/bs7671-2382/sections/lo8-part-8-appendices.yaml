@@ -2249,6 +2249,324 @@ questions:
     difficulty: 2
     tags: [overcurrent-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0650db81
+    question: Up to what rated voltage of cable do the current-carrying capacity recommendations of Appendix 4 apply?
+    answers:
+      - 600 V AC or 900 V DC
+      - text: 1 kV AC or 1.5 kV DC
+        correct: true
+      - 450 V AC or 750 V DC
+      - 1.5 kV AC or 3 kV DC
+    hint: Look at the introduction to Appendix 4.
+    explanation: The appendix covers sheathed and non-sheathed cables rated up to **1 kV AC or 1.5 kV DC**.
+    reference: BS 7671 Appendix 4 (1 introduction)
+    find:
+      keys: [rated voltage, current-carrying capacity]
+      why: Appendix 4 opens by saying which cables its current ratings and voltage drop tables cover.
+      not_here: "523"
+      not_here_why: Section 523 sets the rules on current-carrying capacity, but the scope of the tables is given with the tables.
+      index: Current-carrying capacity, cables and conductors
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-be4aef19
+    question: A cable is buried where the soil is warmer than the chosen ambient temperature for only a few weeks a year. Up to what excess is no further correction needed?
+    answers:
+      - 2 °C
+      - text: 5 °C
+        correct: true
+      - 10 °C
+      - 15 °C
+    hint: Look in Appendix 4, at what is said about ambient temperature.
+    explanation: For a buried cable, soil up to **5 °C** above the selected ambient temperature for a few weeks a year needs no further correction.
+    reference: BS 7671 Appendix 4 (2.1 ambient temperature)
+    find:
+      keys: [buried, soil, ambient temperature]
+      why: Appendix 4 explains the reference ambient temperatures behind its tables and when to correct for others.
+      not_here: "522"
+      not_here_why: Section 522 deals with choosing wiring to suit external influences, not with correcting tabulated ratings.
+      index: Underground cables, rating factors for
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dc23e0d0
+    question: What soil thermal resistivity are the Appendix 4 current-carrying capacities for buried cables based on?
+    answers:
+      - 1.0 K.m/W
+      - 1.5 K.m/W
+      - text: 2.5 K.m/W
+        correct: true
+      - 3.0 K.m/W
+    hint: Look in Appendix 4, at what is said about the soil.
+    explanation: The buried ratings assume **2.5 K.m/W**; other soils need the rating factors of Table 4B3.
+    reference: BS 7671 Appendix 4 (2.2 soil thermal resistivity)
+    find:
+      keys: [soil thermal resistivity, buried cables]
+      why: Appendix 4 states the conditions assumed for its buried cable ratings, including the soil.
+      not_here: "523"
+      not_here_why: Section 523 covers current-carrying capacity in general, but the soil assumed by the tables is stated with them.
+      index: Underground cables, soil thermal resistivity
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-74b1ca40
+    question: The group rating factors of Tables 4C1 to 4C3 assume that all live conductors are continuously loaded to what load factor?
+    answers:
+      - 50 %
+      - 75 %
+      - 80 %
+      - text: 100 %
+        correct: true
+    hint: Look in Appendix 4, at grouping for Installation Methods A to D.
+    explanation: They assume steady running at a **100 % load factor**, so with lighter loading the factors may be higher.
+    reference: BS 7671 Appendix 4 (2.3.1 groups, methods A to D)
+    find:
+      keys: [group rating factors, load factor]
+      why: Appendix 4 explains how its group rating factors were worked out before you use the tables.
+      not_here: "523"
+      not_here_why: Section 523 sets the rules for groups of circuits, but the loading assumed by these factors is stated in the appendix.
+      index: Cables, grouping
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6b0150e1
+    question: For group rating factors in Installation Methods E and F, a group of similar cables may span no more than how many adjacent standard sizes?
+    answers:
+      - Two
+      - text: Three
+        correct: true
+      - Four
+      - Five
+    hint: Look in Appendix 4, at the notes on grouping for Methods E and F.
+    explanation: Similar cables share the same maximum conductor temperature and span **not more than three** adjacent standard sizes.
+    reference: BS 7671 Appendix 4 (2.3.2 groups, methods E and F)
+    find:
+      keys: [group of similar cables, adjacent standard sizes]
+      why: Appendix 4 says what its group rating factors assume, including what counts as similar cables.
+      not_here: "523"
+      not_here_why: Section 523 covers grouping in general, but this meaning of similar cables is given with the factors.
+      index: Cables, grouping
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-704a5fd3
+    question: Nine circuits of different cable sizes share a conduit. Using the simple formula in Appendix 4, what is the group rating factor?
+    answers:
+      - "0.11"
+      - text: "0.33"
+        correct: true
+      - "0.50"
+      - "0.67"
+    hint: Look in Appendix 4, at groups containing different sizes of cable.
+    explanation: The formula is one divided by the square root of the number of circuits, so nine circuits give **0.33**. 0.50 is the tabulated figure for similar cables.
+    reference: BS 7671 Appendix 4 (2.3.3 groups of different sizes)
+    find:
+      keys: [different cable sizes, conduit, group rating factor]
+      why: Appendix 4 has a part on groups of mixed sizes, which its tabulated factors do not cover.
+      not_here: "523"
+      not_here_why: Section 523 sets the grouping rules, but the formula for mixed sizes is in the appendix.
+      index: Cables, grouping
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e9e58af3
+    question: A 10 mm² cable like those of Table 4D2 has flexible Class 5 conductors. By what factor is the tabulated current-carrying capacity multiplied?
+    answers:
+      - text: "0.95"
+        correct: true
+      - "0.97"
+      - "1.06"
+      - "1.10"
+    hint: Look in Appendix 4, at what is said about conductors.
+    explanation: Up to 16 mm² the capacity is multiplied by **0.95**. 0.97 is for 25 mm² and above, and 1.10 adjusts the voltage drop.
+    reference: BS 7671 Appendix 4 (2.4 conductors)
+    find:
+      keys: [flexible Class 5 conductors, current-carrying capacity]
+      why: Appendix 4 says which conductor classes its tables assume and how to adjust for flexible ones.
+      not_here: "524"
+      not_here_why: Section 524 is about minimum conductor sizes, not adjusting tabulated ratings.
+      index: Conductors, current-carrying capacity
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a7768c9e
+    question: Which document does Appendix 4 recommend for equations to calculate circuit impedances and fault currents?
+    answers:
+      - BS 7769
+      - BS EN 60228
+      - IEC 60502-1
+      - text: PD CLC/TR 50480
+        correct: true
+    hint: Look in Appendix 4, at the other calculations a design needs.
+    explanation: "**PD CLC/TR 50480** is recommended. BS 7769 is the basis for current ratings, and the other two cover cable construction and conductors."
+    reference: BS 7671 Appendix 4 (2.5 other calculations)
+    find:
+      keys: [circuit impedances, fault currents]
+      why: Appendix 4 notes the other design calculations needed and where their equations are found.
+      not_here: "434"
+      not_here_why: Section 434 sets the rules for fault current protection but this calculation guidance is in the appendix.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7244bdf7
+    question: A cable of up to 10 mm² is totally surrounded by thermal insulation for a length of 200 mm. Which derating factor applies?
+    answers:
+      - "0.51"
+      - text: "0.63"
+        correct: true
+      - "0.78"
+      - "0.88"
+    hint: Look in Appendix 4, at cables surrounded by thermal insulation.
+    explanation: A length of 200 mm gives **0.63**. 0.78 is for 100 mm and 0.51 for 400 mm.
+    reference: BS 7671 Appendix 4 (2.6 thermal insulation)
+    find:
+      keys: [thermal insulation, derating factor]
+      why: Appendix 4 tabulates derating factors for short lengths of cable surrounded by insulation.
+      not_here: "523"
+      not_here_why: Section 523 deals with cables in insulation but sends you to Appendix 4 for these shorter lengths.
+      index: Cables, thermal insulation, in
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0be6c534
+    question: Which symbol stands for the tabulated current for a single circuit at the ambient temperature stated in the cable tables?
+    answers:
+      - Ib
+      - In
+      - text: It
+        correct: true
+      - Iz
+    hint: Look in Appendix 4, at the symbols used for current.
+    explanation: "**It** is the tabulated value. Iz is the capacity under the actual installation conditions."
+    reference: BS 7671 Appendix 4 (3 symbols)
+    find:
+      keys: [symbol, tabulated current]
+      why: Appendix 4 lists the current symbols used to relate cables to protective devices.
+      not_here: "2"
+      not_here_why: Part 2 defines terms, but this set of symbols is listed where the cable tables are explained.
+      index: Current-carrying capacity, cables and conductors
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8c842b55
+    question: In cable sizing, what is the rating factor Cc applied for?
+    answers:
+      - Depth at which a cable is buried
+      - text: Circuits buried in the ground
+        correct: true
+      - Thermal resistivity of the soil
+      - Grouping of circuits together
+    hint: Look in Appendix 4, at the list of rating factors.
+    explanation: "**Cc is for circuits buried in the ground.** Depth is Cd, soil resistivity is Cs and grouping is Cg."
+    reference: BS 7671 Appendix 4 (3 rating factors)
+    find:
+      keys: [rating factor, Cc]
+      why: Appendix 4 lists each rating factor symbol and the condition it corrects for.
+      not_here: "523"
+      not_here_why: Section 523 sets the current-carrying capacity rules but the symbols are listed in the appendix.
+      index: Cables, rating factors
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-009fdadd
+    question: The factor of 1.45 used for overload protection assumes tabulated cable ratings based on what ambient temperature?
+    answers:
+      - 20 °C
+      - 25 °C
+      - text: 30 °C
+        correct: true
+      - 35 °C
+    hint: Look in Appendix 4, at overload protection.
+    explanation: The 1.45 factor assumes ratings at **30 °C**. Buried ratings are based on 20 °C, so they need an extra factor.
+    reference: BS 7671 Appendix 4 (4 overload protection)
+    find:
+      keys: [factor of 1.45, overload protection]
+      why: Appendix 4 explains how overload protection relates to its tabulated ratings.
+      not_here: "433"
+      not_here_why: Section 433 applies the factor, but the temperature it assumes is explained in the appendix.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-134aefca
+    question: To find the tolerable voltage drop in mV/A/m, the permissible voltage drop in mV is divided by the run length and which current?
+    answers:
+      - text: Ib
+        correct: true
+      - In
+      - It
+      - Iz
+    hint: Look in Appendix 4, at how to begin picking a conductor size.
+    explanation: The permissible drop is divided by the **design current, Ib**, and by the length of run.
+    reference: BS 7671 Appendix 4 (5 choosing a cable size)
+    find:
+      keys: [voltage drop, mV/A/m, run length]
+      why: Appendix 4 sets out the steps for choosing a cable size, starting with voltage drop.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop requirement, but this way of working out a cable size is in the appendix.
+      index: Cables, voltage drop
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2840de95
+    question: A circuit above ground has a 30 A BS 3036 fuse for overload protection. Ca is 0.87 and no other condition needs a factor. What is the minimum It?
+    answers:
+      - 18.9 A
+      - 34.5 A
+      - 41.4 A
+      - text: 47.6 A
+        correct: true
+    hint: Look in Appendix 4, at sizing a single circuit.
+    explanation: The fuse needs Cf of 0.725, so It is 30 divided by 0.87 and by 0.725, giving **47.6 A**. Leaving out either factor gives too small a figure.
+    reference: BS 7671 Appendix 4 (5.1.1 single circuits)
+    find:
+      keys: [BS 3036 fuse, overload protection, minimum It]
+      why: Appendix 4 gives the equation for sizing a single circuit from the device rating and rating factors.
+      not_here: "433"
+      not_here_why: Section 433 sets the overload conditions, but the sizing equation with rating factors is in the appendix.
+      index: Cables, rating factors
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-38132144
+    question: For grouped circuits with overload protection, when may It also be worked out from the design current Ib instead of just In?
+    answers:
+      - When the circuits are all equally loaded
+      - text: When the circuits are not liable to simultaneous overload
+        correct: true
+      - When the circuits all use the same size of cable
+      - When the circuits are all installed above ground
+    hint: Look in Appendix 4, at sizing cables in groups.
+    explanation: The alternative formulae may be used **only if the circuits are not liable to simultaneous overload**.
+    reference: BS 7671 Appendix 4 (5.1.2 groups)
+    find:
+      keys: [grouped circuits, overload protection, design current]
+      why: Appendix 4 gives the sizing equations for groups and the condition for using the alternatives.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing protective devices, not sizing grouped cables.
+      index: Cables, grouping
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-526e2c4e
+    question: A circuit needs no overload protection. Ib is 18 A, its device is rated 20 A, Cg is 0.8, Ca is 0.94 and other factors are 1. What is the minimum It?
+    answers:
+      - 13.5 A
+      - 22.5 A
+      - text: 23.9 A
+        correct: true
+      - 26.6 A
+    hint: Look in Appendix 4, at sizing where overload protection is not required.
+    explanation: "Without overload protection the design current is divided by the factors: 18 divided by 0.8 and by 0.94 gives **23.9 A**. Using the 20 A rating would give 26.6 A."
+    reference: BS 7671 Appendix 4 (5.2 no overload protection)
+    find:
+      keys: [no overload protection, minimum It]
+      why: Appendix 4 has a separate equation for circuits that need no overload protection.
+      not_here: "433"
+      not_here_why: Section 433 says when overload protection may be omitted, but not how to size the cable then.
+      index: Cables, selection of
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d5af8fe5
     question: Apart from small sizes, a cable carrying balanced 400 Hz AC may have no more than what share of its 50 Hz current-carrying capacity?
     answers:
