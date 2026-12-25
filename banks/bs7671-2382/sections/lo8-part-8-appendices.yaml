@@ -4841,3 +4841,382 @@ questions:
     difficulty: 2
     tags: [common-rules-identification]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-88405337
+    question: How should you find out which corridors and stairways in a building are protected escape routes?
+    answers:
+      - text: From the fire safety information for the building
+        correct: true
+      - From the schedule of inspections for the installation
+      - From the circuit charts at each distribution board
+      - From the latest periodic inspection report
+    hint: Look in Appendix 13, at the part on cables in escape routes.
+    explanation: Not every lobby, corridor or stairway is protected, so consult the **fire safety information**, such as the fire strategy or risk assessment. If that is not enough, get expert fire safety advice.
+    reference: BS 7671 Appendix 13 (1 what makes an escape route protected)
+    find:
+      keys: [corridors and stairways, protected escape routes]
+      why: Appendix 13 gives guidance on fire protection of escape routes and wiring, including this.
+      not_here: "422"
+      not_here_why: Section 422 sets rules for the routes, but not how to identify them in a given building.
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7a7056db
+    question: Which of these would normally have its cable run within a protected escape route?
+    answers:
+      - A distribution circuit to an upper floor
+      - text: The emergency lighting circuit
+        correct: true
+      - The supply to a staff kitchen cooker
+      - A socket-outlet circuit for nearby offices
+    hint: Look in Appendix 13, at the part on cables in escape routes.
+    explanation: To keep combustible material to a minimum, the usual cables here serve lighting, including **emergency lighting**, and the fire alarm system.
+    reference: BS 7671 Appendix 13 (1 cables in protected escape routes)
+    find:
+      keys: [cable, protected escape route]
+      why: Appendix 13 gives guidance on fire protection of escape routes and wiring, including this.
+      not_here: "422"
+      not_here_why: Section 422 gives the requirements, while this plain list of usual circuits is in the appendix.
+      index: Protected escape routes, cables in
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5a82948b
+    question: On what condition may a socket-outlet be installed within a protected escape route?
+    answers:
+      - text: The fire resistance of the structure is not reduced
+        correct: true
+      - The accessory is supplied from a lighting circuit
+      - The accessory has a metal faceplate and back box
+      - The circuit has its own distribution board
+    hint: Look in Appendix 13, at the part on cables in escape routes.
+    explanation: Accessories are acceptable if **the fire resistance** of the structure is kept. Fire resisting pads fitted to the maker's guidance may be needed.
+    reference: BS 7671 Appendix 13 (1 accessories in protected escape routes)
+    find:
+      keys: [socket-outlet, protected escape route]
+      why: Appendix 13 gives guidance on fire protection of escape routes and wiring, including this.
+      not_here: "527"
+      not_here_why: Section 527 covers sealing and limiting fire spread by wiring systems, not whether accessories may go in escape routes.
+      index: Socket-outlets, in protected escape routes
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-04b09258
+    question: A cable tray passes through a fire-resisting floor. What protection against water penetration should the seal give?
+    answers:
+      - At least IPX4
+      - At least IPX7
+      - The same as the cables' sheaths give
+      - text: The same as required of the floor itself
+        correct: true
+    hint: Look in Appendix 13, at the part on fire sealing.
+    explanation: The seal has to match the water protection **required of the building element** it is fitted in, as well as resisting the products of combustion.
+    reference: BS 7671 Appendix 13 (2 what a seal must do)
+    find:
+      keys: [water penetration, seal]
+      why: Appendix 13 gives guidance on fire protection of escape routes and wiring, including this.
+      not_here: "522"
+      not_here_why: Section 522 deals with water as an external influence on wiring, not what a fire seal must achieve.
+      index: Fire sealing
+    difficulty: 2
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e2228d5d
+    question: When choosing a material to seal the inside of cable trunking, what should the installer check?
+    answers:
+      - text: That it will not harm the sheath or insulation of the cables
+        correct: true
+      - That it will hold the cables firmly against the trunking lid
+      - That it will carry heat from the cables as well as air does
+      - That it will match the colour and finish of the trunking
+    hint: Look in Appendix 13, at the part on fire sealing.
+    explanation: A sealant might **react with the cables**, so it should be checked that it has no harmful effect on their sheath or insulation.
+    reference: BS 7671 Appendix 13 (2 internal sealing)
+    find:
+      keys: [seal the inside, cable trunking]
+      why: Appendix 13 gives guidance on fire protection of escape routes and wiring, including this.
+      not_here: "522"
+      not_here_why: Section 522 deals with external influences on wiring generally, not the choice of material for internal fire sealing.
+      index: Fire sealing
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e08eafab
+    question: Why does the area around a wiring system usually need sealing where it passes through a fire-resisting wall?
+    answers:
+      - The cables are likely to run hotter inside the wall
+      - text: The hole formed is likely to be bigger than the wiring needs
+        correct: true
+      - The cable sheaths are likely to react with the masonry
+      - The wall is likely to settle and press on the wiring
+    hint: Look in Appendix 13, at the part on fire sealing.
+    explanation: The opening is usually **larger than the wiring system needs**, so the space around it is sealed to keep the fire resistance required of the wall.
+    reference: BS 7671 Appendix 13 (2 external sealing)
+    find:
+      keys: [sealing, fire-resisting wall]
+      why: Appendix 13 gives guidance on fire protection of escape routes and wiring, including this.
+      not_here: "522"
+      not_here_why: Section 522 deals with external influences on wiring, not sealing openings against the spread of fire.
+      index: Openings, fire sealing
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6751e092
+    question: The prospective fault current between line and neutral has been measured on a three-phase supply. By what should it be multiplied to approximate a fault between two lines?
+    answers:
+      - "1.5"
+      - "2"
+      - "3"
+      - text: √3
+        correct: true
+    hint: Look in Appendix 14, on finding prospective fault current.
+    explanation: A fault between line conductors is approximated by the line to neutral value times **√3**. The factor 2 is for a fault involving all the lines at once.
+    reference: BS 7671 Appendix 14 (fault between two lines)
+    find:
+      keys: [prospective fault current, between two lines]
+      why: Appendix 14 deals with how prospective fault current is determined, including what to allow for.
+      not_here: "434"
+      not_here_why: Section 434 requires the fault current to be determined, but does not give these multipliers.
+      index: Determination of prospective fault current
+    difficulty: 2
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c4594ba3
+    question: In a single-phase system, which value is taken as the prospective fault current?
+    answers:
+      - The smaller of the line-neutral and line-earth values
+      - text: The greater of the line-neutral and line-earth values
+        correct: true
+      - The average of the line-neutral and line-earth values
+      - The sum of the line-neutral and line-earth values
+    hint: Look in Appendix 14, on finding prospective fault current.
+    explanation: Both faults are considered and the **greater** value is used, since the protective devices must cope with the worst case.
+    reference: BS 7671 Appendix 14 (single-phase)
+    find:
+      keys: [single-phase system, prospective fault current]
+      why: Appendix 14 deals with how prospective fault current is determined, including what to allow for.
+      not_here: "643"
+      not_here_why: Section 643 requires the value to be found on test, but not which of the two to take.
+      index: Determination of prospective fault current
+    difficulty: 1
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c33ff71b
+    question: A house has a BS EN 61439-3 consumer unit. What maximum fault current declared by the distributor makes it unnecessary to measure it at the origin?
+    answers:
+      - 6 kA
+      - 10 kA
+      - text: 16 kA
+        correct: true
+      - 25 kA
+    hint: Look in Appendix 14, on finding prospective fault current.
+    explanation: With this kind of consumer unit and a declared maximum of **16 kA**, the fault current at the origin need not be measured or calculated in domestic premises.
+    reference: BS 7671 Appendix 14 (household premises)
+    find:
+      keys: [house, consumer unit, declared by the distributor]
+      why: Appendix 14 deals with how prospective fault current is determined, including what to allow for.
+      not_here: "643"
+      not_here_why: Section 643 sets the test requirement, while this household case is in the appendix.
+      index: Determination of prospective fault current
+    difficulty: 2
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ccde22a3
+    question: An installation has a public supply and privately owned generation. For what should the prospective fault current be determined?
+    answers:
+      - The public supply alone, as the larger source
+      - Each source on its own, taking the lowest value
+      - text: All possible combinations of the supply arrangements
+        correct: true
+      - The private generation alone, as the nearer source
+    hint: Look in Appendix 14, on finding prospective fault current.
+    explanation: With several sources, **every combination** of supply arrangements is considered, so that the contribution of private generation or uninterrupted supplies is included.
+    reference: BS 7671 Appendix 14 (several sources)
+    find:
+      keys: [privately owned generation, prospective fault current]
+      why: Appendix 14 deals with how prospective fault current is determined, including what to allow for.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets generally, not this advice on fault current with several sources.
+      index: Determination of prospective fault current
+    difficulty: 2
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-24d39466
+    question: What helps to give reasonable sharing of the load around a ring final circuit?
+    answers:
+      - Grouping the busiest socket-outlets near one end
+      - text: Suitable positioning of the socket-outlets
+        correct: true
+      - Using a protective device of a higher rating
+      - Feeding the heaviest loads from unfused spurs
+    hint: Look in Appendix 15, at the ring and radial circuit arrangements.
+    explanation: "**Where the socket-outlets are located** affects how the load divides, which helps stop any part of the cable being overloaded for long periods."
+    reference: BS 7671 Appendix 15 (sharing the load)
+    find:
+      keys: [sharing of the load, ring final circuit]
+      why: Appendix 15 sets out arrangements for ring and radial final circuits in homes and similar premises.
+      not_here: "433"
+      not_here_why: Section 433 requires overload protection, but the ways of sharing the load are set out in the appendix.
+      index: Ring final circuit, arrangements for household and similar premises
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-16ee4177
+    question: Above what rated power should a cooker, oven or hob be on its own radial circuit instead of a ring?
+    answers:
+      - 1 kW
+      - text: 2 kW
+        correct: true
+      - 3 kW
+      - 7 kW
+    hint: Look in Appendix 15, at the ring and radial circuit arrangements.
+    explanation: Cooking appliances rated above **2 kW** should have a dedicated radial circuit, so that they do not load the ring heavily for long periods.
+    reference: BS 7671 Appendix 15 (loads to keep off the ring)
+    find:
+      keys: [cooker, radial circuit, ring]
+      why: Appendix 15 sets out arrangements for ring and radial final circuits in homes and similar premises.
+      not_here: "433"
+      not_here_why: Section 433 sets the general overload rules, not the appliance power that calls for a separate circuit.
+      index: Ring final circuit, arrangements for household and similar premises
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1d1f1339
+    question: What floor area has historically been used as the limit for a ring final circuit in a home?
+    answers:
+      - 50 m²
+      - 75 m²
+      - text: 100 m²
+        correct: true
+      - 150 m²
+    hint: Look in Appendix 15, at the ring and radial circuit arrangements.
+    explanation: A limit of **100 m²** has been used for rings. 50 m² and 75 m² are the historical figures for the two radial arrangements.
+    reference: "BS 7671 Appendix 15 (ring: floor area)"
+    find:
+      keys: [floor area, ring final circuit]
+      why: Appendix 15 sets out arrangements for ring and radial final circuits in homes and similar premises.
+      not_here: "433"
+      not_here_why: Section 433 gives the overload requirements for rings, not a floor area.
+      index: Ring final circuit, arrangements for household and similar premises
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9e444c09
+    question: In the standard household arrangement, what rating of overcurrent protective device is a ring final circuit connected to?
+    answers:
+      - 16 A or 20 A
+      - 20 A or 25 A
+      - text: 30 A or 32 A
+        correct: true
+      - 40 A or 45 A
+    hint: Look in Appendix 15, at the ring and radial circuit arrangements.
+    explanation: The ring starts and ends at the distribution board on a **30 A or 32 A** device.
+    reference: "BS 7671 Appendix 15 (ring: cable and device)"
+    find:
+      keys: [overcurrent protective device, ring final circuit]
+      why: Appendix 15 sets out arrangements for ring and radial final circuits in homes and similar premises.
+      not_here: "433"
+      not_here_why: Section 433 has the overload rule for rings, while the arrangement itself is drawn in the appendix.
+      index: Ring final circuit, arrangements for household and similar premises
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e2fdc8bd
+    question: What floor area has historically been served by a household radial final circuit on a 20 A device?
+    answers:
+      - 25 m²
+      - text: 50 m²
+        correct: true
+      - 75 m²
+      - 100 m²
+    hint: Look in Appendix 15, at the ring and radial circuit arrangements.
+    explanation: The historical limit with a 20 A device is **50 m²**. 75 m² goes with a 30 A or 32 A radial, and 100 m² with a ring.
+    reference: BS 7671 Appendix 15 (20 A radial)
+    find:
+      keys: [floor area, radial final circuit, 20 A]
+      why: Appendix 15 sets out arrangements for ring and radial final circuits in homes and similar premises.
+      not_here: "433"
+      not_here_why: Section 433 deals with overload protection, not the floor area for radial circuits.
+      index: Radial final circuits, arrangements for household and similar premises
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1f8a998d
+    question: A household radial circuit of BS 1363 socket-outlets, wired in flat twin and earth, is on a 32 A device. What size are its live conductors?
+    answers:
+      - 1.5 mm²
+      - 2.5 mm²
+      - text: 4.0 mm²
+        correct: true
+      - 6.0 mm²
+    hint: Look in Appendix 15, at the ring and radial circuit arrangements.
+    explanation: The 30 A or 32 A radial uses **4.0 mm²** live conductors. 2.5 mm² goes with the 20 A radial.
+    reference: BS 7671 Appendix 15 (30 A or 32 A radial)
+    find:
+      keys: [radial circuit, socket-outlets, 32 A]
+      why: Appendix 15 sets out arrangements for ring and radial final circuits in homes and similar premises.
+      not_here: "433"
+      not_here_why: Section 433 sets overload requirements, but the cable for each standard arrangement is shown in the appendix.
+      index: Radial final circuits, arrangements for household and similar premises
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-af89a909
+    question: What should an unfused spur from a household ring final circuit feed?
+    answers:
+      - text: One single or one twin socket-outlet
+        correct: true
+      - Two single or two twin socket-outlets
+      - One single socket-outlet, but not a twin
+      - Any number of outlets, allowing for diversity
+    hint: Look in Appendix 15, at the ring and radial circuit arrangements.
+    explanation: An unfused spur should supply **one single or one twin** socket-outlet. Allowing for diversity is how outlets on a fused spur are decided.
+    reference: BS 7671 Appendix 15 (unfused spur)
+    find:
+      keys: [unfused spur, ring final circuit]
+      why: Appendix 15 sets out arrangements for ring and radial final circuits in homes and similar premises.
+      not_here: "433"
+      not_here_why: Section 433 covers overload protection, not what a spur may supply.
+      index: Ring final circuit, arrangements for household and similar premises
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1b877a66
+    question: What decides how many socket-outlets a fused spur from a ring final circuit may supply?
+    answers:
+      - The same limit as for an unfused spur
+      - The number of outlets already on the ring
+      - text: The load characteristics, allowing for diversity
+        correct: true
+      - The floor area that the ring itself serves
+    hint: Look in Appendix 15, at the ring and radial circuit arrangements.
+    explanation: For a spur through a fused connection unit, the number depends on **the load characteristics** once diversity is taken into account.
+    reference: BS 7671 Appendix 15 (fused spur)
+    find:
+      keys: [fused spur, socket-outlets]
+      why: Appendix 15 sets out arrangements for ring and radial final circuits in homes and similar premises.
+      not_here: "433"
+      not_here_why: Section 433 covers overload protection, not the number of outlets on a fused spur.
+      index: Ring final circuit, arrangements for household and similar premises
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1882190c
+    question: An SPD sits in its own enclosure beside a distribution board. Why is an additional local bonding connection made to it?
+    answers:
+      - To provide a means of isolating the SPD from the supply
+      - text: To further reduce the voltage drop on the connecting leads
+        correct: true
+      - To lower the earth fault loop impedance of the circuits
+      - To protect the SPD against overcurrent from the supply
+    hint: Look in Appendix 16, at the typical installation in a distribution board.
+    explanation: The extra bonding **reduces voltage drop** on the connecting leads. Isolation and protection of the SPD come from the overcurrent protective device ahead of it.
+    reference: BS 7671 Appendix 16 (Figure 16A1)
+    find:
+      keys: [SPD, distribution board, local bonding connection]
+      why: Appendix 16 deals with surge protective devices and shows a typical installation at a distribution board.
+      not_here: "534"
+      not_here_why: Section 534 sets the rules for selecting and fitting SPDs, but this note on a typical layout is in the appendix.
+      index: Protection against overvoltages
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
