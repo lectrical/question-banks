@@ -432,6 +432,384 @@ questions:
     difficulty: 3
     tags: [testing]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c15a58fc
+    question: When testing the resistance of an insulating floor in a non-conducting location, how far from an accessible extraneous-conductive-part is one of the measurements made?
+    answers:
+      - About 0.5 m
+      - text: About 1 m
+        correct: true
+      - About 2 m
+      - About 2.5 m
+    hint: Look among the tests for insulating floors and walls in Chapter 64.
+    explanation: At least three readings are taken in the same location, one of them **about 1 m** from an accessible extraneous-conductive-part and the other two further away.
+    reference: BS 7671 Reg 643.5.1
+    find:
+      keys: [insulating floor, non-conducting location]
+      why: Section 643 sets out the tests at first verification, including how to measure insulating floors and walls.
+      not_here: "418"
+      not_here_why: Section 418 sets the rules for a non-conducting location, not how the measurements are spaced.
+      index: Non-conducting floors and walls
+    difficulty: 2
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a22ddff5
+    question: An insulating arrangement applied to an extraneous-conductive-part for a non-conducting location must withstand a test voltage of at least what value?
+    answers:
+      - 1 kV a.c. rms
+      - 3 kV a.c. rms
+      - text: 2 kV a.c. rms
+        correct: true
+      - 4 kV a.c. rms
+    hint: Look among the tests in Chapter 64 that relate to non-conducting locations.
+    explanation: The insulation must withstand at least **2 kV a.c. rms**. It also needs at least 1 MΩ when tested at 500 V d.c., and no more than 1 mA of leakage in normal use.
+    reference: BS 7671 Reg 643.5.201
+    find:
+      keys: [insulating arrangement, non-conducting location, test voltage]
+      why: Section 643 gives the tests that prove insulation added around extraneous-conductive-parts.
+      not_here: "418"
+      not_here_why: Section 418 allows such insulation as a measure, but the test values are with the tests in Section 643.
+      index: Non-conducting location, protection by, testing
+    difficulty: 2
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a2c59334
+    question: In the polarity test, which lampholders to BS EN 60238 are excepted from having their screwed contacts connected to the neutral conductor?
+    answers:
+      - text: E14 and E27
+        correct: true
+      - E10 and E14
+      - E27 and E40
+      - E10 and E40
+    hint: Look at the polarity test in Chapter 64.
+    explanation: Screwed contacts normally go to the neutral where the neutral is earthed. BS EN 60238 lampholders of sizes **E14 and E27** are let off this.
+    reference: BS 7671 Reg 643.6
+    find:
+      keys: [polarity test, lampholders]
+      why: Section 643 lists what the polarity test has to confirm, including how lampholders are connected.
+      not_here: "559"
+      not_here_why: Section 559 deals with luminaires and their fitting, not what the polarity test checks.
+      index: Polarity, test of
+    difficulty: 2
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-35ce16f1
+    question: RCDs in an installation also guard against fire. Which verification may be taken to meet the related requirements of Chapter 42?
+    answers:
+      - That of insulation resistance
+      - That of polarity
+      - That of phase sequence
+      - text: That of automatic disconnection
+        correct: true
+    hint: Look at the start of the tests on protective measures in Chapter 64.
+    explanation: Verifying **automatic disconnection** of the supply may be taken to cover the fire requirements for those RCDs too.
+    reference: BS 7671 Reg 643.7
+    find:
+      keys: [RCDs, fire, verification]
+      why: Section 643 covers the tests at first verification, and says what one check on RCDs may also cover.
+      not_here: "42"
+      not_here_why: Chapter 42 asks for the protection against fire, but how it may be verified is in Section 643.
+      index: Automatic disconnection of supply, testing
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dfeef98e
+    question: A delay 'S' type RCD is given an a.c. test at its rated residual operating current. Which disconnection time shows that it is effective?
+    answers:
+      - Between 40 ms and 300 ms
+      - text: Between 130 ms and 500 ms
+        correct: true
+      - Between 130 ms and 300 ms
+      - Between 200 ms and 500 ms
+    hint: Look at the verification of automatic disconnection in Chapter 64.
+    explanation: A delay 'S' type device should trip **between 130 ms and 500 ms**. The 300 ms maximum is for the general non-delay type.
+    reference: BS 7671 Reg 643.7.1
+    find:
+      keys: [RCD, rated residual operating current, disconnection time]
+      why: Section 643 says how automatic disconnection is verified, with the times that show an RCD has passed.
+      not_here: "531"
+      not_here_why: Section 531 is about choosing and fitting RCDs, not the times used to verify them on test.
+      index: Residual current devices (RCDs), testing
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4166ad7b
+    question: In a TT system, measuring the earth electrode resistance is not practicable. Which measured value may be used instead?
+    answers:
+      - Main bonding conductor resistance
+      - Earthing conductor resistance
+      - text: External earth fault loop impedance
+        correct: true
+      - Circuit protective conductor resistance
+    hint: Look at the earth electrode test in Chapter 64.
+    explanation: If a reading for the electrode itself is not practicable, a measured value of **external loop impedance** can stand in for it.
+    reference: BS 7671 Reg 643.7.2
+    find:
+      keys: [earth electrode resistance, TT system]
+      why: Section 643 includes the test of an earth electrode and what can stand in for it.
+      not_here: "542"
+      not_here_why: Section 542 covers choosing and installing earth electrodes, not what may replace a test reading.
+      index: Earth electrode resistance
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c6350da3
+    question: Which of these tests must be carried out before measuring earth fault loop impedance?
+    answers:
+      - text: Electrical continuity
+        correct: true
+      - Functional operation
+      - Phase sequence
+      - Voltage drop
+    hint: Look at the earth fault loop impedance test in Chapter 64.
+    explanation: An **electrical continuity** test comes first, so that the loop impedance is not measured on a circuit with a broken conductor.
+    reference: BS 7671 Reg 643.7.3.1
+    find:
+      keys: [earth fault loop impedance]
+      why: Section 643 describes the loop impedance measurement and what has to be done before it.
+      not_here: "411"
+      not_here_why: Section 411 gives the loop impedance limits, not the order of the tests.
+      index: Earth fault loop impedance, measurement
+    difficulty: 1
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9824923c
+    question: Which prospective fault currents must be determined at the origin of an installation?
+    answers:
+      - text: Short-circuit and earth fault
+        correct: true
+      - Overload and short-circuit
+      - Residual and earth fault
+      - Overload and residual
+    hint: Look at the tests on protective measures in Chapter 64.
+    explanation: Both the prospective **short-circuit current and earth fault current** are measured, calculated or otherwise determined, at the origin and other relevant points.
+    reference: BS 7671 Reg 643.7.3.201
+    find:
+      keys: [prospective fault currents, origin]
+      why: Section 643 says which fault currents have to be found when a new installation is verified.
+      not_here: "434"
+      not_here_why: Section 434 sets rules for protection against fault current, not what is determined during verification.
+      index: Prospective fault current, determination of
+    difficulty: 1
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3c36420c
+    question: For which circuits is a check of phase sequence required?
+    answers:
+      - Ring final circuits
+      - Single-phase circuits
+      - text: Polyphase circuits
+        correct: true
+      - Extra-low voltage d.c. circuits
+    hint: Look among the tests in Chapter 64.
+    explanation: The check applies to **polyphase circuits**, at all relevant points throughout the installation.
+    reference: BS 7671 Reg 643.9
+    find:
+      keys: [phase sequence]
+      why: Section 643 includes the check of phase sequence among the tests at first verification.
+      not_here: "514"
+      not_here_why: Section 514 covers how conductors are identified, not the checking of phase sequence.
+      index: Phase sequence, verification
+    difficulty: 1
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a54b77c7
+    question: For which device is any manually operated test facility verified in line with the manufacturer's recommendations?
+    answers:
+      - RCD
+      - text: AFDD
+        correct: true
+      - SPD
+      - IMD
+    hint: Look at functional testing in Chapter 64.
+    explanation: This wording applies to an **AFDD**. For an RCD giving fault or additional protection, the effectiveness of its test facility is verified too, but without that condition.
+    reference: BS 7671 Reg 643.10
+    find:
+      keys: [manually operated test facility]
+      why: Section 643 covers functional testing, including the test facilities built into protective devices.
+      not_here: "532"
+      not_here_why: Section 532 deals with choosing devices that protect against fire, not testing them at first verification.
+      index: Functional testing
+    difficulty: 2
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b0f97dfc
+    question: Where voltage drop has to be verified, by which means is it evaluated?
+    answers:
+      - Inspection or calculation
+      - Measurement or inspection
+      - Inspection or functional testing
+      - text: Measurement or calculation
+        correct: true
+    hint: Look at the verification of voltage drop in Chapter 64.
+    explanation: Voltage drop is evaluated by **measurement or calculation**. This verification is not normally required during initial verification.
+    reference: BS 7671 Reg 643.11
+    find:
+      keys: [voltage drop, verified]
+      why: Section 643 ends its tests with how voltage drop is verified when that is needed.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop limits, not how compliance is checked.
+    difficulty: 1
+    tags: [voltage-drop]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b072cc8e
+    question: After a consumer unit has been replaced and verified, to whom is the Electrical Installation Certificate issued?
+    answers:
+      - text: The person ordering the work
+        correct: true
+      - The user of the installation
+      - The electricity distributor
+      - The building control body
+    hint: Look at certification for initial verification in Chapter 64.
+    explanation: The Certificate goes to **the person ordering the work**, who need not be the one using the installation.
+    reference: BS 7671 Reg 644.1
+    find:
+      keys: [consumer unit, Electrical Installation Certificate]
+      why: Section 644 covers certificates for new work, including who is given them.
+      not_here: "653"
+      not_here_why: Section 653 covers reports on installations in service, not certificates for new work.
+      index: Electrical Installation Certificate, issue of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bb2170f0
+    question: Inspection and testing of a new installation reveals defects and omissions. Which must be corrected before the Certificate is issued?
+    answers:
+      - Those affecting safety
+      - Those found by testing
+      - text: All of them
+        correct: true
+      - Those chosen by the client
+    hint: Look at certification for initial verification in Chapter 64.
+    explanation: On new work **every one** is put right first. The narrower test of effect on safety is for additions and alterations.
+    reference: BS 7671 Reg 644.1.1
+    find:
+      keys: [new installation, defects and omissions, Certificate]
+      why: Section 644 says what must be put right before a certificate for new work is issued.
+      not_here: "653"
+      not_here_why: Section 653 deals with reporting on existing installations, where findings are recorded on a report.
+      index: Defects or omissions, during initial verification
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c684c258
+    question: During an alteration, defects are found in the existing installation. On which document are they recorded?
+    answers:
+      - A Condition Report for the old work
+      - text: The certificate for the new work
+        correct: true
+      - A schedule of circuit details
+      - A schedule of inspections
+    hint: Look at certification for additions and alterations in Chapter 64.
+    explanation: As far as reasonably practicable, they are noted on the **new work's certificate**, either the Installation Certificate or the Minor Works one.
+    reference: BS 7671 Reg 644.1.2
+    find:
+      keys: [alteration, existing installation]
+      why: Section 644 says how defects noticed in the old installation are recorded when work is added or altered.
+      not_here: "653"
+      not_here_why: Section 653 covers reports from periodic inspection, not records made while certifying an alteration.
+      index: Defects, additions and alterations, in existing installation, recording of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-699ce322
+    question: Which schedules must an Electrical Installation Certificate include?
+    answers:
+      - Inspections, maintenance and test results
+      - Design data, circuit details and test results
+      - Inspections, circuit details and equipment makers
+      - text: Inspections, circuit details and test results
+        correct: true
+    hint: Look at certification for initial verification in Chapter 64.
+    explanation: Its schedules cover inspections, and **circuit details with test results**. They follow the models in Appendix 6.
+    reference: BS 7671 Reg 644.3
+    find:
+      keys: [schedules, Electrical Installation Certificate]
+      why: Section 644 lists what a certificate for new work has to contain.
+      not_here: "653"
+      not_here_why: Section 653 lists what goes with a report on an installation in service.
+      index: Electrical Installation Certificate, schedules to accompany
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-29d10b01
+    question: Which recommendation must be recorded on the certificate issued after initial verification?
+    answers:
+      - Interval between RCD test button checks
+      - Date for replacing the consumer unit
+      - text: Interval to the first periodic inspection
+        correct: true
+      - Date for the first AFDD function check
+    hint: Look at certification for initial verification in Chapter 64.
+    explanation: It records the advised gap before the **first periodic inspection**.
+    reference: BS 7671 Reg 644.4
+    find:
+      keys: [certificate, initial verification]
+      why: Section 644 covers what is written on certificates for new work.
+      not_here: "652"
+      not_here_why: Section 652 deals with how often installations in service are inspected, not what a new certificate records.
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ddf50523
+    question: Which of these jobs may be certified with a Minor Electrical Installation Works Certificate?
+    answers:
+      - Installing a new cooker circuit
+      - text: Adding a socket-outlet to a circuit
+        correct: true
+      - Replacing a consumer unit
+      - Replacing a distribution board
+    hint: Look at certification for initial verification in Chapter 64.
+    explanation: A Minor Works Certificate suits work with **no new circuit**, and with no board or consumer unit being replaced.
+    reference: BS 7671 Reg 644.4.201
+    find:
+      keys: [Minor Electrical Installation Works Certificate]
+      why: Section 644 says when the shorter certificate can be used in place of the full one.
+      not_here: "653"
+      not_here_why: Section 653 is about reports on installations in service, not certificates for work done.
+      index: Minor Electrical Installation Works Certificate, provision of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bec5ae63
+    question: A reliable process must confirm which two qualities of an electronic installation certificate?
+    answers:
+      - text: Authenticity and integrity
+        correct: true
+      - Accuracy and legibility
+      - Validity and expiry
+      - Ownership and confidentiality
+    hint: Look at the end of certification for initial verification in Chapter 64.
+    explanation: Whatever the medium, **authenticity and integrity** must be checked, and any copy shown to be true to the original.
+    reference: BS 7671 Reg 644.4.202
+    find:
+      keys: [electronic, certificate]
+      why: Section 644 covers the forms certificates may take and what makes them trustworthy.
+      not_here: "653"
+      not_here_why: Section 653 concerns reports on installations in service, not certificates for new work.
+      index: Certificates, authenticity of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-efcac157
+    question: Who must compile and sign, or otherwise authenticate, a Minor Electrical Installation Works Certificate?
+    answers:
+      - text: One or more skilled persons
+        correct: true
+      - One or more instructed persons
+      - One or more ordinary persons
+      - The person ordering the work
+    hint: Look at certification for initial verification in Chapter 64.
+    explanation: It takes **one or more skilled persons**, with the competence to check that BS 7671 has been complied with.
+    reference: BS 7671 Reg 644.5
+    find:
+      keys: [compile and sign, Minor Electrical Installation Works Certificate]
+      why: Section 644 says who is fit to complete and sign certificates for new work.
+      not_here: "653"
+      not_here_why: Section 653 is about who reports on installations in service, not who signs for new work.
+      index: Competency
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-68903d16
     question: An installation due for periodic inspection has no previous documentation. What is needed before the inspection and testing?
     answers:
