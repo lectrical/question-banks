@@ -2351,3 +2351,263 @@ questions:
     difficulty: 2
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3d010ea3
+    question: How must cable management systems in a marina be arranged to cope with water?
+    answers:
+      - So that they are sealed to keep water out
+      - So that they are filled with a water-resistant compound
+      - text: So that any water can drain away
+        correct: true
+      - So that every joint in them is rated IPX8
+    hint: Look in the marinas section of Part 7, among the wiring system rules.
+    explanation: Cable management systems must **let water drain**, using drainage holes, a sloping installation, or both.
+    reference: BS 7671 Reg 709.521.1.6
+    find:
+      keys: [cable management systems, marina]
+      why: Section 709 has the special rules for wiring systems in marinas.
+      not_here: "522"
+      not_here_why: Section 522 covers water and wiring in general, not the marina rule for cable management systems.
+      index: Marinas and similar locations, wiring systems
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b57c7204
+    question: An underground distribution cable in a marina has no added mechanical protection. What burial depth is generally considered the minimum?
+    answers:
+      - 0.3 m
+      - text: 0.5 m
+        correct: true
+      - 0.6 m
+      - 1.0 m
+    hint: Look for underground cables in the marinas section of Part 7, including its note.
+    explanation: The cable must be deep enough to avoid damage, for example from heavy vehicles, and **0.5 m** is generally taken as the minimum.
+    reference: BS 7671 Reg 709.521.1.7
+    find:
+      keys: [underground distribution cable, marina, burial depth]
+      why: Section 709 deals with the distribution circuits of marinas, including cables buried in the ground.
+      not_here: "708"
+      not_here_why: Section 708 covers caravan and camping parks, which have their own underground cable rules.
+      index: Marinas and similar locations, wiring systems, underground cables
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ab5e815e
+    question: What is the minimum height above ground for overhead conductors in a marina where vehicles move?
+    answers:
+      - 3.5 m
+      - 5.2 m
+      - 5.8 m
+      - text: 6 m
+        correct: true
+    hint: Look for overhead wiring in the marinas section of Part 7.
+    explanation: Overhead conductors need **6 m** where vehicles move. The lower figure of 3.5 m applies only to other areas.
+    reference: BS 7671 Reg 709.521.1.8
+    find:
+      keys: [overhead conductors, marina, vehicles]
+      why: Section 709 sets the rules for overhead cables and conductors in marinas.
+      not_here: "708"
+      not_here_why: Section 708 is for caravan and camping parks, not marinas.
+      index: Marinas and similar locations, wiring systems, overhead cables or conductors
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2b5bfa71
+    question: Which RCD arrangement is required for the socket-outlets in a marina?
+    answers:
+      - text: A 30 mA RCD for each socket-outlet, disconnecting all poles
+        correct: true
+      - A 30 mA RCD for each group of sockets, disconnecting all poles
+      - A 100 mA RCD for each socket-outlet, disconnecting all poles
+      - A 30 mA RCD for each socket-outlet, disconnecting line poles
+    hint: Look for the RCD rules in the marinas section of Part 7.
+    explanation: Each socket-outlet needs its own RCD of **30 mA** or less, and it must disconnect all poles, including the neutral.
+    reference: BS 7671 Reg 709.531.2
+    find:
+      keys: [RCD, socket-outlets, marina]
+      why: Section 709 adds its own RCD requirements for supplies to craft in marinas.
+      not_here: "415"
+      not_here_why: Section 415 gives the RCD rating for additional protection, but not how marina socket-outlets are arranged.
+      index: Marinas and similar locations, socket-outlets, RCD protection individually
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5a444b7b
+    question: A houseboat in a marina is supplied through a fixed connection. What overcurrent protection does this connection need?
+    answers:
+      - A device shared with the neighbouring berth
+      - The device at the origin of the distribution circuit
+      - text: Its own individual protective device
+        correct: true
+      - The device fitted on board the houseboat
+    hint: Look for overcurrent protection in the marinas section of Part 7.
+    explanation: Every houseboat connection of this kind gets an overcurrent device **of its own**, chosen to meet Chapter 43.
+    reference: BS 7671 Reg 709.533
+    find:
+      keys: [houseboat, fixed connection, overcurrent protection]
+      why: Section 709 says how supplies to craft and houseboats in marinas are to be protected.
+      not_here: "43"
+      not_here_why: Chapter 43 gives the general overcurrent rules, not how houseboat connections are to be arranged.
+      index: Marinas and similar locations, overcurrent protection
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5ec9da70
+    question: What is the largest number of socket-outlets that one isolating switching device may serve in a marina distribution cabinet?
+    answers:
+      - Two
+      - text: Four
+        correct: true
+      - Six
+      - Eight
+    hint: Look for isolation in the marinas section of Part 7.
+    explanation: One isolating switching device is installed for a maximum of **four** socket-outlets, and it disconnects all live conductors including the neutral.
+    reference: BS 7671 Reg 709.537.2.1.1
+    find:
+      keys: [isolating switching device, marina distribution cabinet]
+      why: Section 709 has its own isolation rule for the distribution cabinets of marinas.
+      not_here: "537"
+      not_here_why: Section 537 covers isolating devices generally, not how many marina socket-outlets one may serve.
+      index: Marinas and similar locations, isolation, provision for
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-56e662ac
+    question: In a marina, what is the minimum degree of protection for a socket-outlet, given by itself or by an enclosure?
+    answers:
+      - IP2X
+      - IP41
+      - text: IP44
+        correct: true
+      - IP55
+    hint: Look for plugs and socket-outlets in the marinas section of Part 7.
+    explanation: A marina socket-outlet needs at least **IP44**. Water jets or waves call for a higher rating, IPX5 or IPX6.
+    reference: BS 7671 Reg 709.553.1.8
+    find:
+      keys: [marina, degree of protection, socket-outlet]
+      why: Section 709 gives the requirements for socket-outlets used to supply craft in marinas.
+      not_here: "708"
+      not_here_why: Section 708 gives the socket-outlet rules for caravan parks rather than marinas.
+      index: Marinas and similar locations, socket-outlets, requirements for
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0a194c3b
+    question: Where should a marina socket-outlet be located in relation to the berth it supplies?
+    answers:
+      - text: As close to the berth as practicable
+        correct: true
+      - Within 10 m of the berth
+      - Within 20 m of the berth
+      - At the landward end of the pontoon
+    hint: Look for plugs and socket-outlets in the marinas section of Part 7.
+    explanation: Every socket-outlet is placed **as close as practicable** to its berth. No fixed distance is given.
+    reference: BS 7671 Reg 709.553.1.9
+    find:
+      keys: [marina socket-outlet, berth]
+      why: Section 709 says where the socket-outlets that supply berths are to be placed.
+      not_here: "708"
+      not_here_why: Section 708 deals with socket-outlets for caravan pitches, not berths.
+      index: Marinas and similar locations, socket-outlets, requirements for
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4e5695ee
+    question: Why is there a limit on how many socket-outlets may be grouped in one enclosure in a marina?
+    answers:
+      - To avoid overloading the distribution cable
+      - To limit the total protective conductor current
+      - To prevent heat building up in the enclosure
+      - text: To avoid hazards from long connection cords
+        correct: true
+    hint: Look for the grouping of socket-outlets in the marinas section of Part 7.
+    explanation: The limit of four per enclosure is there **because of long connection cords**, which could otherwise create a hazard.
+    reference: BS 7671 Reg 709.553.1.10
+    find:
+      keys: [socket-outlets, grouped, marina]
+      why: Section 709 sets the limit on grouping socket-outlets in marinas and gives its purpose.
+      not_here: "708"
+      not_here_why: Section 708 has grouping rules for caravan pitch socket-outlets, not marina ones.
+      index: Marinas and similar locations, socket-outlets, requirements for
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1a0d9be2
+    question: How many pleasure craft or houseboats may one marina socket-outlet supply?
+    answers:
+      - text: One
+        correct: true
+      - Two
+      - Three
+      - Four
+    hint: Look for plugs and socket-outlets in the marinas section of Part 7.
+    explanation: Each socket-outlet supplies **only one** craft or houseboat. Four is the limit for socket-outlets grouped in one enclosure.
+    reference: BS 7671 Reg 709.553.1.11
+    find:
+      keys: [pleasure craft, houseboats, marina socket-outlet]
+      why: Section 709 covers the supply from marina socket-outlets to craft and houseboats.
+      not_here: "730"
+      not_here_why: Section 730 is about shore connections for inland navigation vessels, not marina socket-outlets.
+      index: Marinas and similar locations, socket-outlets, requirements for
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3b34b46e
+    question: What rated current should single-phase socket-outlets in a marina generally have?
+    answers:
+      - 10 A
+      - 13 A
+      - text: 16 A
+        correct: true
+      - 32 A
+    hint: Look for plugs and socket-outlets in the marinas section of Part 7.
+    explanation: Single-phase socket-outlets rated 200 V to 250 V and **16 A** are generally provided. Higher ratings are used where greater demand is expected.
+    reference: BS 7671 Reg 709.553.1.12
+    find:
+      keys: [rated current, single-phase socket-outlets, marina]
+      why: Section 709 states the kind of socket-outlet generally provided in marinas.
+      not_here: "553"
+      not_here_why: Section 553 covers plugs and socket-outlets generally, not the rating usual in marinas.
+      index: Marinas and similar locations, socket-outlets, requirements for
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f7520ab5
+    question: Socket-outlets on a floating pontoon have extra protection against splashing. How low may they be, above the highest water level?
+    answers:
+      - 150 mm
+      - text: 300 mm
+        correct: true
+      - 500 mm
+      - 600 mm
+    hint: Look for socket-outlet mounting heights in the marinas section of Part 7.
+    explanation: The usual height of at least 1 m may be reduced to **300 mm** on floating pontoons or walkways if splashing is dealt with.
+    reference: BS 7671 Reg 709.553.1.13
+    find:
+      keys: [Socket-outlets, floating pontoon, highest water level]
+      why: Section 709 gives the mounting heights for socket-outlets in marinas.
+      not_here: "730"
+      not_here_why: Section 730 is about shore connections for inland navigation vessels, not marina pontoons.
+      index: Marinas and similar locations, socket-outlets, height above high water level
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-24d420d1
+    question: Which earthing provision is ruled out for the protective conductors of marina socket-outlets?
+    answers:
+      - A TN-S earthing facility
+      - An installation earth electrode
+      - A supplementary earth electrode
+      - text: A PME earthing facility
+        correct: true
+    hint: Look for plugs and socket-outlets in the marinas section of Part 7.
+    explanation: A **PME** earthing facility is not permitted for the protective conductors of these socket-outlets.
+    reference: BS 7671 Reg 709.553.1.14
+    find:
+      keys: [protective conductors, marina socket-outlets]
+      why: Section 709 has its own earthing restriction for the socket-outlets in marinas.
+      not_here: "411"
+      not_here_why: Section 411 covers earthing systems in general, not this restriction for marina socket-outlets.
+      index: Marinas and similar locations, PEN conductor prohibited
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
