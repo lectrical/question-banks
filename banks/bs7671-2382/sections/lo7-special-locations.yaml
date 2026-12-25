@@ -7819,3 +7819,423 @@ questions:
     difficulty: 3
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8d7c06bc
+    question: Fixed current-using equipment in zone 0 of a bathroom is protected by SELV. What is the highest nominal AC voltage permitted?
+    answers:
+      - text: 12 V rms
+        correct: true
+      - 25 V rms
+      - 50 V rms
+      - 6 V rms
+    hint: Look in Part 7, under current-using equipment for bathrooms.
+    explanation: Zone 0 equipment must use SELV at no more than **12 V rms** AC. The 25 V figure belongs to SELV or PELV equipment in zone 1.
+    reference: BS 7671 Reg 701.55
+    find:
+      keys: [current-using equipment, zone 0, bathroom]
+      why: Section 701 sets out which equipment may go in each bathroom zone, and on what conditions.
+      not_here: "414"
+      not_here_why: Section 414 gives the general rules for SELV and PELV, not the lower limits for a bathroom zone.
+      index: Bathrooms, installations in, current-using equipment
+    difficulty: 2
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-497adad9
+    question: In the areas around a swimming pool, what adds to the risk of electric shock, along with contact with Earth potential?
+    answers:
+      - text: Lower body resistance
+        correct: true
+      - Higher fault current
+      - Higher loop impedance
+      - Lower insulation resistance
+    hint: Look in Part 7, at the scope of the swimming pool requirements.
+    explanation: The extra risk in normal use comes from **reduced body resistance** together with contact with Earth potential.
+    reference: BS 7671 Reg 702.11
+    find:
+      keys: [swimming pool, electric shock]
+      why: Section 702 opens with its scope, which says why these locations need particular requirements.
+      not_here: "41"
+      not_here_why: Chapter 41 gives the general shock protection rules, not the particular risks around a pool.
+      index: Swimming pools, scope
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-00e228d4
+    question: What is the minimum height of a fixed partition used to limit zones 1 and 2 of a swimming pool?
+    answers:
+      - text: 2.5 m
+        correct: true
+      - 1.5 m
+      - 2.0 m
+      - 3.0 m
+    hint: Look in Part 7, where the swimming pool zones are described.
+    explanation: A fixed partition may limit zones 1 and 2 if it is at least **2.5 m** high. 1.5 m and 2.0 m are horizontal zone distances.
+    reference: BS 7671 Reg 702.32
+    find:
+      keys: [fixed partition, swimming pool]
+      why: Section 702 describes the pool zones and what can limit them.
+      not_here: "701"
+      not_here_why: Section 701 deals with zones in bathrooms and showers, not around pools.
+      index: Swimming pools, zones
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3177bd18
+    question: Which of these protective measures permits a socket-outlet to be installed in zone 2 of a swimming pool?
+    answers:
+      - text: Automatic disconnection with a 30 mA RCD
+        correct: true
+      - Automatic disconnection with a 100 mA RCD
+      - PELV with its source outside the zones
+      - Obstacles fitted around the socket-outlet
+    hint: Look in Part 7, under switchgear and controlgear for swimming pools.
+    explanation: In zone 2 the choices are SELV, electrical separation or automatic disconnection with a **30 mA RCD**. PELV is not one of them.
+    reference: BS 7671 Reg 702.53
+    find:
+      keys: [socket-outlet, zone 2, swimming pool]
+      why: Section 702 says which switchgear and accessories are permitted in each pool zone.
+      not_here: "553"
+      not_here_why: Section 553 covers socket-outlets in general, not their protection in pool zones.
+      index: Swimming pools, socket-outlets
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6ddcb8d5
+    question: Swimming pool equipment is meant to run only when people are outside zone 0, and its circuit is suitably protected. Where may it be used?
+    answers:
+      - text: In all zones
+        correct: true
+      - In zones 1 and 2
+      - In zone 2
+      - Outside the zones
+    hint: Look in Part 7, under current-using equipment for swimming pools.
+    explanation: Where people must have left the basin before it runs, the equipment is acceptable in **all zones**, given the required circuit protection.
+    reference: BS 7671 Reg 702.55.1
+    find:
+      keys: [Swimming pool equipment, zone 0]
+      why: Section 702 has its own rules for current-using equipment in and around pools.
+      not_here: "701"
+      not_here_why: Section 701 covers equipment in bathroom zones, not pool equipment.
+      index: Swimming pools, equipment, current-using
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-64052c1d
+    question: Underwater pool lighting sits behind watertight portholes and is serviced from behind. What must the installation prevent?
+    answers:
+      - text: A conductive link from the lamp's metal to the porthole
+        correct: true
+      - Removal of the lamp from the space behind the porthole
+      - Operation of the lamp while people are using the water
+      - Supply of the lamp from a SELV source outside the zones
+    hint: Look in Part 7, under underwater luminaires.
+    explanation: No **conductive connection**, intended or not, may arise between exposed-conductive-parts of the luminaire and conductive parts of the porthole.
+    reference: BS 7671 Reg 702.55.2
+    find:
+      keys: [Underwater pool lighting, portholes]
+      why: Section 702 has particular rules for underwater luminaires.
+      not_here: "559"
+      not_here_why: Section 559 covers luminaires generally, not those serving a pool through portholes.
+      index: Swimming pools, underwater luminaires
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3aa9bba9
+    question: Which standard must an electric pump for a fountain comply with?
+    answers:
+      - text: BS EN 60335-2-41
+        correct: true
+      - BS EN 60335-2-53
+      - BS EN 60598-2-18
+      - BS EN 61439-7
+    hint: Look in Part 7, under electrical equipment of fountains.
+    explanation: Fountain pumps must meet **BS EN 60335-2-41**. BS EN 60598-2-18 is the standard for the luminaires.
+    reference: BS 7671 Reg 702.55.3
+    find:
+      keys: [electric pump, fountain]
+      why: Section 702 has requirements for the electrical equipment of fountains.
+      not_here: "552"
+      not_here_why: Section 552 is about motors in general, not the standard for fountain pumps.
+      index: Fountains
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-50f0fba0
+    question: A swimming pool has no zone 2. A 230 V luminaire is to be wall-mounted in zone 1. What is the minimum height above the floor?
+    answers:
+      - text: 2.0 m
+        correct: true
+      - 1.5 m
+      - 2.25 m
+      - 2.5 m
+    hint: Look in Part 7, at the special requirements for equipment in zone 1 of pools.
+    explanation: The fitting needs a height of **2 m** or more, plus 30 mA RCD protection and a suitable enclosure. 2.5 m is where zone 1 itself ends.
+    reference: BS 7671 Reg 702.55.4
+    find:
+      keys: [no zone 2, luminaire, zone 1]
+      why: Section 702 ends with special requirements for equipment in zone 1 of pools and other basins.
+      not_here: "559"
+      not_here_why: Section 559 covers luminaires generally, not mounting heights around a pool.
+      index: Swimming pools, lighting in zone 1
+    difficulty: 3
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b23f90a1
+    question: Where should the wiring system of a sauna preferably be installed?
+    answers:
+      - text: Outside the zones, on the cold face of the insulation
+        correct: true
+      - In zone 1, on the warm face of the insulation
+      - In zone 2, on the warm face of the insulation
+      - In zone 3, on the warm face of the insulation
+    hint: Look in Part 7, under wiring systems for saunas.
+    explanation: Wiring is best kept **outside the zones**, on the cold side. Wiring on the warm side in zones 1 or 3 has to be heat-resisting.
+    reference: BS 7671 Reg 703.52
+    find:
+      keys: [wiring system, sauna]
+      why: Section 703 has its own requirement for where sauna wiring runs.
+      not_here: "522"
+      not_here_why: Section 522 deals with wiring and its surroundings in general, not the layout of a sauna.
+      index: Saunas, wiring systems for
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1ce6b573
+    question: Which standard must a sauna heating appliance comply with?
+    answers:
+      - text: BS EN 60335-2-53
+        correct: true
+      - BS EN 60335-2-41
+      - BS EN 60335-2-71
+      - BS EN 60335-2-96
+    hint: Look in Part 7, under other equipment for saunas.
+    explanation: The product standard for sauna heaters is **BS EN 60335-2-53**. The maker's fitting instructions apply too.
+    reference: BS 7671 Reg 703.55
+    find:
+      keys: [sauna heating appliance]
+      why: Section 703 covers the equipment installed in saunas.
+      not_here: "554"
+      not_here_why: Section 554 deals with water heaters and heating conductors, not sauna heaters.
+      index: Saunas, heating appliances
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1523f7c3
+    question: Which feature must an electrical heating appliance used on agricultural premises have?
+    answers:
+      - text: Visual indication of its operating position
+        correct: true
+      - An audible warning while it is operating
+      - A time switch limiting its operating period
+      - A remote switch outside the building
+    hint: Look in Part 7, under protection and switching for agricultural premises.
+    explanation: Heating appliances used there must show their **operating position** visibly.
+    reference: BS 7671 Reg 705.53
+    find:
+      keys: [heating appliance, agricultural premises]
+      why: Section 705 has its own rules for protection, switching and control on farms.
+      not_here: "422"
+      not_here_why: Section 422 covers fire risk locations generally, not this requirement for farm heaters.
+      index: Heating appliances, agricultural premises
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c0638efa
+    question: A socket-outlet at a caravan pitch is interlocked as required. What must this prevent?
+    answers:
+      - text: Its contacts being live when accessible
+        correct: true
+      - Its plug being withdrawn when the supply is off
+      - Its supply being shared with another pitch
+      - Its RCD being reset with a plug inserted
+    hint: Look in Part 7, under socket-outlets for caravan and camping parks.
+    explanation: The interlock and classification are there to stop the socket contacts being **live when accessible**.
+    reference: BS 7671 Reg 708.55.1.1
+    find:
+      keys: [socket-outlet, caravan pitch, interlocked]
+      why: Section 708 sets out what pitch socket-outlets must be like.
+      not_here: "553"
+      not_here_why: Section 553 covers socket-outlets generally, not those supplying caravan pitches.
+      index: Caravan/camping park installations, socket-outlets
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-15def0bf
+    question: What is the greatest distance from pitch supply equipment to the connection point on a caravan standing on that pitch?
+    answers:
+      - text: 20 m
+        correct: true
+      - 10 m
+      - 25 m
+      - 30 m
+    hint: Look in Part 7, under caravan and camping parks.
+    explanation: The supply equipment sits next to the pitch, and the run to the caravan's inlet is limited to **20 m**.
+    reference: BS 7671 Reg 708.55.1.2
+    find:
+      keys: [pitch supply equipment, caravan]
+      why: Section 708 says where the supply equipment for a pitch goes.
+      not_here: "721"
+      not_here_why: Section 721 covers the installation inside the caravan, not the park supply.
+      index: Caravan/camping park installations, supplies
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2a5fd0fb
+    question: At a caravan park, what is the largest number of socket-outlets that may be grouped in one enclosure?
+    answers:
+      - text: "4"
+        correct: true
+      - "2"
+      - "6"
+      - "8"
+    hint: Look in Part 7, under socket-outlets for caravan and camping parks.
+    explanation: No more than **four** share an enclosure, to avoid the hazard of long connection cables.
+    reference: BS 7671 Reg 708.55.1.3
+    find:
+      keys: [caravan park, socket-outlets, enclosure]
+      why: Section 708 limits how pitch socket-outlets are arranged.
+      not_here: "553"
+      not_here_why: Section 553 covers socket-outlets generally, not their grouping at pitches.
+      index: Caravan/camping park installations, socket-outlets
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-261ecbcb
+    question: What is the minimum number of socket-outlets that must supply each tent pitch in a camping park?
+    answers:
+      - text: One
+        correct: true
+      - Two
+      - Three
+      - Four
+    hint: Look in Part 7, under socket-outlets for caravan and camping parks.
+    explanation: Each caravan or tent pitch needs **at least one** socket-outlet. Four is the most allowed together in one enclosure.
+    reference: BS 7671 Reg 708.55.1.4
+    find:
+      keys: [socket-outlets, tent pitch, camping park]
+      why: Section 708 sets out the socket-outlet provision for pitches.
+      not_here: "553"
+      not_here_why: Section 553 covers socket-outlets generally, not how many a pitch needs.
+      index: Caravan/camping park installations, socket-outlets
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-19eae7c0
+    question: Under normal conditions, within what height range above ground must the lowest part of a caravan pitch socket-outlet be?
+    answers:
+      - text: 0.5 m to 1.5 m
+        correct: true
+      - 0.3 m to 1.3 m
+      - 0.8 m to 1.5 m
+      - 0.5 m to 2.0 m
+    hint: Look in Part 7, under socket-outlets for caravan and camping parks.
+    explanation: The normal range is **0.5 m to 1.5 m** for the lowest part. Extreme environmental conditions, such as flooding or heavy snow, can justify going higher.
+    reference: BS 7671 Reg 708.55.1.6
+    find:
+      keys: [height, caravan pitch socket-outlet]
+      why: Section 708 gives the mounting height for pitch socket-outlets.
+      not_here: "553"
+      not_here_why: Section 553 deals with socket-outlet mounting in general, not at caravan pitches.
+      index: Caravan/camping park installations, socket-outlets
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ab0557de
+    question: With which standard must switchgear assemblies used for caravan pitch supplies comply?
+    answers:
+      - text: BS EN IEC 61439-7
+        correct: true
+      - BS EN IEC 61439-3
+      - BS EN IEC 61439-4
+      - BS EN 60309-4
+    hint: Look in Part 7, under caravan and camping parks.
+    explanation: Assemblies for pitch supplies follow **BS EN IEC 61439-7**. BS EN 60309-4 relates to interlocked socket-outlet products.
+    reference: BS 7671 Reg 708.55.1.7
+    find:
+      keys: [switchgear assemblies, caravan pitch]
+      why: Section 708 names the standard for the assemblies that supply pitches.
+      not_here: "537"
+      not_here_why: Section 537 is about isolating and switching devices, not park supply assemblies.
+      index: Caravan/camping park installations
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e2397527
+    question: What may a wiring system within a Group 2 medical location serve, where that location stands alone?
+    answers:
+      - text: Equipment and accessories in that location
+        correct: true
+      - Equipment there and in nearby Group 1 rooms
+      - Equipment in any medical room on that floor
+      - Equipment there and in the adjoining corridor
+    hint: Look in Part 7, under wiring systems for medical locations.
+    explanation: The wiring is **exclusively for that location**. Connected, interdependent Group 2 rooms are treated differently.
+    reference: BS 7671 Reg 710.52
+    find:
+      keys: [wiring system, Group 2 medical location]
+      why: Section 710 restricts what wiring in these rooms may be used for.
+      not_here: "521"
+      not_here_why: Section 521 deals with types of wiring system, not who may share them in a medical room.
+      index: Medical locations, selection and erection
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a587c893
+    question: In a medical location, a safety supply takes over after a voltage drop lasting over 0.5 s. How large must the drop be?
+    answers:
+      - text: More than 10 %
+        correct: true
+      - More than 5 %
+      - More than 15 %
+      - More than 20 %
+    hint: Look in Part 7, under safety services for medical locations.
+    explanation: Changeover is automatic when a live conductor at the main distribution board falls by **more than 10 %** of nominal for over 0.5 s.
+    reference: BS 7671 Reg 710.56
+    find:
+      keys: [medical location, safety supply, voltage drop]
+      why: Section 710 sets out when the safety supply in medical locations must take over.
+      not_here: "560"
+      not_here_why: Section 560 covers safety service supplies generally, not this changeover threshold.
+      index: Medical locations, safety services
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-756a0a19
+    question: Which standard is referred to for testing medical electrical equipment connected to an installation in a medical location?
+    answers:
+      - text: BS EN 62353
+        correct: true
+      - BS EN 60601
+      - BS EN 61557-8
+      - BS EN 61558-2-15
+    hint: Look in Part 7, at the start of inspection and testing for medical locations.
+    explanation: Testing the connected equipment is outside the scope of BS 7671, which points to **BS EN 62353** for ME equipment.
+    reference: BS 7671 Reg 710.6
+    find:
+      keys: [medical electrical equipment, medical location]
+      why: Section 710 has a note on equipment testing under its inspection and testing heading.
+      not_here: "64"
+      not_here_why: Chapter 64 covers testing the installation, not equipment connected to it.
+      index: Medical locations, inspection and testing
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-579bed72
+    question: What is the highest nominal AC supply voltage for a temporary installation on an exhibition stand?
+    answers:
+      - text: 230/400 V
+        correct: true
+      - 110/190 V
+      - 400/690 V
+      - 600/1000 V
+    hint: Look in Part 7, under supplies for exhibitions, shows and stands.
+    explanation: The AC limit for these temporary installations is **230/400 V**. The DC limit is 500 V.
+    reference: BS 7671 Reg 711.313
+    find:
+      keys: [AC supply voltage, temporary installation, exhibition stand]
+      why: Section 711 limits the supply to temporary installations at shows.
+      not_here: "313"
+      not_here_why: Section 313 is about assessing supplies in general, not voltage limits for exhibitions.
+      index: Exhibitions, shows and stands, supplies
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
