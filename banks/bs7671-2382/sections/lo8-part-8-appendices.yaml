@@ -431,6 +431,305 @@ questions:
     difficulty: 2
     tags: [prosumer-installations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-30270f2b
+    question: A prosumer's electrical installation (PEI) has a local earthing arrangement. Where must a transfer switching device be inserted?
+    answers:
+      - In the protective conductor of each local final circuit
+      - text: In the conductor joining the local star point to that earthing
+        correct: true
+      - In the neutral conductor of the incoming public supply
+      - In the main bonding conductor to the incoming water pipe
+    hint: Look in Chapter 82, under system earthing.
+    explanation: The device goes in **the conductor to the local earthing arrangement**, coming from the local star or mid-point or exposed-conductive-parts, and it has to meet the rules for switching a means of earthing.
+    reference: BS 7671 Reg 826.1.1.2.3
+    find:
+      keys: [local earthing arrangement, transfer switching device]
+      why: Chapter 82 has its own earthing rules for prosumer installations, under the technical rules in Section 826.
+      not_here: "537"
+      not_here_why: Section 537 sets out what such a switching device must do, but not where a prosumer installation needs one.
+      index: Prosumer’s electrical installation (PEI), earthing
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-77dc8cc0
+    question: In a TN prosumer's installation, overcurrent devices give fault protection. What earth fault current must their selection allow for?
+    answers:
+      - The maximum from all sources, as in connected mode
+      - The total from all sources, as in connected mode
+      - text: The minimum from each source, as in island mode
+        correct: true
+      - The minimum from the public network, as in connected mode
+    hint: Look in Chapter 82, at choosing devices for protection against shock.
+    explanation: Local supplies and storage may give very little fault current when the public network is absent, so the devices are chosen for **the minimum contribution of each source**.
+    reference: BS 7671 Reg 826.1.1.3
+    find:
+      keys: [overcurrent devices, fault protection, prosumer's installation]
+      why: Section 826 deals with choosing protective devices where the fault current changes with the operating mode.
+      not_here: "411"
+      not_here_why: Section 411 gives the general disconnection rules, not how a prosumer installation's operating modes affect them.
+      index: Prosumer’s electrical installation (PEI), protection against electric shock
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-33005c8f
+    question: An installation has several sources of supply, each with a main switch. What may be provided instead of the warning notice near these switches?
+    answers:
+      - A durable circuit diagram
+      - An emergency switching device
+      - An indicator lamp for each source
+      - text: A suitable interlock system
+        correct: true
+    hint: Look in Chapter 82, at isolating a prosumer's installation.
+    explanation: The notice warns that every main switch must be operated to isolate the installation, and **an interlock system** is the permitted alternative.
+    reference: BS 7671 Reg 826.1.1.4
+    find:
+      keys: [several sources of supply, main switch, warning notice]
+      why: Section 826 covers isolating a prosumer installation that is fed from more than one source.
+      not_here: "514"
+      not_here_why: Section 514 covers labels and notices generally, not what may replace this one.
+      index: Prosumer’s electrical installation (PEI), isolation of the installation
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7d697935
+    question: As well as meeting its product standard, what must a switching device for island mode in a prosumer's installation be suitable for?
+    answers:
+      - text: Isolation
+        correct: true
+      - Emergency switching
+      - Functional switching
+      - Mechanical maintenance
+    hint: Look in Chapter 82, at the switching device used for island mode.
+    explanation: A device that separates the installation for island mode has to be suitable for **isolation**, not merely for switching.
+    reference: BS 7671 Reg 826.1.1.5
+    find:
+      keys: [switching device, island mode, prosumer's installation]
+      why: Section 826 states what the device that switches a prosumer installation to island mode must be.
+      not_here: "537"
+      not_here_why: Section 537 covers isolating and switching devices generally, not the one introduced for island mode.
+      index: Prosumer’s electrical installation (PEI), switching device for island mode
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eeca24b5
+    question: Which short-circuit current is considered when choosing the breaking capacity of a protective device in a prosumer's installation?
+    answers:
+      - The minimum, for example in island mode
+      - text: The maximum, for example in connected mode
+        correct: true
+      - The maximum, for example in island mode
+      - The minimum, for example in connected mode
+    hint: Look in Chapter 82, at overcurrent magnitudes in a prosumer's installation.
+    explanation: Breaking capacity has to cope with **the maximum short-circuit current**; the minimum, such as in island mode, is used to set the tripping characteristics.
+    reference: BS 7671 Reg 826.1.2.1
+    find:
+      keys: [short-circuit current, breaking capacity, prosumer's installation]
+      why: Section 826 deals with overcurrent protection where the current depends on the prosumer installation's operating mode.
+      not_here: "434"
+      not_here_why: Section 434 gives the general fault current rules, not how operating modes change which value to use.
+      index: Prosumer’s electrical installation (PEI), overcurrent protection
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-725c4882
+    question: A distribution circuit in a prosumer's installation can be fed from the public network or a local supply. Where is short-circuit protection installed?
+    answers:
+      - At the public network end of the circuit
+      - At the local supply end of the circuit
+      - text: At each possible origin of the circuit
+        correct: true
+      - At the far end from the main distribution board
+    hint: Look in Chapter 82, at where overcurrent protective devices are placed.
+    explanation: Current can come from more than one place, so a short-circuit device is put **at each possible origin**, selected for that type of supply.
+    reference: BS 7671 Reg 826.1.2.2
+    find:
+      keys: [distribution circuit, local supply, short-circuit protection]
+      why: Section 826 covers where protective devices go when a prosumer installation's circuit can be fed from different places.
+      not_here: "434"
+      not_here_why: Section 434 covers where fault current devices go generally, not circuits fed by a prosumer's own sources.
+      index: Prosumer’s electrical installation (PEI), overcurrent protection
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-43962c80
+    question: Combined short-circuit protection is used in a prosumer's installation. For which arrangements must coordination of the devices be considered?
+    answers:
+      - The configuration with the public network connected
+      - The configuration running in island mode
+      - The configuration with the largest local supply
+      - text: All possible configurations of power supplies
+        correct: true
+    hint: Look in Chapter 82, at combined short-circuit protection.
+    explanation: Fault current through the coordinated devices can differ with the sources connected, so **every possible configuration** has to be checked.
+    reference: BS 7671 Reg 826.1.2.3
+    find:
+      keys: [Combined short-circuit protection, prosumer's installation, coordination]
+      why: Section 826 adds to combined protection the effect of a prosumer installation's different supplies.
+      not_here: "536"
+      not_here_why: Section 536 covers coordination of devices generally, not the supply arrangements of a prosumer installation.
+      index: Prosumer’s electrical installation (PEI), overcurrent protection
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2d6b0208
+    question: The public network is not energised. Apart from running in island mode, what may a prosumer do with their installation?
+    answers:
+      - text: Automatically disconnect all local power supplies
+        correct: true
+      - Automatically disconnect all current-using equipment
+      - Manually disconnect the local storage units
+      - Continue feeding the network from local supplies
+    hint: Look in Chapter 82, at what happens during a public network outage.
+    explanation: Without the public supply, the prosumer either runs in island mode or has **all local power supplies disconnected automatically**.
+    reference: BS 7671 Reg 826.1.3
+    find:
+      keys: [public network, not energised, prosumer]
+      why: Section 826 has a part on what a prosumer installation does during a public network outage.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets, not the choices open to a prosumer when the network is dead.
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eca628c3
+    question: In a prosumer's installation, switching between sources and load shedding call for surge protection to be considered against which overvoltages?
+    answers:
+      - Direct lightning overvoltages
+      - text: Switching overvoltages
+        correct: true
+      - High-voltage earth fault overvoltages
+      - Broken PEN conductor overvoltages
+    hint: Look in Chapter 82, at protection against transient overvoltages.
+    explanation: Frequent changes of source and load mean **switching overvoltages** may occur more often, and perhaps be greater, than in other installations.
+    reference: BS 7671 Reg 826.1.4
+    find:
+      keys: [switching between sources, load shedding, surge protection]
+      why: Section 826 explains why a prosumer installation needs thought about transient overvoltages.
+      not_here: "443"
+      not_here_why: Section 443 decides on surge protection generally, not the extra switching in a prosumer installation.
+      index: Overvoltages, protection against, PEIs
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c5e871ff
+    question: Which of these is given as an example of the supply requirements a prosumer's installation must meet when interacting with the public network?
+    answers:
+      - Diversity
+      - Maximum demand
+      - text: Frequency
+        correct: true
+      - Earth electrode resistance
+    hint: Look in Chapter 82, at interaction with the public network.
+    explanation: The installation has to meet all the supply requirements, with voltage and **frequency** given as examples.
+    reference: BS 7671 Reg 826.2
+    find:
+      keys: [supply requirements, prosumer's installation, public network]
+      why: Section 826 has a short part on how a prosumer installation interacts with the public network.
+      not_here: "313"
+      not_here_why: Section 313 is about finding out the supply's characteristics, not what a prosumer installation must comply with.
+      index: Prosumer’s electrical installation (PEI), interaction with the public network
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6bab1347
+    question: When designing local energy storage in a prosumer's installation, which current needs consideration, especially when changing operating mode?
+    answers:
+      - Design current
+      - Residual current
+      - Protective conductor current
+      - text: Inrush current
+        correct: true
+    hint: Look in Chapter 82, at energy storage.
+    explanation: The design has to allow for the **inrush current** and other capabilities of the storage, particularly at changes of operating mode.
+    reference: BS 7671 Reg 826.3
+    find:
+      keys: [local energy storage, operating mode]
+      why: Section 826 has a short part on energy storage in prosumer installations.
+      not_here: "551"
+      not_here_why: Section 551 deals with generating sets, not the design of storage in a prosumer installation.
+      index: Prosumer’s electrical installation (PEI), energy storage
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0570933c
+    question: Where demand and response apply, what must a prosumer's installation be designed to be able to carry out?
+    answers:
+      - text: Load shedding
+        correct: true
+      - Load balancing
+      - Load testing
+      - Load diversity
+    hint: Look in Chapter 82, at design for flexibility.
+    explanation: Where it applies, the design has to make **load shedding** workable, so that loads can be dropped in response to demand.
+    reference: BS 7671 Reg 826.4
+    find:
+      keys: [demand and response, designed]
+      why: Section 826 has a short part on designing a prosumer installation for demand and response.
+      not_here: "311"
+      not_here_why: Section 311 covers maximum demand and diversity, not designing for demand and response.
+      index: Prosumer’s electrical installation (PEI), design for flexibility of load and generators
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-954b058e
+    question: How is an electric vehicle that can operate as a prosumer regarded within a prosumer's electrical installation?
+    answers:
+      - As a load with no storage function
+      - As a permanently connected power supply
+      - text: As a load and a local storage unit
+        correct: true
+      - As a part of the public distribution network
+    hint: Look in Chapter 82, at electric vehicle charging.
+    explanation: Such a vehicle counts as **a load and local storage unit** of a particular kind, and it is not permanently connected to the installation.
+    reference: BS 7671 Reg 826.5
+    find:
+      keys: [electric vehicle, prosumer]
+      why: Section 826 has a short part on vehicles that act as part of a prosumer installation.
+      not_here: "722"
+      not_here_why: Section 722 covers vehicle charging installations, not how a prosumer vehicle is classed.
+      index: Electric vehicle charging installations, prosumer’s electrical installation (PEI)
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0b6bf3a6
+    question: Two protective devices in a prosumer's installation have selectivity. What happens on an overcurrent downstream of both?
+    answers:
+      - The supply-side device operates and the other does not
+      - text: The load-side device operates and the other does not
+        correct: true
+      - Both devices operate at the same moment
+      - The higher-rated device operates and the other does not
+    hint: Look in Chapter 82, at selectivity between protective devices.
+    explanation: Selectivity means **the load-side device alone operates**, so where each power supply connects matters when deciding which device that is.
+    reference: BS 7671 Reg 826.6
+    find:
+      keys: [protective devices, selectivity, overcurrent]
+      why: Section 826 explains selectivity where a prosumer installation is fed from various places.
+      not_here: "536"
+      not_here_why: Section 536 covers selectivity generally, not the effect of a prosumer installation's several supplies.
+      index: Selectivity, between protective devices in PEIs
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-183048e6
+    question: Inverters in a prosumer's installation may upset readings from a fault loop impedance tester. What must then be done to find the values?
+    answers:
+      - Take the average of several instrument readings
+      - Apply a correction factor to the instrument reading
+      - Repeat the reading with the installation on load
+      - text: Use an alternative method of determining them
+        correct: true
+    hint: Look in Chapter 82, at testing and verification.
+    explanation: Power converting equipment can make the instrument's readings unreliable, so prospective fault current and loop impedance are found **by an alternative method**.
+    reference: BS 7671 Reg 826.7
+    find:
+      keys: [Inverters, fault loop impedance tester, prosumer's installation]
+      why: Section 826 ends with a part on testing and verifying prosumer installations.
+      not_here: "643"
+      not_here_why: Section 643 gives the general tests, not the effect of a prosumer installation's converters on them.
+      index: Prosumer’s electrical installation (PEI), testing and verification
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b0c29100
     question: A four-core cable carries a third harmonic content of 40 % of the line current. Which sizing basis and rating factor does Appendix 4 give?
     answers:
