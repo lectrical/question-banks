@@ -7248,7 +7248,7 @@ questions:
       - Fitting a surge protective device at each set
       - Giving each set its own separate earth electrode
     hint: Look in Section 551, at the requirements for sets that run in parallel.
-    explanation: Compensated windings are among the measures given for limiting circulating harmonic currents. The other options are not listed measures for this problem. The regulation's aim is to keep the thermal rating of the conductors from being exceeded.
+    explanation: "**Compensated windings** are among the measures given for limiting circulating harmonic currents. The other options are not listed measures for this problem. The regulation's aim is to keep the thermal rating of the conductors from being exceeded."
     reference: BS 7671 Reg 551.5.2
     find:
       keys: [circulating harmonic currents, generating sets]
@@ -7268,7 +7268,7 @@ questions:
       - A single-pole switch in the line conductor coming from the generator
       - A time-delay relay fitted in the output circuit of the generator
     hint: Look at the standby systems requirements in Section 551.
-    explanation: A changeover that breaks one supply before making the other cannot connect both at once, so it keeps the generator from paralleling with the public supply. A make-before-break arrangement would do the opposite.
+    explanation: A changeover that **breaks one supply before making the other** cannot connect both at once, so it keeps the generator from paralleling with the public supply. A make-before-break arrangement would do the opposite.
     reference: BS 7671 Reg 551.6.1
     find:
       keys: [standby generator, public supply]
@@ -7288,7 +7288,7 @@ questions:
       - The generator could feed back through its test circuit
       - Its operating time would exceed that of the generator protection
     hint: Look at the standby systems requirements in Section 551.
-    explanation: Where the neutral is not isolated, a parallel neutral-earth path can carry current that the RCD misreads. The RCD is therefore placed so that it does not operate incorrectly because of that path.
+    explanation: Where the neutral is not isolated, a **parallel neutral-earth path** can carry current that the RCD misreads. The RCD is therefore placed so that it does not operate incorrectly because of that path.
     reference: BS 7671 Reg 551.6.2
     find:
       keys: [RCD, TN-S standby system]
@@ -7308,7 +7308,7 @@ questions:
       - The neutral conductor and the protective conductor
       - The line conductors and the protective conductor
     hint: Look at the conditions for a set used as an additional source in parallel.
-    explanation: In this case the RCD must break all live conductors, and that includes the neutral. A device that opens only the line conductors does not meet the requirement.
+    explanation: In this case the RCD must break **all live conductors**, and that includes the neutral. A device that opens only the line conductors does not meet the requirement.
     reference: BS 7671 Reg 551.7.1
     find:
       keys: [additional protection, generating set, in parallel]
@@ -7348,7 +7348,7 @@ questions:
       - Voltage, harmonic distortion and unbalance
       - Phase sequence, load and temperature
     hint: Look at the care needed to avoid adverse effects on the distributor's system.
-    explanation: An automatic system that considers frequency, phase sequence and voltage is the preferred arrangement. Power factor, harmonic distortion and unbalance are effects to take care over, not things the synchronising system is said to consider.
+    explanation: An automatic system that considers **frequency, phase sequence and voltage** is the preferred arrangement. Power factor, harmonic distortion and unbalance are effects to take care over, not things the synchronising system is said to consider.
     reference: BS 7671 Reg 551.7.3
     find:
       keys: [generating set, in parallel, public supply]
@@ -7388,7 +7388,7 @@ questions:
       - Operation of an RCD on a final circuit that is fed by the generating set
       - A fault between line and neutral at the terminals of the generating set
     hint: Look at the requirements that follow the automatic disconnection of a set.
-    explanation: The means to prevent connection acts when the public supply is lost or its voltage or frequency deviates from the values set for disconnection. The other options are not the conditions this regulation names.
+    explanation: The means to prevent connection acts when the **public supply is lost** or its voltage or frequency deviates from the values set for disconnection. The other options are not the conditions this regulation names.
     reference: BS 7671 Reg 551.7.5
     find:
       keys: [generating set, public supply]
@@ -7426,7 +7426,7 @@ questions:
         correct: true
       - Skilled persons and ordinary persons
       - Instructed persons and ordinary persons
-      - Ordinary persons if supervised
+      - Any person, if a warning notice is fixed
     hint: Look at the requirements for batteries in Section 551.
     explanation: Stationary batteries are placed so that only **skilled or instructed persons** can reach them, usually in a secure location or a secure enclosure that is adequately ventilated.
     reference: BS 7671 Reg 551.8.1
@@ -7508,7 +7508,7 @@ questions:
       - Where the motor is intended for intermittent duty and frequent starting
       - Where the motor is built into an appliance that meets a product standard
     hint: Look at Section 552 on rotating machines.
-    explanation: Restart prevention is not required where the motor staying stopped after a short interruption would itself be the greater danger. The other options borrow conditions from other motor requirements and are not exceptions to this one.
+    explanation: Restart prevention is not required where the motor staying stopped after a short interruption would itself be the **greater danger**. The other options borrow conditions from other motor requirements and are not exceptions to this one.
     reference: BS 7671 Reg 552.1.3
     find:
       keys: [motor, automatic restarting, supply failure]
@@ -7528,7 +7528,7 @@ questions:
       - A plug must contain a fuse that is rated to protect its flexible cable
       - A plug must work properly whichever way round it has been put in
     hint: Look at the start of the accessories requirements in Section 553.
-    explanation: A plug must not be able to make contact with a live contact of any socket-outlet in the same installation that is not the type it is designed for. Except in SELV circuits, no plug pin may touch a live contact while another pin is fully exposed.
+    explanation: A plug must not be able to make contact with a live contact of any socket-outlet in the same installation that is **not the type it is designed for**. Except in SELV circuits, no plug pin may touch a live contact while another pin is fully exposed.
     reference: BS 7671 Reg 553.1.1
     find:
       keys: [plug, socket-outlet]
@@ -7548,7 +7548,7 @@ questions:
       - Class II
       - Functional extra-low voltage
     hint: Look at the accessories requirements in Section 553.
-    explanation: SELV circuits are excepted, as are the special circuits described in the regulation that follows. Class II comes from the exception for cable couplers, so it is not the one here.
+    explanation: "**SELV circuits** are excepted, as are the special circuits described in the regulation that follows. Class II comes from the exception for cable couplers, so it is not the one here."
     reference: BS 7671 Reg 553.1.2
     find:
       keys: [non-reversible, plugs and socket-outlets]
@@ -7608,7 +7608,7 @@ questions:
       - To limit the build-up of heat inside the accessory
       - To limit interference from cables run near the floor
     hint: Look at the requirements for the position of socket-outlets in Section 553.
-    explanation: The mounting height above the floor or a working surface is chosen to reduce the risk of damage when a plug is inserted, used or withdrawn.
+    explanation: The mounting height above the floor or a working surface is chosen to reduce the **risk of damage** when a plug is inserted, used or withdrawn.
     reference: BS 7671 Reg 553.1.6
     find:
       keys: [wall socket-outlet, height]
@@ -7648,7 +7648,7 @@ questions:
       - It must contain a fuse that is rated to protect the flexible cable
       - It must have a latch that stops the two halves being pulled apart
     hint: Look at the requirements for cable couplers in Section 553.
-    explanation: Outside SELV and Class II circuits a cable coupler must meet a suitable standard, be non-reversible and allow a protective conductor to be connected.
+    explanation: Outside SELV and Class II circuits a cable coupler must meet a suitable standard, **be non-reversible and allow a protective conductor** to be connected.
     reference: BS 7671 Reg 553.2.1
     find:
       keys: [cable coupler, SELV, Class II]
@@ -7800,7 +7800,7 @@ questions:
     tags: [other-equipment]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ff672a74
-    question: An electrode boiler with no piped water supply touches no earthed metal and has its electrodes shielded by insulation. What may replace the circuit-breaker?
+    question: An electrode boiler with no piped water supply touches no earthed metal. Its electrodes and the water touching them are shielded by insulation, so neither can be touched while live. What may replace the circuit-breaker?
     answers:
       - text: A fuse in the line conductor
         correct: true
@@ -7841,11 +7841,11 @@ questions:
   - id: q-cb690407
     question: How is a single-phase water heater with an uninsulated element immersed in the water classed?
     answers:
-      - text: It is not an electrode water heater
+      - text: Neither an electrode water heater nor an electrode boiler
         correct: true
-      - It is a type of electrode water heater
-      - It is an instantaneous electrode boiler
-      - It is a high voltage electrode boiler
+      - An electrode water heater, but not an electrode boiler
+      - An electrode boiler, but not an electrode water heater
+      - An electrode type if it works above low voltage
     hint: Look in Section 554, at water heaters with immersed heating elements.
     explanation: Such a heater is **not counted as an electrode type**; it has its own requirements instead.
     reference: BS 7671 Reg 554.3.1
