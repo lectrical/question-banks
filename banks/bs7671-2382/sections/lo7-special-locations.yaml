@@ -149,7 +149,7 @@ questions:
         correct: true
       - A sports changing room with fixed showers
     hint: Look at the scope at the start of the Part 7 section on baths and showers.
-    explanation: Emergency facilities, such as emergency showers in laboratories or industrial areas, are outside the scope. A fixed bath (including a birthing pool) or shower brings a location within it.
+    explanation: Emergency facilities, such as emergency showers in laboratories or industrial areas, are **outside the scope**. A fixed bath (including a birthing pool) or shower brings a location within it.
     reference: BS 7671 Reg 701.1
     find:
       keys: [bathrooms and shower rooms]
@@ -169,7 +169,7 @@ questions:
       - A folding screen
       - A freestanding cupboard
     hint: Look at the general rule that comes before the descriptions of the zones.
-    explanation: Fixed parts of the building, such as partitions, walls, floors and doors, can count if they really do bound the zones. Curtains, screens and furniture are not listed.
+    explanation: "**Fixed parts of the building**, such as partitions, walls, floors and doors, can count if they really do bound the zones. Curtains, screens and furniture are not listed."
     reference: BS 7671 Reg 701.32.1
     find:
       keys: [zones, bathroom]
@@ -189,7 +189,7 @@ questions:
       - 0.60 m
       - 1.20 m
     hint: Look at the description of zone 0 in the Part 7 section on showers.
-    explanation: Without a basin, zone 0 is 0.10 m high and spreads as far horizontally as zone 1. The 0.60 m and 1.20 m figures are horizontal dimensions used for other zones.
+    explanation: Without a basin, zone 0 is **0.10 m high** and spreads as far horizontally as zone 1. The 0.60 m and 1.20 m figures are horizontal dimensions used for other zones.
     reference: BS 7671 Reg 701.32.2
     find:
       keys: [shower without a basin, zone 0]
@@ -209,7 +209,7 @@ questions:
       - text: Outside the zones
         correct: true
     hint: Look at the description of the zone that normally includes the space under a bath.
-    explanation: The space under a bath is normally treated as zone 1. If getting in needs a tool, it counts as being outside every zone.
+    explanation: The space under a bath is normally treated as zone 1. If getting in needs a tool, it counts as being **outside every zone**.
     reference: BS 7671 Reg 701.32.3
     find:
       keys: [under a bath, tool]
@@ -229,7 +229,7 @@ questions:
         correct: true
       - Zones 1 and 2
     hint: Look at the descriptions of the zones for showers.
-    explanation: A shower without a basin has no zone 2. Instead zone 1 is made larger, reaching 1.20 m horizontally from the fixed water outlet, and zone 0 still applies.
+    explanation: A shower without a basin has **no zone 2**. Instead zone 1 is made larger, reaching 1.20 m horizontally from the fixed water outlet, and zone 0 still applies.
     reference: BS 7671 Reg 701.32.4
     find:
       keys: [zones, shower, no basin]
@@ -249,7 +249,7 @@ questions:
       - text: Placing out of reach
         correct: true
     hint: Look at the shock protection rules for bathrooms in Part 7.
-    explanation: Obstacles and placing out of reach are not permitted in these locations. Electrical separation is allowed within limits, and SELV may be used.
+    explanation: Obstacles and **placing out of reach** are not permitted in these locations. Electrical separation is allowed within limits, and SELV may be used.
     reference: BS 7671 Reg 701.410.3.5
     find:
       keys: [protective measures, fixed bath]
@@ -268,7 +268,7 @@ questions:
       - Double or reinforced insulation
       - Protective extra-low voltage (PELV)
     hint: Look at the shock protection rules for shower rooms in Part 7.
-    explanation: A non-conducting location, like earth-free local equipotential bonding, must not be used in these locations. The other measures are not ruled out.
+    explanation: A **non-conducting location**, like earth-free local equipotential bonding, must not be used in these locations. The other measures are not ruled out.
     reference: BS 7671 Reg 701.410.3.6
     find:
       keys: [protective measures, shower room]
@@ -287,7 +287,7 @@ questions:
         correct: true
       - Those fed from the same consumer unit
     hint: Look at the RCD rule in the Part 7 section for bathrooms.
-    explanation: RCD additional protection is needed for circuits serving the location and for circuits that pass through zones 1 and/or 2 without serving it.
+    explanation: RCD additional protection is needed for circuits serving the location and for circuits that **pass through zones 1 and/or 2** without serving it.
     reference: BS 7671 Reg 701.411.3.3
     find:
       keys: [bathroom, RCD additional protection]
@@ -307,7 +307,7 @@ questions:
       - Two single socket-outlets
       - One item of equipment and one socket-outlet
     hint: Look at the electrical separation rule for bathrooms in Part 7.
-    explanation: In a bathroom a separated circuit may feed a single load, either one piece of current-using equipment or one socket-outlet. A pair or a mixture is not allowed.
+    explanation: In a bathroom a separated circuit may feed **a single load**, either one piece of current-using equipment or one socket-outlet. A pair or a mixture is not allowed.
     reference: BS 7671 Reg 701.413
     find:
       keys: [bathroom, electrical separation]
@@ -327,7 +327,7 @@ questions:
       - text: An electronic device meeting its standard
         correct: true
     hint: Look at the rule on SELV and PELV sources for bathrooms, then the list of sources it points to.
-    explanation: The bathroom rule excludes the certain electronic devices that the general list of SELV and PELV sources otherwise allows. Transformers, motor-generators and batteries are not excluded.
+    explanation: The bathroom rule excludes the **certain electronic devices** that the general list of SELV and PELV sources otherwise allows. Transformers, motor-generators and batteries are not excluded.
     reference: BS 7671 Reg 701.414.3
     find:
       keys: [SELV or PELV, zones, bathroom]
@@ -347,7 +347,7 @@ questions:
       - By an RCD rated at no more than 30 mA
       - It is not needed at this low voltage
     hint: Look at the SELV and PELV circuit rules for bathrooms in Part 7.
-    explanation: In zones 0, 1 and 2, basic insulation or barriers or enclosures are required whatever the nominal voltage. A low voltage does not remove the need.
+    explanation: In zones 0, 1 and 2, basic insulation or barriers or enclosures are required **whatever the nominal voltage**. A low voltage does not remove the need.
     reference: BS 7671 Reg 701.414.4.5
     find:
       keys: [SELV circuit, bathroom, basic protection]
@@ -367,7 +367,7 @@ questions:
         correct: true
       - All its final circuits are protected by AFDDs
     hint: Look at the supplementary bonding rule for bathrooms in Part 7.
-    explanation: Omission needs a building with protective equipotential bonding, and all of the location's final circuits meeting disconnection requirements and having RCD additional protection, with its extraneous-conductive-parts effectively connected to that bonding.
+    explanation: Omission needs a building with protective equipotential bonding, and all of the location's final circuits meeting disconnection requirements and having **RCD additional protection**, with its extraneous-conductive-parts effectively connected to that bonding.
     reference: BS 7671 Reg 701.415.2
     find:
       keys: [supplementary bonding, bathroom]
@@ -387,7 +387,7 @@ questions:
         correct: true
       - IPX7
     hint: Look at the degrees of protection for bathrooms, including what is said about cleaning.
-    explanation: Equipment exposed to water jets, for example for cleaning, needs at least IPX5. IPX4 is the ordinary minimum for zones 1 and 2.
+    explanation: Equipment exposed to water jets, for example for cleaning, needs **at least IPX5**. IPX4 is the ordinary minimum for zones 1 and 2.
     reference: BS 7671 Reg 701.512.2
     find:
       keys: [degree of protection, zone 2, water jets]
@@ -407,7 +407,7 @@ questions:
       - Electrical separation
       - Double or reinforced insulation
     hint: Look at the floor heating rule in the Part 7 section for bathrooms.
-    explanation: The sheath, enclosure or grid must be connected to the protective conductor unless the floor heating system is protected by SELV. Electrical separation must not be used for these systems at all.
+    explanation: The sheath, enclosure or grid must be connected to the protective conductor unless the floor heating system is **protected by SELV**. Electrical separation must not be used for these systems at all.
     reference: BS 7671 Reg 701.753
     find:
       keys: [bathroom floor heating, protective conductor]
