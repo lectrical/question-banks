@@ -47,7 +47,7 @@ questions:
       - A luminaire
       - An enclosure
     hint: Look up the terms in Part 2, near the start of the alphabet.
-    explanation: An accessory goes with current-using equipment or with the wiring but does not use current in that sense itself. An appliance is an item of current-using equipment.
+    explanation: An accessory goes with current-using equipment or with the wiring but is **not current-using equipment** itself. An appliance is an item of current-using equipment.
     reference: "BS 7671 Part 2 (Definitions): Accessory"
     find:
       keys: [device, wiring, current-using equipment]
@@ -66,7 +66,7 @@ questions:
       - A veterinary surgery's waiting room
       - A farmhouse bedroom
     hint: Look up the definition of these premises in Part 2.
-    explanation: The term covers places where livestock are kept, where feed, fertilisers or plant and animal products are produced, stored or processed, and where plants are grown, such as greenhouses.
+    explanation: The term covers places where livestock are kept, where feed, fertilisers or plant and animal products are produced, stored or processed, and where **plants are grown**, such as greenhouses.
     reference: "BS 7671 Part 2 (Definitions): Agricultural and horticultural premises"
     find:
       keys: [agricultural and horticultural premises]
@@ -85,7 +85,7 @@ questions:
         correct: true
       - The rise in temperature of a conductor caused by its load current
     hint: Look up the term in Part 2.
-    explanation: Ambient temperature is that of the surroundings, whether air or another medium, at the place of use, not that of the equipment or conductor itself.
+    explanation: Ambient temperature is that of **the surroundings**, whether air or another medium, at the place of use, not that of the equipment or conductor itself.
     reference: "BS 7671 Part 2 (Definitions): Ambient temperature"
     find:
       keys: [ambient temperature]
@@ -104,7 +104,7 @@ questions:
       - A games console in a private house
       - A vending machine in a staff canteen
     hint: Look up the term in Part 2.
-    explanation: Amusement devices are things such as rides, stands, side stalls, side shows, tents, booths and grandstands that are there to entertain the public.
+    explanation: Amusement devices are things such as rides, stands, side stalls, side shows, tents, booths and grandstands that are there to **entertain the public**.
     reference: "BS 7671 Part 2 (Definitions): Amusement device"
     find:
       keys: [amusement device]
@@ -123,7 +123,7 @@ questions:
         correct: true
       - A recessed downlight
     hint: Look up the term in Part 2 and note what it leaves out.
-    explanation: Luminaires and independent motors are left out of the term, so the kettle counts and the lights and the separate motor do not.
+    explanation: "**Luminaires and independent motors** are left out of the term, so the kettle counts and the lights and the separate motor do not."
     reference: "BS 7671 Part 2 (Definitions): Appliance"
     find:
       keys: [current-using equipment, appliance]
@@ -142,7 +142,7 @@ questions:
       - text: A circuit-breaker to BS EN 60898-1
         correct: true
     hint: Read the note to the definition of this device in Part 2.
-    explanation: The integrated or declared protective device is a circuit-breaker to BS EN 60898-1, or else an RCD made to one of the RCD standards the note lists.
+    explanation: The integrated or declared protective device is **a circuit-breaker to BS EN 60898-1**, or else an RCD made to one of the RCD standards the note lists.
     reference: "BS 7671 Part 2 (Definitions): Arc fault detection device (AFDD)"
     find:
       keys: [protective device, AFDD]
@@ -161,7 +161,7 @@ questions:
       - The highest point that can be reached using a stepladder
       - The centre of the room at a person's shoulder height
     hint: Look up the term in Part 2.
-    explanation: It is measured from wherever people normally stand or walk, out to as far as a hand can reach unaided, in every direction.
+    explanation: It is measured from **wherever people normally stand or walk**, out to as far as a hand can reach unaided, in every direction.
     reference: "BS 7671 Part 2 (Definitions): Arm’s reach"
     find:
       keys: [arm's reach]
@@ -180,7 +180,7 @@ questions:
         correct: true
       - A trailer used to take animals to market
     hint: Look up the term in Part 2.
-    explanation: The term means buildings and rooms housing animals, and cages, runs or other containers used to accommodate livestock continuously. Feed stores and greenhouses are not places where animals are kept.
+    explanation: The term means buildings and rooms housing animals, and cages, runs or other containers used to accommodate livestock **continuously**. Feed stores and greenhouses are not places where animals are kept.
     reference: "BS 7671 Part 2 (Definitions): Arrangements for livestock keeping"
     find:
       keys: [arrangements for livestock keeping]
@@ -199,7 +199,7 @@ questions:
       - A distribution circuit
       - A protective circuit
     hint: Look up the kinds of circuit defined in Part 2.
-    explanation: An auxiliary circuit transmits signals for control, detection, supervision or measurement of a main circuit's functional status. Final and distribution circuits deliver power.
+    explanation: An **auxiliary circuit** transmits signals for control, detection, supervision or measurement of a main circuit's functional status. Final and distribution circuits deliver power.
     reference: "BS 7671 Part 2 (Definitions): Auxiliary circuit"
     find:
       keys: [signals, main circuit]
@@ -218,7 +218,7 @@ questions:
       - Protection from a spare device of the same rating held on site
       - Protection given by a surge protective device connected across it
     hint: Look up the term in Part 2.
-    explanation: It relies on overcurrent coordination with an OCPD in series, usually on the supply side, so that the protected device is not stressed excessively.
+    explanation: It relies on overcurrent coordination with an **OCPD in series**, usually on the supply side, so that the protected device is not stressed excessively.
     reference: "BS 7671 Part 2 (Definitions): Back-up protection"
     find:
       keys: [back-up protection]
@@ -232,12 +232,12 @@ questions:
     question: Which part protects, to a defined degree, against touching live parts when approached from any usual direction?
     answers:
       - An obstacle
-      - An enclosure
+      - An insulating mat
       - An insulator
       - text: A barrier
         correct: true
     hint: Compare the protective parts defined in Part 2.
-    explanation: This describes a barrier. An obstacle only prevents unintentional contact, and an enclosure also protects the equipment against external influences and surrounds it.
+    explanation: This describes a **barrier**. An obstacle only prevents unintentional contact, not deliberate contact.
     reference: "BS 7671 Part 2 (Definitions): Barrier"
     find:
       keys: [live parts, usual direction]
@@ -250,13 +250,13 @@ questions:
   - id: q-892e079e
     question: Why is basic insulation applied to live parts?
     answers:
-      - To provide fault protection
-      - text: To provide basic protection
+      - To give protection against shock under single fault conditions
+      - text: To give protection against shock under fault-free conditions
         correct: true
-      - To provide additional protection
-      - To provide mechanical protection
+      - To give protection against overheating under overload conditions
+      - To give protection against mechanical damage during installation
     hint: Look up this kind of insulation in Part 2.
-    explanation: Basic insulation is put on live parts to give basic protection. It does not necessarily include insulation that serves only a functional purpose.
+    explanation: Basic insulation is put on live parts to give basic protection, which is protection against shock under **fault-free conditions**. It does not necessarily include insulation that serves only a functional purpose.
     reference: "BS 7671 Part 2 (Definitions): Basic insulation"
     find:
       keys: [basic insulation, live parts]
@@ -275,7 +275,7 @@ questions:
       - Short-circuit conditions
       - Overload conditions
     hint: Look up the term in Part 2.
-    explanation: Basic protection applies under fault-free conditions, and at low voltage generally means preventing contact with live parts. Protection under a fault is a separate matter.
+    explanation: Basic protection applies under **fault-free conditions**, and at low voltage generally means preventing contact with live parts. Protection under a fault is a separate matter.
     reference: "BS 7671 Part 2 (Definitions): Basic protection"
     find:
       keys: [basic protection, electric shock]
@@ -294,7 +294,7 @@ questions:
       - Those for saunas
       - Those for marinas
     hint: Read the whole definition of this kind of basin in Part 2.
-    explanation: A basin of a fountain is one not meant to be occupied and not reachable without a ladder or similar. Where people may occupy it, the swimming pool requirements apply.
+    explanation: A basin of a fountain is one not meant to be occupied and not reachable without a ladder or similar. Where people may occupy it, the **swimming pool** requirements apply.
     reference: "BS 7671 Part 2 (Definitions): Basin of fountain"
     find:
       keys: [basin, fountain]
@@ -305,15 +305,15 @@ questions:
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-3ea3ed3e
-    question: What does a bonding conductor provide?
+    question: What is a bonding conductor there to do?
     answers:
-      - Automatic disconnection
-      - Electrical separation
-      - text: Equipotential bonding
+      - To connect the main earthing terminal to an earth electrode
+      - To separate one circuit electrically from another
+      - text: To hold conductive parts at substantially the same potential
         correct: true
-      - Basic insulation
-    hint: Look up the term in Part 2.
-    explanation: A bonding conductor is a protective conductor that provides equipotential bonding.
+      - To carry the load current back to the source
+    hint: Look up the term in Part 2, then what it says the conductor provides.
+    explanation: A bonding conductor is a protective conductor providing equipotential bonding, which keeps conductive parts at **substantially the same potential**.
     reference: "BS 7671 Part 2 (Definitions): Bonding conductor"
     find:
       keys: [bonding conductor]
@@ -332,7 +332,7 @@ questions:
         correct: true
       - From 50 Hz to radio frequency
     hint: Look up the network in the definitions in Part 2.
-    explanation: A bonding network gives a path for currents from DC up to RF, intended to divert, block or impede electromagnetic energy.
+    explanation: A bonding network gives a path for currents from **DC up to RF**, intended to divert, block or impede electromagnetic energy.
     reference: "BS 7671 Part 2 (Definitions): Bonding network (BN)"
     find:
       keys: [frequencies, bonding network]
@@ -345,13 +345,13 @@ questions:
   - id: q-38d89dc8
     question: What form does a bonding ring conductor (BRC) take?
     answers:
-      - A star of earthing conductors joined at one point
+      - A ring of earthing conductor deliberately left open at one point
       - text: A bus earthing conductor forming a closed ring
         correct: true
-      - A single earthing conductor run open-ended along a wall
-      - A mesh of conductors buried around the building
+      - The protective conductor of a ring final circuit
+      - A ring of bare conductor buried around a building as an earth electrode
     hint: Look up this conductor in Part 2.
-    explanation: It is a bus earthing conductor made into a closed ring, normally with several connections to the common bonding network.
+    explanation: It is a bus earthing conductor made into a **closed ring**, normally with several connections to the common bonding network.
     reference: "BS 7671 Part 2 (Definitions): Bonding ring conductor (BRC)"
     find:
       keys: [bonding ring conductor]
@@ -370,7 +370,7 @@ questions:
       - text: Booth
         correct: true
     hint: Look up the terms for temporary structures in Part 2.
-    explanation: A booth is a unit that is not stationary and accommodates equipment, generally for pleasure or demonstration purposes.
+    explanation: A **booth** is a unit that is not stationary and accommodates equipment, generally for pleasure or demonstration purposes.
     reference: "BS 7671 Part 2 (Definitions): Booth"
     find:
       keys: [non-stationary unit, pleasure, demonstration]
@@ -389,7 +389,7 @@ questions:
       - A room with a door which is used for storing cleaning equipment
       - A ventilated trench in the ground large enough for persons to walk along
     hint: Compare the two kinds of building void in Part 2.
-    explanation: An accessible building void can be got at only at certain points, and includes spaces in partitions, suspended floors and ceilings. A space with no ready access is a non-accessible void.
+    explanation: An accessible building void can be got at only **at certain points**, and includes spaces in partitions, suspended floors and ceilings. A space with no ready access is a non-accessible void.
     reference: "BS 7671 Part 2 (Definitions): Building void, accessible"
     find:
       keys: [accessible building void]
@@ -402,13 +402,13 @@ questions:
   - id: q-68101107
     question: What makes a space within a building's structure a non-accessible building void?
     answers:
-      - It can be reached at certain points
+      - Access to it is possible at certain points
       - text: It has no ready means of access
         correct: true
-      - It is too small for a person to stand in
-      - It is sealed against the spread of fire
+      - A person cannot get access to stand up inside it
+      - Access to it is limited to skilled persons
     hint: Compare the two kinds of building void in Part 2.
-    explanation: A non-accessible void has no ready means of access. One that can be reached at certain points is an accessible void.
+    explanation: A non-accessible void has **no ready means of access**. One that can be reached at certain points is an accessible void.
     reference: "BS 7671 Part 2 (Definitions): Building void, non-accessible"
     find:
       keys: [non-accessible building void, space]
@@ -427,7 +427,7 @@ questions:
         correct: true
       - Two open cables kept apart by the specified distance
     hint: Look up the term in Part 2.
-    explanation: Two or more cables in the same enclosure, such as one trunking, are bunched. Open cables count too if they are not kept the specified distance apart.
+    explanation: "**Two or more** cables in the same enclosure, such as one trunking, are bunched. Open cables count too if they are not kept the specified distance apart."
     reference: "BS 7671 Part 2 (Definitions): Bunched"
     find:
       keys: [cables, bunched]
@@ -446,7 +446,7 @@ questions:
       - text: A busbar trunking system
         correct: true
     hint: Look up the wiring system terms in Part 2.
-    explanation: This is a busbar trunking system, which may be made up of units such as trunking lengths, tap-off units and expansion or end-feeder units. Ordinary trunking and ducting enclose cables, not built-in solid conductors.
+    explanation: This is a **busbar trunking system**, which may be made up of units such as trunking lengths, tap-off units and expansion or end-feeder units. Ordinary trunking and ducting enclose cables, not built-in solid conductors.
     reference: "BS 7671 Part 2 (Definitions): Busbar trunking system"
     find:
       keys: [type-tested, solid conductors]
@@ -465,7 +465,7 @@ questions:
       - Between the line conductor and Earth
       - Across the terminals of an RCD
     hint: Look up this conductor in Part 2.
-    explanation: A bypass bonding conductor is a bonding conductor connected in parallel with cable screens.
+    explanation: A bypass bonding conductor is a bonding conductor connected **in parallel** with cable screens.
     reference: "BS 7671 Part 2 (Definitions): Bypass bonding conductor"
     find:
       keys: [bypass bonding conductor]
@@ -484,7 +484,7 @@ questions:
       - Cables can be reached at its two ends but not in between
       - Persons can enter it at intervals through inspection chambers
     hint: Look up the enclosures for cables defined in Part 2.
-    explanation: A cable channel is too small for persons to enter, yet allows access to conduits or cables throughout its length, during and after installation.
+    explanation: A cable channel is **too small for persons to enter**, yet allows access to conduits or cables throughout its length, during and after installation.
     reference: "BS 7671 Part 2 (Definitions): Cable channel"
     find:
       keys: [cable channel, access]
@@ -522,7 +522,7 @@ questions:
         correct: true
       - A plug and an appliance inlet
     hint: Look up the term in Part 2.
-    explanation: A cable coupler joins or separates two flexible cables at will, using **a connector and a plug**. An appliance inlet belongs to an appliance coupler instead.
+    explanation: A cable coupler joins or separates two flexible cables at will, using **a connector and a plug**. An appliance inlet is not part of one.
     reference: "BS 7671 Part 2 (Definitions): Cable coupler"
     find:
       keys: [cable coupler]
@@ -647,7 +647,7 @@ questions:
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-47aa33f5
-    question: What is the smallest number of caravan pitches that makes an area of land a caravan park, as Part 2 defines it?
+    question: As Part 2 defines a caravan park, the land must contain at least how many caravan pitches and/or tents?
     answers:
       - One
       - text: Two
