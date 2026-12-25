@@ -7902,11 +7902,11 @@ questions:
   - id: q-6ddcb8d5
     question: Swimming pool equipment is meant to run only when people are outside zone 0, and its circuit is suitably protected. Where may it be used?
     answers:
-      - text: In all zones
+      - text: In zone 0 as well as zones 1 and 2
         correct: true
-      - In zones 1 and 2
-      - In zone 2
-      - Outside the zones
+      - In zones 1 and 2, but not zone 0
+      - In zone 2, but not zones 0 and 1
+      - Outside zones 0, 1 and 2, but not in them
     hint: Look in Part 7, under current-using equipment for swimming pools.
     explanation: Where people must have left the basin before it runs, the equipment is acceptable in **all zones**, given the required circuit protection.
     reference: BS 7671 Reg 702.55.1
@@ -7985,7 +7985,7 @@ questions:
       - text: Outside the zones, on the cold face of the insulation
         correct: true
       - In zone 1, on the warm face of the insulation
-      - In zone 2, on the warm face of the insulation
+      - Within the thickness of the thermal insulation
       - In zone 3, on the warm face of the insulation
     hint: Look in Part 7, under wiring systems for saunas.
     explanation: Wiring is best kept **outside the zones**, on the cold side. Wiring on the warm side in zones 1 or 3 has to be heat-resisting.
