@@ -758,3 +758,223 @@ questions:
     difficulty: 2
     tags: [swimming-pools-saunas]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0fab7593
+    question: Which of these falls outside the particular requirements for saunas?
+    answers:
+      - A sauna cabin that is put together on site inside a room
+      - A room in which a sauna heater has been installed
+      - text: A factory-made sauna cabin meeting its equipment standard
+        correct: true
+      - A room in which sauna heating appliances are installed
+    hint: Look at the scope at the start of the Part 7 section for saunas.
+    explanation: A **prefabricated cabin** that complies with a relevant equipment standard is excluded. Cabins erected on site and rooms containing the heater or heating appliances are covered.
+    reference: BS 7671 Reg 703.1
+    find:
+      keys: [particular requirements, saunas]
+      why: Section 703 covers rooms and cabins containing sauna heaters, and it opens by saying which of them its rules apply to.
+      not_here: "701"
+      not_here_why: Section 701 deals with locations containing a bath or shower, not with which sauna installations are covered.
+      index: Saunas, scope of application
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0314a76d
+    question: In a sauna, how far from the surface of the heater does zone 1 extend horizontally, where no wall is nearer?
+    answers:
+      - text: 0.5 m
+        correct: true
+      - 0.6 m
+      - 1.0 m
+      - 1.2 m
+    hint: Look at the zone descriptions in the Part 7 section for saunas.
+    explanation: The edge of zone 1 is an upright surface drawn **0.5 m** out from the heater. A wall closer than that limits the zone instead.
+    reference: BS 7671 Reg 703.32.1
+    find:
+      keys: [sauna, heater, zone 1]
+      why: Section 703 covers rooms and cabins containing sauna heaters, and it describes each of the zones around the heater.
+      not_here: "701"
+      not_here_why: Section 701 has zones for baths and showers, which are measured in a different way.
+      index: Saunas, zones
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b3de06f4
+    question: Up to what height above the floor does zone 2 of a sauna reach?
+    answers:
+      - 0.5 m
+      - text: 1.0 m
+        correct: true
+      - 1.5 m
+      - 2.25 m
+    hint: Look at the zone descriptions in the Part 7 section for saunas.
+    explanation: Zone 2 lies outside zone 1 and runs from the floor to a horizontal surface **1.0 m** above it.
+    reference: BS 7671 Reg 703.32.2
+    find:
+      keys: [zone 2, sauna]
+      why: Section 703 covers rooms and cabins containing sauna heaters, and it sets out where each sauna zone begins and ends.
+      not_here: "701"
+      not_here_why: Section 701 gives the zone heights for bath and shower locations, not for saunas.
+      index: Saunas, zones
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-28c6addc
+    question: What forms the upper limit of zone 3 in a sauna?
+    answers:
+      - The warm side of the ceiling insulation
+      - A level surface 1.0 m above the floor
+      - text: The cold side of the ceiling insulation
+        correct: true
+      - A level surface 2.25 m above the floor
+    hint: Look at the zone descriptions in the Part 7 section for saunas.
+    explanation: The top of zone 3 is the **cold side** of the insulation in the ceiling. The 1.0 m level is its lower boundary.
+    reference: BS 7671 Reg 703.32.3
+    find:
+      keys: [zone 3, sauna]
+      why: Section 703 covers rooms and cabins containing sauna heaters, and it describes the boundaries of every zone.
+      not_here: "701"
+      not_here_why: Section 701 describes bathroom zones, which are not bounded by thermal insulation.
+      index: Saunas, zones
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-44a397e3
+    question: Which of these protective measures must not be used in a sauna?
+    answers:
+      - Automatic disconnection of supply
+      - text: Placing out of reach
+        correct: true
+      - Double or reinforced insulation
+      - Extra-low voltage provided by SELV
+    hint: Look at the shock protection requirements in the Part 7 section for saunas.
+    explanation: Obstacles and **placing out of reach** are not allowed in a sauna.
+    reference: BS 7671 Reg 703.410.3.5
+    find:
+      keys: [protective measures, sauna]
+      why: Section 703 covers rooms and cabins containing sauna heaters, and its shock protection rules say which general measures are ruled out there.
+      not_here: "417"
+      not_here_why: Section 417 describes obstacles and placing out of reach, but not whether a sauna may use them.
+      index: Saunas, shock protection in
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d6062b9a
+    question: Which of these kinds of protection is ruled out for a sauna?
+    answers:
+      - Supplementary protective equipotential bonding
+      - Additional protection by means of a 30 mA RCD
+      - Protection by extra-low voltage using PELV
+      - text: Earth-free local equipotential bonding
+        correct: true
+    hint: Look at the shock protection requirements in the Part 7 section for saunas.
+    explanation: "**Earth-free local equipotential bonding** must not be used in a sauna, and neither may a non-conducting location."
+    reference: BS 7671 Reg 703.410.3.6
+    find:
+      keys: [ruled out, sauna]
+      why: Section 703 covers rooms and cabins containing sauna heaters, and it lists shock protection measures that are not permitted there.
+      not_here: "418"
+      not_here_why: Section 418 explains the measures for supervised installations, not which of them a sauna excludes.
+      index: Saunas, shock protection in
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-59b8d413
+    question: When must the circuit supplying a sauna heater be given additional protection by an RCD?
+    answers:
+      - text: When the heater's manufacturer recommends it
+        correct: true
+      - When the heater stands within 0.5 m of a wall
+      - When the heater is rated at more than 32 A
+      - When the room also has a shower fitted in it
+    hint: Look at the additional protection rule in the Part 7 section for saunas.
+    explanation: All circuits of the sauna need RCD protection, but for the heater it is needed only if **the manufacturer recommends it**.
+    reference: BS 7671 Reg 703.411.3.3
+    find:
+      keys: [sauna heater, additional protection, RCD]
+      why: Section 703 covers rooms and cabins containing sauna heaters, and it has its own rule on which sauna circuits need an RCD.
+      not_here: "415"
+      not_here_why: Section 415 gives the RCD characteristics, not the position of a sauna heater circuit.
+      index: Saunas, additional protection by RCDs
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9bf81fe7
+    question: Which source must not supply a SELV or PELV circuit used in the zones of a sauna?
+    answers:
+      - A safety isolating transformer to the relevant standard
+      - A battery that is independent of any higher voltage
+      - text: An electronic device that limits its output voltage
+        correct: true
+      - A diesel-driven generator independent of the mains
+    hint: Look at the SELV and PELV rules in the Part 7 section for saunas, then compare the list of sources in Chapter 41.
+    explanation: The general list of sources includes certain **electronic devices**, but a sauna excludes that one in zones 1, 2 and 3.
+    reference: BS 7671 Reg 703.414.3
+    find:
+      keys: [SELV or PELV, source, sauna]
+      why: Section 703 covers rooms and cabins containing sauna heaters, and it restricts the sources allowed for extra-low voltage in its zones.
+      not_here: "414"
+      not_here_why: Section 414 lists the sources permitted in general, without the restriction that applies in a sauna.
+      index: Saunas, SELV or PELV
+    difficulty: 3
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bcfd0a10
+    question: A SELV circuit in a sauna runs at a very low voltage. What must provide its basic protection?
+    answers:
+      - Obstacles, or placing parts out of reach
+      - text: Basic insulation, or barriers or enclosures
+        correct: true
+      - The low nominal voltage of the circuit itself
+      - An RCD rated at no more than 30 mA
+    hint: Look at the SELV and PELV rules in the Part 7 section for saunas.
+    explanation: Whatever the nominal voltage, basic protection must come from **basic insulation or barriers or enclosures**.
+    reference: BS 7671 Reg 703.414.4.5
+    find:
+      keys: [SELV circuit, sauna, basic protection]
+      why: Section 703 covers rooms and cabins containing sauna heaters, and it says how live parts of extra-low voltage circuits must be protected there.
+      not_here: "414"
+      not_here_why: Section 414 gives the general SELV rules, which depend on voltage and conditions, not the sauna requirement.
+      index: Saunas, SELV or PELV
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c3ecfa7c
+    question: What minimum temperature must cable insulation and sheaths withstand in zone 3 of a sauna?
+    answers:
+      - 90 °C
+      - 105 °C
+      - 125 °C
+      - text: 170 °C
+        correct: true
+    hint: Look at the equipment selection rules for the zones in the Part 7 section for saunas.
+    explanation: Cable insulation and sheaths in zone 3 must withstand at least **170 °C**. The lower figure of 125 °C is for equipment in that zone.
+    reference: BS 7671 Reg 703.512.2
+    find:
+      keys: [cable insulation, zone 3, sauna]
+      why: Section 703 covers rooms and cabins containing sauna heaters, and it sets what equipment and cables must withstand in each zone.
+      not_here: "522"
+      not_here_why: Section 522 covers ambient temperature for wiring in general and does not give sauna zone ratings.
+      index: Temperature, saunas
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3ec01ffa
+    question: Where must the switch for the general lighting of a sauna be placed?
+    answers:
+      - text: Outside the sauna room or cabin
+        correct: true
+      - Inside the sauna room, within zone 2
+      - Inside the sauna room, within zone 3
+      - Inside the sauna cabin, next to its door
+    hint: Look at the switchgear and accessories rules in the Part 7 section for saunas.
+    explanation: Switchgear such as that for lighting goes **outside** the sauna. Only switchgear forming part of the heater, or of other fixed equipment in zone 2, may be inside.
+    reference: BS 7671 Reg 703.537.5
+    find:
+      keys: [switch, lighting, sauna]
+      why: Section 703 covers rooms and cabins containing sauna heaters, and it says which switchgear and accessories may go inside.
+      not_here: "537"
+      not_here_why: Section 537 covers isolating and switching devices generally, not where they may go around a sauna.
+      index: Saunas, lighting controls
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
