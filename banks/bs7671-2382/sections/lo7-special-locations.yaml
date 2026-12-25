@@ -3877,3 +3877,362 @@ questions:
     difficulty: 1
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b38f3964
+    question: For the particular rules on solar PV, at what point does the electrical installation of a PV generator begin?
+    answers:
+      - At the DC terminals of the PV inverter
+      - text: At a PV module or set of series-connected modules
+        correct: true
+      - At the box where the PV strings are combined
+      - At the point of supply from the public network
+    hint: Look at the scope at the start of the Part 7 section for solar PV.
+    explanation: The PV installation starts at **a module or series-connected set of modules**, with the cables the module maker supplies. From there it extends as far as the consumer's installation or the point of public supply.
+    reference: BS 7671 Reg 712.1
+    find:
+      keys: [solar PV, PV generator]
+      why: Section 712 covers solar PV power supply systems and opens by saying what it takes in.
+      not_here: "551"
+      not_here_why: Section 551 deals with generating sets in general, not where a PV installation starts.
+      index: Solar photovoltaic (PV) power supply systems, requirements, scope of
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2be09f3d
+    question: On what condition may one of the live conductors on the DC side of a PV installation be earthed?
+    answers:
+      - An RCD protects the circuit on the AC side of the inverter
+      - The open-circuit voltage on the DC side is no more than 120 V
+      - text: At least simple separation exists between the AC and DC sides
+        correct: true
+      - A surge protective device is fitted to each pole on the DC side
+    hint: Look at the earthing arrangements in the Part 7 section for solar PV.
+    explanation: A DC live conductor may be earthed if the AC and DC sides have **at least simple separation** between them.
+    reference: BS 7671 Reg 712.312.2
+    find:
+      keys: [live conductors, DC side, earthed]
+      why: Section 712 covers solar PV and has its own rule on the type of earthing arrangement.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets generally, not earthing the DC side of a PV array.
+      index: Solar photovoltaic (PV) power supply systems, earthing of DC live conductor
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cff5933a
+    question: Which of these pairs of protective measures is ruled out for a solar PV installation?
+    answers:
+      - text: Obstacles and placing out of reach
+        correct: true
+      - Double insulation and reinforced insulation
+      - Extra-low voltage by SELV and by PELV
+      - Insulation of live parts and enclosures
+    hint: Look at the shock protection rules in the Part 7 section for solar PV.
+    explanation: Protection by **obstacles and placing out of reach** must not be used for PV installations.
+    reference: BS 7671 Reg 712.410.3.5
+    find:
+      keys: [protective measures, solar PV]
+      why: Section 712 covers solar PV and says which protective measures it does not allow.
+      not_here: "417"
+      not_here_why: Section 417 describes obstacles and placing out of reach, not where a PV installation rules them out.
+      index: Solar photovoltaic (PV) power supply systems, safety, protection for
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c5127db1
+    question: Which of these protective measures must not be used in a solar PV installation?
+    answers:
+      - Double or reinforced insulation
+      - Extra-low voltage provided by SELV
+      - Extra-low voltage provided by PELV
+      - text: Earth-free local equipotential bonding
+        correct: true
+    hint: Look at the shock protection rules in the Part 7 section for solar PV.
+    explanation: "**Earth-free local equipotential bonding** is not permitted, and neither is a non-conducting location. The other three measures may be used on the DC side."
+    reference: BS 7671 Reg 712.410.3.6
+    find:
+      keys: [protective measures, solar PV]
+      why: Section 712 covers solar PV and lists protective measures that may not be used there.
+      not_here: "418"
+      not_here_why: Section 418 describes measures for supervised installations, not which of them a PV installation excludes.
+      index: Solar photovoltaic (PV) power supply systems, safety, protection for
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e75fa7cb
+    question: The AC side of a solar PV system has been disconnected from the grid. How should the electrical equipment on the DC side be regarded?
+    answers:
+      - As isolated from any source
+      - As dead once the inverter stops
+      - text: As still energised
+        correct: true
+      - As dead after a discharge period
+    hint: Look at the shock protection rules in the Part 7 section for solar PV.
+    explanation: DC side equipment is to be **considered energised** even with the AC side disconnected from the grid, or with the inverter disconnected from the DC side.
+    reference: BS 7671 Reg 712.410.101
+    find:
+      keys: [solar PV, DC side]
+      why: Section 712 covers solar PV and says how the DC side is to be regarded.
+      not_here: "462"
+      not_here_why: Section 462 gives the general rules for isolating, not the state of a PV array after the AC supply is off.
+      index: Solar photovoltaic (PV) power supply systems, safety, protection for
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0d0a1e2a
+    question: Which of these protective measures may be applied on the DC side of a solar PV installation?
+    answers:
+      - Automatic disconnection of supply
+      - text: Double or reinforced insulation
+        correct: true
+      - Electrical separation of each string
+      - Obstacles and placing out of reach
+    hint: Look at the shock protection rules for the DC side in the Part 7 section for solar PV.
+    explanation: On the DC side the choice is **double or reinforced insulation** or extra-low voltage provided by SELV or PELV.
+    reference: BS 7671 Reg 712.410.102
+    find:
+      keys: [protective measures, DC side, solar PV]
+      why: Section 712 covers solar PV and names the protective measures for its DC side.
+      not_here: "411"
+      not_here_why: Section 411 sets out automatic disconnection in general, not the choice allowed on a PV array.
+      index: Solar photovoltaic (PV) power supply systems, safety, protection for
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-21a97899
+    question: What insulation class, or its equivalent, is required for PV modules and wiring on the DC side up to the inverter?
+    answers:
+      - Class 0
+      - Class I
+      - text: Class II
+        correct: true
+      - Class III
+    hint: Look at the double or reinforced insulation heading in the Part 7 section for solar PV.
+    explanation: PV modules, combiner boxes, cables and other DC side equipment, up to the inverter's DC connection, must be **Class II or equivalent**.
+    reference: BS 7671 Reg 712.412.101
+    find:
+      keys: [PV modules, DC side, inverter]
+      why: Section 712 covers solar PV and says how its DC side equipment is to be insulated.
+      not_here: "412"
+      not_here_why: Section 412 gives the general rules for double or reinforced insulation, not what a PV array requires.
+      index: Double or reinforced insulation, solar photovoltaic power supplies, class II preferred on DC side
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a0c0b923
+    question: Where SELV or PELV protects the DC side of a PV installation, what is the highest permitted value of UOC MAX?
+    answers:
+      - 50 V DC
+      - 60 V DC
+      - 75 V DC
+      - text: 120 V DC
+        correct: true
+    hint: Look at the extra-low voltage rules in the Part 7 section for solar PV.
+    explanation: With SELV or PELV on the DC side, the maximum open-circuit voltage must not exceed **120 V DC**.
+    reference: BS 7671 Reg 712.414.1.1
+    find:
+      keys: [SELV or PELV, DC side, PV installation]
+      why: Section 712 covers solar PV and puts its own voltage limit on SELV and PELV there.
+      not_here: "414"
+      not_here_why: Section 414 covers SELV and PELV generally, not the open-circuit voltage of a PV array.
+      index: Protective extra-low voltage systems, solar PV
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f1d34ab9
+    question: On the DC side of a PV installation, above what nominal voltage must SELV and PELV circuits have basic protection?
+    answers:
+      - 12 V DC
+      - text: 30 V DC
+        correct: true
+      - 60 V DC
+      - 120 V DC
+    hint: Look at the SELV and PELV circuit rules in the Part 7 section for solar PV.
+    explanation: Basic protection is needed once the nominal voltage is over **30 V DC**. 120 V DC is the upper limit for using SELV or PELV on the DC side.
+    reference: BS 7671 Reg 712.414.4.5
+    find:
+      keys: [PV installation, SELV and PELV circuits, basic protection]
+      why: Section 712 covers solar PV and states when its SELV and PELV circuits need basic protection.
+      not_here: "414"
+      not_here_why: Section 414 gives the general voltage thresholds, which differ from the one for a PV array.
+      index: Protective extra-low voltage systems, solar PV
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bc1dbd28
+    question: A PV inverter has no functional earthing of a DC live conductor, and only simple separation. Which device must verify the insulation of the DC side?
+    answers:
+      - text: An insulation monitoring device (IMD)
+        correct: true
+      - A residual current monitor (RCM)
+      - A residual current device (RCD)
+      - An arc fault detection device (AFDD)
+    hint: Look at protection against fire from DC insulation faults in the Part 7 section for solar PV.
+    explanation: An **IMD** must check the DC side insulation throughout the life of the array. An inverter with suitable built-in monitoring may provide this function.
+    reference: BS 7671 Reg 712.421.101.1
+    find:
+      keys: [PV inverter, insulation, DC side]
+      why: Section 712 covers solar PV, including protection against the effects of insulation faults on its DC side.
+      not_here: "538"
+      not_here_why: Section 538 describes monitoring devices themselves, not which one a PV array must have.
+      index: Insulation, monitoring, in PV systems
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7fb064cf
+    question: A PV inverter applies functional earthing to a DC live conductor. What must be provided for an insulation fault to earth on the DC side?
+    answers:
+      - An alarm while the fault current continues
+      - A device limiting surges on the DC side
+      - text: A means of interrupting the fault current
+        correct: true
+      - A second earth connection at the PV array
+    hint: Look at protection against fire from DC insulation faults in the Part 7 section for solar PV.
+    explanation: With functional earthing inside the inverter, there must be **a means to interrupt the fault current** when the DC side develops an insulation fault to earth.
+    reference: BS 7671 Reg 712.421.101.2
+    find:
+      keys: [PV inverter, functional earthing, insulation fault]
+      why: Section 712 covers solar PV and deals with insulation faults on a functionally earthed DC side.
+      not_here: "551"
+      not_here_why: Section 551 is about generating sets in general, not faults on a functionally earthed PV array.
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-12549484
+    question: Up to how many PV strings in parallel need no overcurrent protective device, without any check of the currents involved?
+    answers:
+      - One
+      - Three
+      - text: Two
+        correct: true
+      - Four
+    hint: Look at the overcurrent rules for the DC side in the Part 7 section for solar PV.
+    explanation: A single string, or **two strings** in parallel, can go without overcurrent devices. With more, the reverse current has to be compared with the module rating.
+    reference: BS 7671 Reg 712.431.101
+    find:
+      keys: [PV strings, overcurrent protective device]
+      why: Section 712 covers solar PV and says when parallel strings need overcurrent protection.
+      not_here: "433"
+      not_here_why: Section 433 deals with overload protection in general, not reverse current between PV strings.
+      index: Solar photovoltaic (PV) power supply systems, overcurrent protection
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bf052c05
+    question: An individual PV string needs an overcurrent protective device. What is the usual lowest value allowed for its rated current?
+    answers:
+      - text: 1.1 times ISC MAX of the string
+        correct: true
+      - 1.0 times ISC MAX of the string
+      - 1.25 times ISC MAX of the string
+      - 1.45 times ISC MAX of the string
+    hint: Look at the requirements by nature of circuit in the Part 7 section for solar PV.
+    explanation: The rated current must be at least **1.1 times ISC MAX** and no more than the module's maximum overcurrent protection rating. The margin guards against unwanted operation.
+    reference: BS 7671 Reg 712.431.102
+    find:
+      keys: [PV string, overcurrent protective device, rated current]
+      why: Section 712 covers solar PV and gives the limits for the rating of a string protective device.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing overcurrent devices generally, not the current limits for a PV string.
+      index: Solar photovoltaic (PV) power supply systems, overcurrent protection
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-47bc44ca
+    question: Overcurrent protective devices are required for the PV strings. Which polarities on the DC side must they protect?
+    answers:
+      - The positive pole, in any configuration
+      - The unearthed pole, where one is earthed
+      - The negative pole, where none is earthed
+      - text: Both polarities, in any configuration
+        correct: true
+    hint: Look at the nature of protective devices in the Part 7 section for solar PV.
+    explanation: Where DC side overcurrent protection is required, **both polarities** must be protected, however the installation is arranged.
+    reference: BS 7671 Reg 712.432.101
+    find:
+      keys: [overcurrent protective devices, PV strings, polarities]
+      why: Section 712 covers solar PV and says where in the DC circuit its protective devices go.
+      not_here: "431"
+      not_here_why: Section 431 covers line and neutral conductors generally, not the two poles of a PV string.
+      index: Solar photovoltaic (PV) power supply systems, overcurrent protection
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d431b2c6
+    question: Blocking diodes are used to connect PV strings in parallel. How may they be treated for protection against overcurrent?
+    answers:
+      - Accepted in place of the string devices
+      - text: Not to be relied upon for that purpose
+        correct: true
+      - Accepted as protecting one of the poles
+      - Accepted where the strings are identical
+    hint: Look at the nature of protective devices in the Part 7 section for solar PV.
+    explanation: Blocking diodes are **not to be relied upon** as overcurrent protection.
+    reference: BS 7671 Reg 712.432.102
+    find:
+      keys: [Blocking diodes, PV strings, overcurrent]
+      why: Section 712 covers solar PV and says what part blocking diodes can play in protecting strings.
+      not_here: "533"
+      not_here_why: Section 533 deals with overcurrent devices in general, not diodes in a PV array.
+      index: Solar photovoltaic (PV) power supply systems, overcurrent protection
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c7c4ba1e
+    question: Fuses are chosen as the overcurrent protective devices on the DC side of a PV installation. Which type is specified?
+    answers:
+      - gG
+      - gM
+      - text: gPV
+        correct: true
+      - aM
+    hint: Look at the nature of protective devices in the Part 7 section for solar PV.
+    explanation: DC side fuses are to be **gPV** fuses to BS EN 60269-6. Fuse-combination units to BS EN 60947-3 and certain circuit-breakers are the other choices.
+    reference: BS 7671 Reg 712.432.103
+    find:
+      keys: [Fuses, DC side, PV installation]
+      why: Section 712 covers solar PV and names the kinds of protective device for its DC side.
+      not_here: "432"
+      not_here_why: Section 432 describes kinds of protective device generally, not the fuse type for PV.
+      index: Solar photovoltaic (PV) power supply systems, overcurrent protection
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b5fbabaa
+    question: Overload protection is to be omitted from a PV string cable. Its current-carrying capacity must be at least what multiple of ISC STC at any location?
+    answers:
+      - "1.1"
+      - "1.35"
+      - text: "1.25"
+        correct: true
+      - "1.45"
+    hint: Look at overload protection on the DC side in the Part 7 section for solar PV.
+    explanation: Overload protection may be left out where the cable can continuously carry at least **1.25 times ISC STC** wherever it runs.
+    reference: BS 7671 Reg 712.433.1
+    find:
+      keys: [Overload protection, PV string cable, ISC STC]
+      why: Section 712 covers solar PV and has its own rule on overload protection for DC side cables.
+      not_here: "433"
+      not_here_why: Section 433 gives the general rules for overload protection, not the allowance for PV cables.
+      index: Solar photovoltaic (PV) power supply systems, overload protection on DC side
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-15c51b88
+    question: A PV array has four strings in parallel and needs no string protective devices. What must the current-carrying capacity of each string cable at least equal?
+    answers:
+      - 1 times ISC MAX of the string
+      - 2 times ISC MAX of the string
+      - text: 3 times ISC MAX of the string
+        correct: true
+      - 4 times ISC MAX of the string
+    hint: Look at the protection of PV string cables in the Part 7 section for solar PV.
+    explanation: Without string devices, the cable must carry the maximum reverse current, **(Ns – 1) times ISC MAX**. With four strings that is three times ISC MAX.
+    reference: BS 7671 Reg 712.433.101
+    find:
+      keys: [PV array, string cable, current-carrying capacity]
+      why: Section 712 covers solar PV and sets out how its string cables are protected.
+      not_here: "523"
+      not_here_why: Section 523 is about what cables can carry generally, not reverse current from parallel PV strings.
+      index: Solar photovoltaic (PV) power supply systems, overload protection on DC side
+    difficulty: 3
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
