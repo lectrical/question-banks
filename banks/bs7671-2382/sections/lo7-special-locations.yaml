@@ -1633,3 +1633,163 @@ questions:
     difficulty: 2
     tags: [construction-agricultural]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-24e69457
+    question: Which of these falls outside the particular requirements for conducting locations with restricted movement?
+    answers:
+      - A metal tank where the worker's body presses on the sides
+      - text: A metal room where the worker can move and leave freely
+        correct: true
+      - A steel duct where the worker cannot easily break contact
+      - A metal vessel where the worker has little space to move
+    hint: Look at the scope of the Part 7 section for cramped conducting spaces.
+    explanation: A place that lets a person **move, work, enter and leave freely** is not covered. The requirements are for conducting surroundings where body contact is likely and hard to break.
+    reference: BS 7671 Reg 706.1
+    find:
+      keys: [conducting locations, restricted movement]
+      why: Section 706 deals with cramped conducting spaces and opens by saying which places it covers.
+      not_here: "413"
+      not_here_why: Section 413 gives the rules for electrical separation, not which cramped places have extra requirements.
+      index: Conducting locations with restricted movement, scope
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-456c32bf
+    question: Which protective measures may be used for the supply to mobile equipment in a conducting location with restricted movement?
+    answers:
+      - text: SELV, or electrical separation for one item
+        correct: true
+      - PELV, or electrical separation for one item
+      - Automatic disconnection with bonding, or SELV
+      - Double insulation with a 30 mA RCD, or SELV
+    hint: Look at the permitted measures in the Part 7 section, taking mobile and fixed equipment separately.
+    explanation: Mobile equipment may be supplied by **SELV or electrical separation** of a single item. The other measures listed are among those allowed for fixed equipment.
+    reference: BS 7671 Reg 706.410.3.3
+    find:
+      keys: [mobile equipment, restricted movement]
+      why: Section 706 deals with cramped conducting spaces and lists the measures allowed for each kind of equipment there.
+      not_here: "414"
+      not_here_why: Section 414 describes SELV and PELV themselves, not which of them may supply equipment in a cramped conducting space.
+      index: Conducting locations with restricted movement, protective measures permitted
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d8652504
+    question: Which of these protective measures must not be used in a conducting location with restricted movement?
+    answers:
+      - text: Obstacles
+        correct: true
+      - Electrical separation
+      - Automatic disconnection of supply
+      - Double or reinforced insulation
+    hint: Look at the shock protection rules for cramped conducting spaces in Part 7.
+    explanation: "**Obstacles** and placing out of reach are ruled out here. The other three are permitted for at least some equipment, with conditions."
+    reference: BS 7671 Reg 706.410.3.5
+    find:
+      keys: [protective measures, restricted movement]
+      why: Section 706 deals with cramped conducting spaces and says which protective measures are ruled out there.
+      not_here: "417"
+      not_here_why: Section 417 describes obstacles and placing out of reach, not the special locations that ban them.
+      index: Conducting locations with restricted movement, protection against electric shock
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-18746398
+    question: When may the source for electrical separation be situated inside a conducting location with restricted movement?
+    answers:
+      - When it supplies a single item of equipment
+      - text: When it forms part of the installation fixed there
+        correct: true
+      - When the equipment it supplies is fixed there
+      - When it has several separate secondary windings
+    hint: Look at the electrical separation rule for cramped conducting spaces in Part 7.
+    explanation: The source belongs outside unless it **belongs to the fixed installation** in there. Supplying one item does not change where it must be.
+    reference: BS 7671 Reg 706.413.3.2
+    find:
+      keys: [electrical separation, restricted movement]
+      why: Section 706 deals with cramped conducting spaces and adds its own rule on where a separated source goes.
+      not_here: "413"
+      not_here_why: Section 413 gives the general rules for electrical separation, not where the source goes in a cramped conducting space.
+      index: Conducting locations with restricted movement, electrical separation, source to be - outside location
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-01d383bb
+    question: Which source must not be used for SELV or PELV in a conducting location with restricted movement?
+    answers:
+      - A safety isolating transformer
+      - A motor-generator with equivalent isolation
+      - A battery or other electrochemical source
+      - text: An electronic device meeting its standard
+        correct: true
+    hint: Look at the SELV and PELV source rule for cramped conducting spaces, then the list of sources it points to.
+    explanation: The **certain electronic devices** in the general list of SELV and PELV sources are excluded here. Transformers, motor-generators and batteries are not excluded.
+    reference: BS 7671 Reg 706.414.3
+    find:
+      keys: [SELV or PELV, restricted movement]
+      why: Section 706 deals with cramped conducting spaces and narrows the choice of SELV and PELV sources there.
+      not_here: "414"
+      not_here_why: Section 414 lists the permitted sources in general, but does not say which one a cramped conducting space excludes.
+      index: Conducting locations with restricted movement, SELV and PELV
+    difficulty: 3
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ae867de2
+    question: Where must a portable SELV source be situated for work in a conducting location with restricted movement?
+    answers:
+      - Inside, next to the equipment
+      - Inside, out of the user's reach
+      - text: Outside the conducting location
+        correct: true
+      - Inside, on an insulating surface
+    hint: Look at the SELV and PELV source rules for cramped conducting spaces in Part 7.
+    explanation: A SELV or PELV source goes **outside the location** unless it forms part of the fixed installation there. A portable one does not.
+    reference: BS 7671 Reg 706.414.3.101
+    find:
+      keys: [SELV source, restricted movement]
+      why: Section 706 deals with cramped conducting spaces and says where extra-low voltage sources go.
+      not_here: "414"
+      not_here_why: Section 414 gives the general requirements for SELV sources, not where they go in a cramped conducting space.
+      index: Conducting locations with restricted movement, SELV and PELV, sources for, to be outside location
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e1200af0
+    question: A 12 V a.c. PELV circuit is used in a conducting location with restricted movement. How must basic protection be provided?
+    answers:
+      - text: By basic insulation, or barriers or enclosures
+        correct: true
+      - By obstacles, or by placing parts out of reach
+      - By supplementary bonding, or a 30 mA RCD
+      - By the low voltage, with no further measure
+    hint: Look at the SELV and PELV circuit rules for cramped conducting spaces in Part 7.
+    explanation: Here **basic insulation, or barriers or enclosures**, is needed whatever the nominal voltage, so 12 V is no reason to leave it out.
+    reference: BS 7671 Reg 706.414.4.5
+    find:
+      keys: [PELV circuit, restricted movement, basic protection]
+      why: Section 706 deals with cramped conducting spaces and has its own basic protection rule for SELV and PELV circuits.
+      not_here: "414"
+      not_here_why: Section 414 has the general rules, where what is needed can depend on the voltage and conditions.
+      index: Conducting locations with restricted movement, SELV and PELV, requirements for circuits
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b31bfcc3
+    question: Functional earthing is required in a conducting location with restricted movement. What must be bonded to the exposed-conductive-parts and extraneous-conductive-parts?
+    answers:
+      - text: The terminals for functional earthing
+        correct: true
+      - The neutral terminals of the equipment
+      - The live terminals of the PELV source
+      - The terminals of the separated circuit
+    hint: Look at the additional protection rules for cramped conducting spaces in Part 7.
+    explanation: Supplementary protective bonding must join those parts and **the functional earthing terminals**.
+    reference: BS 7671 Reg 706.415.2.1
+    find:
+      keys: [Functional earthing, restricted movement]
+      why: Section 706 deals with cramped conducting spaces and says what its supplementary bonding takes in where functional earthing is needed.
+      not_here: "415"
+      not_here_why: Section 415 covers supplementary bonding in general, without the point about functional earthing in a cramped conducting space.
+      index: Conducting locations with restricted movement, functional earthing of equipment, protective bonding to be provided
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
