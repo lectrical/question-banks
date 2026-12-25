@@ -418,3 +418,343 @@ questions:
     difficulty: 3
     tags: [bathrooms]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f8f9506f
+    question: Which of these is outside the scope of the particular requirements for swimming pools and fountains?
+    answers:
+      - text: A natural lake not set aside for swimming
+        correct: true
+      - The basin of a paddling pool
+      - The basin of an ornamental fountain
+      - The area surrounding a pool basin
+    hint: Look at the scope at the start of the Part 7 section on swimming pools.
+    explanation: Natural waters, gravel-pit lakes and coastal areas are **not covered**, unless an area is specially designated as a swimming pool. The basins of pools, paddling pools and fountains are covered, with their surrounding zones.
+    reference: BS 7671 Reg 702.1
+    find:
+      keys: [scope, swimming pools, fountains]
+      why: Section 702 opens with its scope, naming the basins and surroundings it deals with.
+      not_here: "701"
+      not_here_why: Section 701 deals with rooms containing a bath or shower, not pools or open water.
+      index: Swimming pools, scope
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-adac167c
+    question: How far horizontally from the rim of a swimming pool basin does zone 1 extend?
+    answers:
+      - 1.5 m
+      - text: 2.0 m
+        correct: true
+      - 2.5 m
+      - 3.5 m
+    hint: Look at how the zones are described for swimming pools.
+    explanation: Zone 1 reaches **2 m** out from the edge of the basin. The 2.5 m figure is its height, and 1.5 m is the further width of zone 2.
+    reference: BS 7671 Reg 702.3
+    find:
+      keys: [swimming pool, zone 1]
+      why: Section 702 describes the zones of pools and other basins and gives their dimensions.
+      not_here: "701"
+      not_here_why: Section 701 has zones for baths and showers, with different dimensions.
+      index: Swimming pools, zones
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c7e37876
+    question: Where a swimming pool installation uses a PME earthing facility, what resistance is suggested for the added earth mat or electrode?
+    answers:
+      - 10 ohms or less
+      - text: 20 ohms or less
+        correct: true
+      - 100 ohms or less
+      - 200 ohms or less
+    hint: Look at the notes on protection against electric shock in the Part 7 section on swimming pools.
+    explanation: A note recommends an earth mat or electrode of low resistance, giving **20 ohms or less** as an example, connected to the supplementary bonding.
+    reference: BS 7671 Reg 702.410.3.4
+    find:
+      keys: [swimming pool, PME, earth mat]
+      why: Section 702 covers swimming pools and adds advice on protection against shock where the means of earthing is PME.
+      not_here: "542"
+      not_here_why: Section 542 covers earth electrodes in general, not the extra one advised for a pool.
+      index: Protective multiple earthing (PME), swimming pools
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9460f5af
+    question: What is the highest nominal AC voltage of SELV permitted to protect equipment in zone 0 of a swimming pool?
+    answers:
+      - 6 V rms
+      - text: 12 V rms
+        correct: true
+      - 25 V rms
+      - 50 V rms
+    hint: Look at the protective measures for zones 0 and 1 in the Part 7 section on swimming pools.
+    explanation: Zone 0 allows SELV of no more than **12 V AC rms** (the DC limit is 30 V), fed from a source outside all the zones. The 25 V figure belongs to zone 1.
+    reference: BS 7671 Reg 702.410.3.4.1
+    find:
+      keys: [SELV, zone 0, swimming pool]
+      why: Section 702 sets out which protective measures may be used in each zone of a pool.
+      not_here: "414"
+      not_here_why: Section 414 gives the general rules for SELV, not the lower limits for pool zones.
+      index: Swimming pools, SELV supplies
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-803bc370
+    question: Where a circuit in zone 0 of a fountain is protected by automatic disconnection of supply, which protective device must be used?
+    answers:
+      - text: An RCD rated at 30 mA or less
+        correct: true
+      - An RCD rated at 100 mA or less
+      - An RCD rated at 300 mA or less
+      - A circuit-breaker without an RCD
+    hint: Look at the protective measures allowed for fountains in Part 7.
+    explanation: For zones 0 and 1 of a fountain, automatic disconnection needs an **RCD of 30 mA or less** meeting the rules for additional protection.
+    reference: BS 7671 Reg 702.410.3.4.2
+    find:
+      keys: [automatic disconnection, zone 0, fountain]
+      why: Section 702 has a separate rule for the protective measures in zones 0 and 1 of fountains.
+      not_here: "411"
+      not_here_why: Section 411 gives the general disconnection rules, not the device a fountain zone calls for.
+      index: Fountains, protective measures
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e0f23166
+    question: On what condition may the SELV source for a circuit in zone 2 of a swimming pool be installed within zone 2?
+    answers:
+      - text: Its supply circuit has a suitable 30 mA RCD
+        correct: true
+      - Its supply circuit has a suitable AFDD
+      - Its supply circuit has a suitable SPD
+      - Its supply circuit has a suitable isolator
+    hint: Look at the protective measures for zone 2 in the Part 7 section on swimming pools.
+    explanation: The SELV source is normally outside zones 0, 1 and 2. It is allowed inside zone 2 when an **RCD of 30 mA or less**, suitable for additional protection, guards the circuit feeding it.
+    reference: BS 7671 Reg 702.410.3.4.3
+    find:
+      keys: [SELV source, zone 2, swimming pool]
+      why: Section 702 gives the protective measures for zone 2 and where their sources may be placed.
+      not_here: "414"
+      not_here_why: Section 414 covers SELV sources in general and knows nothing of pool zones.
+      index: Swimming pools, SELV supplies
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-71323033
+    question: Which of these protective measures must not be used in a swimming pool location?
+    answers:
+      - SELV
+      - text: Obstacles
+        correct: true
+      - Electrical separation
+      - Automatic disconnection of supply
+    hint: Look at the rules on protective measures in the Part 7 section on swimming pools.
+    explanation: "**Obstacles** and placing out of reach are not allowed. The other three can be used, subject to the conditions for each zone."
+    reference: BS 7671 Reg 702.410.3.5
+    find:
+      keys: [protective measures, swimming pool]
+      why: Section 702 says which of the general shock protection measures are ruled out around pools.
+      not_here: "417"
+      not_here_why: Section 417 describes obstacles and placing out of reach, but not where Part 7 forbids them.
+      index: Swimming pools, protective measures, application of
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2caead68
+    question: Which of these protective measures is ruled out for a swimming pool location?
+    answers:
+      - text: Earth-free local equipotential bonding
+        correct: true
+      - Supplementary protective equipotential bonding
+      - Electrical separation of a single item
+      - Separated extra-low voltage (SELV)
+    hint: Look at the rules on protective measures in the Part 7 section on swimming pools.
+    explanation: "**Earth-free local equipotential bonding** must not be used, nor may a non-conducting location. Supplementary bonding, by contrast, is required in the zones."
+    reference: BS 7671 Reg 702.410.3.6
+    find:
+      keys: [protective measures, swimming pool]
+      why: Section 702 says which protective measures may not be used in pool locations.
+      not_here: "418"
+      not_here_why: Section 418 describes the measures for supervised installations, not where Part 7 forbids them.
+      index: Swimming pools, protective measures, application of
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7b9e79bf
+    question: Which source must not be used for SELV or PELV in the zones of a swimming pool?
+    answers:
+      - A safety isolating transformer
+      - A motor-generator with equivalent isolation
+      - An electrochemical source such as a battery
+      - text: An electronic device that limits its output voltage
+        correct: true
+    hint: Compare the Part 7 rule on extra-low voltage for pools with the list of sources in Section 414.
+    explanation: In zones 0, 1 and 2 the fourth kind of source in the general list, **certain electronic devices**, must not be used.
+    reference: BS 7671 Reg 702.414.3
+    find:
+      keys: [source, SELV or PELV, swimming pool]
+      why: Section 702 narrows the general list of extra-low voltage sources for the zones of a pool.
+      not_here: "414"
+      not_here_why: Section 414 lists all the permitted sources but does not say which one a pool rules out.
+      index: Swimming pools, SELV supplies
+    difficulty: 3
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2e08b72f
+    question: Where SELV is used in a swimming pool location, how must basic protection be provided, whatever the nominal voltage?
+    answers:
+      - text: By basic insulation, or by barriers or enclosures
+        correct: true
+      - By basic insulation, or by obstacles
+      - By barriers or enclosures, or by placing out of reach
+      - By obstacles, or by placing out of reach
+    hint: Look at the Part 7 rules on SELV circuits for swimming pools.
+    explanation: Basic protection must be **basic insulation, or barriers or enclosures**, however low the voltage. Obstacles and placing out of reach are not permitted here.
+    reference: BS 7671 Reg 702.414.4.5
+    find:
+      keys: [SELV, swimming pool, basic protection]
+      why: Section 702 has its own rule on basic protection for extra-low voltage circuits around pools.
+      not_here: "414"
+      not_here_why: Section 414 gives the general rule, under which very low SELV voltages may not need basic protection.
+      index: Swimming pools, SELV circuits
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ad34decf
+    question: In which zones of a swimming pool must extraneous-conductive-parts be joined by supplementary bonding to the protective conductors of equipment there?
+    answers:
+      - Zone 0
+      - Zones 0 and 1
+      - Zones 1 and 2
+      - text: Zones 0, 1 and 2
+        correct: true
+    hint: Look at additional protection in the Part 7 section on swimming pools.
+    explanation: The requirement reaches **all three zones**, so each extraneous-conductive-part there is bonded to the protective conductors of the equipment in them.
+    reference: BS 7671 Reg 702.415.2
+    find:
+      keys: [swimming pool, extraneous-conductive-parts, supplementary bonding]
+      why: Section 702 requires supplementary bonding as additional protection and says where.
+      not_here: "415"
+      not_here_why: Section 415 explains supplementary bonding in general, not which pool zones need it.
+      index: Swimming pools, supplementary equipotential bonding required
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d17e3830
+    question: What is the minimum degree of protection for equipment in zone 2 of an outdoor swimming pool where no water jets are used for cleaning?
+    answers:
+      - IPX2
+      - text: IPX4
+        correct: true
+      - IPX5
+      - IPX8
+    hint: Look at external influences in the Part 7 section on swimming pools.
+    explanation: Outdoors, zone 2 equipment needs at least **IPX4**. IPX2 is enough indoors, and IPX5 applies where water jets are likely for cleaning.
+    reference: BS 7671 Reg 702.512.2
+    find:
+      keys: [degree of protection, zone 2, outdoor swimming pool]
+      why: Section 702 lists the minimum degree of protection for equipment in each pool zone.
+      not_here: "512"
+      not_here_why: Section 512 asks for equipment to suit its surroundings but gives no figures for pool zones.
+      index: Degree of protection (IP), swimming pools, fountains
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bb7be0c4
+    question: The wiring system rules for swimming pools cover surface wiring and wiring embedded in walls, ceilings or floors to what maximum depth?
+    answers:
+      - 25 mm
+      - text: 50 mm
+        correct: true
+      - 75 mm
+      - 100 mm
+    hint: Look at the start of the wiring system rules in the Part 7 section on swimming pools.
+    explanation: The rules apply to surface wiring and to wiring embedded no deeper than **50 mm**.
+    reference: BS 7671 Reg 702.520
+    find:
+      keys: [wiring, swimming pools, embedded]
+      why: Section 702 begins its wiring rules by saying which installed wiring they apply to.
+      not_here: "522"
+      not_here_why: Section 522 deals with wiring and its surroundings in general, not the reach of the pool rules.
+      index: Swimming pools, wiring systems
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dd878a94
+    question: In the zones of a swimming pool, to what must the metallic sheath of a wiring system be connected?
+    answers:
+      - An earth electrode used for that cable alone
+      - text: The supplementary protective equipotential bonding
+        correct: true
+      - The neutral conductor at the distribution board
+      - The earthing terminal of the SELV source
+    hint: Look at the wiring system rules for each zone in the Part 7 section on swimming pools.
+    explanation: Metal sheaths and coverings in any of the three zones join the **supplementary protective equipotential bonding**.
+    reference: BS 7671 Reg 702.522.21
+    find:
+      keys: [swimming pool, metallic sheath, wiring system]
+      why: Section 702 has wiring rules that depend on the pool zones, including what to do with metal coverings.
+      not_here: "544"
+      not_here_why: Section 544 sizes bonding conductors but does not deal with cable sheaths near a pool.
+      index: Swimming pools, wiring systems
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-46af4d65
+    question: Wiring systems in zones 0 and 1 of a swimming pool are limited to those needed to supply which equipment?
+    answers:
+      - text: Equipment situated in zones 0 and 1
+        correct: true
+      - Equipment situated in zones 0, 1 and 2
+      - Equipment situated in the pool building
+      - Equipment that serves the pool from any place
+    hint: Look at the limits on wiring systems by zone in the Part 7 section on swimming pools.
+    explanation: Wiring in zones 0 and 1 is limited to what is needed to supply **equipment situated in these zones**, so other circuits must not pass through.
+    reference: BS 7671 Reg 702.522.22
+    find:
+      keys: [Wiring systems, zones 0 and 1, swimming pool]
+      why: Section 702 limits which wiring may be run in the zones nearest the water.
+      not_here: "522"
+      not_here_why: Section 522 is about wiring withstanding its surroundings, not which circuits may enter pool zones.
+      index: Swimming pools, wiring systems
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b53a8b23
+    question: For the wiring of a fountain, up to what depth of water is cable type HO7RN8-F suitable?
+    answers:
+      - 2 m
+      - 5 m
+      - text: 10 m
+        correct: true
+      - 20 m
+    hint: Look at the additional wiring requirements for fountains in Part 7.
+    explanation: HO7RN8-F is suitable to a depth of **10 m**. For deeper water the cable manufacturer has to be consulted.
+    reference: BS 7671 Reg 702.522.23
+    find:
+      keys: [wiring, fountain, HO7RN8-F]
+      why: Section 702 adds wiring requirements for fountains, including cable for use under water.
+      not_here: "522"
+      not_here_why: Section 522 gives general rules on water and wiring but does not name a cable for fountains.
+      index: Fountains, wiring, additional requirements
+    difficulty: 1
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4edff2ad
+    question: Which junction box is permitted near the water of a swimming pool?
+    answers:
+      - One in zone 0 on a SELV circuit
+      - text: One in zone 1 on a SELV circuit
+        correct: true
+      - One in zone 0 on an RCD-protected circuit
+      - One in zone 1 on an RCD-protected circuit
+    hint: Look at the rules on junction boxes in the Part 7 section on swimming pools.
+    explanation: Junction boxes are not allowed in zones 0 or 1, except that **SELV circuits may have them in zone 1**.
+    reference: BS 7671 Reg 702.522.24
+    find:
+      keys: [junction box, swimming pool]
+      why: Section 702 says where junction boxes may be fitted in relation to the pool zones.
+      not_here: "526"
+      not_here_why: Section 526 covers making and reaching connections, not where boxes may go around a pool.
+      index: Junction boxes
+    difficulty: 2
+    tags: [swimming-pools-saunas]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
