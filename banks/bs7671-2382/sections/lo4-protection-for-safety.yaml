@@ -169,7 +169,7 @@ questions:
       - "1.45"
     hint: Buried cables have their own overload rule, different from the one for a semi-enclosed fuse.
     explanation: Where the cable's rating is based on 20 °C ground, the usual 1.45 overload condition is met if the device's rated current In does not exceed **0.9 × Iz**.
-    reference: BS 7671 Section 433
+    reference: BS 7671 Reg 433.1.203
     find:
       keys: [buried cable, overload protection]
       why: Section 433 deals with protection against overload, including how the protective device must relate to the cable's capacity in special installation conditions.
@@ -268,7 +268,7 @@ questions:
       - 95 mm²
     hint: It is larger than most bonding conductors.
     explanation: The size depends on the supply. For ICT installations supplied at **200 A or more per phase**, the copper earthing busbar must be at least **50 mm²**. This supply is 250 A, so that applies.
-    reference: BS 7671 Section 444
+    reference: BS 7671 Reg 444.5.7.2
     find:
       keys: [earthing busbar, electromagnetic interference]
       why: Section 444 covers measures against electromagnetic disturbances, including how earthing and bonding arrangements are made for information technology equipment.

@@ -101,15 +101,15 @@ questions:
     tags: [wiring-systems]
     labels: [claude-draft, wiring-systems, ip-rating, paper-q32, "source: A2:2022+A3:2024"]
   - id: q-83fb41f4
-    question: A junction box will be fixed where it can't be reached later. What mark must it carry?
+    question: A junction box with screwed joints will be fixed where it can't be reached later. What mark must it carry?
     answers:
       - text: The letters MF inside a circle
         correct: true
       - The letters MF inside a square
       - The letters NM inside a circle
-      - The CE mark
+      - One square inside another
     hint: Look in Section 526, at which connections may be left without access.
-    explanation: A junction box left without access has to be a **maintenance-free** accessory to BS 5733, marked with the **MF symbol (MF in a circle)**, unless its joints are of another exempt kind.
+    explanation: A junction box with screwed joints, left without access, has to be a **maintenance-free** accessory to BS 5733, marked with the **MF symbol (MF in a circle)**. The square inside a square marks Class II equipment.
     reference: BS 7671 Reg 526.3
     find:
       keys: [junction box, reached]
@@ -5774,8 +5774,8 @@ questions:
     find:
       keys: [metallic parts, earthing arrangements]
       why: Section 542 covers installation earthing arrangements, including precautions for other metalwork around them.
-      not_here: "522"
-      not_here_why: Section 522 looks at how surroundings affect wiring systems, not at what earthing arrangements may do to other metal.
+      not_here: "544"
+      not_here_why: Section 544 is about the sizes and connections of bonding conductors, not what earthing arrangements may do to other metal.
       index: Electrolysis, precautions against
     difficulty: 1
     tags: [earthing-arrangements]
