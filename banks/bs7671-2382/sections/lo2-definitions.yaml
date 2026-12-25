@@ -494,3 +494,478 @@ questions:
     difficulty: 2
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-10b85752
+    question: Parts of a support system are spaced along a cable and mechanically retain it. What are they called?
+    answers:
+      - Cable couplers
+      - text: Cable cleats
+        correct: true
+      - Cable ladders
+      - Cable trays
+    hint: Look up the terms beginning with Cable in Part 2.
+    explanation: A cable cleat is one of the elements **spaced at intervals** that hold a cable or conduit in place. Ladders and trays are supports of a different form, and a coupler joins two flexible cables.
+    reference: "BS 7671 Part 2 (Definitions): Cable cleat"
+    find:
+      keys: [support system, mechanically retain]
+      why: Part 2 defines the components used to support and hold cables.
+      not_here: "522"
+      not_here_why: Section 522 is about suiting wiring to its surroundings, not naming the parts of a support system.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-02544c19
+    question: Which two items make up a cable coupler?
+    answers:
+      - A plug and a socket-outlet
+      - A connector and an appliance inlet
+      - text: A connector and a plug
+        correct: true
+      - A plug and an appliance inlet
+    hint: Look up the term in Part 2.
+    explanation: A cable coupler joins or separates two flexible cables at will, using **a connector and a plug**. An appliance inlet belongs to an appliance coupler instead.
+    reference: "BS 7671 Part 2 (Definitions): Cable coupler"
+    find:
+      keys: [cable coupler]
+      why: Part 2 defines the different couplers and the items each is made of.
+      not_here: "553"
+      not_here_why: Section 553 gives rules for using plugs and couplers rather than saying what each consists of.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cb9844a4
+    question: An enclosure, other than conduit or trunking, protects cables that are drawn in after it has been erected. What is it?
+    answers:
+      - text: Cable ducting
+        correct: true
+      - A cable channel
+      - A cable tunnel
+      - A busbar trunking system
+    hint: Compare the cable enclosures defined in Part 2.
+    explanation: "**Cable ducting** is a metal or insulating enclosure into which cables are drawn once it is up. A channel is described by the access it gives, and a tunnel is large enough to walk through."
+    reference: "BS 7671 Part 2 (Definitions): Cable ducting"
+    find:
+      keys: [enclosure, drawn in]
+      why: Part 2 defines each kind of cable enclosure, so similar ones can be told apart.
+      not_here: "521"
+      not_here_why: Section 521 covers types of wiring system and their installation, not the name that fits a description.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-07d3d286
+    question: Which cable support consists of crosswise members rigidly fixed to main lengthwise members?
+    answers:
+      - Cable tray
+      - Cable cleat
+      - Cable trunking
+      - text: Cable ladder
+        correct: true
+    hint: Compare the cable supports defined in Part 2.
+    explanation: A **cable ladder** has a series of transverse supports fixed to longitudinal members. A tray has a continuous base instead.
+    reference: "BS 7671 Part 2 (Definitions): Cable ladder"
+    find:
+      keys: [cable support, lengthwise members]
+      why: Part 2 describes the construction of each kind of cable support.
+      not_here: "522"
+      not_here_why: Section 522 deals with supporting wiring against damage, not how each kind of support is built.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1c566b0f
+    question: Which of these describes a cable tray?
+    answers:
+      - Uncovered transverse rungs fixed between two side members
+      - text: An uncovered, continuous base with upturned edges
+        correct: true
+      - A hinge-covered, continuous base with upturned edges
+      - Separate spaced elements that clamp each cable in place
+    hint: Compare the cable supports defined in Part 2.
+    explanation: A cable tray has **a continuous base with upturned edges** and no cover, and it may or may not be perforated. Rungs make a ladder, and a removable or hinged side points to trunking.
+    reference: "BS 7671 Part 2 (Definitions): Cable tray"
+    find:
+      keys: [cable tray]
+      why: Part 2 sets out what each kind of cable support looks like.
+      not_here: "521"
+      not_here_why: Section 521 is about which wiring systems may be used and how, not how a tray is constructed.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9e07079c
+    question: Which closed enclosure, normally rectangular, has one side that is removable or hinged?
+    answers:
+      - Conduit
+      - Cable ducting
+      - text: Cable trunking
+        correct: true
+      - Cable tunnel
+    hint: Compare the cable enclosures defined in Part 2.
+    explanation: "**Cable trunking** has a removable or hinged side, and protects cables and may hold other electrical equipment. Cables are drawn into conduit and ducting rather than laid in from a side."
+    reference: "BS 7671 Part 2 (Definitions): Cable trunking"
+    find:
+      keys: [closed enclosure, removable or hinged]
+      why: Part 2 defines each enclosure by its shape and how cables get into it.
+      not_here: "521"
+      not_here_why: Section 521 gives rules for installing wiring systems rather than telling the enclosures apart.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-df4390ed
+    question: A corridor holds supports for cables and joints and lets persons pass freely along its whole length. What is it?
+    answers:
+      - A cable channel
+      - A cable ducting system
+      - An accessible building void
+      - text: A cable tunnel
+        correct: true
+    hint: Compare the places for cables defined in Part 2.
+    explanation: A **cable tunnel** is big enough for persons to walk through from end to end. A cable channel does not let persons in, and an accessible void is reached only at certain points.
+    reference: "BS 7671 Part 2 (Definitions): Cable tunnel"
+    find:
+      keys: [corridor, cables and joints]
+      why: Part 2 separates these spaces by their size and the access they give.
+      not_here: "729"
+      not_here_why: Section 729 is about gangways for operating and maintaining switchgear, not corridors carrying cables.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fcb673cc
+    question: What sets a caravan apart from a motor caravan?
+    answers:
+      - text: It is a trailer rather than self-propelled
+        correct: true
+      - It is used for touring rather than as living space
+      - It is for permanent rather than temporary occupation
+      - It is outside the requirements for road vehicles
+    hint: Compare the two definitions in Part 2.
+    explanation: A caravan is **a trailer** used for touring, while a motor caravan is self-propelled. Both are leisure accommodation vehicles designed for use on the road.
+    reference: "BS 7671 Part 2 (Definitions): Caravan"
+    find:
+      keys: [caravan, motor caravan]
+      why: Part 2 defines both vehicles, so the difference can be read off.
+      not_here: "721"
+      not_here_why: Section 721 gives requirements for the installations inside these vehicles rather than telling them apart.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-47aa33f5
+    question: What is the smallest number of caravan pitches that makes an area of land a caravan park, as Part 2 defines it?
+    answers:
+      - One
+      - text: Two
+        correct: true
+      - Three
+      - Five
+    hint: Look up caravan park in Part 2.
+    explanation: A caravan or camping park is land containing **two or more** caravan pitches, tents or both.
+    reference: "BS 7671 Part 2 (Definitions): Caravan park / camping park"
+    find:
+      keys: [caravan pitches, caravan park]
+      why: Part 2 says what an area of land must contain to count as this kind of park.
+      not_here: "708"
+      not_here_why: Section 708 gives the electrical requirements for these parks rather than saying what counts as one.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3642ed5e
+    question: What is the name for a single plot meant to take one leisure accommodation vehicle?
+    answers:
+      - A caravan park
+      - A stand
+      - text: A caravan pitch
+        correct: true
+      - A camping park
+    hint: Look up the term in Part 2.
+    explanation: A single plot for one of these vehicles is a **caravan pitch**. A caravan or camping park is the wider area holding two or more pitches or tents.
+    reference: "BS 7671 Part 2 (Definitions): Caravan pitch"
+    find:
+      keys: [single plot, leisure accommodation vehicle]
+      why: Part 2 defines the names for the areas used by leisure vehicles.
+      not_here: "708"
+      not_here_why: Section 708 sets requirements for supplying these plots, but their name is settled by the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-253df11c
+    question: Caravan pitch electrical supply equipment connects and disconnects supply cables from which of these with a mains supply?
+    answers:
+      - Leisure accommodation vehicles or boats
+      - Motor caravans or mobile units
+      - Caravans or temporary buildings
+      - text: Leisure accommodation vehicles or tents
+        correct: true
+    hint: Look up this equipment in Part 2.
+    explanation: It serves **leisure accommodation vehicles or tents**. Boats, mobile units and temporary buildings are not part of the term.
+    reference: "BS 7671 Part 2 (Definitions): Caravan pitch electrical supply equipment"
+    find:
+      keys: [Caravan pitch electrical supply equipment]
+      why: Part 2 says what this equipment does and what it serves.
+      not_here: "708"
+      not_here_why: Section 708 gives rules for how this equipment is installed rather than what the term covers.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d7adc39e
+    question: What is the cartridge of a cartridge fuse link usually filled with?
+    answers:
+      - text: An arc-extinguishing medium
+        correct: true
+      - A heat-conducting insulating oil
+      - A moisture-absorbing compound
+      - A fire-resisting sealing compound
+    hint: Look up the term in Part 2.
+    explanation: The fuse element or elements sit in a cartridge usually filled with **an arc-extinguishing medium** and connected to terminations.
+    reference: "BS 7671 Part 2 (Definitions): Cartridge fuse link"
+    find:
+      keys: [cartridge fuse link]
+      why: Part 2 describes how this device is made up.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing fuses and other overcurrent devices, not what is inside them.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3a061d76
+    question: What does a central power supply system provide?
+    answers:
+      - Standby power to the whole installation
+      - text: Emergency power for safety equipment that is essential
+        correct: true
+      - Uninterrupted power to information technology equipment
+      - Temporary power to equipment during maintenance
+    hint: Look up the term in Part 2.
+    explanation: It supplies the **emergency power** that essential safety equipment needs, not general standby power.
+    reference: "BS 7671 Part 2 (Definitions): Central power supply system"
+    find:
+      keys: [central power supply system]
+      why: Part 2 defines the term in relation to what the system feeds.
+      not_here: "560"
+      not_here_why: Chapter 56 sets requirements for safety service supplies rather than saying what this term means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b03de3c7
+    question: What limits the output of a central power supply system of the low power output type?
+    answers:
+      - 500 W (1 h) or 1 500 W (3 h)
+      - 300 W (3 h) or 1 000 W (1 h)
+      - text: 500 W (3 h) or 1 500 W (1 h)
+        correct: true
+      - 1 500 W (3 h) or 500 W (1 h)
+    hint: Look up the low power output version of this system in Part 2.
+    explanation: "The limit is **500 W over 3 h, or 1 500 W over 1 h**: the lower power goes with the longer duration."
+    reference: "BS 7671 Part 2 (Definitions): Central power supply system (low power output)"
+    find:
+      keys: [central power supply system, low power output]
+      why: Part 2 defines this smaller version of the system and states its limits.
+      not_here: "560"
+      not_here_why: Chapter 56 gives requirements for safety supplies, while the limits that define this type sit with the definitions.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-75853335
+    question: Equipment forming one circuit is supplied from the same origin and shares what?
+    answers:
+      - The same means of earthing
+      - The same method of installation
+      - The same rating of conductor
+      - text: The same overcurrent protective device
+        correct: true
+    hint: Look up the term in Part 2.
+    explanation: A circuit is equipment fed from one origin that shares **the same protection against overcurrent**, from one device or more.
+    reference: "BS 7671 Part 2 (Definitions): Circuit"
+    find:
+      keys: [circuit, same origin]
+      why: Part 2 states what groups equipment into one circuit.
+      not_here: "314"
+      not_here_why: Section 314 is about dividing an installation into circuits, not what the word means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f9f30ad5
+    question: Which device can make and break normal load currents and also automatically break abnormal currents such as short-circuit currents?
+    answers:
+      - text: A circuit-breaker
+        correct: true
+      - A switch
+      - A switch-disconnector
+      - A disconnector
+    hint: Compare the switching devices defined in Part 2.
+    explanation: A **circuit-breaker** also breaks abnormal currents automatically under set conditions. Switches, switch-disconnectors and disconnectors are not defined by automatic breaking.
+    reference: "BS 7671 Part 2 (Definitions): Circuit-breaker"
+    find:
+      keys: [load currents, automatically break]
+      why: Part 2 defines each switching device by what it can do.
+      not_here: "537"
+      not_here_why: Section 537 is about devices for isolation and switching, not ones that trip on short-circuit current.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-153edffb
+    question: Which part of overcurrent protection does an instantaneous trip circuit-breaker (ICB) fulfil?
+    answers:
+      - The overload portion
+      - text: The short-circuit portion
+        correct: true
+      - The overload and short-circuit portions
+      - The overload and earth leakage portions
+    hint: Look up this kind of circuit-breaker in Part 2.
+    explanation: An ICB covers **the short-circuit portion** of overcurrent protection, so overload protection is not provided by it.
+    reference: "BS 7671 Part 2 (Definitions): Circuit-breaker, Instantaneous trip (ICB)"
+    find:
+      keys: [instantaneous trip, overcurrent protection]
+      why: Part 2 defines the special kinds of circuit-breaker alongside the general term.
+      not_here: "533"
+      not_here_why: Section 533 deals with choosing overcurrent devices rather than saying what this type does by definition.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e5438343
+    question: How are the contacts of a linked circuit-breaker arranged to operate?
+    answers:
+      - Each pole opens separately on its own overcurrent
+      - Line poles open while the neutral pole stays closed
+      - text: Every pole together, or in a set order
+        correct: true
+      - All poles in turn as each current falls to zero
+    hint: Look up this kind of circuit-breaker in Part 2.
+    explanation: A linked circuit-breaker makes or breaks **every pole at once, or in a set order**.
+    reference: "BS 7671 Part 2 (Definitions): Circuit-breaker, linked"
+    find:
+      keys: [linked circuit-breaker, contacts]
+      why: Part 2 defines the linked type by the way its contacts work.
+      not_here: "431"
+      not_here_why: Section 431 says when conductors must be disconnected, not how this device is defined.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-716efa0e
+    question: Which protective conductor links the exposed-conductive-parts of equipment back to the main earthing terminal?
+    answers:
+      - Earthing conductor
+      - Main protective bonding conductor
+      - Supplementary bonding conductor
+      - text: Circuit protective conductor
+        correct: true
+    hint: Compare the protective conductors defined in Part 2.
+    explanation: The **circuit protective conductor** runs from exposed-conductive-parts to the main earthing terminal. The earthing conductor runs from that terminal to the means of earthing.
+    reference: "BS 7671 Part 2 (Definitions): Circuit protective conductor (cpc)"
+    find:
+      keys: [exposed-conductive-parts, main earthing terminal]
+      why: Part 2 defines each conductor by what it connects.
+      not_here: "54"
+      not_here_why: Chapter 54 sizes and selects these conductors rather than naming one from its connections.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-531cfa4c
+    question: Besides basic insulation, what does Class I equipment include for protection against electric shock?
+    answers:
+      - text: A way to earth its exposed-conductive-parts through a protective conductor
+        correct: true
+      - Supplementary insulation with no means of connecting a protective conductor
+      - A supply at SELV with no higher voltages generated inside the equipment
+      - A residual current device built into the supply connection of the equipment
+    hint: Compare the classes of equipment in Part 2.
+    explanation: Class I equipment has **a way of joining its exposed-conductive-parts** to a protective conductor of the fixed wiring. Supplementary insulation without that connection describes Class II.
+    reference: "BS 7671 Part 2 (Definitions): Class I equipment"
+    find:
+      keys: [Class I equipment, basic insulation]
+      why: Part 2 defines the classes of equipment by how each protects against shock.
+      not_here: "411"
+      not_here_why: Section 411 sets out automatic disconnection as a protective measure, not the classes of equipment.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2f7af3e5
+    question: Equipment has supplementary insulation and no provision for connecting exposed metalwork to a protective conductor. What is its class?
+    answers:
+      - Class I
+      - text: Class II
+        correct: true
+      - Class III
+      - Class 0
+    hint: Compare the classes of equipment in Part 2.
+    explanation: This is Class II, which relies on **additional precautions such as supplementary insulation** and not on anything in the fixed wiring.
+    reference: "BS 7671 Part 2 (Definitions): Class II equipment"
+    find:
+      keys: [supplementary insulation, protective conductor]
+      why: Part 2 defines the classes of equipment by the precautions each relies on.
+      not_here: "412"
+      not_here_why: Section 412 covers double or reinforced insulation as a protective measure, not the numbering of equipment classes.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c3f704dd
+    question: Class III equipment relies for protection against electric shock on a supply at which of these?
+    answers:
+      - PELV
+      - FELV
+      - text: SELV
+        correct: true
+      - Reduced low voltage
+    hint: Compare the classes of equipment in Part 2.
+    explanation: Class III relies on supply at **SELV**, and no voltage higher than SELV is generated in it.
+    reference: "BS 7671 Part 2 (Definitions): Class III equipment"
+    find:
+      keys: [Class III equipment]
+      why: Part 2 defines the classes of equipment and what each depends on.
+      not_here: "414"
+      not_here_why: Section 414 sets requirements for extra-low voltage systems rather than defining equipment classes.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-43ab968d
+    question: A cold tail is the interface between which two things?
+    answers:
+      - A heating unit and its thermostat
+      - Two heating units on the same circuit
+      - The distributor's supply and the fixed installation
+      - text: The fixed installation and a heating unit
+        correct: true
+    hint: Look up the term in Part 2.
+    explanation: A cold tail joins **the fixed installation and a heating unit**.
+    reference: "BS 7671 Part 2 (Definitions): Cold tail"
+    find:
+      keys: [cold tail]
+      why: Part 2 defines the term by the two things it lies between.
+      not_here: "753"
+      not_here_why: Section 753 gives requirements for heating cables and surface heating rather than what this term means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c8e8bcff
+    question: Combined short-circuit current capability is the maximum short-circuit current that can be handled by what?
+    answers:
+      - text: Two short-circuit protective devices in series
+        correct: true
+      - Two short-circuit protective devices in parallel
+      - The upstream short-circuit protective device alone
+      - The downstream short-circuit protective device alone
+    hint: Look up the term in Part 2.
+    explanation: The figure applies to **two short-circuit protective devices in series**, not to either one by itself.
+    reference: "BS 7671 Part 2 (Definitions): Combined short-circuit current capability"
+    find:
+      keys: [Combined short-circuit current capability]
+      why: Part 2 defines this capability and the arrangement of devices it relates to.
+      not_here: "434"
+      not_here_why: Section 434 gives rules for protection against fault current rather than defining this capability.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7b6c9206
+    question: What results from the coordination of two OCPDs in series in combined short-circuit protection?
+    answers:
+      - Operation of the downstream device while the upstream one stays closed
+      - text: A short-circuit capability above that of either OCPD by itself
+        correct: true
+      - A lower overload current setting than that of either by itself
+      - A longer permitted disconnection time than with either by itself
+    hint: Look up the term in Part 2.
+    explanation: Coordinating the pair under short-circuit conditions gives **a higher short-circuit capability** than a single device has. Having only the downstream device operate is a matter of selectivity.
+    reference: "BS 7671 Part 2 (Definitions): Combined short-circuit protection"
+    find:
+      keys: [combined short-circuit protection, OCPDs in series]
+      why: Part 2 defines this form of coordination and what it achieves.
+      not_here: "536"
+      not_here_why: Section 536 covers how to coordinate devices in practice, not what this term means.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
