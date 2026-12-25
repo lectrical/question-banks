@@ -432,3 +432,241 @@ questions:
     difficulty: 3
     tags: [testing]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-68903d16
+    question: An installation due for periodic inspection has no previous documentation. What is needed before the inspection and testing?
+    answers:
+      - A new Electrical Installation Certificate
+      - A repeat of the full initial verification
+      - text: An investigation of the installation
+        correct: true
+      - An upgrade to the current edition
+    hint: Look in Chapter 65, at the general rules for installations in service.
+    explanation: Without earlier documents, **the installation has to be investigated** before the periodic inspection and testing is carried out. Where earlier certificates and reports exist, they are taken into account wherever possible.
+    reference: BS 7671 Reg 651.1
+    find:
+      keys: [periodic inspection, previous documentation]
+      why: Section 651 sets the general rules for periodic inspection, including how earlier paperwork is used.
+      not_here: "64"
+      not_here_why: Chapter 64 deals with verifying new work before it goes into service, not with an installation already in use.
+      index: Periodic inspection and testing, requirements
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3a6d5cfa
+    question: A circuit is permanently monitored by an IMD that is working correctly. Which measurement is then unnecessary at periodic inspection?
+    answers:
+      - Earth fault loop impedance
+      - text: Insulation resistance
+        correct: true
+      - Protective conductor continuity
+      - Earth electrode resistance
+    hint: Look in Chapter 65, at what periodic inspection has to provide for.
+    explanation: Where an RCM or IMD permanently monitors a circuit and works correctly, its **insulation resistance** need not be measured. The working of the device still has to be verified.
+    reference: BS 7671 Reg 651.2
+    find:
+      keys: [permanently monitored, IMD, periodic inspection]
+      why: Section 651 covers what periodic inspection involves, including what changes where a circuit is monitored all the time.
+      not_here: "538"
+      not_here_why: Section 538 deals with the monitoring devices themselves, not with which tests can be left out in service.
+      index: Periodic inspection and testing, requirements
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8da48777
+    question: To which standard should measuring instruments for periodic testing be chosen?
+    answers:
+      - BS EN 61008
+      - BS EN 61439
+      - BS EN 61643
+      - text: BS EN 61557
+        correct: true
+    hint: Look in Chapter 65, at the rule about testing without causing danger.
+    explanation: Instruments, monitoring equipment and methods are chosen to the relevant parts of **BS EN 61557**. Other measuring equipment may be used if it is no less safe and performs no less well.
+    reference: BS 7671 Reg 651.3
+    find:
+      keys: [measuring instruments, periodic testing]
+      why: Section 651 covers periodic testing, including how to avoid danger and what the test equipment must meet.
+      not_here: "643"
+      not_here_why: Section 643 describes the tests made on new work rather than the equipment rule for testing in service.
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e15279a4
+    question: Periodic inspection finds damage and deterioration. Where must the details be recorded?
+    answers:
+      - text: In a report
+        correct: true
+      - In a Minor Works Certificate
+      - In an Electrical Installation Certificate
+      - On the inspection notice at the origin
+    hint: Look in Chapter 65, at the general rules for installations in service.
+    explanation: Damage, deterioration, defects and dangerous conditions found in service are recorded **in a report**. Certificates are for new work, additions and alterations.
+    reference: BS 7671 Reg 651.4
+    find:
+      keys: [periodic inspection, damage, recorded]
+      why: Section 651 covers periodic inspection generally, including what happens to the faults it finds.
+      not_here: "644"
+      not_here_why: Section 644 covers certificates for new work, additions and alterations, not faults found in service.
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7d039f69
+    question: Who is to carry out the periodic inspection and testing of an installation?
+    answers:
+      - Instructed persons familiar with the premises
+      - Ordinary persons following written guidance
+      - text: Skilled persons competent in such work
+        correct: true
+      - Persons responsible for operating the equipment
+    hint: Look in Chapter 65, at the general rules for installations in service.
+    explanation: The work is done by one or more **skilled persons** who are competent in it. Being instructed, or knowing the premises, is not enough.
+    reference: BS 7671 Reg 651.5
+    find:
+      keys: [periodic inspection, testing]
+      why: Section 651 sets the general rules for periodic inspection and testing, including who may do it.
+      not_here: "2"
+      not_here_why: Part 2 says what a skilled person is, but not which work must be done by one.
+      index: Periodic inspection and testing, by skilled person(s)
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0897098e
+    question: Which of these must be considered when deciding how often an installation is periodically inspected?
+    answers:
+      - The value of its maximum demand
+      - text: The quality of its maintenance
+        correct: true
+      - The number of its final circuits
+      - The rating of its main switch
+    hint: Look in Chapter 65, at how often the work is done.
+    explanation: Deciding factors include what is installed and how it is used, **how well and how often it is maintained** and the surroundings it is exposed to. Earlier certificates and reports count too.
+    reference: BS 7671 Reg 652.1
+    find:
+      keys: [how often, periodically inspected]
+      why: Section 652 deals with the frequency of periodic inspection and testing and what decides it.
+      not_here: "135"
+      not_here_why: Section 135 states the basic principle of inspecting in service, without listing what decides the interval.
+      index: Frequency, of periodic inspection and testing
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5f120593
+    question: When may continuous monitoring and maintenance by skilled persons replace periodic inspection and testing?
+    answers:
+      - text: Under an effective preventative maintenance system
+        correct: true
+      - Where each final circuit has RCD protection
+      - Where the last condition report was satisfactory
+      - Where the installation has had no alterations
+    hint: Look in Chapter 65, at how often the work is done.
+    explanation: Monitoring can stand in where **preventative maintenance is effectively managed** during normal use. Appropriate records have to be kept.
+    reference: BS 7671 Reg 652.2
+    find:
+      keys: [continuous monitoring, periodic inspection]
+      why: Section 652 covers how often periodic inspection is needed and the alternative to it.
+      not_here: "34"
+      not_here_why: Chapter 34 is about allowing for maintenance when assessing an installation, not about replacing periodic inspection.
+      index: Monitoring, in lieu of periodic inspection and testing
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0bf704bb
+    question: Which document is produced after periodic testing of an installation already in service?
+    answers:
+      - An Electrical Installation Certificate
+      - A Minor Electrical Installation Works Certificate
+      - text: An Electrical Installation Condition Report
+        correct: true
+      - A Completion Certificate for the whole installation
+    hint: Look in Chapter 65, at reporting.
+    explanation: The result is an **Electrical Installation Condition Report**, following the Appendix 6 model. The certificates are for new work, additions and alterations.
+    reference: BS 7671 Reg 653.1
+    find:
+      keys: [periodic testing, in service]
+      why: Section 653 covers reporting once an installation in service has been inspected and tested.
+      not_here: "644"
+      not_here_why: Section 644 covers the certificates issued for new work, additions and alterations.
+      index: Electrical installation condition report, requirement for
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-36124017
+    question: Which of these must an Electrical Installation Condition Report include?
+    answers:
+      - An estimate for the remedial work
+      - The signature of the original designer
+      - A copy of the original design calculations
+      - text: Limitations of the inspection and testing
+        correct: true
+    hint: Look in Chapter 65, at what the report contains.
+    explanation: The report records **any limitations** of the inspection and testing, along with the parts inspected and tested, defects, schedules and test results.
+    reference: BS 7671 Reg 653.2
+    find:
+      keys: [Electrical Installation Condition Report, include]
+      why: Section 653 lists what the report on an installation in service has to contain.
+      not_here: "644"
+      not_here_why: Section 644 is about certificates for new work, not what goes into a report on an installation in service.
+      index: Limitations, periodic inspection and testing, recording of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b4ca348f
+    question: What must support the recommended interval to the next inspection on a condition report?
+    answers:
+      - A copy of the previous report
+      - text: An explanation of the recommendation
+        correct: true
+      - The agreement of the person ordering it
+      - A programme of planned maintenance
+    hint: Look in Chapter 65, at reporting.
+    explanation: The report gives a recommended interval to the next inspection, **with an explanation** of why that interval is recommended.
+    reference: BS 7671 Reg 653.4
+    find:
+      keys: [recommended interval, condition report]
+      why: Section 653 covers the content of the condition report, including what it says about the next inspection.
+      not_here: "652"
+      not_here_why: Section 652 gives what decides the frequency, not what the report must show beside the interval.
+      index: Inspection, periodic, condition report
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-95066f98
+    question: Who must sign or otherwise authenticate an Electrical Installation Condition Report?
+    answers:
+      - text: A competent skilled person
+        correct: true
+      - The person ordering the inspection
+      - The person responsible for the premises
+      - The distributor supplying the installation
+    hint: Look in Chapter 65, at reporting.
+    explanation: Compiling and signing the report falls to **skilled persons competent** in this work, who may authenticate it another way. The person who ordered it receives it.
+    reference: BS 7671 Reg 653.5
+    find:
+      keys: [authenticate, Electrical Installation Condition Report]
+      why: Section 653 covers reporting, including who puts the report together and vouches for it.
+      not_here: "644"
+      not_here_why: Section 644 deals with signing certificates for new work rather than the report on an installation in service.
+      index: Electrical installation condition report, skilled person(s) to sign
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b374a554
+    question: To whom must an Electrical Installation Condition Report be issued?
+    answers:
+      - The distributor supplying the premises
+      - The local authority building control body
+      - The installer of the original installation
+      - text: The person ordering the inspection
+        correct: true
+    hint: Look in Chapter 65, at reporting.
+    explanation: The report goes to **the person who ordered** the inspection and testing.
+    reference: BS 7671 Reg 653.6
+    find:
+      keys: [Electrical Installation Condition Report, issued]
+      why: Section 653 covers reporting on installations in service, including who receives the report.
+      not_here: "644"
+      not_here_why: Section 644 says who gets the certificates for new work, not the report on an existing installation.
+      index: Electrical installation condition report, requirement for
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
