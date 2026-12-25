@@ -7008,6 +7008,401 @@ questions:
     difficulty: 2
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fac55f68
+    question: Which of these falls outside the special requirements for fairgrounds, amusement parks and circuses?
+    answers:
+      - A mobile ride put up again at each fair
+      - A transportable structure with lighting at a circus
+      - text: The internal wiring of a machine
+        correct: true
+      - A temporary amusement device in a theme park
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at the scope.
+    explanation: The requirements cover temporary mobile or transportable machines and structures with electrical equipment, but **not the internal wiring of machines**.
+    reference: BS 7671 Reg 740.1.1
+    find:
+      keys: [fairgrounds, amusement parks, circuses]
+      why: Section 740 opens by saying which machines and structures its requirements cover.
+      not_here: "711"
+      not_here_why: Section 711 is for exhibitions, shows and stands, not fairground machines and rides.
+      index: Fairgrounds, amusement parks and circuses, temporary installations for structures, etc, scope of requirements
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-37ea11d7
+    question: What is the highest nominal DC supply voltage for the temporary installation of an amusement device?
+    answers:
+      - 120 V
+      - text: 440 V
+        correct: true
+      - 400 V
+      - 600 V
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at supplies.
+    explanation: For DC the nominal supply limit is **440 V**, while for AC it is 230/400 V.
+    reference: BS 7671 Reg 740.313.1.1
+    find:
+      keys: [DC supply voltage, amusement device]
+      why: Section 740 limits the supply voltage for booths, stands and amusement devices.
+      not_here: "711"
+      not_here_why: Section 711 sets the supply limit for exhibitions and shows, not for amusement devices.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c57c4aa0
+    question: A fairground installation has several sources of supply. Which of their conductors must not be interconnected downstream of its origin?
+    answers:
+      - text: Line and neutral conductors
+        correct: true
+      - Circuit protective conductors
+      - Protective bonding conductors
+      - Functional earthing conductors
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at supplies.
+    explanation: However many sources there are, their **line and neutral conductors** are not to be joined together downstream of the origin.
+    reference: BS 7671 Reg 740.313.3
+    find:
+      keys: [fairground, sources of supply]
+      why: Section 740 deals with how supplies to these temporary installations are arranged.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets generally, not this rule on keeping fairground sources apart.
+      index: Fairgrounds, amusement parks and circuses, temporary installations for structures, etc, public supply, different sources not to be interconnected
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9a72d4a3
+    question: RCDs give automatic disconnection at the origin of a fairground's temporary installation. What is their largest permitted rated residual operating current?
+    answers:
+      - 30 mA
+      - 100 mA
+      - text: 300 mA
+        correct: true
+      - 500 mA
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at protection against electric shock.
+    explanation: The RCDs at the origin must be rated at no more than **300 mA**. 30 mA is the additional protection asked of certain final circuits.
+    reference: BS 7671 Reg 740.410.3
+    find:
+      keys: [origin, fairground, automatic disconnection]
+      why: Section 740 says what protection the whole temporary installation needs where its supply begins.
+      not_here: "411"
+      not_here_why: Section 411 gives the general rules for disconnection, not the extra requirement at a fairground's origin.
+      index: Fairgrounds, amusement parks and circuses, temporary installations for structures, etc, supply to temporary installation, RCD protection
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-49f10fe0
+    question: For which fairground equipment is placing out of arm's reach accepted as protection against electric shock?
+    answers:
+      - Shooting galleries
+      - text: Electric dodgems
+        correct: true
+      - Transportable floodlights
+      - Lighting chains on booths
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at the protective measures that are restricted.
+    explanation: Obstacles are ruled out, but **electric dodgems** may still be protected by placing out of arm's reach.
+    reference: BS 7671 Reg 740.410.3.5
+    find:
+      keys: [placing out of arm's reach, fairground]
+      why: Section 740 says which of the limited protective measures may be used and for what.
+      not_here: "417"
+      not_here_why: Section 417 describes obstacles and placing out of reach generally, not the fairground exception.
+      index: Fairgrounds, amusement parks and circuses, temporary installations for structures, etc, placing out of reach, acceptable for dodgems
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e3cc2547
+    question: Which of these protective measures must not be used in a fairground installation?
+    answers:
+      - Electrical separation
+      - Double or reinforced insulation
+      - Automatic disconnection of supply
+      - text: Earth-free local equipotential bonding
+        correct: true
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at the protective measures that are restricted.
+    explanation: "**Earth-free local equipotential bonding** is ruled out, as is a non-conducting location."
+    reference: BS 7671 Reg 740.410.3.6
+    find:
+      keys: [protective measures, fairground]
+      why: Section 740 lists the protective measures that are not allowed in these temporary installations.
+      not_here: "418"
+      not_here_why: Section 418 describes the measures for supervised installations, but not where fairgrounds rule them out.
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ffeb96b7
+    question: Where RCDs protect supplies to AC motors at a fairground, which kind should be used where needed to prevent unwanted tripping?
+    answers:
+      - text: A time-delayed or S-type RCD
+        correct: true
+      - A general type RCD without delay
+      - A Type B RCD without delay
+      - A Type AC RCD without delay
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at automatic disconnection of supply.
+    explanation: For AC motors, RCDs **of the time-delayed or S type** should be used where necessary to stop unwanted tripping.
+    reference: BS 7671 Reg 740.411
+    find:
+      keys: [RCDs, AC motors, unwanted tripping]
+      why: Section 740 has a note under automatic disconnection about RCDs on motor supplies.
+      not_here: "531"
+      not_here_why: Section 531 covers choosing RCDs generally, not the fairground note on motor supplies.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-897ed593
+    question: Which of these means of earthing must not be used for a temporary installation at a fairground?
+    answers:
+      - A TN-S earthing facility
+      - An earth electrode for a TT system
+      - text: A PME earthing facility
+        correct: true
+      - An earth electrode at a generator
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at TN systems.
+    explanation: "**A PME earthing facility** is ruled out for earthing these temporary installations."
+    reference: BS 7671 Reg 740.411.4.1
+    find:
+      keys: [means of earthing, fairground]
+      why: Section 740 says which means of earthing is ruled out for these installations.
+      not_here: "411"
+      not_here_why: Section 411 covers earthing systems for disconnection generally, not the fairground ban.
+      index: Protective multiple earthing (PME), fairgrounds
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-473f7640
+    question: A fairground installation is part of a TN system. From which point onwards is a PEN conductor not allowed?
+    answers:
+      - The main distribution board of each ride
+      - text: The origin of the temporary installation
+        correct: true
+      - The means of isolation of each booth
+      - The connection point of each amusement device
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at TN systems.
+    explanation: With a TN system, a PEN conductor is not allowed anywhere **beyond the origin** of the temporary installation.
+    reference: BS 7671 Reg 740.411.4.3
+    find:
+      keys: [TN system, PEN conductor, fairground]
+      why: Section 740 says where a combined protective and neutral conductor is not allowed in these installations.
+      not_here: "543"
+      not_here_why: Section 543 covers protective and PEN conductors generally, not the fairground restriction.
+      index: TN system, fairgrounds
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a6fd5e47
+    question: At a fairground where another system is available, for which use may an IT system still be chosen?
+    answers:
+      - AC lighting needing continuity of service
+      - AC motor circuits needing continuity of service
+      - DC applications operating at extra-low voltage
+      - text: DC applications needing continuity of service
+        correct: true
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at IT systems.
+    explanation: An IT system is not to be used where there is an alternative, though it **may serve DC applications needing continuity of service**.
+    reference: BS 7671 Reg 740.411.6
+    find:
+      keys: [fairground, IT system]
+      why: Section 740 says when this kind of system may be used at these sites.
+      not_here: "411"
+      not_here_why: Section 411 covers IT systems generally, not the limit placed on them at fairgrounds.
+      index: IT system, fairgrounds, not where alternative
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e688434a
+    question: At a fairground, which of these final circuits may be left without RCD additional protection?
+    answers:
+      - Lighting within arm's reach, wired without socket-outlets
+      - text: Lighting out of arm's reach, not fed through socket-outlets
+        correct: true
+      - Socket-outlets rated 32 A, placed out of arm's reach
+      - Mobile equipment on a flexible cable rated at 32 A
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at additional protection.
+    explanation: "**Lighting placed out of arm's reach** is exempt if no socket-outlet to BS 1363-2, or to BS EN 60309-1, supplies it."
+    reference: BS 7671 Reg 740.415.1
+    find:
+      keys: [fairground, final circuits, RCD additional protection]
+      why: Section 740 lists the final circuits needing RCDs and the exceptions.
+      not_here: "415"
+      not_here_why: Section 415 explains additional protection generally, not which fairground circuits are exempt.
+      index: Fairgrounds, amusement parks and circuses, temporary installations for structures, etc, final circuits, RCD protection of
+    difficulty: 3
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4911d86e
+    question: A circus has a livestock area with a metal grid laid in its floor. How must the grid be treated?
+    answers:
+      - text: Included in the supplementary bonding
+        correct: true
+      - Insulated from the supplementary bonding
+      - Earthed through its own separate electrode
+      - Connected to the neutral of the supply
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at supplementary bonding.
+    explanation: A metal grid in the floor of a livestock area must be **included in the supplementary bonding**.
+    reference: BS 7671 Reg 740.415.2.1
+    find:
+      keys: [livestock, metal grid, circus]
+      why: Section 740 has bonding requirements for places where livestock are kept.
+      not_here: "705"
+      not_here_why: Section 705 is for farms and growing premises, while this question is about a circus.
+      index: Fairgrounds, amusement parks and circuses, temporary installations for structures, etc, bonding where livestock
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-981bf221
+    question: A fairground motor is remotely controlled and not continuously supervised. Which protective device must it have?
+    answers:
+      - An automatically reset excess temperature device
+      - A manually reset undervoltage device
+      - text: A manually reset excess temperature device
+        correct: true
+      - An automatically reset overcurrent device
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at protection against thermal effects.
+    explanation: An unsupervised automatic or remote-controlled motor needs **a manually reset device** against excess temperature.
+    reference: BS 7671 Reg 740.422.3.7
+    find:
+      keys: [motor, remotely controlled, not continuously supervised]
+      why: Section 740 adds thermal protection requirements for motors at these sites.
+      not_here: "422"
+      not_here_why: Section 422 covers fire risk locations generally, not the fairground requirement for motors.
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9c9c845c
+    question: What is the minimum degree of protection for electrical equipment in a fairground installation?
+    answers:
+      - IP33
+      - text: IP44
+        correct: true
+      - IP4X
+      - IP54
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at external influences.
+    explanation: Equipment must be protected to **at least IP44**.
+    reference: BS 7671 Reg 740.512.2
+    find:
+      keys: [degree of protection, fairground]
+      why: Section 740 sets the protection that equipment needs against outside conditions.
+      not_here: "711"
+      not_here_why: Section 711 is for exhibitions and show stands, not equipment at fairgrounds.
+      index: Fairgrounds, amusement parks and circuses, temporary installations for structures, etc, equipment, IP protection
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d11d3fbe
+    question: What is the minimum rated voltage permitted for cables used within an amusement device?
+    answers:
+      - 230/400 V
+      - 450/750 V
+      - text: 300/500 V
+        correct: true
+      - 600/1000 V
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at wiring systems.
+    explanation: Cables generally need 450/750 V, but **300/500 V** cables may be used within amusement devices.
+    reference: BS 7671 Reg 740.521.1
+    find:
+      keys: [rated voltage, cables, amusement device]
+      why: Section 740 sets the requirements for cables and wiring at these sites.
+      not_here: "521"
+      not_here_why: Section 521 covers types of wiring system generally, not cable ratings inside amusement devices.
+      index: Fairgrounds, amusement parks and circuses, temporary installations for structures, etc, wiring systems
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c37b2fc6
+    question: A cable joint at a fairground is made without a standard connector. What minimum degree of protection must its enclosure give?
+    answers:
+      - IPXXA or IP1X
+      - IPXXB or IP2X
+      - IPXXC or IP3X
+      - text: IPXXD or IP4X
+        correct: true
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at electrical connections.
+    explanation: Without a connector to a British or Harmonised Standard, the joint goes in an enclosure of at least **IPXXD or IP4X**.
+    reference: BS 7671 Reg 740.526
+    find:
+      keys: [cable joint, enclosure, fairground]
+      why: Section 740 says when cables may be jointed and how the joint is protected.
+      not_here: "526"
+      not_here_why: Section 526 covers connections generally, not the fairground enclosure rating.
+      index: Fairgrounds, amusement parks and circuses, temporary installations for structures, etc, joints in cables
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ffdd6676
+    question: The installation of each fairground booth must have its own readily accessible means of which functions?
+    answers:
+      - text: Isolation, switching and overcurrent protection
+        correct: true
+      - Isolation, switching and surge protection
+      - Isolation, earthing and overcurrent protection
+      - Switching, metering and overcurrent protection
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at isolation and switching.
+    explanation: Each booth, stand or amusement device needs its own **isolation, switching and overcurrent protection**.
+    reference: BS 7671 Reg 740.537.1
+    find:
+      keys: [fairground booth, readily accessible]
+      why: Section 740 says what each booth, stand or ride must have of its own.
+      not_here: "537"
+      not_here_why: Section 537 is about devices for isolation and switching, not what each booth must have.
+      index: Fairgrounds, amusement parks and circuses, temporary installations for structures, etc, isolation required for every installation
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-81ea2cbb
+    question: Separate amusement device installations need their own means of isolation. Which circuits at a fairground also need their own?
+    answers:
+      - Final circuits supplying indoor lighting
+      - text: Distribution circuits to outdoor installations
+        correct: true
+      - Final circuits supplying indoor socket-outlets
+      - Control circuits supplying the ride motors
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at isolation.
+    explanation: Each **distribution circuit supplying outdoor installations** needs its own readily accessible and identified isolator.
+    reference: BS 7671 Reg 740.537.2.1.1
+    find:
+      keys: [means of isolation, amusement device, fairground]
+      why: Section 740 says which installations and circuits need their own isolator.
+      not_here: "462"
+      not_here_why: Section 462 gives the general rules for isolation, not the fairground list.
+      index: Fairgrounds, amusement parks and circuses, temporary installations for structures, etc, isolation required for every installation
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-41e2f67e
+    question: Which conductors must a device for isolation in a fairground installation disconnect?
+    answers:
+      - All line conductors but not the neutral
+      - The neutral and protective conductors
+      - text: All line and neutral conductors
+        correct: true
+      - All line and protective conductors
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at devices for isolation.
+    explanation: An isolating device must disconnect **all live conductors**, which means the line and neutral conductors.
+    reference: BS 7671 Reg 740.537.2.2
+    find:
+      keys: [device for isolation, fairground]
+      why: Section 740 says what an isolating device must disconnect at these sites.
+      not_here: "537"
+      not_here_why: Section 537 covers isolating devices generally, not the fairground requirement.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-41123c3e
+    question: A generator supplies a fairground TN system. To what must the neutral of its star-point be connected?
+    answers:
+      - text: The exposed-conductive-parts of the generator
+        correct: true
+      - The extraneous-conductive-parts of the site
+      - The earthing terminal of a PME supply
+      - The metal frame of the nearest ride
+    hint: Look in Part 7, under fairgrounds, amusement parks and circuses, at generators.
+    explanation: Except in an IT system, the star-point neutral is connected to **the generator's exposed-conductive-parts**.
+    reference: BS 7671 Reg 740.551.8
+    find:
+      keys: [generator, star-point, fairground]
+      why: Section 740 has its own requirements for generators at these sites.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets generally, not the fairground star-point connection.
+      index: Fairgrounds, amusement parks and circuses, temporary installations for structures, etc, generators
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a94103d6
     question: Which of these falls outside the scope of the special rules for electric surface heating?
     answers:
