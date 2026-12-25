@@ -401,11 +401,11 @@ questions:
   - id: q-79e91372
     question: A protective measure cannot meet one of its conditions. What must be applied so the safety level is the same?
     answers:
-      - text: Supplementary provisions
-        correct: true
       - A second, different protective measure instead
       - A longer disconnection time
       - A 30 mA RCD in every case
+      - text: Supplementary provisions
+        correct: true
     hint: Look at the general requirements for protective measures in Chapter 41.
     explanation: Where a condition cannot be met, **supplementary provisions** are added so that together the protective provisions give the same degree of safety. FELV in Regulation 411.7 is the example.
     reference: BS 7671 Reg 410.3.7
@@ -521,11 +521,11 @@ questions:
   - id: q-6fcc3359
     question: For automatic disconnection, a protective device must be suitable for isolating at least which conductor?
     answers:
-      - text: The line conductor
-        correct: true
       - The neutral conductor
       - The line and neutral conductors
       - The protective conductor
+      - text: The line conductor
+        correct: true
     hint: Look at the automatic disconnection requirements in Section 411.
     explanation: The device must interrupt the supply to the **line conductor** on a fault of negligible impedance, and must be suitable for isolating at least that conductor.
     reference: BS 7671 Reg 411.3.2.1
@@ -620,11 +620,11 @@ questions:
   - id: q-f71419ab
     question: In a TN supply, what is earthed if neither a neutral point nor a midpoint is available?
     answers:
-      - text: A line conductor
-        correct: true
       - The transformer enclosure
       - The main earthing terminal
       - An extraneous-conductive-part
+      - text: A line conductor
+        correct: true
     hint: Look at the TN system earthing rules in Section 411.
     explanation: The neutral point or midpoint is normally earthed. If neither is available or accessible, **a line conductor** is earthed instead.
     reference: BS 7671 Reg 411.4.2
@@ -680,9 +680,9 @@ questions:
   - id: q-7933f4b2
     question: Which TN system must never have an RCD providing fault protection?
     answers:
+      - TN-S
       - text: TN-C
         correct: true
-      - TN-S
       - TN-C-S
       - TN-S with a separate earth electrode
     hint: Look at the protective devices permitted for fault protection in TN systems.
@@ -720,11 +720,11 @@ questions:
   - id: q-64d47520
     question: What is the maximum Zs for a 32 A Type C circuit-breaker to BS EN 60898 at 230 V?
     answers:
-      - text: 0.68 Ω
-        correct: true
       - 0.87 Ω
       - 1.37 Ω
       - 0.34 Ω
+      - text: 0.68 Ω
+        correct: true
     hint: Look at the circuit-breaker table that goes with Reg 411.4.202, and read the Type C part.
     explanation: The Type C part of Table 41.3 gives **0.68 Ω** for 32 A. 0.87 Ω is the 25 A Type C value, 1.37 Ω is the Type B value for 32 A, and 0.34 Ω is the Type D value for 32 A at 0.4 s.
     reference: BS 7671 Reg 411.4.202
@@ -740,10 +740,10 @@ questions:
   - id: q-85dfc1c5
     question: What is the maximum Zs for a 32 A BS 88-2 gG fuse giving a 5 s disconnection time at 230 V?
     answers:
-      - text: 1.7 Ω
-        correct: true
       - 0.99 Ω
       - 2.2 Ω
+      - text: 1.7 Ω
+        correct: true
       - 1.3 Ω
     hint: Look at the fuse table for 5 s that goes with Reg 411.4.203, not the 0.4 s one.
     explanation: Table 41.4 gives **1.7 Ω** for a 32 A BS 88-2 fuse. 0.99 Ω is the lower 0.4 s value from Table 41.2, 2.2 Ω is the 25 A fuse, and 1.3 Ω is the 40 A fuse.
@@ -760,11 +760,11 @@ questions:
   - id: q-079313d3
     question: Where an RCD is used to meet the disconnection requirements, which Chapter covers the overload and fault current protection that an overcurrent device must also give?
     answers:
-      - text: Chapter 43
-        correct: true
       - Chapter 41
       - Chapter 42
       - Chapter 53
+      - text: Chapter 43
+        correct: true
     hint: Look at the regulation that allows Table 41.5 to be used for non-delayed RCDs.
     explanation: Where Table 41.5 values are used for an RCD, an overcurrent protective device must still protect against overload and fault current as set out in **Chapter 43**.
     reference: BS 7671 Reg 411.4.204
@@ -779,9 +779,9 @@ questions:
   - id: q-9917f736
     question: In an IT system with no neutral point or midpoint, which conductor can be earthed via a high impedance?
     answers:
+      - The protective conductor
       - text: A line conductor
         correct: true
-      - The protective conductor
       - The main bonding conductor
       - An exposed-conductive-part
     hint: Look at the start of the IT system rules in Section 411.
@@ -799,10 +799,10 @@ questions:
   - id: q-dec9fdbd
     question: In an AC IT system, what is the limit for RA x Id, which limits the touch voltage?
     answers:
-      - text: 50 V
-        correct: true
       - 25 V
       - 120 V
+      - text: 50 V
+        correct: true
       - 230 V
     hint: Look at the earthing of exposed-conductive-parts in the IT system rules.
     explanation: RA x Id must not exceed **50 V** in AC IT systems, where RA is the earth electrode plus protective conductor resistance and Id is the first-fault current.
@@ -819,9 +819,9 @@ questions:
   - id: q-266f4079
     question: Which of these may be used as a monitoring or protective device in an IT system?
     answers:
+      - An arc fault detection device
       - text: A residual current monitoring device
         correct: true
-      - An arc fault detection device
       - A surge protective device
       - An under-voltage release
     hint: Look at the list of devices given in the IT system rules.
@@ -839,11 +839,11 @@ questions:
   - id: q-b433acb5
     question: Which device may indicate a first fault in an IT system designed not to disconnect?
     answers:
-      - text: An insulation monitoring device
-        correct: true
       - An overcurrent protective device
       - A residual current device
       - A surge protective device
+      - text: An insulation monitoring device
+        correct: true
     hint: Look at how a first fault must be signalled in the IT system rules.
     explanation: A first fault is indicated by an **insulation monitoring device** (which may be combined with fault location) or by a residual current monitor. An RCD or overcurrent device would disconnect rather than indicate.
     reference: BS 7671 Reg 411.6.4
@@ -879,10 +879,10 @@ questions:
   - id: q-71ad4508
     question: What are the nominal voltage limits of a circuit for which FELV may be used?
     answers:
-      - text: 50 V AC or 120 V DC
-        correct: true
       - 25 V AC or 60 V DC
       - 50 V AC or 60 V DC
+      - text: 50 V AC or 120 V DC
+        correct: true
       - 110 V AC or 120 V DC
     hint: Look at the general rule for FELV at the start of the FELV regulations.
     explanation: FELV applies where the nominal voltage does not exceed **50 V AC or 120 V DC** but not all the SELV or PELV requirements are met. 110 V is the limit for reduced low voltage, which is a different system.
@@ -899,9 +899,9 @@ questions:
   - id: q-a11823f2
     question: Basic insulation providing basic protection in an FELV system must suit which voltage?
     answers:
+      - The nominal voltage of the FELV circuit
       - text: The nominal voltage of the source's primary circuit
         correct: true
-      - The nominal voltage of the FELV circuit
       - The maximum voltage of a reduced low voltage system
       - The open-circuit voltage of the source
     hint: Look at the basic protection requirements for FELV.
@@ -959,10 +959,10 @@ questions:
   - id: q-8d802dae
     question: Which requirement applies to plugs and socket-outlets of an FELV system?
     answers:
-      - text: A protective conductor contact, not interchangeable with other systems on the premises
-        correct: true
       - No protective conductor contact, not interchangeable with other systems on the premises
       - A protective conductor contact, interchangeable with SELV systems on the premises
+      - text: A protective conductor contact, not interchangeable with other systems on the premises
+        correct: true
       - No protective conductor contact, interchangeable with SELV systems on the premises
     hint: Look at the plugs and socket-outlets requirement for FELV.
     explanation: FELV plugs and socket-outlets need **a protective conductor contact** and must not fit those of any other system used in the same premises.
@@ -979,11 +979,11 @@ questions:
   - id: q-3e0a18fe
     question: When may a reduced low voltage system be used?
     answers:
-      - text: When extra-low voltage is impracticable and SELV or PELV is not required
-        correct: true
       - When SELV or PELV is required but costs more
       - When an RCD cannot be fitted to the circuit
       - When the supply is from a generator
+      - text: When extra-low voltage is impracticable and SELV or PELV is not required
+        correct: true
     hint: Look at the general rule that opens the reduced low voltage regulations.
     explanation: Reduced low voltage is for cases where, for functional reasons, **extra-low voltage is impracticable** and SELV or PELV is not required.
     reference: BS 7671 Reg 411.8.1.1
@@ -999,11 +999,11 @@ questions:
   - id: q-435cc319
     question: What is the maximum nominal voltage between lines of a reduced low voltage circuit?
     answers:
-      - text: 110 V AC rms
-        correct: true
       - 63.5 V AC rms
       - 55 V AC rms
       - 50 V AC rms
+      - text: 110 V AC rms
+        correct: true
     hint: Look at the voltage limit in the reduced low voltage regulations.
     explanation: The limit is **110 V AC rms between lines**. 63.5 V and 55 V are the three-phase and single-phase values to an earthed neutral or midpoint, and 50 V is the AC limit for FELV.
     reference: BS 7671 Reg 411.8.1.2
@@ -1019,10 +1019,10 @@ questions:
   - id: q-02413fc3
     question: Besides basic insulation, what may provide basic protection in a reduced low voltage system?
     answers:
-      - text: Barriers or enclosures
-        correct: true
       - Obstacles
       - Placing out of reach
+      - text: Barriers or enclosures
+        correct: true
       - Supplementary insulation
     hint: Look at the basic protection requirements for reduced low voltage.
     explanation: Basic protection is by basic insulation for the maximum voltage of the system, or by **barriers or enclosures** to Reg 416.2. The other measures are not offered here.
@@ -1039,9 +1039,9 @@ questions:
   - id: q-cf72c93a
     question: What is the maximum Zs for a 20 A Type B circuit-breaker in a single-phase reduced low voltage system at 55 V?
     answers:
+      - 0.60 Ω
       - text: 0.52 Ω
         correct: true
-      - 0.60 Ω
       - 0.26 Ω
       - 0.67 Ω
     hint: Look at the table of Zs values for reduced low voltage, and read the 55 V column for Type B.
@@ -1059,11 +1059,11 @@ questions:
   - id: q-e61ec4d8
     question: Which of these may supply a reduced low voltage circuit?
     answers:
-      - text: A double-wound isolating transformer
-        correct: true
       - An autotransformer
       - A potentiometer
       - A semiconductor device
+      - text: A double-wound isolating transformer
+        correct: true
     hint: Look at the list of sources for reduced low voltage.
     explanation: The permitted sources are a **double-wound isolating transformer**, a motor-generator set with equivalent isolation, or a source independent of other supplies. Devices giving no separation are not on the list.
     reference: BS 7671 Reg 411.8.4.1
@@ -1099,9 +1099,9 @@ questions:
   - id: q-cdde64c5
     question: Which contact must every plug and socket-outlet of a reduced low voltage system have?
     answers:
+      - A neutral contact
       - text: A protective conductor contact
         correct: true
-      - A neutral contact
       - A shuttered contact
       - A bonding contact
     hint: Look at the circuit requirements for reduced low voltage.
@@ -1119,9 +1119,9 @@ questions:
   - id: q-d63029a8
     question: Which type of insulation alone provides both basic and fault protection between live parts and accessible parts?
     answers:
+      - Basic insulation
       - text: Reinforced insulation
         correct: true
-      - Basic insulation
       - Supplementary insulation
       - Functional insulation
     hint: Look at how the double or reinforced insulation measure is defined.
@@ -1139,10 +1139,10 @@ questions:
   - id: q-d62eb8e4
     question: What must be verified before double insulation is used as the sole protective measure for a circuit?
     answers:
-      - text: Supervision stops changes that would weaken it
-        correct: true
       - A main protective bonding conductor is installed
       - An RCD of 30 mA protects every circuit
+      - text: Supervision stops changes that would weaken it
+        correct: true
       - The earth fault loop impedance is within limits
     hint: Look at the conditions for using double or reinforced insulation on its own.
     explanation: As a sole measure it depends on **effective measures such as supervision** so nothing can be changed to reduce its effect. The other options are not conditions of this measure.
@@ -1199,11 +1199,11 @@ questions:
   - id: q-8657c1f4
     question: Which insulation is applied during erection to equipment that has uninsulated live parts, where its construction prevents double insulation?
     answers:
-      - text: Reinforced insulation
-        correct: true
       - Supplementary insulation
       - Basic insulation
       - Functional insulation
+      - text: Reinforced insulation
+        correct: true
     hint: Look at Regulation 412.2.1.3, next to the rule for equipment with basic insulation.
     explanation: Uninsulated live parts need **reinforced insulation** applied on site, and this is accepted only where the construction rules out double insulation. Supplementary insulation is for equipment that already has basic insulation (Reg 412.2.1.2).
     reference: BS 7671 Reg 412.2.1.3
@@ -1219,11 +1219,11 @@ questions:
   - id: q-d7d5d75d
     question: What is the lowest degree of protection an insulating enclosure must give to parts that are insulated from live parts by basic insulation alone?
     answers:
-      - text: IP2X
-        correct: true
       - IP1X
       - IP3X
       - IP4X
+      - text: IP2X
+        correct: true
     hint: Look at the first regulation on insulating enclosures in the double or reinforced insulation measure.
     explanation: The enclosure must give at least **IPXXB or IP2X**, so IP2X is the lowest acceptable degree. IP1X is below that minimum, while IP3X and IP4X are higher degrees and not the lowest.
     reference: BS 7671 Reg 412.2.2.1
@@ -1239,10 +1239,10 @@ questions:
   - id: q-2d458028
     question: Which of these must not pass through the wall of an insulating enclosure?
     answers:
-      - text: Conductive parts likely to carry a potential
-        correct: true
       - Operating handles of built-in equipment
       - Mechanical joints needed by the equipment
+      - text: Conductive parts likely to carry a potential
+        correct: true
       - Protective conductors serving other equipment
     hint: Look at the requirements for the insulating enclosure in Regulation 412.2.2.
     explanation: No **conductive part that could carry a potential** to the outside may cross the enclosure. Mechanical joints such as operating handles may cross it if arranged so that shock protection is not impaired, and the enclosure must not use removable insulating fixings that could be swapped for metal ones.
@@ -1259,10 +1259,10 @@ questions:
   - id: q-8defb321
     question: A lid on an insulating enclosure opens without a tool or key. How must the insulating barrier behind it be removable?
     answers:
-      - text: Only with a tool or key
-        correct: true
       - By hand, using a deliberate action
       - Only with the supply isolated
+      - text: Only with a tool or key
+        correct: true
       - By hand, once the lid is open
     hint: Look at the regulation on lids and doors in the insulating enclosure requirements.
     explanation: Conductive parts reachable when the lid is open must sit behind a barrier giving at least IPXXB or IP2X, and that barrier is **removable only with a tool or key**. Isolating the supply does not change this.
@@ -1279,9 +1279,9 @@ questions:
   - id: q-1dde3c20
     question: How must the terminals be marked for a protective conductor that runs through an insulating enclosure to serve other equipment?
     answers:
+      - E
       - text: PE
         correct: true
-      - E
       - PEN
       - "N"
     hint: Look at the regulation on protective conductors inside an insulating enclosure.
@@ -1319,11 +1319,11 @@ questions:
   - id: q-1ee95d2a
     question: When installing double-insulated equipment, what must fixing and connecting the conductors not do?
     answers:
-      - text: Impair the protection the equipment provides
-        correct: true
       - Reduce the clearance to other circuits
       - Disturb the marking on the equipment
       - Change the rated voltage of the circuit
+      - text: Impair the protection the equipment provides
+        correct: true
     hint: Look at the installation requirements that follow the insulating enclosure rules in 412.2.
     explanation: Installation work must leave the protection built into the equipment as its specification intends, so fixing and connecting **must not impair it**.
     reference: BS 7671 Reg 412.2.3.1
@@ -1338,9 +1338,9 @@ questions:
   - id: q-82518d11
     question: Which conductor must be run to and terminated at every point and accessory on a circuit supplying Class II equipment?
     answers:
+      - A main protective bonding conductor
       - text: A circuit protective conductor
         correct: true
-      - A main protective bonding conductor
       - A supplementary bonding conductor
       - A functional earthing conductor
     hint: Look at the installation requirements in 412.2.3, and the exception it refers to.
@@ -1358,10 +1358,10 @@ questions:
   - id: q-73bc3cab
     question: What is the lowest rated voltage a cable can have for its wiring system to meet the double or reinforced insulation requirement, if it is also not below the system nominal voltage?
     answers:
-      - text: 300/500 V
-        correct: true
       - 450/750 V
       - 600/1000 V
+      - text: 300/500 V
+        correct: true
       - 150/250 V
     hint: Look at the regulation on wiring systems at the end of Regulation 412.2.
     explanation: The cable's rated voltage must be at least the system's nominal voltage and at least **300/500 V**. The cable also needs mechanical protection of the basic insulation, from its non-metallic sheath or from non-metallic trunking, ducting or conduit.
@@ -1398,9 +1398,9 @@ questions:
   - id: q-3d9a5813
     question: Apart from the permitted exception, how many items of current-using equipment may be fed by a single unearthed source with simple separation?
     answers:
+      - Two
       - text: One
         correct: true
-      - Two
       - Three
       - Four
     hint: Look at the general limit set in Regulation 413.1.2.
@@ -1418,11 +1418,11 @@ questions:
   - id: q-a3306a41
     question: Which protective measure can give basic protection for equipment in electrical separation, instead of the provisions in Section 416?
     answers:
-      - text: Double or reinforced insulation
-        correct: true
       - Automatic disconnection of supply
       - Extra-low voltage by SELV
       - Obstacles and placing out of reach
+      - text: Double or reinforced insulation
+        correct: true
     hint: Look at the requirements for basic protection under electrical separation, Regulation 413.2.
     explanation: Each item needs basic protection under Section 416, or else comes under the measures of Section 412, which is **double or reinforced insulation**.
     reference: BS 7671 Reg 413.2
@@ -1438,11 +1438,11 @@ questions:
   - id: q-610beef9
     question: What is the highest voltage a separated circuit may have?
     answers:
-      - text: 500 V
-        correct: true
       - 50 V
       - 230 V
       - 400 V
+      - text: 500 V
+        correct: true
     hint: Look at the requirements for the source of a separated circuit.
     explanation: The source must give simple separation as a minimum, and the circuit voltage can go no higher than **500 V**. The lower figures are common voltages but are not the limit.
     reference: BS 7671 Reg 413.3.2
@@ -1478,10 +1478,10 @@ questions:
   - id: q-734eb505
     question: What is required of flexible cables in a separated circuit where they are liable to mechanical damage?
     answers:
-      - text: They are visible along their whole length
-        correct: true
       - They are enclosed in metallic conduit
       - They are protected by a 30 mA RCD
+      - text: They are visible along their whole length
+        correct: true
       - They are buried in the wall
     hint: Look at the requirements for separated circuits in 413.3.
     explanation: Where damage is possible the flexible cable must be **visible throughout** the exposed length, so a fault in it can be noticed.
@@ -1498,10 +1498,10 @@ questions:
   - id: q-4a1cb66d
     question: Separated and other circuits share one wiring system. The rated voltage of the cables must be not less than which voltage?
     answers:
-      - text: The highest nominal voltage of the circuits
-        correct: true
       - The nominal voltage of the separated circuit
       - The voltage of the source supplying the installation
+      - text: The highest nominal voltage of the circuits
+        correct: true
       - The limit of 500 V for separated circuits
     hint: Look at the wiring system rules for separated circuits.
     explanation: Where circuits share a system, the cable's rated voltage must reach the **highest nominal voltage** present, and each circuit needs overcurrent protection. Separate wiring systems are the recommended arrangement.
@@ -1537,11 +1537,11 @@ questions:
   - id: q-305e1994
     question: What is the upper voltage limit of SELV and PELV systems for DC?
     answers:
-      - text: 120 V DC
-        correct: true
       - 50 V DC
       - 60 V DC
       - 110 V DC
+      - text: 120 V DC
+        correct: true
     hint: Look at the requirements for protection by extra-low voltage, in Regulation 414.1.1.
     explanation: Both systems stay within Band I, whose top figure for DC is **120 V**. The 50 V figure is the limit for AC, not DC.
     reference: BS 7671 Reg 414.1.1
@@ -1557,9 +1557,9 @@ questions:
   - id: q-fb4cf566
     question: In certain cases Part 7 sets the extra-low voltage lower than which AC value?
     answers:
+      - 25 V AC
       - text: 50 V AC
         correct: true
-      - 25 V AC
       - 12 V AC
       - 75 V AC
     hint: Look at the note under Regulation 414.1.2.
@@ -1577,9 +1577,9 @@ questions:
   - id: q-45f3569f
     question: What is the highest charging voltage allowed for a DC system with batteries, according to the notes?
     answers:
+      - 120 V DC
       - text: 150 V DC
         correct: true
-      - 120 V DC
       - 75 V DC
       - 60 V DC
     hint: Look at the third note under Regulation 414.2.
@@ -1597,10 +1597,10 @@ questions:
   - id: q-0fa13417
     question: Which of these may be used as a source for a SELV system?
     answers:
-      - text: A battery
-        correct: true
       - An autotransformer
       - A resistive voltage divider
+      - text: A battery
+        correct: true
       - A rectifier fed directly from the mains
     hint: Look at the list of sources in Regulation 414.3.
     explanation: Sources must be independent of a higher voltage circuit. A **battery** (an electrochemical source) qualifies, as does a safety isolating transformer. An autotransformer, a divider or a rectifier fed directly from the mains gives no such separation.
@@ -1617,9 +1617,9 @@ questions:
   - id: q-251ab584
     question: What is required between the live parts of a SELV circuit and Earth?
     answers:
+      - A link to the main earthing terminal
       - text: Basic insulation
         correct: true
-      - A link to the main earthing terminal
       - An earthed metallic screen
       - A residual current device
     hint: Look at the requirements for SELV and PELV circuits in Regulation 414.4.1.
@@ -1657,11 +1657,11 @@ questions:
   - id: q-fd1aaed3
     question: Which of these applies to a socket-outlet in a SELV or PELV system?
     answers:
-      - text: Its plug fits no socket-outlet of any other system in the premises
-        correct: true
       - Its plug also fits the socket-outlets of other systems in the premises
       - Its plug must have a protective conductor pin in a SELV system
       - Its plug must be fitted with a fuse
+      - text: Its plug fits no socket-outlet of any other system in the premises
+        correct: true
     hint: Look at the rule on plugs and socket-outlets in Regulation 414.4.3.
     explanation: The plug must not be dimensionally compatible with plugs of any other system in the same premises, which stops it being used in the wrong system. In a SELV system the plug and socket-outlet also have **no protective conductor contact**.
     reference: BS 7671 Reg 414.4.3
@@ -1697,11 +1697,11 @@ questions:
   - id: q-8e9114d9
     question: Up to which AC voltage do SELV circuits in ordinary dry surroundings usually need no basic protection?
     answers:
-      - text: 25 V AC
-        correct: true
       - 12 V AC
       - 50 V AC
       - 60 V AC
+      - text: 25 V AC
+        correct: true
     hint: Look at the list of exceptions in Regulation 414.4.5.
     explanation: A SELV circuit up to **25 V AC** (or 60 V DC) in ordinary dry surroundings usually needs no basic protection. The 12 V AC figure applies to the other cases, and 50 V AC is the Band I limit.
     reference: BS 7671 Reg 414.4.5
@@ -1717,10 +1717,10 @@ questions:
   - id: q-eafbcdd8
     question: What is the highest rated residual operating current of an RCD recognised as additional protection in AC systems?
     answers:
-      - text: 30 mA
-        correct: true
       - 10 mA
       - 100 mA
+      - text: 30 mA
+        correct: true
       - 300 mA
     hint: Look at Section 415, which deals with additional protection.
     explanation: An RCD with a rated residual operating current not above **30 mA** is recognised as additional protection against failure of basic or fault protection, or user carelessness. 100 mA and 300 mA are too high for this purpose.
@@ -1757,10 +1757,10 @@ questions:
   - id: q-bf0f8be0
     question: Supplementary protective equipotential bonding is considered an addition to which kind of protection?
     answers:
-      - text: Fault protection
-        correct: true
       - Basic protection
       - Overcurrent protection
+      - text: Fault protection
+        correct: true
       - Protection against thermal effects
     hint: Look at the notes under the supplementary bonding heading in Section 415.
     explanation: The first note describes supplementary bonding as an addition to **fault protection**. The second note adds that disconnection may still be needed for other reasons, such as fire or thermal stress.
@@ -1777,9 +1777,9 @@ questions:
   - id: q-6aafde00
     question: Supplementary protective equipotential bonding must be connected to the protective conductors of which equipment?
     answers:
+      - Fixed equipment, excluding socket-outlets
       - text: All equipment, including socket-outlets
         correct: true
-      - Fixed equipment, excluding socket-outlets
       - Class I fixed equipment
       - Equipment supplied through an RCD
     hint: Look at Regulation 415.2.1 on what the bonding must include and connect to.
@@ -1797,9 +1797,9 @@ questions:
   - id: q-e2470e03
     question: Which of these is accepted as basic insulation of live parts?
     answers:
+      - A coat of paint
       - text: A covering that can be removed only by destroying it
         correct: true
-      - A coat of paint
       - Tape that can be unwound with a tool
       - A coat of varnish
     hint: Look at Regulation 416.1 and its note.
@@ -1817,11 +1817,11 @@ questions:
   - id: q-b85fe994
     question: Obstacles and placing out of reach are for installations controlled or supervised by which persons?
     answers:
-      - text: Skilled persons
-        correct: true
       - Skilled or instructed persons
       - Ordinary persons
       - Instructed persons
+      - text: Skilled persons
+        correct: true
     hint: Look at the application of Section 417, then compare it with Section 418.
     explanation: These measures give basic protection only and suit installations controlled or supervised by **skilled persons**. Section 418, by contrast, refers to skilled or instructed persons.
     reference: BS 7671 Reg 417.1
@@ -1837,10 +1837,10 @@ questions:
   - id: q-38ef4c6d
     question: Which kind of contact is an obstacle not intended to prevent?
     answers:
-      - text: Intentional contact by deliberate circumvention
-        correct: true
       - Accidental contact with live parts
       - Accidental bodily approach to live parts
+      - text: Intentional contact by deliberate circumvention
+        correct: true
       - Accidental contact during normal operation of live equipment
     hint: Look at the note under the obstacles heading in Section 417.
     explanation: Obstacles guard against unintentional contact only. A person who **deliberately gets round** the obstacle is not covered by it.
@@ -1877,9 +1877,9 @@ questions:
   - id: q-21437d1a
     question: Which of these applies to removing an obstacle?
     answers:
+      - It needs a key to remove it
       - text: It may be removed without a key or tool but must resist unintentional removal
         correct: true
-      - It needs a key to remove it
       - It needs a tool to remove it
       - It needs no securing because it can be removed freely
     hint: Look at Regulation 417.2.2.
@@ -1917,11 +1917,11 @@ questions:
   - id: q-ff68dd90
     question: Parts that are no further apart than what distance count as simultaneously accessible?
     answers:
-      - text: 2.50 m
-        correct: true
       - 1.25 m
       - 0.75 m
       - 3.00 m
+      - text: 2.50 m
+        correct: true
     hint: Look at the note under Regulation 417.3.1 and at Figure 417.
     explanation: Parts **2.50 m** apart or closer count as simultaneously accessible. The 1.25 m and 0.75 m figures also appear on Figure 417 but are other dimensions of arm's reach.
     reference: BS 7671 Reg 417.3.1
@@ -1937,10 +1937,10 @@ questions:
   - id: q-6698b601
     question: A handrail with less protection than IP2X restricts a position horizontally. From where does arm's reach extend?
     answers:
-      - text: From that obstacle
-        correct: true
       - From the surface the person stands on
       - From the nearest live part
+      - text: From that obstacle
+        correct: true
       - From the centre of the occupied position
     hint: Look at Regulation 417.3.2 and Figure 417.
     explanation: Where an obstacle giving less than IPXXB or IP2X restricts a normally occupied position, arm's reach extends **from that obstacle** rather than from the person.
@@ -1957,11 +1957,11 @@ questions:
   - id: q-72d09e19
     question: How are the arm's reach distances changed in places where large conductive objects are routinely carried?
     answers:
-      - text: They are increased to allow for the objects' size
-        correct: true
       - They are the same as in 417.3.1 and 417.3.2
       - They are reduced to suit the space
       - They are doubled
+      - text: They are increased to allow for the objects' size
+        correct: true
     hint: Look at the last regulation under placing out of reach in Section 417.
     explanation: In such places the distances in 417.3.1 and 417.3.2 must be made **greater**, allowing for how big the objects are. No fixed multiple is given.
     reference: BS 7671 Reg 417.3.3
@@ -1977,10 +1977,10 @@ questions:
   - id: q-b6b36ebc
     question: How is a non-conducting location treated as a protective measure?
     answers:
-      - text: It is not recognised for general application
-        correct: true
       - It is recognised for general application
       - It is recognised wherever an RCD is fitted
+      - text: It is not recognised for general application
+        correct: true
       - It is recognised in all dry locations
     hint: Look at the first regulation in Section 418.
     explanation: A non-conducting location is **not recognised for general application**. Its aim is to stop a person touching parts at different potentials at the same time after basic insulation fails.
@@ -2017,9 +2017,9 @@ questions:
   - id: q-aaab4497
     question: When may protection by earth-free local equipotential bonding be used?
     answers:
+      - In general use for socket-outlet circuits
       - text: In special circumstances
         correct: true
-      - In general use for socket-outlet circuits
       - In general use in dry locations
       - In general use where a PME supply is available
     hint: Look at the opening regulation of the earth-free local equipotential bonding section in Section 418.
@@ -2037,11 +2037,11 @@ questions:
   - id: q-b86a131f
     question: Equipment in an earth-free equipotential location must meet one of the basic protection provisions in which Section?
     answers:
-      - text: Section 416
-        correct: true
       - Section 411
       - Section 413
       - Section 415
+      - text: Section 416
+        correct: true
     hint: Look at the first numbered regulation under earth-free local equipotential bonding in Section 418.
     explanation: Basic protection for the equipment is dealt with in **Section 416**. The other sections cover fault protection or other measures.
     reference: BS 7671 Reg 418.2.1
@@ -2057,9 +2057,9 @@ questions:
   - id: q-808b5240
     question: In an earth-free equipotential location, what must the protective bonding conductors interconnect?
     answers:
+      - Every exposed-conductive-part in the building
       - text: Every exposed-conductive-part and extraneous-conductive-part that can be touched simultaneously
         correct: true
-      - Every exposed-conductive-part in the building
       - The main earthing terminal and each extraneous-conductive-part
       - Each live conductor and the circuit protective conductor
     hint: Look at Regulation 418.2.2.
@@ -2097,10 +2097,10 @@ questions:
   - id: q-29c22747
     question: What must precautions at the entrance to an earth-free equipotential location protect persons from?
     answers:
-      - text: A dangerous potential difference
-        correct: true
       - An overvoltage from the supply
       - A dangerous leakage current to Earth
+      - text: A dangerous potential difference
+        correct: true
       - An excessive voltage drop
     hint: Look at Regulation 418.2.4, which mentions the floor.
     explanation: A person stepping in could meet a **dangerous potential difference**, for example a conductive floor that is isolated from Earth but joined to the bonding conductors.
@@ -2137,11 +2137,11 @@ questions:
   - id: q-32049f9a
     question: When is a warning notice required at the access points of a location using electrical separation?
     answers:
-      - text: When two or more items of equipment are supplied from one source
-        correct: true
       - When one item of equipment is supplied from its own source
       - When the separated circuit has a socket-outlet
       - When the source is a safety isolating transformer
+      - text: When two or more items of equipment are supplied from one source
+        correct: true
     hint: Look at the opening regulation of the electrical separation section in Section 418.
     explanation: The notice is needed where the measure feeds **more than one item** of equipment from a single source.
     reference: BS 7671 Reg 418.3
@@ -2157,9 +2157,9 @@ questions:
   - id: q-48e84a91
     question: Equipment in a separated circuit supplying more than one item must meet one of the basic protection provisions in which Section?
     answers:
+      - Section 413
       - text: Section 416
         correct: true
-      - Section 413
       - Section 414
       - Section 415
     hint: Look at the first numbered regulation under electrical separation for more than one item in Section 418.
@@ -2177,11 +2177,11 @@ questions:
   - id: q-d482a484
     question: Electrical separation for more than one item of equipment must meet Section 413 except which regulation?
     answers:
-      - text: Regulation 413.1.2
-        correct: true
       - Regulation 413.1.1
       - Regulation 413.1.3
       - Regulation 413.2
+      - text: Regulation 413.1.2
+        correct: true
     hint: Look at Regulation 418.3.2, which also lists the 418.3 requirements that apply.
     explanation: Everything in Section 413 applies **except 413.1.2**, and 418.3.3 to 418.3.8 are added.
     reference: BS 7671 Reg 418.3.2
@@ -2197,10 +2197,10 @@ questions:
   - id: q-e240cb7c
     question: What must precautions for a separated circuit protect it from?
     answers:
-      - text: Damage and insulation failure
-        correct: true
       - Overvoltage and undervoltage
       - Moisture and corrosion
+      - text: Damage and insulation failure
+        correct: true
       - Fire and explosion
     hint: Look at Regulation 418.3.3.
     explanation: The separated circuit has to be protected against **damage and insulation failure**, since its protection depends on staying isolated.
@@ -2217,10 +2217,10 @@ questions:
   - id: q-03e47027
     question: How must the exposed-conductive-parts of a separated circuit be connected together?
     answers:
-      - text: By insulated, non-earthed protective bonding conductors
-        correct: true
       - By bonding conductors joined to the main earthing terminal
       - By the protective conductor of the supplying circuit
+      - text: By insulated, non-earthed protective bonding conductors
+        correct: true
       - By bare bonding conductors joined to extraneous-conductive-parts
     hint: Look at Regulation 418.3.4 and its note.
     explanation: The bonding conductors are **insulated and not earthed**, and they must not link to the protective conductor or exposed parts of other circuits, or to extraneous-conductive-parts.
@@ -2257,9 +2257,9 @@ questions:
   - id: q-f616c518
     question: In a separated circuit, which flexible cable need not include a protective conductor for bonding?
     answers:
+      - One supplying equipment fitted with a protective conductor contact
       - text: One supplying equipment with double or reinforced insulation
         correct: true
-      - One supplying equipment fitted with a protective conductor contact
       - One supplying portable equipment
       - One connected to a socket-outlet
     hint: Look at Regulation 418.3.6 for the exception.
@@ -2277,9 +2277,9 @@ questions:
   - id: q-7c3a019b
     question: In a separated circuit, two faults affect exposed-conductive-parts fed by conductors of different polarity. Disconnection must meet the times in which table?
     answers:
+      - Table 41.2
       - text: Table 41.1
         correct: true
-      - Table 41.2
       - Table 41.3
       - Table 54.7
     hint: Look at Regulation 418.3.7 for the table it names.
@@ -2297,11 +2297,11 @@ questions:
   - id: q-b6c76343
     question: What is the maximum product of nominal voltage and wiring length for a separated circuit supplying more than one item?
     answers:
-      - text: 100 000 Vm
-        correct: true
       - 50 000 Vm
       - 10 000 Vm
       - 500 000 Vm
+      - text: 100 000 Vm
+        correct: true
     hint: Look at Regulation 418.3.8.
     explanation: The voltage in volts multiplied by the length in metres must not exceed **100 000 Vm**. The wiring length itself also has a separate limit of 500 m, which is not the product limit.
     reference: BS 7671 Reg 418.3.8
@@ -2317,10 +2317,10 @@ questions:
   - id: q-43c1c47b
     question: Regulations 419.2 and 419.3 apply where automatic disconnection is not feasible because of which circumstance?
     answers:
-      - text: Electronic equipment whose short-circuit current is restricted is installed
-        correct: true
       - The supply is a PME system
       - The earth electrode resistance is high
+      - text: Electronic equipment whose short-circuit current is restricted is installed
+        correct: true
       - The circuit is a lighting final circuit
     hint: Look at Regulation 419.1, which gives two circumstances.
     explanation: One of the two circumstances is electronic equipment whose **short-circuit current is limited**. The other is where a protective device cannot achieve the required disconnection times.
@@ -2374,11 +2374,11 @@ questions:
   - id: q-2ecabcab
     question: Which of these is covered by another chapter rather than by Chapter 42?
     answers:
-      - text: Protection against overcurrent
-        correct: true
       - Flames and smoke spreading between fire compartments
       - Heat radiated by electrical equipment
       - Safety services cut off by equipment failure
+      - text: Protection against overcurrent
+        correct: true
     hint: Look at the notes to the scope of Chapter 42.
     explanation: Chapter 42 deals with heat, ignition, flame and smoke spread, and loss of safety services. A note in the scope sends overcurrent protection to **Chapter 43**, so it is not dealt with here.
     reference: BS 7671 Reg 420.1
@@ -2393,9 +2393,9 @@ questions:
   - id: q-1d2581d4
     question: Which of these must be taken into account as well as the requirements of BS 7671 when protecting against heat and fire?
     answers:
+      - The insurer's recommendations
       - text: The manufacturer's instructions
         correct: true
-      - The insurer's recommendations
       - The previous inspection report
       - The client's preferred layout
     hint: Look at the start of Section 421.
@@ -2413,11 +2413,11 @@ questions:
   - id: q-090f6202
     question: Fixed equipment may reach a surface temperature that endangers nearby materials. Which of these is an accepted installation method?
     answers:
-      - text: Mounting it on a support of low thermal conductance
-        correct: true
       - Mounting it on a support of high thermal conductance
       - Fixing it directly against the nearby material
       - Screening it with material of high thermal conductance
+      - text: Mounting it on a support of low thermal conductance
+        correct: true
     hint: Look at the list of installation methods in Regulation 421.1.2.
     explanation: A support or screen of **low thermal conductance** limits how much heat reaches adjacent material. Equipment may also be placed at a safe distance with room for heat to disperse. Placing it against the material, or using high-conductance material, passes the heat on.
     reference: BS 7671 Reg 421.1.2
@@ -2433,10 +2433,10 @@ questions:
   - id: q-18f6590b
     question: Which of these is one way to deal with fixed equipment that gives off arcs or sparks in normal service?
     answers:
-      - text: Totally enclosing it in arc-resistant material
-        correct: true
       - Fitting a temperature cut-out with manual reset
       - Placing it over a retention pit
+      - text: Totally enclosing it in arc-resistant material
+        correct: true
       - Mounting it on a support of low thermal conductance
     hint: Look at the options listed in Regulation 421.1.3.
     explanation: Totally enclosing the equipment in **arc-resistant material** is one of the listed options, as is screening or spacing it, or complying with its own standard. The other answers belong to neighbouring regulations dealing with other hazards.
@@ -2453,10 +2453,10 @@ questions:
   - id: q-82dbd2d3
     question: What must be done with fixed equipment that concentrates and focuses heat?
     answers:
-      - text: Keep it well away from fixed objects and building elements
-        correct: true
       - Fit it with a temperature cut-out with manual reset
       - Enclose it in a cabinet of non-combustible material
+      - text: Keep it well away from fixed objects and building elements
+        correct: true
       - Mount it over a retention pit
     hint: Look at Regulation 421.1.4.
     explanation: Heat that is focused can bring a dangerous temperature to what it falls on, so the equipment must be placed a **safe distance** from fixed objects and parts of the building in normal conditions.
@@ -2493,9 +2493,9 @@ questions:
   - id: q-a6a57bdf
     question: Where no product standard exists, what must the materials of an equipment enclosure withstand?
     answers:
+      - The highest temperature the equipment is likely to produce in a fault
       - text: The highest temperature the equipment is likely to produce in normal use
         correct: true
-      - The highest temperature the equipment is likely to produce in a fault
       - The highest ambient temperature of the location
       - The temperature rating of the connected cables
     hint: Look at the second paragraph of Regulation 421.1.6.
@@ -2513,11 +2513,11 @@ questions:
   - id: q-24777a2c
     question: What minimum light transmittance is given for cables needing improved fire performance, where Regulations 422.2 to 422.6 do not cover them?
     answers:
-      - text: 60 %
-        correct: true
       - 40 %
       - 50 %
       - 80 %
+      - text: 60 %
+        correct: true
     hint: Look at the last paragraph of Regulation 422.1.
     explanation: Such cables are tested to BS EN 61034-2 and must reach at least **60 %** light transmittance, as well as limiting flame propagation.
     reference: BS 7671 Reg 422.1
@@ -2533,10 +2533,10 @@ questions:
   - id: q-1472ee59
     question: Which wiring systems are excused from the rule restricting equipment to that needed for the use of a location with a fire risk?
     answers:
-      - text: Those meeting Regulation 422.3.5
-        correct: true
       - Those meeting Regulation 422.3.4
       - Those meeting Regulation 422.2.1
+      - text: Those meeting Regulation 422.3.5
+        correct: true
       - Those meeting Regulation 421.1.6
     hint: Look at the opening words of Regulation 422.1.1.
     explanation: The exception is for wiring systems that meet **Regulation 422.3.5**, which covers wiring that passes through the location without supplying it. Regulation 422.3.4 is a different requirement for cables in such locations.
@@ -2593,9 +2593,9 @@ questions:
   - id: q-40d65ec7
     question: Which of these may be installed in a protected escape route?
     answers:
+      - A socket-outlet for a vending machine
       - text: A socket-outlet for cleaning equipment
         correct: true
-      - A socket-outlet for a vending machine
       - A cable for a general power circuit
       - A cable supplying a fixed heater
     hint: Look at the list of permitted items in Regulation 422.2.
@@ -2613,9 +2613,9 @@ questions:
   - id: q-6d7413ca
     question: Where no regulation or standard sets a time, what resistance to fire rating must cables supplying safety circuits in protected escape routes have?
     answers:
+      - 30 minutes
       - text: 1 hour
         correct: true
-      - 30 minutes
       - 2 hours
       - 3 hours
     hint: Look at the last paragraph of Regulation 422.2.1.
@@ -2633,11 +2633,11 @@ questions:
   - id: q-b727892d
     question: Which of these is exempt from the rules on access and enclosure for switchgear in an escape route?
     answers:
-      - text: A fire alarm call point
-        correct: true
       - A consumer unit
       - A motor starter
       - A distribution board
+      - text: A fire alarm call point
+        correct: true
     hint: Look at the paragraph after Regulation 422.2.2.
     explanation: Items installed to help people leave, such as a **fire alarm call point**, are exempt. Other switchgear in an escape route must be limited to authorised persons and enclosed.
     reference: BS 7671 Reg 422.2.2
@@ -2653,10 +2653,10 @@ questions:
   - id: q-284db052
     question: Which of these is not caught by the ban on equipment containing flammable liquid in protected escape routes?
     answers:
-      - text: A capacitor in a discharge luminaire
-        correct: true
       - An oil-filled transformer
       - A liquid-filled heater
+      - text: A capacitor in a discharge luminaire
+        correct: true
       - A liquid-filled switch unit
     hint: Look at the paragraph after Regulation 422.2.3.
     explanation: The ban does not apply to individual **capacitors built into equipment**, such as in a discharge luminaire or motor starter. Equipment that is itself filled with flammable liquid is not permitted.
@@ -2673,10 +2673,10 @@ questions:
   - id: q-96aea483
     question: Which of these is given as an example of a location with BE2 conditions?
     answers:
-      - text: A barn
-        correct: true
       - A cold store
       - A school classroom
+      - text: A barn
+        correct: true
       - A bathroom
     hint: Look at the notes to Regulation 422.3.
     explanation: A **barn** is listed, because dust and fibres build up there. Others given include woodworking facilities, paper mills and textile factories.
@@ -2712,11 +2712,11 @@ questions:
   - id: q-27c31847
     question: What is the maximum temperature for the enclosure of equipment such as a heater in a BE2 location under fault conditions?
     answers:
-      - text: 115 °C
-        correct: true
       - 90 °C
       - 70 °C
       - 130 °C
+      - text: 115 °C
+        correct: true
     hint: Look at the list of temperatures in Regulation 422.3.2.
     explanation: The limit is **115 °C** under fault conditions. The lower figure, 90 °C, is for normal conditions.
     reference: BS 7671 Reg 422.3.2
@@ -2731,11 +2731,11 @@ questions:
   - id: q-e38f960b
     question: What is the minimum degree of protection for an enclosure of switchgear in a BE2 location where the dust is electrically conductive?
     answers:
-      - text: IP6X
-        correct: true
       - IP4X
       - IP5X
       - IP2X
+      - text: IP6X
+        correct: true
     hint: Look at the second item of Regulation 422.3.3.
     explanation: Conductive dust calls for **IP6X**. IP4X applies generally and IP5X where there is dust that is not conductive.
     reference: BS 7671 Reg 422.3.3
@@ -2751,10 +2751,10 @@ questions:
   - id: q-4d9ed252
     question: Which of these is a situation where the risk of flame propagation along cables can be high?
     answers:
-      - text: Cables installed in long vertical runs
-        correct: true
       - A single cable clipped direct
       - Cables fully embedded in plaster
+      - text: Cables installed in long vertical runs
+        correct: true
       - Cables in a short horizontal run
     hint: Look at the notes to Regulation 422.3.4.
     explanation: A note names **bunched cables and long vertical runs** as cases of high risk. Cables fully embedded in non-combustible material are in fact excused from the basic test.
@@ -2770,9 +2770,9 @@ questions:
   - id: q-586895ec
     question: Which of these must a wiring system passing through a BE2 location without supplying it not have within the location, unless suitably enclosed?
     answers:
+      - A change of direction
       - text: A connection or joint
         correct: true
-      - A change of direction
       - A support or clip
       - A cable of more than one core
     hint: Look at the list in Regulation 422.3.5.
@@ -2829,9 +2829,9 @@ questions:
   - id: q-968f36d4
     question: What is the minimum distance from combustible materials for a 250 W small spotlight, unless the manufacturer recommends otherwise?
     answers:
+      - 0.5 m
       - text: 0.8 m
         correct: true
-      - 0.5 m
       - 1.0 m
       - 0.3 m
     hint: Look at the list of ratings in Regulation 422.4.2.
@@ -2849,9 +2849,9 @@ questions:
   - id: q-084527ac
     question: Equipment such as a distribution board on or in a combustible wall must comply with the relevant standard for which of these?
     answers:
+      - Ingress protection rating
       - text: Enclosure temperature rise
         correct: true
-      - Ingress protection rating
       - Impact resistance
       - Short-circuit withstand
     hint: Look at Regulation 422.4.201.
@@ -2869,10 +2869,10 @@ questions:
   - id: q-627d2023
     question: Equipment that fails the enclosure temperature rise requirement is enclosed in non-flammable material. What must be taken into account?
     answers:
-      - text: The effect on heat dissipation from the equipment
-        correct: true
       - The effect on the ingress protection of the equipment
       - The effect on the fault current withstand of the equipment
+      - text: The effect on heat dissipation from the equipment
+        correct: true
       - The effect on the weight carried by the wall
     hint: Look at Regulation 422.4.202, just after the one about enclosure temperature rise.
     explanation: The non-flammable enclosure can trap heat, so the designer must allow for its effect on **heat dissipation** from the equipment.
@@ -2889,10 +2889,10 @@ questions:
   - id: q-b0abb5bf
     question: Which standard must cables comply with in a location where CA2 conditions exist?
     answers:
-      - text: BS EN 60332-1-2
-        correct: true
       - BS EN 60332-3
       - BS EN 61386-1
+      - text: BS EN 60332-1-2
+        correct: true
       - BS EN 50085-1
     hint: Look at Regulation 422.4.203.
     explanation: Cables must comply with **BS EN 60332-1-2**. The BS EN 60332-3 series is called for in Regulation 422.5 where the risk of flame propagation is high. The other two relate to conduit and trunking.
@@ -2929,11 +2929,11 @@ questions:
   - id: q-897d6bf6
     question: Which standard must a cable meet in a CB2 location when flame spread is a high risk?
     answers:
-      - text: The BS EN 60332-3 series
-        correct: true
       - BS EN 60332-1-2
       - BS EN 61386-1
       - BS EN 60670-1
+      - text: The BS EN 60332-3 series
+        correct: true
     hint: Look at Regulation 422.5, in the group on fire precautions.
     explanation: In CB2 locations, where the building shape or ventilation helps fire to spread, a cable at high risk of flame propagation must meet the **BS EN 60332-3 series**. BS EN 60332-1-2 is the cable standard for CA2 locations.
     reference: BS 7671 Reg 422.5
@@ -2949,11 +2949,11 @@ questions:
   - id: q-059d7e32
     question: Which of these structures needs precautions so that the installation does not help to spread a fire?
     answers:
-      - text: A high-rise building with a chimney effect
-        correct: true
       - A timber-framed building
       - A building with prefabricated hollow walls
       - A building with spotlights near combustible surfaces
+      - text: A high-rise building with a chimney effect
+        correct: true
     hint: Look at Regulation 422.5.1, and the note to Regulation 422.5.
     explanation: A structure whose shape and size help fire to spread, for example by a chimney effect, needs precautions so that the installation does not **propagate fire**. The other three are covered by the CA2 regulations in 422.4.
     reference: BS 7671 Reg 422.5.1
@@ -2969,11 +2969,11 @@ questions:
   - id: q-ae4aac7d
     question: What is the maximum temperature under normal load for an accessible non-metallic hand-held part within arm's reach?
     answers:
-      - text: 65 °C
-        correct: true
       - 55 °C
       - 70 °C
       - 80 °C
+      - text: 65 °C
+        correct: true
     hint: Look at Table 42.1.
     explanation: Table 42.1 gives **65 °C** for a non-metallic hand-held part. Metallic hand-held parts are limited to 55 °C, and parts that are touched but not held have higher limits.
     reference: BS 7671 Reg 423.1
@@ -2988,10 +2988,10 @@ questions:
   - id: q-78b4c90d
     question: In Chapter 43, disconnection does not necessarily mean which of these?
     answers:
-      - text: Isolation
-        correct: true
       - Emergency switching
       - Functional switching
+      - text: Isolation
+        correct: true
       - Switching off for mechanical maintenance
     hint: Look at the notes to Regulation 430.1.
     explanation: A note to the scope says that disconnection in this chapter does not necessarily mean **isolation**.
@@ -3008,9 +3008,9 @@ questions:
   - id: q-32560d5e
     question: The protection against overload current and fault current must be coordinated in accordance with which Section?
     answers:
+      - Section 433
       - text: Section 435
         correct: true
-      - Section 433
       - Section 434
       - Section 436
     hint: Look at Regulation 430.3, and at the list of sections in Chapter 43.
@@ -3068,9 +3068,9 @@ questions:
   - id: q-2adf920b
     question: In a TN or TT system, when need overcurrent detection not be provided for the neutral conductor?
     answers:
+      - Neutral at least as large as the lines, current expected to be greater
       - text: Neutral at least as large as the lines, current no greater
         correct: true
-      - Neutral at least as large as the lines, current expected to be greater
       - Neutral smaller than the lines, current expected to be less
       - Neutral smaller than the lines, current expected to be greater
     hint: Look at the second item of Regulation 431.2.1.
@@ -3088,10 +3088,10 @@ questions:
   - id: q-7f7fb95e
     question: In an IT system, an RCD protecting a circuit with a distributed neutral must have a rated residual operating current not exceeding what multiple of the neutral's current-carrying capacity?
     answers:
-      - text: 0.2 times
-        correct: true
       - 0.1 times
       - 0.5 times
+      - text: 0.2 times
+        correct: true
       - 0.9 times
     hint: Look at the third option in Regulation 431.2.2.
     explanation: The limit on the RCD's rated residual operating current is **0.2 times** the neutral's capacity. It must also disconnect all the live conductors of that circuit, including the neutral.
@@ -3108,10 +3108,10 @@ questions:
   - id: q-49c73505
     question: Which of these means overcurrent detection must be provided for the neutral conductor of a polyphase circuit?
     answers:
-      - text: Harmonic content that may take the neutral current above its capacity
-        correct: true
       - Evenly balanced single-phase loads on the line conductors
       - A neutral conductor larger than the line conductors
+      - text: Harmonic content that may take the neutral current above its capacity
+        correct: true
       - A circuit that supplies only three-phase motors
     hint: Look at Regulation 431.2.3, headed with a kind of current.
     explanation: Where **harmonic currents** could push the neutral current above the neutral's current-carrying capacity, detection is needed. The line conductors must be disconnected; the neutral need not be.
@@ -3128,9 +3128,9 @@ questions:
   - id: q-ca81e117
     question: When a switch in the neutral conductor reconnects the circuit, when must the neutral be made?
     answers:
+      - Together with the line conductors, or later
       - text: Together with the line conductors, or earlier
         correct: true
-      - Together with the line conductors, or later
       - After all of the line conductors
       - Ahead of the line conductors, not together with them
     hint: Look at Regulation 431.3.
@@ -3147,11 +3147,11 @@ questions:
   - id: q-8ba299be
     question: A device giving both overload and fault protection must be able to break, and for a circuit-breaker make, up to which current?
     answers:
-      - text: The maximum prospective fault current at its location
-        correct: true
       - The design current of the circuit
       - The current-carrying capacity of the cable
       - The rated current of the device
+      - text: The maximum prospective fault current at its location
+        correct: true
     hint: Look at Regulation 432.1.
     explanation: The device must handle any overcurrent up to the **maximum prospective fault current wherever it is installed**, apart from the case allowed by Regulation 434.5.1.
     reference: BS 7671 Reg 432.1
@@ -3186,11 +3186,11 @@ questions:
   - id: q-42e223bf
     question: Which of these may be used as a device giving protection against fault current only?
     answers:
-      - text: A breaker fitted with a short-circuit release trip
-        correct: true
       - A thermal overload relay
       - A motor starter overload release
       - An RCD with no overcurrent protection
+      - text: A breaker fitted with a short-circuit release trip
+        correct: true
     hint: Look at the note to Regulation 432.3.
     explanation: The note lists a breaker having a **short-circuit release trip**, and a fuse. An overload relay protects against overload, not fault current.
     reference: BS 7671 Reg 432.3
@@ -3206,10 +3206,10 @@ questions:
   - id: q-082269d9
     question: Which of these standards applies to how overcurrent devices respond over time?
     answers:
-      - text: BS EN 60898
-        correct: true
       - BS EN 60332-1-2
       - BS EN 61386-1
+      - text: BS EN 60898
+        correct: true
       - BS EN 60670-1
     hint: Look at Regulation 432.4.
     explanation: "**BS EN 60898** is among the standards named. The other three relate to cables, conduit and boxes, not to protective devices."
@@ -3226,11 +3226,11 @@ questions:
   - id: q-ecbf90f0
     question: Which of these must a circuit be designed so as to make unlikely?
     answers:
-      - text: A small overload of long duration
-        correct: true
       - A large overload of short duration
       - A short-circuit of short duration
       - A small leakage current of long duration
+      - text: A small overload of long duration
+        correct: true
     hint: Look at Regulation 433.1.
     explanation: The design must make a prolonged **small overload** improbable. Such overloads are the kind that a protective device may be slow to detect.
     reference: BS 7671 Reg 433.1
@@ -3266,9 +3266,9 @@ questions:
   - id: q-062e3ca4
     question: Meeting conditions (i) and (ii) of Regulation 433.1.1 also meets condition (iii) for which of these devices?
     answers:
+      - A semi-enclosed fuse to BS 3036
       - text: A circuit-breaker to BS EN 60898
         correct: true
-      - A semi-enclosed fuse to BS 3036
       - A fuse to BS 1361
       - A fuse to BS 1362
     hint: Look at Regulation 433.1.201.
@@ -3306,9 +3306,9 @@ questions:
   - id: q-467c9cf5
     question: For a direct buried cable with tabulated capacity based on 20 °C, the rated current of the device must not exceed what multiple of Iz?
     answers:
+      - 0.725 times
       - text: 0.9 times
         correct: true
-      - 0.725 times
       - 0.8 times
       - 1.0 times
     hint: Look at Regulation 433.1.203.
@@ -3326,10 +3326,10 @@ questions:
   - id: q-877e0b14
     question: Where must a device for overload protection normally be installed?
     answers:
-      - text: Where the current-carrying capacity of the conductors reduces
-        correct: true
       - Where the design current of the circuit is calculated
       - Where the circuit divides into branch circuits
+      - text: Where the current-carrying capacity of the conductors reduces
+        correct: true
       - Where the cable enters the equipment it supplies
     hint: Look at Regulation 433.2.1 and its note.
     explanation: The device goes where there is a **reduction in current-carrying capacity**, for example from a change in cross-sectional area, installation method, cable type or environment.
@@ -3346,9 +3346,9 @@ questions:
   - id: q-2360f511
     question: Where a conductor is not protected against fault current, what is the greatest length allowed between the change in capacity and the overload device?
     answers:
+      - 1 m
       - text: 3 m
         correct: true
-      - 1 m
       - 5 m
       - 10 m
     hint: Look at the second condition in Regulation 433.2.2.
@@ -3366,10 +3366,10 @@ questions:
   - id: q-960a0c13
     question: The omission of overload devices under Regulation 433.3 must not be applied to which of these?
     answers:
-      - text: Locations with a fire hazard or an explosive atmosphere
-        correct: true
       - Locations where the supply is from a distributor
       - Installations with parallel conductors
+      - text: Locations with a fire hazard or an explosive atmosphere
+        correct: true
       - Locations with restricted access for ordinary persons
     hint: Look at Regulation 433.3.
     explanation: The omission rules are not applied in locations with a **fire hazard or explosive atmosphere**, or in special locations whose own rules differ. The other options are not excluded by this regulation.
@@ -3406,11 +3406,11 @@ questions:
   - id: q-114702fe
     question: In an IT system, which of these can protect a circuit that has no overload device?
     answers:
-      - text: An RCD that operates immediately on the second fault
-        correct: true
       - An RCD that operates immediately on the first fault
       - An insulation monitoring device in any installation
       - A fault current device at the origin only
+      - text: An RCD that operates immediately on the second fault
+        correct: true
     hint: Look at the list in Regulation 433.3.2.1.
     explanation: Without overload protection, an IT system circuit needs an RCD that operates on the **second fault**, or the other means listed. An insulation monitoring device is allowed only where the system is permanently supervised, so not in any installation.
     reference: BS 7671 Reg 433.3.2.1
@@ -3426,10 +3426,10 @@ questions:
   - id: q-72d94c25
     question: In an IT system with no neutral conductor, an overload device may be left out of how many line conductors if each circuit has an RCD?
     answers:
-      - text: One line conductor
-        correct: true
       - Two line conductors
       - Every line conductor
+      - text: One line conductor
+        correct: true
       - One line conductor and the neutral
     hint: Look at Regulation 433.3.2.2.
     explanation: The device may be omitted in **one** line conductor when there is no neutral and each circuit has an RCD. The other options leave too much of the circuit without overload protection.
@@ -3446,11 +3446,11 @@ questions:
   - id: q-e7a3eb31
     question: Which of these circuits may have its overload device omitted for safety reasons?
     answers:
-      - text: The secondary circuit of a current transformer
-        correct: true
       - A ring final circuit for socket-outlets
       - A circuit supplying a cooker
       - A lighting circuit in an office
+      - text: The secondary circuit of a current transformer
+        correct: true
     hint: Look at the examples in Regulation 433.3.3.
     explanation: Overload devices may be omitted where unexpected disconnection could cause danger or damage. The secondary circuit of a **current transformer** is one of the examples given; ordinary socket, cooker and lighting circuits are not.
     reference: BS 7671 Reg 433.3.3
@@ -3486,11 +3486,11 @@ questions:
   - id: q-e0da374f
     question: Where one device protects conductors in parallel that share current equally, what do you use as Iz?
     answers:
-      - text: The sum of their current-carrying capacities
-        correct: true
       - The capacity of the smallest conductor
       - The average of their capacities
       - The capacity of the largest conductor
+      - text: The sum of their current-carrying capacities
+        correct: true
     hint: Look at Regulation 433.4.1.
     explanation: "With equal sharing, add together the capacities of every parallel conductor: that **total** is Iz. Measures for equal sharing are in Regulation 523.7."
     reference: BS 7671 Reg 433.4.1
@@ -3506,9 +3506,9 @@ questions:
   - id: q-d4b05bd2
     question: Currents in parallel conductors are treated as unequal if they differ by more than what percentage of each conductor's design current?
     answers:
+      - 5 %
       - text: 10 %
         correct: true
-      - 5 %
       - 15 %
       - 20 %
     hint: Look at the note to Regulation 433.4.2.
@@ -3526,9 +3526,9 @@ questions:
   - id: q-34f8f375
     question: Which set of methods may be used to determine the prospective fault current?
     answers:
+      - Calculation, testing or inspection
       - text: Calculation, measurement or enquiry
         correct: true
-      - Calculation, testing or inspection
       - Measurement, estimation or inspection
       - Enquiry, inspection or assessment
     hint: Look at Regulation 434.1.
@@ -3546,10 +3546,10 @@ questions:
   - id: q-397976b1
     question: Where must a fault current protective device normally be installed?
     answers:
-      - text: Where a change reduces the current-carrying capacity of the conductors
-        correct: true
       - Where the circuit leaves the distribution board
       - Where the prospective fault current is at its highest
+      - text: Where a change reduces the current-carrying capacity of the conductors
+        correct: true
       - Where the circuit divides into branch circuits
     hint: Look at Regulation 434.2.
     explanation: The device goes where a smaller cross-section or other change **cuts the current-carrying capacity**, unless one of the three later regulations in Section 434 gives an exception.
@@ -3584,9 +3584,9 @@ questions:
   - id: q-174f0599
     question: A fault current device may be on the supply side of a change in cable type if what is true?
     answers:
+      - The load-side wiring is no longer than 3 m
       - text: It protects the load-side wiring against fault current
         correct: true
-      - The load-side wiring is no longer than 3 m
       - The load-side wiring has no socket-outlets
       - The device is at the origin of the installation
     hint: Look at Regulation 434.2.2.
@@ -3624,11 +3624,11 @@ questions:
   - id: q-d5ac5f9d
     question: For more than two conductors in parallel, where one device may not be effective, where are fault current devices needed?
     answers:
-      - text: Both at the supply and at the load end of every conductor
-        correct: true
       - Only at the supply end of every conductor
       - Only at the load end of every conductor
       - At the supply end of the group
+      - text: Both at the supply and at the load end of every conductor
+        correct: true
     hint: Look at the measures listed in Regulation 434.4.
     explanation: With three or more conductors a device is needed at **both ends** of each. With two, the supply end of each is enough.
     reference: BS 7671 Reg 434.4
@@ -3644,10 +3644,10 @@ questions:
   - id: q-5ca4c848
     question: The rated short-circuit breaking capacity of a fault current device must normally be not less than what?
     answers:
-      - text: The maximum prospective fault current where it is installed
-        correct: true
       - The prospective fault current at the origin
       - The design current of the circuit
+      - text: The maximum prospective fault current where it is installed
+        correct: true
       - The minimum prospective fault current where it is installed
     hint: Look at Regulation 434.5.1.
     explanation: The breaking capacity must be at least the **maximum prospective fault current at the device's own position**. A lower value is allowed only with a suitably rated, co-ordinated device on the supply side.
@@ -3664,10 +3664,10 @@ questions:
   - id: q-8eeaa216
     question: Which busbar trunking rating is compared with the rms prospective fault current?
     answers:
-      - text: The rated short-time withstand current
-        correct: true
       - The rated peak withstand current
       - The rated operational current
+      - text: The rated short-time withstand current
+        correct: true
       - The rated insulation voltage
     hint: Look at Regulation 434.5.3.
     explanation: The rated short-time withstand current (Icw) is compared with the **rms** prospective fault current. The peak withstand current is compared with the peak value instead.
@@ -3704,11 +3704,11 @@ questions:
   - id: q-caa19495
     question: With separate overload and fault current devices, what must the fault device's let-through energy not exceed?
     answers:
-      - text: What the overload device can withstand without damage
-        correct: true
       - What the load-side conductors can carry continuously
       - The breaking capacity of the supply-side device
       - The energy rating of the protective conductor
+      - text: What the overload device can withstand without damage
+        correct: true
     hint: Look at Regulation 435.2.
     explanation: The two devices are co-ordinated so the energy let through by the fault device is **no more than the overload device can withstand** without damage.
     reference: BS 7671 Reg 435.2
@@ -3724,9 +3724,9 @@ questions:
   - id: q-90867dab
     question: Chapter 44 deals with voltage and electromagnetic disturbances. The requirements of which other chapter apply as well?
     answers:
+      - Chapter 41
       - text: Chapter 43
         correct: true
-      - Chapter 41
       - Chapter 42
       - Chapter 53
     hint: Look at the scope at the start of Chapter 44.
@@ -3743,11 +3743,11 @@ questions:
   - id: q-ede10702
     question: Which of these events is covered by the requirements of Regulation 442.1?
     answers:
-      - text: Loss of the neutral of the low voltage supply
-        correct: true
       - A direct lightning strike to the structure
       - An overload on a final circuit
       - An earth fault on a final circuit in a TT system
+      - text: Loss of the neutral of the low voltage supply
+        correct: true
     hint: Look at the scope of Section 442.
     explanation: Section 442 deals with temporary overvoltages. Its scope lists a high voltage fault to Earth at the substation, **loss of the supply neutral**, a line-to-neutral short-circuit in the installation and accidental earthing of a line conductor in an IT system. Lightning, overloads and ordinary final circuit earth faults are dealt with elsewhere.
     reference: BS 7671 Reg 442.1
@@ -3763,9 +3763,9 @@ questions:
   - id: q-caf9fd39
     question: Which piece of information on the high voltage system does Section 442 say is needed?
     answers:
+      - The maximum demand of the transformer
       - text: The maximum level of earth fault current
         correct: true
-      - The maximum demand of the transformer
       - The prospective short-circuit current at the low voltage terminals
       - The number of low voltage feeders
     hint: Look at the general regulation opening Section 442.
@@ -3803,9 +3803,9 @@ questions:
   - id: q-833a682b
     question: When must the high voltage and low voltage earthing systems be interconnected?
     answers:
+      - When the two earthing systems are in proximity to each other
       - text: When the low voltage system lies entirely inside the area of the high voltage earth
         correct: true
-      - When the two earthing systems are in proximity to each other
       - When the low voltage system is a TT system
       - When the substation supplies more than one building
     hint: Look at the end of Regulation 442.2, after Figure 44.1.
@@ -3843,11 +3843,11 @@ questions:
   - id: q-b68be733
     question: What is the permissible power frequency stress voltage on equipment when a high voltage earth fault goes on for more than 5 s?
     answers:
-      - text: Uo + 250 V
-        correct: true
       - Uo + 1200 V
       - 1.45 x Uo
       - √3 x Uo
+      - text: Uo + 250 V
+        correct: true
     hint: Look at Table 44.2.
     explanation: Table 44.2 gives **Uo + 250 V** for a fault longer than 5 s. Uo + 1200 V is the figure for a fault of 5 s or less. The other two values are the stress voltages for neutral loss and for a line-to-neutral short-circuit, in other regulations.
     reference: BS 7671 Reg 442.2.2
@@ -3863,10 +3863,10 @@ questions:
   - id: q-ab34593a
     question: For overvoltages from an earth fault in the high voltage system, who mainly carries responsibility for compliance?
     answers:
-      - text: The substation installer, owner or operator
-        correct: true
       - The low voltage system installer
       - The designer of the low voltage installation
+      - text: The substation installer, owner or operator
+        correct: true
       - The owner of the low voltage installation
     hint: Look at Regulation 442.2.3.
     explanation: Compliance mainly falls to the **substation installer, owner or operator**, working with the high voltage operator. For this reason the calculation of U1, U2 and Uf is normally not needed by the low voltage installer.
@@ -3883,10 +3883,10 @@ questions:
   - id: q-0db69a1f
     question: When a three-phase TN or TT supply loses its neutral conductor, up to what value can the stress voltage on equipment rated for line-to-neutral voltage reach?
     answers:
-      - text: √3 x Uo
-        correct: true
       - 1.45 x Uo
       - 2 x Uo
+      - text: √3 x Uo
+        correct: true
       - Uo + 250 V
     hint: Look at Regulation 442.3.
     explanation: With the neutral lost, equipment rated for line-to-neutral voltage can be stressed with the line-to-line voltage, up to **√3 x Uo**. The 1.45 x Uo figure belongs to a line-to-neutral short-circuit.
@@ -3923,10 +3923,10 @@ questions:
   - id: q-60d0aa7d
     question: Following a line-to-neutral short-circuit in the installation, what can the voltage from the remaining lines to neutral reach for up to 5 s?
     answers:
-      - text: 1.45 x Uo
-        correct: true
       - √3 x Uo
       - 1.2 x Uo
+      - text: 1.45 x Uo
+        correct: true
       - 2 x Uo
     hint: Look at Regulation 442.5.
     explanation: The remaining lines can rise to **1.45 x Uo** relative to neutral, lasting as long as 5 s. The √3 x Uo figure applies to loss of the neutral and to accidental earthing in an IT system.
@@ -3943,11 +3943,11 @@ questions:
   - id: q-1ff6e6d0
     question: For which overvoltages does Section 443 not specify protection requirements?
     answers:
-      - text: Those from lightning striking, or landing near, the building
-        correct: true
       - Those of atmospheric origin carried by the supply distribution system
       - Those from lightning hitting the supply system itself
       - Those due to switching by equipment in the installation
+      - text: Those from lightning striking, or landing near, the building
+        correct: true
     hint: Look at the opening regulation of Section 443.
     explanation: Section 443 covers overvoltages arriving through the supply, even from lightning hitting the network itself, and switching overvoltages from the installation's own equipment. **Lightning on the building itself** is left to a separate risk assessment standard.
     reference: BS 7671 Reg 443.1.1
@@ -3963,11 +3963,11 @@ questions:
   - id: q-8c37cad9
     question: In a low-risk installation, when may protection against transient overvoltages be left out?
     answers:
-      - text: When the owner declares it unnecessary and accepts the risk
-        correct: true
       - When the supply is by underground cable
       - When the equipment is of overvoltage category II
       - When an SPD is fitted upstream by the network operator
+      - text: When the owner declares it unnecessary and accepts the risk
+        correct: true
     hint: Look at Regulation Group 443.4.
     explanation: Where the consequences are not those listed, protection is still required **unless the owner declares it is not needed**, accepting the risk of damage and consequential loss. The type of supply or equipment category does not remove the requirement.
     reference: BS 7671 Reg 443.4.1
@@ -3983,9 +3983,9 @@ questions:
   - id: q-ac6f5798
     question: Protection against switching overvoltages shall be considered for which of these?
     answers:
+      - Resistive heating elements
       - text: Motors
         correct: true
-      - Resistive heating elements
       - Incandescent lamps
       - Isolating switches
     hint: Look at Regulation 443.4.2.
@@ -4003,9 +4003,9 @@ questions:
   - id: q-5756fc95
     question: On what basis is equipment energised from the low voltage installation placed in an overvoltage category?
     answers:
+      - Its rated insulation voltage
       - text: Its rated impulse voltage
         correct: true
-      - Its rated insulation voltage
       - Its rated short-time withstand current
       - Its rated operational voltage
     hint: Look at the start of Regulation Group 443.6.
@@ -4023,9 +4023,9 @@ questions:
   - id: q-8d1cc36d
     question: What is the required rated impulse voltage for category III equipment in a 230/400 V installation?
     answers:
+      - 2.5 kV
       - text: 4 kV
         correct: true
-      - 2.5 kV
       - 6 kV
       - 1.5 kV
     hint: Look at Table 443.2, in the row for the nominal voltage.
@@ -4063,11 +4063,11 @@ questions:
   - id: q-9f6640ea
     question: Which of these is listed as a typical source of electromagnetic disturbances in an installation?
     answers:
-      - text: Variable speed drives
-        correct: true
       - Filament lamps
       - Immersion heaters
       - Smoke detectors
+      - text: Variable speed drives
+        correct: true
     hint: Look at Regulation 444.4.1.
     explanation: Frequency convertors and regulators, including **variable speed drives**, are on the list. Others include motors, welding machines, lifts and switchgear.
     reference: BS 7671 Reg 444.4.1
@@ -4083,10 +4083,10 @@ questions:
   - id: q-f2b384ee
     question: Which measure is to be considered, where appropriate, to reduce the effects of electromagnetic interference?
     answers:
-      - text: Installing line, neutral and protective conductors close together
-        correct: true
       - Installing power and signal cables in a common route
       - Installing line and neutral conductors in separate containment
+      - text: Installing line, neutral and protective conductors close together
+        correct: true
       - Omitting equipotential bonding between the systems
     hint: Look at the list of measures in Regulation 444.4.2.1.
     explanation: Running the power conductors **close together** keeps cable loop areas small. Separating power and signal cables, and installing an equipotential bonding network, are also listed.
@@ -4103,10 +4103,10 @@ questions:
   - id: q-3e785738
     question: Which type of conductor is banned after the origin of an installation?
     answers:
-      - text: PEN conductor
-        correct: true
       - Neutral conductor
       - Circuit protective conductor
+      - text: PEN conductor
+        correct: true
       - Earthing conductor
     hint: Look at Regulation 444.4.3.1 in Section 444.
     explanation: A combined protective and neutral (**PEN**) conductor may not be installed beyond the origin. The note refers to the ESQCR, which prohibit PEN conductors in consumers' installations. Separate neutral and protective conductors are used instead.
@@ -4163,10 +4163,10 @@ questions:
   - id: q-8d34a6f6
     question: What is the minimum cross-sectional area of copper for a bypass bonding conductor used with screened signal cables common to several buildings in a TT system?
     answers:
-      - text: 16 mm²
-        correct: true
       - 10 mm²
       - 25 mm²
+      - text: 16 mm²
+        correct: true
       - 6 mm²
     hint: Look at Regulation 444.4.4 and Figure 44.8.
     explanation: The bypass conductor must be at least **16 mm²** copper or an equivalent size. Where the supply live conductors to any building exceed 35 mm², the size comes from Table 54.8 instead.
@@ -4183,11 +4183,11 @@ questions:
   - id: q-1bc75c95
     question: How many points may the system be earthed at where a TN or TT installation has multiple-source power supplies?
     answers:
-      - text: One point
-        correct: true
       - Two points
       - One point per source
       - One point per building
+      - text: One point
+        correct: true
     hint: Look at Regulation 444.4.6 and Figures 44.9 and 44.10.
     explanation: The system is earthed at **one point only**. Earthing at several points lets neutral current flow in the protective conductor, so the currents no longer sum to zero and a stray magnetic field results.
     reference: BS 7671 Reg 444.4.6
@@ -4203,11 +4203,11 @@ questions:
   - id: q-bdffffdd
     question: In a TN system, which conductors must the multipole device switch when transferring to an alternative supply?
     answers:
-      - text: Line conductors and neutral conductor, if any
-        correct: true
       - Line conductors only
       - Neutral conductor only
       - Line and protective conductors
+      - text: Line conductors and neutral conductor, if any
+        correct: true
     hint: Look at Regulation 444.4.7, Transfer of supply.
     explanation: Transfer is by a multipole device that switches the **line conductors and the neutral, if any**. This prevents electromagnetic fields caused by stray currents in the supply system.
     reference: BS 7671 Reg 444.4.7
@@ -4222,9 +4222,9 @@ questions:
   - id: q-005347ab
     question: For signal and data links between buildings with separate equipotential bonding systems, which medium is preferred?
     answers:
+      - Screened twisted-pair cable
       - text: Metal-free optical fibre cable
         correct: true
-      - Screened twisted-pair cable
       - Coaxial cable
       - Armoured multicore cable
     hint: Look at Regulation 444.4.9, Separate buildings.
@@ -4241,9 +4241,9 @@ questions:
   - id: q-6985a6c7
     question: Which standard is to be applied within a building for telecommunications bonding networks?
     answers:
+      - BS EN 61558-2-1
       - text: BS EN 50310
         correct: true
-      - BS EN 61558-2-1
       - BS EN 62305
       - BS EN 62368-1
     hint: Look at the list of standards in Regulation 444.4.10.
@@ -4280,11 +4280,11 @@ questions:
   - id: q-773e81be
     question: Which regulation sets the earthing requirements for data links joining several buildings?
     answers:
-      - text: 542.1.3.3
-        correct: true
       - 542.4.1
       - "544.1"
       - "528.1"
+      - text: 542.1.3.3
+        correct: true
     hint: Look at Regulation 444.5.1.2, Between buildings.
     explanation: Regulation **542.1.3.3** sets the requirements for both protective and functional earthing between buildings. Regulation 542.4.1 deals with connection within a single building.
     reference: BS 7671 Reg 444.5.1.2
@@ -4300,10 +4300,10 @@ questions:
   - id: q-9769be74
     question: What must be done when the screens of signal or data cables are earthed?
     answers:
-      - text: Restrict power-system fault current in the screens
-        correct: true
       - Insulate the screens from the bonding network
       - Earth the screens at one end only
+      - text: Restrict power-system fault current in the screens
+        correct: true
       - Use screens of at least 16 mm²
     hint: Look at the list in Regulation 444.5.2.
     explanation: Care is needed to **limit fault current from the power system flowing through screens and cores** of signal or data cables. Screens of cables are normally bonded to the common bonding network unless safety requires otherwise.
@@ -4320,10 +4320,10 @@ questions:
   - id: q-a372fae9
     question: What is the minimum round diameter of a copper bonding ring network conductor?
     answers:
-      - text: 8 mm
-        correct: true
       - 6 mm
       - 10 mm
+      - text: 8 mm
+        correct: true
       - 12 mm
     hint: Look at Regulation 444.5.3 for minimum nominal dimensions.
     explanation: A round bonding ring network conductor is at least **8 mm** in diameter. A flat conductor must be at least 25 mm x 3 mm.
@@ -4380,9 +4380,9 @@ questions:
   - id: q-1991950f
     question: What is the minimum copper cross-sectional area of an earthing busbar for a supply rated at 200 A per phase or above?
     answers:
+      - 25 mm²
       - text: 50 mm²
         correct: true
-      - 25 mm²
       - 35 mm²
       - 70 mm²
     hint: Look at Regulation 444.5.7.2.
@@ -4400,11 +4400,11 @@ questions:
   - id: q-233a1b1f
     question: Which regulations apply to Band I and Band II cables sharing the same cable management system or route?
     answers:
-      - text: 528.1 and 528.2
-        correct: true
       - 442.1 and 442.2
       - 543.1 and 543.2
       - 444.4.1 and 444.4.2
+      - text: 528.1 and 528.2
+        correct: true
     hint: Look at Regulation 444.6.1, General.
     explanation: Such cables are installed according to Regulations **528.1 and 528.2**. Safety and EMC may need different segregation, and the design must satisfy both.
     reference: BS 7671 Reg 444.6.1
@@ -4420,10 +4420,10 @@ questions:
   - id: q-4e99f878
     question: What is the minimum distance between ICT cables and discharge or neon lamps?
     answers:
-      - text: 130 mm
-        correct: true
       - 50 mm
       - 100 mm
+      - text: 130 mm
+        correct: true
       - 300 mm
     hint: Look at Regulation 444.6.2, Equipment.
     explanation: The minimum distance is **130 mm**. Low energy lamps (cfl) are treated as gas discharge sources for this purpose.
@@ -4440,11 +4440,11 @@ questions:
   - id: q-8438f39d
     question: Where damage from a drop in voltage is unlikely to cause danger, which action is acceptable?
     answers:
-      - text: Verify with the responsible person that the damage is an acceptable risk
-        correct: true
       - Fit an overvoltage protective device
       - Ignore the possibility of damage
       - Install a residual current device
+      - text: Verify with the responsible person that the damage is an acceptable risk
+        correct: true
     hint: Look at Regulation 445.1.1.
     explanation: Either precautions against the damage are provided, or it is verified, **in consultation with the person responsible for the installation**, that the damage is an acceptable risk.
     reference: BS 7671 Reg 445.1.1
@@ -4460,9 +4460,9 @@ questions:
   - id: q-0b8ec76d
     question: When may a time delay be incorporated in an undervoltage protective device?
     answers:
+      - When the equipment is a motor
       - text: When a brief loss of voltage is safe for the equipment
         correct: true
-      - When the equipment is a motor
       - When the supply is TT
       - When the device is a contactor
     hint: Look at Regulation 445.1.2.
@@ -4500,9 +4500,9 @@ questions:
   - id: q-565ff18f
     question: With what must the characteristics of an undervoltage protective device be compatible?
     answers:
+      - The maximum prospective fault current
       - text: The starting and use requirements of the protected equipment
         correct: true
-      - The maximum prospective fault current
       - The earthing arrangement of the supply
       - The cable current-carrying capacity
     hint: Look at Regulation 445.1.4.
@@ -4520,10 +4520,10 @@ questions:
   - id: q-553f60e8
     question: When must the reclosure of a protective device not be automatic?
     answers:
-      - text: When reclosure is likely to cause danger
-        correct: true
       - When the device is rated above 100 A
       - When the supply is single-phase
+      - text: When reclosure is likely to cause danger
+        correct: true
       - When the circuit supplies lighting
     hint: Look at Regulation 445.1.5.
     explanation: Where reclosure could cause danger it must **not be automatic**.
@@ -4540,11 +4540,11 @@ questions:
   - id: q-9dd53492
     question: In which type of conductor must isolation or switching not be provided in a TN-C system?
     answers:
-      - text: PEN conductor
-        correct: true
       - Neutral conductor
       - Line conductor
       - Protective conductor
+      - text: PEN conductor
+        correct: true
     hint: Look in Section 461, the general requirements for isolation and switching.
     explanation: In a TN-C or TN-C-S system the **PEN conductor** does the job of both neutral and protective conductor, so it must never be isolated or switched. A device in it could leave exposed-conductive-parts without their earth connection.
     reference: BS 7671 Reg 461.2
@@ -4560,10 +4560,10 @@ questions:
   - id: q-445019b5
     question: What must a main switch for ordinary persons in a single-phase household installation interrupt?
     answers:
-      - text: Both live conductors
-        correct: true
       - The line conductor only
       - The neutral conductor only
+      - text: Both live conductors
+        correct: true
       - The line and protective conductors
     hint: Look in Section 462 for the main switch requirement at the origin.
     explanation: A main switch operated by ordinary persons in a household or similar single-phase installation must break **both live conductors**, which are the line and the neutral.
@@ -4600,9 +4600,9 @@ questions:
   - id: q-b8fd8f1c
     question: Which of these is given as a precaution against unintentional closure of an isolating device?
     answers:
+      - Fitting a warning label alone
       - text: Padlocking
         correct: true
-      - Fitting a warning label alone
       - Using a time-delay relay
       - Fitting a surge protective device
     hint: Look at the examples listed under the isolation requirements in Section 462.
@@ -4640,10 +4640,10 @@ questions:
   - id: q-369e1088
     question: For which parts of a circuit must functional switching be provided?
     answers:
-      - text: Parts that may need independent control
-        correct: true
       - Parts above 16 A only
       - Parts supplying socket-outlets
+      - text: Parts that may need independent control
+        correct: true
       - Parts fed from the main switch
     hint: Look in Section 463, the first regulation on functional switching.
     explanation: Functional switching goes wherever part of a circuit may need to be **controlled independently** of the rest of the installation.
@@ -4660,11 +4660,11 @@ questions:
   - id: q-6f39d38f
     question: Where may a single-pole functional switching device be placed in the neutral conductor?
     answers:
-      - text: For connecting the control device in a lighting circuit
-        correct: true
       - In any socket-outlet circuit
       - In a circuit supplying a motor
       - In the supply to a distribution board
+      - text: For connecting the control device in a lighting circuit
+        correct: true
     hint: Look at Regulation 463.1.2 and the figure that goes with it.
     explanation: "A single-pole device must not be in the neutral, with one exception: the **connection of the control device in a lighting circuit**, as shown in Figure 46.1. Regulation 530.3.3 also applies to neutral switching."
     reference: BS 7671 Reg 463.1.2
@@ -4680,11 +4680,11 @@ questions:
   - id: q-d2085d77
     question: How is current-using equipment that needs control normally controlled?
     answers:
-      - text: By an appropriate functional switching device
-        correct: true
       - By the main protective device
       - By the isolating device at the origin
       - By a residual current device
+      - text: By an appropriate functional switching device
+        correct: true
     hint: Look in Section 463 on functional switching.
     explanation: In general such equipment is controlled by a **functional switching device** suited to it. One device may control several items that operate together.
     reference: BS 7671 Reg 463.1.3
@@ -4720,9 +4720,9 @@ questions:
   - id: q-ed630ba3
     question: What must the design of auxiliary circuits keep to a minimum?
     answers:
+      - Voltage drop in the main circuit
       - text: Danger from a fault in the auxiliary circuit
         correct: true
-      - Voltage drop in the main circuit
       - Harmonic currents in the neutral
       - Heat from the controlled apparatus
     hint: Look at the regulation on auxiliary circuits in Section 463; it points to Section 557.
@@ -4740,9 +4740,9 @@ questions:
   - id: q-b33d8c64
     question: What must a motor control circuit stop a motor doing once the supply voltage has dropped or failed, where this is hazardous?
     answers:
+      - Starting by hand
       - text: Automatic restarting
         correct: true
-      - Starting by hand
       - Stopping of the motor
       - Reversal of the supply
     hint: Look in Section 463 for the requirements on motors.
@@ -4760,11 +4760,11 @@ questions:
   - id: q-e02b39db
     question: What must be avoided at the end of reverse-current braking of a motor if it could cause danger?
     answers:
-      - text: Reversal of the direction of rotation
-        correct: true
       - Loss of one phase
       - Overheating of the starter
       - Automatic restarting
+      - text: Reversal of the direction of rotation
+        correct: true
     hint: Look in Section 463 under the requirements for motors.
     explanation: With reverse-current braking, provision must be made to prevent the motor **running in reverse** once it has stopped, where that could be dangerous.
     reference: BS 7671 Reg 463.3.2
@@ -4800,11 +4800,11 @@ questions:
   - id: q-54cb72c5
     question: What is required for equipment where maintenance of moving parts could injure someone?
     answers:
-      - text: Means for switching off
-        correct: true
       - A residual current device
       - Additional protective bonding
       - A warning label only
+      - text: Means for switching off
+        correct: true
     hint: Look in Section 464, switching off for mechanical maintenance.
     explanation: Means for **switching off** must be provided. It must disconnect all live conductors, other than as allowed by Regulation 461.2, using a device suitable for isolation.
     reference: BS 7671 Reg 464.1
@@ -4860,10 +4860,10 @@ questions:
   - id: q-6e451561
     question: What must emergency switching off disconnect where there is a risk of electric shock?
     answers:
-      - text: All live conductors
-        correct: true
       - The line conductors only
       - The neutral conductor only
+      - text: All live conductors
+        correct: true
       - The protective conductor
     hint: Look in Section 465, after the general requirement for emergency switching.
     explanation: Where shock or another electrical risk is involved, emergency switching must disconnect **all live conductors** (with the exception in Regulation 461.2) using a device suitable for isolation.
@@ -4880,11 +4880,11 @@ questions:
   - id: q-4f11c1cc
     question: How many actions should it take to interrupt the supply by emergency switching off?
     answers:
-      - text: One
-        correct: true
       - Two
       - Three
       - One per live conductor
+      - text: One
+        correct: true
     hint: Look in Section 465 for how directly the switching must act.
     explanation: The arrangement must be such that **one single action** interrupts the supply, and the means must act as directly as possible on the supply conductors.
     reference: BS 7671 Reg 465.3
@@ -4980,11 +4980,11 @@ questions:
   - id: q-344a4abe
     question: For which of these installations is a simple star network of protective conductors intended?
     answers:
-      - text: A small dwelling with no signal cables between equipment
-        correct: true
       - A small office with groups of linked communicating equipment
       - A data centre with densely packed critical equipment
       - A large commercial building with many electronic applications
+      - text: A small dwelling with no signal cables between equipment
+        correct: true
     hint: Look at the annex on bonding structures in Section 444.
     explanation: A star network suits small installations such as dwellings, generally where equipment is **not interconnected by signal cables**. Linked or dense equipment calls for a meshed arrangement.
     reference: BS 7671 Section 444, Annex A444 (star networks)

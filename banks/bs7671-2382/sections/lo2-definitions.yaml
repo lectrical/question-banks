@@ -3480,11 +3480,11 @@ questions:
   - id: q-e461e90c
     question: Who is an ordinary person?
     answers:
-      - text: Someone who is neither skilled nor instructed
-        correct: true
       - Someone advised or supervised by a skilled person
       - Someone with the training and skills to avoid electrical hazards
       - Someone who is not skilled but has been instructed
+      - text: Someone who is neither skilled nor instructed
+        correct: true
     hint: Look up the kinds of person in Part 2.
     explanation: An ordinary person is one who is **not skilled and not instructed**. Someone advised or supervised by a skilled person is an instructed person.
     reference: "BS 7671 Part 2 (Definitions): Ordinary person"
@@ -3765,11 +3765,11 @@ questions:
   - id: q-225b788d
     question: Which component is generally a linear assembly of spaced, supported busbars to which accessories connect?
     answers:
-      - text: A powertrack
-        correct: true
       - A busbar trunking system
       - A prefabricated wiring system
       - A cable ducting system
+      - text: A powertrack
+        correct: true
     hint: Look up the wiring components in Part 2.
     explanation: A **powertrack** is the busbar component that accessories connect to. Busbar trunking is defined as a type-tested enclosed conductor system.
     reference: "BS 7671 Part 2 (Definitions): Powertrack"
@@ -4848,11 +4848,11 @@ questions:
   - id: q-f4475e7e
     question: What does a surge protective device (SPD) always contain?
     answers:
-      - text: At least one non-linear component
-        correct: true
       - At least one fusible element
       - A residual current sensing coil
       - A pair of linked isolating contacts
+      - text: At least one non-linear component
+        correct: true
     hint: Look up the device's definition in Part 2.
     explanation: An SPD limits transient overvoltages and diverts surge currents, using **at least one non-linear component**.
     reference: "BS 7671 Part 2 (Definitions): Surge protective device (SPD)"
@@ -5076,11 +5076,11 @@ questions:
   - id: q-047688d6
     question: How does a thermal storage floor heating system use electrical energy?
     answers:
-      - text: It takes energy in a limited period and gives heat later
-        correct: true
       - It takes energy all day and gives out heat at once
       - It takes energy all day and gives out heat later
       - It takes energy in a limited period and gives heat at once
+      - text: It takes energy in a limited period and gives heat later
+        correct: true
     hint: Look up this kind of heating system in Part 2.
     explanation: Energy is available for a **limited charging period**, and the heat leaves mainly through the floor surface after an intended delay.
     reference: "BS 7671 Part 2 (Definitions): Thermal storage floor heating system"

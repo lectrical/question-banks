@@ -3029,11 +3029,11 @@ questions:
   - id: q-a681a5e3
     question: An installation is supplied directly from a public low voltage network. What is the voltage drop limit for its lighting?
     answers:
-      - text: 3 %
-        correct: true
       - 5 %
       - 6 %
       - 8 %
+      - text: 3 %
+        correct: true
     hint: Look in Appendix 4, at the table of voltage drop limits in consumers' installations.
     explanation: For a public supply the limit is **3 %** for lighting and 5 % for other uses. The 6 % and 8 % figures are for a private supply.
     reference: BS 7671 Appendix 4 (6.4 voltage drop limits, public supply)
@@ -4883,11 +4883,11 @@ questions:
   - id: q-5a82948b
     question: On what condition may a socket-outlet be installed within a protected escape route?
     answers:
-      - text: The fire resistance of the structure is not reduced
-        correct: true
       - The accessory is supplied from a lighting circuit
       - The accessory has a metal faceplate and back box
       - The circuit has its own distribution board
+      - text: The fire resistance of the structure is not reduced
+        correct: true
     hint: Look in Appendix 13, at the part on cables in escape routes.
     explanation: Accessories are acceptable if **the fire resistance** of the structure is kept. Fire resisting pads fitted to the maker's guidance may be needed.
     reference: BS 7671 Appendix 13 (1 accessories in protected escape routes)
@@ -5723,11 +5723,11 @@ questions:
   - id: q-2447b2aa
     question: In which prosumer's installation architecture does a community of end users share common local power supplies and storage units?
     answers:
-      - text: Collective
-        correct: true
       - Individual
       - Shared
       - Distributed
+      - text: Collective
+        correct: true
     hint: Look in the annexes to Chapter 82, at the architectures.
     explanation: In the **collective** architecture a community has common supplies and storage. A shared one links individual installations, each with its own, to one public network.
     reference: BS 7671 Chapter 82, Annex D82

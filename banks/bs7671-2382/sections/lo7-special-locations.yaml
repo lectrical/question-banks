@@ -501,10 +501,10 @@ questions:
   - id: q-803bc370
     question: Where a circuit in zone 0 of a fountain is protected by automatic disconnection of supply, which protective device must be used?
     answers:
-      - text: An RCD rated at 30 mA or less
-        correct: true
       - An RCD rated at 100 mA or less
       - An RCD rated at 300 mA or less
+      - text: An RCD rated at 30 mA or less
+        correct: true
       - A circuit-breaker without an RCD
     hint: Look at the protective measures allowed for fountains in Part 7.
     explanation: For zones 0 and 1 of a fountain, automatic disconnection needs an **RCD of 30 mA or less** meeting the rules for additional protection.
@@ -601,11 +601,11 @@ questions:
   - id: q-2e08b72f
     question: Where SELV is used in a swimming pool location, how must basic protection be provided, whatever the nominal voltage?
     answers:
-      - text: By basic insulation, or by barriers or enclosures
-        correct: true
       - By basic insulation, or by obstacles
       - By barriers or enclosures, or by placing out of reach
       - By obstacles, or by placing out of reach
+      - text: By basic insulation, or by barriers or enclosures
+        correct: true
     hint: Look at the Part 7 rules on SELV circuits for swimming pools.
     explanation: Basic protection must be **basic insulation, or barriers or enclosures**, however low the voltage. Obstacles and placing out of reach are not permitted here.
     reference: BS 7671 Reg 702.414.4.5
@@ -881,11 +881,11 @@ questions:
   - id: q-59b8d413
     question: When must the circuit supplying a sauna heater be given additional protection by an RCD?
     answers:
-      - text: When the heater's manufacturer recommends it
-        correct: true
       - When the heater stands within 0.5 m of a wall
       - When the heater is rated at more than 32 A
       - When the room also has a shower fitted in it
+      - text: When the heater's manufacturer recommends it
+        correct: true
     hint: Look at the additional protection rule in the Part 7 section for saunas.
     explanation: All circuits of the sauna need RCD protection, but for the heater it is needed only if **the manufacturer recommends it**.
     reference: BS 7671 Reg 703.411.3.3
@@ -1239,10 +1239,10 @@ questions:
   - id: q-607ec405
     question: Which of these falls outside the special requirements for agricultural and horticultural premises?
     answers:
-      - text: Electric fence installations
-        correct: true
       - Outdoor lighting installations
       - Livestock ventilation installations
+      - text: Electric fence installations
+        correct: true
       - Cattle shed socket-outlet installations
     hint: Look in the Part 7 section for agricultural and horticultural premises, at its scope.
     explanation: The scope note says **electric fence installations** are not covered and points to their own product standard. Fixed installations indoors and outdoors on such premises are covered.
@@ -1278,11 +1278,11 @@ questions:
   - id: q-9528503e
     question: Which of these protective measures is not permitted in agricultural and horticultural premises?
     answers:
-      - text: Earth-free local equipotential bonding
-        correct: true
       - Automatic disconnection of supply
       - Electrical separation
       - Double or reinforced insulation
+      - text: Earth-free local equipotential bonding
+        correct: true
     hint: Look in the Part 7 section for agricultural and horticultural premises, at the measures it rules out.
     explanation: Both a non-conducting location and **earth-free local equipotential bonding** are ruled out on these premises.
     reference: BS 7671 Reg 705.410.3.6
@@ -1297,10 +1297,10 @@ questions:
   - id: q-feea9fb5
     question: On a farm, what is the highest RCD rating for a final circuit supplying a socket-outlet rated above 32 A?
     answers:
-      - text: 100 mA
-        correct: true
       - 30 mA
       - 300 mA
+      - text: 100 mA
+        correct: true
       - 500 mA
     hint: Look in the Part 7 section for agricultural and horticultural premises, at automatic disconnection of supply.
     explanation: Socket-outlet final circuits rated above 32 A need an RCD of no more than **100 mA**. 300 mA is the limit for circuits without socket-outlets.
@@ -1317,11 +1317,11 @@ questions:
   - id: q-9ebd42b8
     question: Which system of earthing must not be used for the installation of agricultural or horticultural premises?
     answers:
-      - text: TN-C
-        correct: true
       - TN-S
       - TN-C-S
       - TT
+      - text: TN-C
+        correct: true
     hint: Look in the Part 7 section for agricultural and horticultural premises, at what it says about TN systems.
     explanation: A **TN-C** system is not allowed, including for dwellings and other places belonging to the premises. A note says this does not rule out TN-C-S.
     reference: BS 7671 Reg 705.411.4
@@ -1357,10 +1357,10 @@ questions:
   - id: q-63d6e086
     question: In a location for livestock, which exposed and extraneous-conductive-parts must supplementary bonding connect?
     answers:
-      - text: Those that livestock can touch
-        correct: true
       - Those within 2.5 m of a water supply point
       - Those within arm's reach of the stock keeper
+      - text: Those that livestock can touch
+        correct: true
       - Those larger than 50 mm in any direction
     hint: Look in the Part 7 section for agricultural and horticultural premises, at additional protection by bonding.
     explanation: It takes in every such part that **livestock can touch**, and any metal grid laid in the floor is included too.
@@ -1377,11 +1377,11 @@ questions:
   - id: q-a9ca0bf2
     question: A radiant heater is used for rearing livestock. Without other advice from its maker, what is the smallest clearance allowed?
     answers:
-      - text: 0.5 m
-        correct: true
       - 0.25 m
       - 1.0 m
       - 2.5 m
+      - text: 0.5 m
+        correct: true
     hint: Look in the Part 7 section for agricultural and horticultural premises, at the precautions against fire.
     explanation: A radiant heater needs at least **0.5 m** clearance, or whatever other clearance the manufacturer recommends, to limit burns and fire.
     reference: BS 7671 Reg 705.422.6
@@ -1397,9 +1397,9 @@ questions:
   - id: q-540341df
     question: A farm needs better continuity of service. What must a fire protection RCD be, on a circuit that does not supply socket-outlets?
     answers:
+      - Type AC or type A
       - text: Type S or time-delayed
         correct: true
-      - Type AC or type A
       - Type B or type F
       - Type A and undelayed
     hint: Look in the Part 7 section for agricultural and horticultural premises, at the precautions against fire.
@@ -1437,9 +1437,9 @@ questions:
   - id: q-1708c46a
     question: What is the minimum degree of protection for electrical equipment on agricultural premises used under normal conditions?
     answers:
+      - IP21
       - text: IP44
         correct: true
-      - IP21
       - IP54
       - IP55
     hint: Look in the Part 7 section for agricultural and horticultural premises, at external influences.
@@ -1457,10 +1457,10 @@ questions:
   - id: q-34980d00
     question: A water basin with electrical parts cannot be kept away from cattle. What does this demand of the equipment?
     answers:
-      - text: That it resists damage by them and limits injury to them
-        correct: true
       - That it is supplied by SELV at no more than 12 V
       - That it has its own RCD rated at no more than 10 mA
+      - text: That it resists damage by them and limits injury to them
+        correct: true
       - That it has an enclosure rated at least IP65
     hint: Look in the Part 7 section for agricultural and horticultural premises, at accessibility.
     explanation: Equipment that animals unavoidably reach must be built and installed to **avoid damage by livestock** and to keep the risk of injuring them as low as possible.
@@ -1496,11 +1496,11 @@ questions:
   - id: q-0ca4b2b4
     question: Where farm machines operate, what is the minimum burial depth for a cable in cultivated ground?
     answers:
-      - text: 1 m
-        correct: true
       - 0.45 m
       - 0.6 m
       - 1.5 m
+      - text: 1 m
+        correct: true
     hint: Look in the Part 7 section for agricultural and horticultural premises, at wiring systems and external influences.
     explanation: Cables in arable or cultivated ground go at least **1 m** down. The 0.6 m figure, with added mechanical protection, is the general depth where vehicles and machines operate.
     reference: BS 7671 Reg 705.522
@@ -1516,10 +1516,10 @@ questions:
   - id: q-590e6e73
     question: When wiring systems are chosen for a farm, which of these is singled out for special attention?
     answers:
-      - text: Animals such as rodents
-        correct: true
       - Growth of plants or mould
       - Effects of solar radiation
+      - text: Animals such as rodents
+        correct: true
       - Movement from seismic activity
     hint: Look in the Part 7 section for agricultural and horticultural premises, at wiring systems and external influences.
     explanation: Wiring there needs particular care over **animal life of various kinds**, rodents being the example given.
@@ -1536,11 +1536,11 @@ questions:
   - id: q-4eddb6bb
     question: Conduit on a farm may be struck by vehicles and mobile machinery. What minimum impact protection must it give?
     answers:
-      - text: 5 J
-        correct: true
       - 1 J
       - 2 J
       - 10 J
+      - text: 5 J
+        correct: true
     hint: Look in the Part 7 section for agricultural and horticultural premises, at conduit and trunking systems.
     explanation: Where vehicles and mobile machines may hit them, conduits must withstand an impact of **5 J**, and so must trunking and ducting.
     reference: BS 7671 Reg 705.522.16
@@ -1596,10 +1596,10 @@ questions:
   - id: q-2e0174c4
     question: Up to what rated current may a BS 1363 or BS 546 socket-outlet be used on agricultural premises?
     answers:
-      - text: 20 A
-        correct: true
       - 13 A
       - 16 A
+      - text: 20 A
+        correct: true
       - 32 A
     hint: Look in the Part 7 section for agricultural and horticultural premises, at socket-outlets.
     explanation: These household patterns are permitted if their rating does not exceed **20 A**. Otherwise the industrial BS EN 60309 types are used.
@@ -1616,11 +1616,11 @@ questions:
   - id: q-76c3080b
     question: Intensively reared livestock need powered ventilation and no standby source is fitted. What must be provided instead?
     answers:
-      - text: Temperature and supply voltage monitoring
-        correct: true
       - Temperature and relative humidity monitoring
       - Supply voltage and frequency monitoring
       - Humidity and load current monitoring
+      - text: Temperature and supply voltage monitoring
+        correct: true
     hint: Look in the Part 7 section for agricultural and horticultural premises, at life support for livestock.
     explanation: The alternative to a standby source is **temperature and supply voltage monitoring**, giving a visible or audible signal and working independently of the normal supply.
     reference: BS 7671 Reg 705.560.6
@@ -1656,9 +1656,9 @@ questions:
   - id: q-456c32bf
     question: Which protective measures may be used for the supply to mobile equipment in a conducting location with restricted movement?
     answers:
+      - PELV, or electrical separation for one item
       - text: SELV, or electrical separation for one item
         correct: true
-      - PELV, or electrical separation for one item
       - Automatic disconnection with bonding, or SELV
       - Double insulation with a 30 mA RCD, or SELV
     hint: Look at the permitted measures in the Part 7 section, taking mobile and fixed equipment separately.
@@ -1756,11 +1756,11 @@ questions:
   - id: q-e1200af0
     question: A 12 V a.c. PELV circuit is used in a conducting location with restricted movement. How must basic protection be provided?
     answers:
-      - text: By basic insulation, or barriers or enclosures
-        correct: true
       - By obstacles, or by placing parts out of reach
       - By supplementary bonding, or a 30 mA RCD
       - By the low voltage, with no further measure
+      - text: By basic insulation, or barriers or enclosures
+        correct: true
     hint: Look at the SELV and PELV circuit rules for cramped conducting spaces in Part 7.
     explanation: Here **basic insulation, or barriers or enclosures**, is needed whatever the nominal voltage, so 12 V is no reason to leave it out.
     reference: BS 7671 Reg 706.414.4.5
@@ -2056,11 +2056,11 @@ questions:
   - id: q-bac75912
     question: Which arrangement for isolation is required in the distribution enclosures of a caravan park?
     answers:
-      - text: One device per enclosure, switching all live conductors
-        correct: true
       - One device per enclosure, switching the line conductors
       - One device per group of enclosures, switching all live conductors
       - One device per group of enclosures, switching the line conductors
+      - text: One device per enclosure, switching all live conductors
+        correct: true
     hint: Look at the isolation rules in the Part 7 section for caravan parks.
     explanation: "**Each distribution enclosure** needs at least one means of isolation, and it must disconnect all live conductors, so the neutral too."
     reference: BS 7671 Reg 708.537.2.1.1
@@ -4679,9 +4679,9 @@ questions:
   - id: q-706d6aae
     question: The rated breaking capacity of an overcurrent protective device on the DC side of a PV installation must be at least equal to which current?
     answers:
+      - ISC MAX of one PV string
       - text: ISC MAX of the PV array
         correct: true
-      - ISC MAX of one PV string
       - ISC STC of the PV array
       - ISC STC of one PV module
     hint: Look in the Part 7 section for solar PV, at overcurrent protective devices for the DC side.
@@ -4699,11 +4699,11 @@ questions:
   - id: q-68435084
     question: Shielded lines are used on a PV array. How is it also recommended to run the two DC conductors so that less electromagnetic interference reaches the array?
     answers:
-      - text: Close together and parallel
-        correct: true
       - Well apart and parallel
       - Well apart and crossing at right angles
       - Along opposite edges of the array
+      - text: Close together and parallel
+        correct: true
     hint: Look in the Part 7 section for solar PV, at the general rules for overvoltage protective devices.
     explanation: Running the two DC conductors **close together and parallel** is recommended, so that less electromagnetic interference is injected into the array.
     reference: BS 7671 Reg 712.534.101
@@ -4719,10 +4719,10 @@ questions:
   - id: q-3f58785c
     question: Protection against direct lightning strokes is specified for a PV installation and the separation distance is not kept. Which type of SPD must be used on the DC side?
     answers:
-      - text: Type 1
-        correct: true
       - Type 2
       - Type 3
+      - text: Type 1
+        correct: true
       - Type 2 with Type 3
     hint: Look in the Part 7 section for solar PV, at the choice of SPD types.
     explanation: SPDs are generally Type 2, but **Type 1** is required in this case, generally together with Type 2.
@@ -4759,9 +4759,9 @@ questions:
   - id: q-cf4f1a7c
     question: The maximum continuous operating voltage Ucpv of an SPD on the DC side of a PV installation must be at least equal to which voltage?
     answers:
+      - UOC STC of the PV array
       - text: UOC MAX of the PV array
         correct: true
-      - UOC STC of the PV array
       - UOC MAX of one PV module
       - The PV array voltage at maximum power
     hint: Look in the Part 7 section for solar PV, at the voltage rating of SPDs on the DC side.
@@ -4779,9 +4779,9 @@ questions:
   - id: q-742b1163
     question: What is the minimum nominal discharge current of a Type 2 SPD on the DC side of a PV installation?
     answers:
+      - 2.5 kA
       - text: 5 kA
         correct: true
-      - 2.5 kA
       - 10 kA
       - 12.5 kA
     hint: Look in the Part 7 section for solar PV, at the discharge current of SPDs.
@@ -4799,11 +4799,11 @@ questions:
   - id: q-cd09201b
     question: An SPD proposed for the DC side of a PV installation has no stated short-circuit current rating ISCPV. What applies?
     answers:
-      - text: It must not be used on that side
-        correct: true
       - It may be used with an external disconnector
       - It may be used with a fuse in each string
       - It may be used if the inverter maker agrees
+      - text: It must not be used on that side
+        correct: true
     hint: Look in the Part 7 section for solar PV, at the short-circuit rating of SPDs.
     explanation: An SPD with no stated ISCPV **must not be used**. The rating has to be at least ISC MAX of the PV array.
     reference: BS 7671 Reg 712.534.102.5
@@ -4819,10 +4819,10 @@ questions:
   - id: q-08cdc983
     question: The impulse current of a Type 1 SPD for a PV installation cannot be calculated. What is the lowest value it may have?
     answers:
-      - text: 12.5 kA
-        correct: true
       - 5 kA
       - 10 kA
+      - text: 12.5 kA
+        correct: true
       - 25 kA
     hint: Look in the Part 7 section for solar PV, at the impulse current of Type 1 SPDs.
     explanation: Where it cannot be calculated, the impulse current must be at least **12.5 kA**, a value that relates to lightning protection level III. 5 kA is the discharge current figure for Type 2.
@@ -4839,10 +4839,10 @@ questions:
   - id: q-dbcaff35
     question: Where should the SPDs on the DC side of a PV installation be located?
     answers:
-      - text: As close as possible to the inverter
-        correct: true
       - As close as possible to the PV array
       - As close as possible to the cable entry to the building
+      - text: As close as possible to the inverter
+        correct: true
       - As close as possible to the generator junction box
     hint: Look in the Part 7 section for solar PV, at the erection of SPDs.
     explanation: DC side SPDs go **as close as possible to the inverter**. Further SPDs may be needed away from it, for example where the cable run indoors is long.
@@ -4859,11 +4859,11 @@ questions:
   - id: q-232b91bd
     question: In a PV installation, what is the minimum copper cross-sectional area of the conductor connecting a Type 1 SPD to the main earthing terminal?
     answers:
-      - text: 16 mm²
-        correct: true
       - 4 mm²
       - 6 mm²
       - 10 mm²
+      - text: 16 mm²
+        correct: true
     hint: Look in the Part 7 section for solar PV, at the connection of SPDs.
     explanation: A Type 1 SPD needs at least **16 mm²** copper. 6 mm² is the minimum for Type 2.
     reference: BS 7671 Reg 712.534.105
@@ -4919,11 +4919,11 @@ questions:
   - id: q-b1681c75
     question: A PV array rated at 80 kW peak has a functional bonding conductor. What is the maximum rated current of the automatic disconnecting device in that conductor?
     answers:
-      - text: 3 A
-        correct: true
       - 2 A
       - 4 A
       - 5 A
+      - text: 3 A
+        correct: true
     hint: Look in the Part 7 section for solar PV, at disconnection of the functional bonding conductor.
     explanation: For an array above 50 kW and up to 100 kW the device is rated at no more than **3 A**.
     reference: BS 7671 Reg 712.537.2.2.103
@@ -4979,9 +4979,9 @@ questions:
   - id: q-134d4757
     question: An insulation monitoring device (IMD), separate from the inverter, is used in a PV installation. To which standard must it be selected?
     answers:
+      - BS EN 62109-1
       - text: BS EN 61557-8
         correct: true
-      - BS EN 62109-1
       - BS EN 61643-31
       - BS EN 62020
     hint: Look in the Part 7 section for solar PV, at monitoring devices.
@@ -4999,9 +4999,9 @@ questions:
   - id: q-bf55cc9e
     question: What is the minimum cross-sectional area, copper equivalent, of the functional bonding conductor in a PV installation?
     answers:
+      - 2.5 mm²
       - text: 4 mm²
         correct: true
-      - 2.5 mm²
       - 6 mm²
       - 10 mm²
     hint: Look in the Part 7 section for solar PV, at earthing arrangements.
@@ -5018,9 +5018,9 @@ questions:
   - id: q-d2328df0
     question: Aluminium structures supporting PV modules are bonded. Appropriate terminations are needed to prevent what?
     answers:
+      - Electrostatic discharge
       - text: Electrolytic corrosion
         correct: true
-      - Electrostatic discharge
       - Induced overvoltage
       - Thermal expansion
     hint: Look in the Part 7 section for solar PV, at bonding of the metal structures.
@@ -5058,10 +5058,10 @@ questions:
   - id: q-c7a116b1
     question: To what is the PV supply cable connected on the AC side, relative to the overcurrent device that disconnects the circuits feeding current-using equipment?
     answers:
-      - text: Its supply side
-        correct: true
       - Its load side
       - A final circuit that it protects
+      - text: Its supply side
+        correct: true
       - The load side of a final circuit RCD
     hint: Look in the Part 7 section for solar PV, at parallel operation with other sources.
     explanation: The PV supply cable is connected to the **supply side** of that overcurrent protective device, not into the circuits it protects.
@@ -5396,10 +5396,10 @@ questions:
   - id: q-1ffea0a4
     question: A transformer for extra-low voltage lighting has no fire-risk protective device on its primary side. What must the transformer be?
     answers:
-      - text: Short-circuit proof
-        correct: true
       - Rated at 200 VA or less
       - Fitted with a self-resetting device
+      - text: Short-circuit proof
+        correct: true
       - Protected by a fuse on its secondary side
     hint: Look in the Part 7 section for extra-low voltage lighting, at the fire risk from transformers.
     explanation: "There are two choices: a suitable protective device on the primary side, or a transformer that is **short-circuit proof**, whether inherently or not."
@@ -5416,9 +5416,9 @@ questions:
   - id: q-f24d2f0d
     question: Both live conductors of an extra-low voltage lighting circuit are bare. With no fire protective device or BS EN 60598-2-23 system, what is the largest transformer allowed?
     answers:
+      - 50 VA
       - text: 200 VA
         correct: true
-      - 50 VA
       - 100 VA
       - 300 VA
     hint: Look in the Part 7 section for extra-low voltage lighting, at the fire risk from short-circuits.
@@ -5436,11 +5436,11 @@ questions:
   - id: q-81f6d7d6
     question: A fire protective device for extra-low voltage lighting sees a fault raise the power by more than 60 W. Within what time must it disconnect?
     answers:
-      - text: 0.3 s
-        correct: true
       - 0.2 s
       - 0.4 s
       - 5 s
+      - text: 0.3 s
+        correct: true
     hint: Look in the Part 7 section for extra-low voltage lighting, at the requirements for a device guarding against fire.
     explanation: The device must disconnect the supply automatically within **0.3 s**. 0.4 s and 5 s are disconnection times used for shock protection.
     reference: BS 7671 Reg 715.422.107.2
@@ -5456,11 +5456,11 @@ questions:
   - id: q-2e4c86a7
     question: In extra-low voltage lighting, what is the largest transformer with which a self-resetting overcurrent device may be used?
     answers:
-      - text: 50 VA
-        correct: true
       - 25 VA
       - 100 VA
       - 200 VA
+      - text: 50 VA
+        correct: true
     hint: Look in the Part 7 section for extra-low voltage lighting, at protection against overcurrent.
     explanation: Self-resetting overcurrent devices are permitted only for transformers of **up to 50 VA**.
     reference: BS 7671 Reg 715.430.104
@@ -5476,9 +5476,9 @@ questions:
   - id: q-d8bf3325
     question: A track system forms the wiring of an extra-low voltage lighting installation. Which standard must it meet?
     answers:
+      - BS EN 60598-2-23
       - text: BS EN 60570
         correct: true
-      - BS EN 60598-2-23
       - BS EN 50085
       - BS EN 61534
     hint: Look in the Part 7 section for extra-low voltage lighting, at the permitted wiring systems.
@@ -5496,10 +5496,10 @@ questions:
   - id: q-b6553b3b
     question: What is the highest nominal voltage at which bare conductors may be used in an extra-low voltage lighting installation?
     answers:
-      - text: 25 V AC or 60 V DC
-        correct: true
       - 50 V AC or 120 V DC
       - 12 V AC or 30 V DC
+      - text: 25 V AC or 60 V DC
+        correct: true
       - 25 V AC or 120 V DC
     hint: Look in the Part 7 section for extra-low voltage lighting, at bare conductors.
     explanation: Bare conductors are allowed up to **25 V AC or 60 V DC**, and only if further conditions on short-circuits, size and combustible material are met.
@@ -5536,11 +5536,11 @@ questions:
   - id: q-fb16f79c
     question: Luminaires are suspended from the extra-low voltage conductors. What is the minimum size of conductor connected to the transformer output terminals?
     answers:
-      - text: 4 mm²
-        correct: true
       - 1.5 mm²
       - 2.5 mm²
       - 6 mm²
+      - text: 4 mm²
+        correct: true
     hint: Look in the Part 7 section for extra-low voltage lighting, at conductor cross-sectional area.
     explanation: Where the luminaires hang from the conductors, at least **4 mm²** is needed for mechanical strength.
     reference: BS 7671 Reg 715.524.201
@@ -5655,11 +5655,11 @@ questions:
   - id: q-165ef109
     question: How is earth-free local equipotential bonding treated as a protective measure in a mobile unit?
     answers:
-      - text: It is not recommended
-        correct: true
       - It is not permitted
       - It is required for metal units
       - It is preferred for outdoor use
+      - text: It is not recommended
+        correct: true
     hint: Look at the general requirements for shock protection in the Part 7 section for mobile units.
     explanation: Earth-free local equipotential bonding is **not recommended**. It is the non-conducting location that must not be used at all.
     reference: BS 7671 Reg 717.410.3.6
@@ -5853,9 +5853,9 @@ questions:
   - id: q-5d46760e
     question: Which of these falls within the particular requirements for caravan and motor caravan installations?
     answers:
+      - The automotive circuits of a motor caravan
       - text: The habitation circuits of a motor caravan
         correct: true
-      - The automotive circuits of a motor caravan
       - The fixed circuits of a residential park home
       - The fixed circuits of a transportable unit
     hint: Look in the Part 7 section for caravans and motor caravans, at its scope.
@@ -5873,11 +5873,11 @@ questions:
   - id: q-29816c22
     question: What is the highest nominal voltage permitted for a three-phase AC supply to a caravan installation?
     answers:
-      - text: 400 V
-        correct: true
       - 230 V
       - 415 V
       - 690 V
+      - text: 400 V
+        correct: true
     hint: Look in the Part 7 section for caravans and motor caravans, at supplies.
     explanation: A three-phase AC supply must not exceed **400 V**; a single-phase one must not exceed 230 V.
     reference: BS 7671 Reg 721.313.1.2
@@ -5913,9 +5913,9 @@ questions:
   - id: q-11e66f07
     question: A designer proposes using earth-free local equipotential bonding as a protective measure in a caravan. What is the position?
     answers:
+      - It may be used under skilled supervision
       - text: It must not be used in any caravan
         correct: true
-      - It may be used under skilled supervision
       - It may be used with 30 mA RCD protection
       - It is not recommended, but is permitted
     hint: Look in the Part 7 section for caravans and motor caravans, at protection against electric shock.
@@ -5933,10 +5933,10 @@ questions:
   - id: q-521e0561
     question: To what must accessible structural metal parts inside a caravan be connected by main protective bonding conductors?
     answers:
-      - text: The main earthing terminal in the caravan
-        correct: true
       - The earth electrode at the caravan pitch
       - The neutral terminal of the caravan inlet
+      - text: The main earthing terminal in the caravan
+        correct: true
       - The chassis terminal of the towing vehicle
     hint: Look in the Part 7 section for caravans and motor caravans, at protective bonding.
     explanation: Structural metalwork reachable from inside is bonded to the caravan’s own **main earthing terminal**.
@@ -5973,11 +5973,11 @@ questions:
   - id: q-45e3d877
     question: In the exceptional case where AC extra-low voltage is needed in a caravan, what is the highest r.m.s. voltage allowed?
     answers:
-      - text: 48 V
-        correct: true
       - 12 V
       - 25 V
       - 50 V
+      - text: 48 V
+        correct: true
     hint: Look in the Part 7 section for caravans and motor caravans, at SELV and PELV.
     explanation: AC extra-low voltage in a caravan is limited to **48 V** r.m.s., which is below the general extra-low voltage limit.
     reference: BS 7671 Reg 721.414
@@ -5993,10 +5993,10 @@ questions:
   - id: q-16247118
     question: How must each supply inlet of a caravan be connected to its associated RCD?
     answers:
-      - text: Directly, with no junctions between them
-        correct: true
       - Directly, except for one accessible junction
       - Through a fused connection unit
+      - text: Directly, with no junctions between them
+        correct: true
       - Through a plug-in cable connector
     hint: Look in the Part 7 section for caravans and motor caravans, at additional protection.
     explanation: Each inlet is wired **directly to its RCD**, so there may be no junctions in that connection.
@@ -6013,9 +6013,9 @@ questions:
   - id: q-da5daa01
     question: A caravan has two electrically independent installations. How must they be supplied?
     answers:
+      - Each by its own RCD from one shared device
       - text: Each by its own connecting device
         correct: true
-      - Each by its own RCD from one shared device
       - Both by one inlet with two main switches
       - Both by one inlet with two consumer units
     hint: Look in the Part 7 section for caravans and motor caravans, at the common rules for equipment.
@@ -6053,11 +6053,11 @@ questions:
   - id: q-6317208f
     question: Insulated single-core cables with class 2 conductors are run in conduit in a caravan. What is the minimum number of strands?
     answers:
-      - text: "7"
-        correct: true
       - "3"
       - "19"
       - "37"
+      - text: "7"
+        correct: true
     hint: Look in the Part 7 section for caravans and motor caravans, at types of wiring system.
     explanation: Class 2 conductors used this way need at least **7 strands**.
     reference: BS 7671 Reg 721.521.2
@@ -6073,10 +6073,10 @@ questions:
   - id: q-364bb03b
     question: Wiring in a caravan passes through metalwork. What must protect it there?
     answers:
-      - text: Securely fixed bushes or grommets
-        correct: true
       - Tightly wound insulating tape
       - A loose length of extra sheathing
+      - text: Securely fixed bushes or grommets
+        correct: true
       - A bead of sealant around the hole
     hint: Look in the Part 7 section for caravans and motor caravans, at vibration.
     explanation: Caravan wiring is subject to vibration, so it passes through metal in **bushes or grommets** that are fixed in place.
@@ -6093,11 +6093,11 @@ questions:
   - id: q-8022c8ef
     question: In a caravan, what is the greatest support spacing for a horizontal run of cable that is not in rigid conduit?
     answers:
-      - text: 0.25 m
-        correct: true
       - 0.3 m
       - 0.4 m
       - 0.5 m
+      - text: 0.25 m
+        correct: true
     hint: Look in the Part 7 section for caravans and motor caravans, at mechanical stresses on wiring.
     explanation: Horizontal runs are supported at no more than **0.25 m**; 0.4 m is the figure for vertical runs.
     reference: BS 7671 Reg 721.522.8.1.3
@@ -6113,9 +6113,9 @@ questions:
   - id: q-76d81570
     question: What is the smallest cross-sectional area permitted for any conductor in a caravan installation?
     answers:
+      - 0.75 mm²
       - text: 1.5 mm²
         correct: true
-      - 0.75 mm²
       - 1 mm²
       - 2.5 mm²
     hint: Look in the Part 7 section for caravans and motor caravans, at conductor sizes.
@@ -6133,9 +6133,9 @@ questions:
   - id: q-07c4d372
     question: In a caravan, how should low voltage cables be run in relation to extra-low voltage cables?
     answers:
+      - Together, if both have the same colour
       - text: Separately, so the two cannot touch
         correct: true
-      - Together, if both have the same colour
       - Together, if both circuits are fused
       - Separately, at least 300 mm apart
     hint: Look in the Part 7 section for caravans and motor caravans, at closeness to other services.
@@ -6193,10 +6193,10 @@ questions:
   - id: q-df0217d8
     question: Where must the circuit protective conductors be run in a caravan installation?
     answers:
-      - text: In the cable or conduit with the live conductors
-        correct: true
       - In a separate conduit beside the live conductors
       - Clipped alongside the cable of the live conductors
+      - text: In the cable or conduit with the live conductors
+        correct: true
       - Through the metal framework beside the live conductors
     hint: Look in the Part 7 section for caravans and motor caravans, at protective conductors.
     explanation: Each protective conductor is **in the same multicore cable or conduit** as its live conductors.
@@ -6213,10 +6213,10 @@ questions:
   - id: q-91fc4c9f
     question: What is required of the terminations of bonding conductors connected to the conductive structure of a caravan?
     answers:
-      - text: Accessible and protected against corrosion
-        correct: true
       - Sealed and protected against condensation
       - Enclosed and protected against impact
+      - text: Accessible and protected against corrosion
+        correct: true
       - Soldered and protected against overheating
     hint: Look in the Part 7 section for caravans and motor caravans, at protective bonding conductors.
     explanation: These terminations must be **accessible and protected against corrosion**.
@@ -6233,9 +6233,9 @@ questions:
   - id: q-70b95a1e
     question: Which of these kinds of electric vehicle charging point is outside the scope of the special requirements for EV charging?
     answers:
+      - One that uses mode 3 charging
       - text: One that uses inductive charging
         correct: true
-      - One that uses mode 3 charging
       - One installed in a private garage
       - One supplying an electric car at 16 A
     hint: Look in the Part 7 section for electric vehicle charging, at its scope.
@@ -6273,11 +6273,11 @@ questions:
   - id: q-7269ee8a
     question: Which conductor must a circuit supplying electric vehicle charging equipment not include?
     answers:
-      - text: A PEN conductor
-        correct: true
       - A neutral conductor
       - A circuit protective conductor
       - A functional earthing conductor
+      - text: A PEN conductor
+        correct: true
     hint: Look in the Part 7 section for electric vehicle charging, at TN systems.
     explanation: The circuit must not include a **PEN conductor**, so neutral and protective functions are not combined in it.
     reference: BS 7671 Reg 722.312.2.1
@@ -6293,10 +6293,10 @@ questions:
   - id: q-6e867277
     question: Which of these protective measures must not be used in an electric vehicle charging installation?
     answers:
-      - text: Placing out of reach
-        correct: true
       - Electrical separation
       - Double or reinforced insulation
+      - text: Placing out of reach
+        correct: true
       - Automatic disconnection of supply
     hint: Look in the Part 7 section for electric vehicle charging, at the general requirements for electric shock protection.
     explanation: "**Placing out of reach** is not permitted, and neither are obstacles."
@@ -6313,11 +6313,11 @@ questions:
   - id: q-05c61bf1
     question: For electric vehicle charging, which of these protective measures is not permitted?
     answers:
-      - text: Earth-free local equipotential bonding
-        correct: true
       - Protection by electrical separation
       - Protection by double insulation
       - Protection by automatic disconnection
+      - text: Earth-free local equipotential bonding
+        correct: true
     hint: Look in the Part 7 section for electric vehicle charging, at the protective measures it rules out.
     explanation: "**Earth-free local equipotential bonding** is not permitted, and neither is a non-conducting location."
     reference: BS 7671 Reg 722.410.3.6
@@ -6333,11 +6333,11 @@ questions:
   - id: q-ccb7fe39
     question: An outdoor EV charging point uses a PME earthing facility with an added earth electrode. With an open-circuit PEN fault in the supply network, what must the voltage from the main earthing terminal to Earth not exceed?
     answers:
-      - text: 70 V rms
-        correct: true
       - 50 V rms
       - 25 V rms
       - 100 V rms
+      - text: 70 V rms
+        correct: true
     hint: Look in the Part 7 section for electric vehicle charging, at the TN system requirements for PME supplies.
     explanation: The electrode resistance has to keep this voltage to no more than **70 V rms**.
     reference: BS 7671 Reg 722.411.4.1
@@ -6353,9 +6353,9 @@ questions:
   - id: q-04b0c0fd
     question: Electrical separation is used to protect an EV charging supply. How many electric vehicles may one unearthed source supply?
     answers:
+      - Two
       - text: One
         correct: true
-      - Two
       - Three
       - Four
     hint: Look in the Part 7 section for electric vehicle charging, at the protective measure of electrical separation.
@@ -6411,10 +6411,10 @@ questions:
   - id: q-c543fb92
     question: What minimum degree of protection against water must EV charging equipment installed outdoors provide?
     answers:
-      - text: IPX4
-        correct: true
       - IPX3
       - IPX5
+      - text: IPX4
+        correct: true
       - IPX7
     hint: Look in the Part 7 section for electric vehicle charging, at external influences.
     explanation: Outdoor charging equipment needs at least **IPX4** against water.
@@ -6431,10 +6431,10 @@ questions:
   - id: q-c7964781
     question: For protection against solid foreign bodies, what is the minimum degree of protection for EV charging equipment installed outdoors?
     answers:
-      - text: IP4X
-        correct: true
       - IP2X
       - IP3X
+      - text: IP4X
+        correct: true
       - IP5X
     hint: Look in the Part 7 section for electric vehicle charging, at external influences.
     explanation: Outdoor charging equipment needs at least **IP4X** against solid foreign bodies.
@@ -6451,11 +6451,11 @@ questions:
   - id: q-b12cd51d
     question: EV charging equipment in a public car park relies on its own casing against mechanical damage. What is the minimum impact rating it must have?
     answers:
-      - text: IK08
-        correct: true
       - IK05
       - IK07
       - IK10
+      - text: IK08
+        correct: true
     hint: Look in the Part 7 section for electric vehicle charging, at external influences.
     explanation: Where the equipment's own construction gives the protection, it needs at least **IK08**.
     reference: BS 7671 Reg 722.512.2.203
@@ -6491,11 +6491,11 @@ questions:
   - id: q-0e2def9d
     question: A charging point has a BS EN 62196 socket-outlet, and the charging equipment gives no protection against DC fault currents. Which arrangement is acceptable?
     answers:
-      - text: A 30 mA Type A RCD with an RDC-DD
-        correct: true
       - A 30 mA Type A RCD on its own
       - A 30 mA Type F RCD on its own
       - A 30 mA Type AC RCD with an RDC-DD
+      - text: A 30 mA Type A RCD with an RDC-DD
+        correct: true
     hint: Look in the Part 7 section for electric vehicle charging, at residual current devices.
     explanation: DC fault protection needs a Type B RCD, or a **Type A or Type F RCD with an RDC-DD**.
     reference: BS 7671 Reg 722.531.3.101
@@ -6531,10 +6531,10 @@ questions:
   - id: q-c484e485
     question: An electric vehicle supplies power in parallel with another source. With which standard series must the socket-outlet or vehicle connector comply?
     answers:
-      - text: BS EN 62196
-        correct: true
       - BS EN 61851
       - BS EN 61439
+      - text: BS EN 62196
+        correct: true
       - BS EN 60309
     hint: Look in the Part 7 section for electric vehicle charging, at its additions to the rules for generating sets.
     explanation: In this case the socket-outlet or vehicle connector must be from the **BS EN 62196** series.
@@ -6551,11 +6551,11 @@ questions:
   - id: q-2efa6f53
     question: A device disconnects an EV on a PEN fault within a prosumer's installation. In island mode, when need the vehicle not be disconnected?
     answers:
-      - text: When its maker confirms it still protects
-        correct: true
       - When the earth electrode is below 200 Ω
       - When the charging point is installed indoors
       - When an energy management system is fitted
+      - text: When its maker confirms it still protects
+        correct: true
     hint: Look in the Part 7 section for electric vehicle charging, at its additions for prosumer's installations.
     explanation: The vehicle is disconnected in island mode unless the **device manufacturer confirms** that protection continues in that mode.
     reference: BS 7671 Reg 722.826.3.201
@@ -6571,11 +6571,11 @@ questions:
   - id: q-c470dcd7
     question: A switchroom gangway falls under the special rules for restricted access areas. To which persons is access restricted?
     answers:
-      - text: Skilled or instructed persons
-        correct: true
       - Ordinary or instructed persons
       - Skilled persons and no others
       - Ordinary persons issued with a key
+      - text: Skilled or instructed persons
+        correct: true
     hint: Look in Part 7, at the start of the section on operating and maintenance gangways.
     explanation: The rules are written for areas that admit **skilled or instructed persons**. Ordinary persons are not among them.
     reference: BS 7671 Reg 729.1
@@ -6871,11 +6871,11 @@ questions:
   - id: q-f8e63849
     question: What must cable management systems in a port supplying inland navigation vessels allow for?
     answers:
-      - text: Water and condensate to drain away
-        correct: true
       - Dry air to be held inside them
       - A water-excluding gel to be poured in
       - A heater to stop condensate forming
+      - text: Water and condensate to drain away
+        correct: true
     hint: Look in Part 7, under shore connections for inland navigation vessels, at wiring systems.
     explanation: They must allow **water and condensate to drain**, for example by sloping them or providing drainage holes.
     reference: BS 7671 Reg 730.521.101.3.1
@@ -7406,11 +7406,11 @@ questions:
   - id: q-a94103d6
     question: Which of these falls outside the scope of the special rules for electric surface heating?
     answers:
-      - text: An industrial heating system complying with BS EN 62395
-        correct: true
       - A frost prevention system under a football pitch
       - A de-icing system fitted in a roof gutter
       - A heating system embedded in the walls of a house
+      - text: An industrial heating system complying with BS EN 62395
+        correct: true
     hint: Look in Part 7, under heating cables and surface heating, at the scope.
     explanation: "**Industrial and commercial systems** complying with BS EN 60519, BS EN 62395 or BS EN 60079 are left out. Outdoor de-icing and frost prevention are included, as is heating built into walls."
     reference: BS 7671 Reg 753.1
@@ -7782,11 +7782,11 @@ questions:
   - id: q-f592ad02
     question: How must a heating cable laid directly in a road be placed in the material it is intended to heat?
     answers:
-      - text: Completely embedded in it
-        correct: true
       - Resting on its upper surface
       - Partly embedded with one face exposed
       - Loose in a duct running through it
+      - text: Completely embedded in it
+        correct: true
     hint: Look in Part 7, under heating cables and surface heating, at heating conductors and cables.
     explanation: The cable must be **completely embedded**, and able to take the movement normally expected.
     reference: BS 7671 Reg 753.554.4.202
@@ -7802,11 +7802,11 @@ questions:
   - id: q-f15be03c
     question: In a closed restricted access area with operating gangways, equipment doors can be fixed open and circuit-breakers are fully withdrawn for maintenance. What minimum distance is needed from the door or breaker edge to the opposite side of the gangway?
     answers:
-      - text: 500 mm
-        correct: true
       - 600 mm
       - 700 mm
       - 800 mm
+      - text: 500 mm
+        correct: true
     hint: Look in Part 7, at the annex on evacuation from closed restricted access areas.
     explanation: In this case at least **500 mm** is kept for passing. 700 mm is the usual minimum gangway width.
     reference: BS 7671 Section 729, Annex A729
@@ -7822,10 +7822,10 @@ questions:
   - id: q-8d7c06bc
     question: Fixed current-using equipment in zone 0 of a bathroom is protected by SELV. What is the highest nominal AC voltage permitted?
     answers:
-      - text: 12 V rms
-        correct: true
       - 25 V rms
       - 50 V rms
+      - text: 12 V rms
+        correct: true
       - 6 V rms
     hint: Look in Part 7, under current-using equipment for bathrooms.
     explanation: Zone 0 equipment must use SELV at no more than **12 V rms** AC. The 25 V figure belongs to SELV or PELV equipment in zone 1.
@@ -7842,11 +7842,11 @@ questions:
   - id: q-497adad9
     question: In the areas around a swimming pool, what adds to the risk of electric shock, along with contact with Earth potential?
     answers:
-      - text: Lower body resistance
-        correct: true
       - Higher fault current
       - Higher loop impedance
       - Lower insulation resistance
+      - text: Lower body resistance
+        correct: true
     hint: Look in Part 7, at the scope of the swimming pool requirements.
     explanation: The extra risk in normal use comes from **reduced body resistance** together with contact with Earth potential.
     reference: BS 7671 Reg 702.11
@@ -7902,9 +7902,9 @@ questions:
   - id: q-6ddcb8d5
     question: Swimming pool equipment is meant to run only when people are outside zone 0, and its circuit is suitably protected. Where may it be used?
     answers:
+      - In zones 1 and 2, but not zone 0
       - text: In zone 0 as well as zones 1 and 2
         correct: true
-      - In zones 1 and 2, but not zone 0
       - In zone 2, but not zones 0 and 1
       - Outside zones 0, 1 and 2, but not in them
     hint: Look in Part 7, under current-using equipment for swimming pools.
@@ -7922,10 +7922,10 @@ questions:
   - id: q-64052c1d
     question: Underwater pool lighting sits behind watertight portholes and is serviced from behind. What must the installation prevent?
     answers:
-      - text: A conductive link from the lamp's metal to the porthole
-        correct: true
       - Removal of the lamp from the space behind the porthole
       - Operation of the lamp while people are using the water
+      - text: A conductive link from the lamp's metal to the porthole
+        correct: true
       - Supply of the lamp from a SELV source outside the zones
     hint: Look in Part 7, under underwater luminaires.
     explanation: No **conductive connection**, intended or not, may arise between exposed-conductive-parts of the luminaire and conductive parts of the porthole.
@@ -7942,10 +7942,10 @@ questions:
   - id: q-3aa9bba9
     question: Which standard must an electric pump for a fountain comply with?
     answers:
-      - text: BS EN 60335-2-41
-        correct: true
       - BS EN 60335-2-53
       - BS EN 60598-2-18
+      - text: BS EN 60335-2-41
+        correct: true
       - BS EN 61439-7
     hint: Look in Part 7, under electrical equipment of fountains.
     explanation: Fountain pumps must meet **BS EN 60335-2-41**. BS EN 60598-2-18 is the standard for the luminaires.
@@ -7982,9 +7982,9 @@ questions:
   - id: q-b23f90a1
     question: Where should the wiring system of a sauna preferably be installed?
     answers:
+      - In zone 1, on the warm face of the insulation
       - text: Outside the zones, on the cold face of the insulation
         correct: true
-      - In zone 1, on the warm face of the insulation
       - Within the thickness of the thermal insulation
       - In zone 3, on the warm face of the insulation
     hint: Look in Part 7, under wiring systems for saunas.
@@ -8002,11 +8002,11 @@ questions:
   - id: q-1ce6b573
     question: Which standard must a sauna heating appliance comply with?
     answers:
-      - text: BS EN 60335-2-53
-        correct: true
       - BS EN 60335-2-41
       - BS EN 60335-2-71
       - BS EN 60335-2-96
+      - text: BS EN 60335-2-53
+        correct: true
     hint: Look in Part 7, under other equipment for saunas.
     explanation: The product standard for sauna heaters is **BS EN 60335-2-53**. The maker's fitting instructions apply too.
     reference: BS 7671 Reg 703.55
@@ -8022,9 +8022,9 @@ questions:
   - id: q-1523f7c3
     question: Which feature must an electrical heating appliance used on agricultural premises have?
     answers:
+      - An audible warning while it is operating
       - text: Visual indication of its operating position
         correct: true
-      - An audible warning while it is operating
       - A time switch limiting its operating period
       - A remote switch outside the building
     hint: Look in Part 7, under protection and switching for agricultural premises.
@@ -8042,11 +8042,11 @@ questions:
   - id: q-c0638efa
     question: A socket-outlet at a caravan pitch is interlocked as required. What must this prevent?
     answers:
-      - text: Its contacts being live when accessible
-        correct: true
       - Its plug being withdrawn when the supply is off
       - Its supply being shared with another pitch
       - Its RCD being reset with a plug inserted
+      - text: Its contacts being live when accessible
+        correct: true
     hint: Look in Part 7, under socket-outlets for caravan and camping parks.
     explanation: The interlock and classification are there to stop the socket contacts being **live when accessible**.
     reference: BS 7671 Reg 708.55.1.1
@@ -8062,10 +8062,10 @@ questions:
   - id: q-15def0bf
     question: What is the greatest distance from pitch supply equipment to the connection point on a caravan standing on that pitch?
     answers:
-      - text: 20 m
-        correct: true
       - 10 m
       - 25 m
+      - text: 20 m
+        correct: true
       - 30 m
     hint: Look in Part 7, under caravan and camping parks.
     explanation: The supply equipment sits next to the pitch, and the run to the caravan's inlet is limited to **20 m**.
@@ -8122,9 +8122,9 @@ questions:
   - id: q-19eae7c0
     question: Under normal conditions, within what height range above ground must the lowest part of a caravan pitch socket-outlet be?
     answers:
+      - 0.3 m to 1.3 m
       - text: 0.5 m to 1.5 m
         correct: true
-      - 0.3 m to 1.3 m
       - 0.8 m to 1.5 m
       - 0.5 m to 2.0 m
     hint: Look in Part 7, under socket-outlets for caravan and camping parks.
@@ -8142,11 +8142,11 @@ questions:
   - id: q-ab0557de
     question: With which standard must switchgear assemblies used for caravan pitch supplies comply?
     answers:
-      - text: BS EN IEC 61439-7
-        correct: true
       - BS EN IEC 61439-3
       - BS EN IEC 61439-4
       - BS EN 60309-4
+      - text: BS EN IEC 61439-7
+        correct: true
     hint: Look in Part 7, under caravan and camping parks.
     explanation: Assemblies for pitch supplies follow **BS EN IEC 61439-7**. BS EN 60309-4 relates to interlocked socket-outlet products.
     reference: BS 7671 Reg 708.55.1.7
@@ -8162,10 +8162,10 @@ questions:
   - id: q-e2397527
     question: What may a wiring system within a Group 2 medical location serve, where that location stands alone?
     answers:
-      - text: Equipment and accessories in that location
-        correct: true
       - Equipment there and in nearby Group 1 rooms
       - Equipment in any medical room on that floor
+      - text: Equipment and accessories in that location
+        correct: true
       - Equipment there and in the adjoining corridor
     hint: Look in Part 7, under wiring systems for medical locations.
     explanation: The wiring is **exclusively for that location**. Connected, interdependent Group 2 rooms are treated differently.
@@ -8202,9 +8202,9 @@ questions:
   - id: q-756a0a19
     question: Which standard is referred to for testing medical electrical equipment connected to an installation in a medical location?
     answers:
+      - BS EN 60601
       - text: BS EN 62353
         correct: true
-      - BS EN 60601
       - BS EN 61557-8
       - BS EN 61558-2-15
     hint: Look in Part 7, at the start of inspection and testing for medical locations.
@@ -8222,10 +8222,10 @@ questions:
   - id: q-579bed72
     question: What is the highest nominal AC supply voltage for a temporary installation on an exhibition stand?
     answers:
-      - text: 230/400 V
-        correct: true
       - 110/190 V
       - 400/690 V
+      - text: 230/400 V
+        correct: true
       - 600/1000 V
     hint: Look in Part 7, under supplies for exhibitions, shows and stands.
     explanation: The AC limit for these temporary installations is **230/400 V**. The DC limit is 500 V.
@@ -8242,11 +8242,11 @@ questions:
   - id: q-39e45500
     question: At an exhibition, which parts of the switchgear and controlgear need not be shut inside a cabinet opened by key or tool?
     answers:
-      - text: Those meant to be worked by ordinary persons
-        correct: true
       - Those meant to be worked by skilled persons
       - Those supplying extra-low voltage circuits
       - Those rated at no more than 32 A
+      - text: Those meant to be worked by ordinary persons
+        correct: true
     hint: Look in Part 7, in the section for exhibitions, shows and stands.
     explanation: The exception covers parts **designed for ordinary persons to operate**. Current rating and circuit voltage do not decide it.
     reference: BS 7671 Reg 711.51
@@ -8262,11 +8262,11 @@ questions:
   - id: q-ae6ad9d2
     question: What is the minimum cross-sectional area of the copper wiring cables used for an exhibition stand?
     answers:
-      - text: 1.5 mm²
-        correct: true
       - 1.0 mm²
       - 2.5 mm²
       - 4 mm²
+      - text: 1.5 mm²
+        correct: true
     hint: Look in Part 7, in the section for exhibitions, shows and stands.
     explanation: Wiring cables for these temporary installations must be copper of at least **1.5 mm²**.
     reference: BS 7671 Reg 711.52
@@ -8282,9 +8282,9 @@ questions:
   - id: q-24028858
     question: A motor on an exhibition stand might give rise to a hazard. Where must its means of isolation be?
     answers:
+      - At the origin of the stand installation
       - text: Next to the motor that it controls
         correct: true
-      - At the origin of the stand installation
       - At the board that supplies its circuit
       - At the main entrance to the stand
     hint: Look in Part 7, in the section for exhibitions, shows and stands.
@@ -8302,10 +8302,10 @@ questions:
   - id: q-bd7d81ff
     question: Besides protection against water getting in, what must a floor-mounted socket-outlet on an exhibition stand have?
     answers:
-      - text: Enough strength for the expected traffic load
-        correct: true
       - A shutter that locks when no plug is inserted
       - An isolator fitted directly alongside the outlet
+      - text: Enough strength for the expected traffic load
+        correct: true
       - A warning label showing its supply voltage
     hint: Look in Part 7, in the section for exhibitions, shows and stands.
     explanation: A socket-outlet in the floor may be walked or driven over, so it needs **strength for the traffic load** expected there.
@@ -8342,9 +8342,9 @@ questions:
   - id: q-ed463aef
     question: When must the temporary electrical installation of an exhibition stand be inspected and tested on site?
     answers:
+      - Once a year, wherever it has been set up
       - text: After each time it is assembled on site
         correct: true
-      - Once a year, wherever it has been set up
       - At first use and then every three months
       - After each change made to its design
     hint: Look in Part 7, in the section for exhibitions, shows and stands.
@@ -8362,11 +8362,11 @@ questions:
   - id: q-b2388988
     question: PV modules must be installed so that heat can escape adequately under which condition at the site?
     answers:
-      - text: Maximum solar radiation
-        correct: true
       - Average solar radiation
       - Standard test conditions
       - Minimum ambient temperature
+      - text: Maximum solar radiation
+        correct: true
     hint: Look in Part 7, in the section for solar PV power supply systems.
     explanation: Heat dissipation has to be adequate at the **maximum solar radiation** for the site, when the modules are heated most.
     reference: BS 7671 Reg 712.512.2.1
@@ -8382,10 +8382,10 @@ questions:
   - id: q-7b16de61
     question: When do SPDs built into a PV inverter count as providing surge protection on the DC side?
     answers:
-      - text: When the inverter maker states they suit PV DC use
-        correct: true
       - When they are varistors mounted inside the inverter
       - When the inverter sits next to the PV generator
+      - text: When the inverter maker states they suit PV DC use
+        correct: true
       - When their protection level matches the AC side SPDs
     hint: Look in Part 7, in the section for solar PV power supply systems.
     explanation: Built-in SPDs count only if the **inverter manufacturer specifies** that they suit the DC side of a PV installation; otherwise external SPDs are needed. Varistors in the inverter are not counted as SPDs.
@@ -8421,9 +8421,9 @@ questions:
   - id: q-39cee953
     question: The supplies a mobile unit might be connected to place a limitation on it. Where must this be clearly stated?
     answers:
+      - In the schedule of test results
       - text: In the user documentation
         correct: true
-      - In the schedule of test results
       - On the installation certificate
       - In the periodic inspection report
     hint: Look in Part 7, in the section for mobile or transportable units.
@@ -8460,10 +8460,10 @@ questions:
   - id: q-12eac8ec
     question: A mobile unit is supplied through a plug and socket-outlet. What is the minimum copper size of the connecting flexible cable?
     answers:
-      - text: 2.5 mm²
-        correct: true
       - 1.5 mm²
       - 4 mm²
+      - text: 2.5 mm²
+        correct: true
       - 6 mm²
     hint: Look in Part 7, in the section for mobile or transportable units.
     explanation: The flexible cable connecting the unit to its supply must be at least **2.5 mm²** copper, of type H07RN-F or an equivalent design.
@@ -8480,11 +8480,11 @@ questions:
   - id: q-9c682e66
     question: Which standard is the minimum that all cables in the wiring system of a mobile unit must meet?
     answers:
-      - text: BS EN 60332-1-2
-        correct: true
       - BS EN 61386-21
       - BS EN 50525-2-21
       - BS EN 50085-1
+      - text: BS EN 60332-1-2
+        correct: true
     hint: Look in Part 7, in the section for mobile or transportable units.
     explanation: Every cable must at least meet **BS EN 60332-1-2**. BS EN 61386-21 is for conduit and BS EN 50085 for trunking and ducting.
     reference: BS 7671 Reg 717.52.2
@@ -8500,11 +8500,11 @@ questions:
   - id: q-8d5f5f61
     question: A plug and socket-outlet outside a mobile unit connects it to the supply. What protection is needed when it is not connected?
     answers:
-      - text: IP55
-        correct: true
       - IP44
       - IP54
       - IP4X
+      - text: IP55
+        correct: true
     hint: Look in Part 7, in the section for mobile or transportable units.
     explanation: At least **IP55** is needed when not connected, such as when the unit is in transit. IP44 is the minimum when in use or connected.
     reference: BS 7671 Reg 717.55.1
@@ -8520,9 +8520,9 @@ questions:
   - id: q-38e0996e
     question: A mobile unit carries a 230 V generating set. Automatic switch-off in an accident is hard to implement. What must be installed instead?
     answers:
+      - A lockable isolator in a closed cabinet
       - text: An easily accessible emergency switch
         correct: true
-      - A lockable isolator in a closed cabinet
       - A firefighter's switch outside the unit
       - A 30 mA RCD at the generator terminals
     hint: Look in Part 7, in the section for mobile or transportable units.
@@ -8540,10 +8540,10 @@ questions:
   - id: q-f44bd985
     question: What must the overcurrent protective device of each final circuit in a caravan disconnect?
     answers:
-      - text: All the live conductors
-        correct: true
       - The line conductor alone
       - The line and protective conductors
+      - text: All the live conductors
+        correct: true
       - The neutral and protective conductors
     hint: Look in Part 7, in the section for electrical installations in caravans and motor caravans.
     explanation: The device has to disconnect **all live conductors** of the circuit, so the neutral is included as well as the line.
@@ -8579,11 +8579,11 @@ questions:
   - id: q-fe9ecbc5
     question: What is the greatest height above ground level at which the electrical inlet of a caravan may be installed?
     answers:
-      - text: 1.8 m
-        correct: true
       - 1.5 m
       - 1.2 m
       - 2.0 m
+      - text: 1.8 m
+        correct: true
     hint: Look in Part 7, in the section for electrical installations in caravans and motor caravans.
     explanation: The inlet on a caravan may be no more than **1.8 m** above the ground. It must also be readily accessible.
     reference: BS 7671 Reg 721.55.1.2
@@ -8599,10 +8599,10 @@ questions:
   - id: q-9fe986be
     question: What must be visibly marked on every extra-low voltage socket-outlet in a caravan?
     answers:
-      - text: Its voltage
-        correct: true
       - Its rated current
       - Its circuit number
+      - text: Its voltage
+        correct: true
       - Its supply source
     hint: Look in Part 7, in the section for electrical installations in caravans and motor caravans.
     explanation: A socket-outlet supplied at extra-low voltage has to show its **voltage**.
@@ -8619,9 +8619,9 @@ questions:
   - id: q-0f90241b
     question: An accessory in a caravan is exposed to moisture. What is the minimum degree of protection it must provide?
     answers:
+      - IP4X
       - text: IP44
         correct: true
-      - IP4X
       - IP54
       - IP55
     hint: Look in Part 7, in the section for electrical installations in caravans and motor caravans.
@@ -8679,9 +8679,9 @@ questions:
   - id: q-9c8017be
     question: For which charging mode may a Type 2 socket-outlet to BS EN 62196-2 be used at an AC charging point?
     answers:
+      - Mode 1
       - text: Mode 3
         correct: true
-      - Mode 1
       - Mode 2
       - Mode 4
     hint: Look in Part 7, under the equipment rules for electric vehicle charging.
@@ -8699,11 +8699,11 @@ questions:
   - id: q-6fac1810
     question: Which of these must not be used at an electric vehicle charging point?
     answers:
-      - text: A portable socket-outlet
-        correct: true
       - A tethered vehicle connector
       - A flush socket-outlet box
       - A surface mounted socket-outlet box
+      - text: A portable socket-outlet
+        correct: true
     hint: Look in Part 7, under the equipment rules for electric vehicle charging.
     explanation: Charging point socket-outlets are mounted in a fixed position, so **portable socket-outlets** are not used. Tethered vehicle connectors are permitted.
     reference: BS 7671 Reg 722.55.101.0.201.2
@@ -8719,10 +8719,10 @@ questions:
   - id: q-ddfe63e2
     question: In which EV charging modes must a system prevent the plug being inserted or withdrawn while the outlet is still switched on?
     answers:
-      - text: Modes 3 and 4
-        correct: true
       - Modes 1 and 2
       - Modes 2 and 3
+      - text: Modes 3 and 4
+        correct: true
       - Modes 1 and 4
     hint: Look in Part 7, under the equipment rules for electric vehicle charging.
     explanation: In **modes 3 and 4** the plug cannot be inserted or withdrawn while the outlet or connector is live, and this may be achieved electrically or mechanically.
@@ -8739,11 +8739,11 @@ questions:
   - id: q-06b24e99
     question: What does BS 7671 say about specific precautions where an EV supplies the fixed installation?
     answers:
-      - text: They are still under consideration
-        correct: true
       - They are the same as for a standby generator
       - They are set by the electricity distributor
       - They are left to the vehicle manufacturer
+      - text: They are still under consideration
+        correct: true
     hint: Look in Part 7, under the equipment rules for electric vehicle charging.
     explanation: A note records that requirements for these precautions are **under consideration**, so none are set out under this heading yet.
     reference: BS 7671 Reg 722.55.101.6
@@ -8759,10 +8759,10 @@ questions:
   - id: q-a608e181
     question: Where interchangeability is required, up to what rated current must shore socket-outlets for inland vessels comply with BS EN 60309-2?
     answers:
-      - text: 125 A
-        correct: true
       - 63 A
       - 32 A
+      - text: 125 A
+        correct: true
       - 16 A
     hint: Look in Part 7, under the equipment rules for shore connections for inland navigation vessels.
     explanation: Socket-outlets rated at **125 A** or less comply with BS EN 60309-2, unless interchangeability is not required.
@@ -8799,9 +8799,9 @@ questions:
   - id: q-fbd90020
     question: What is the largest number of shore socket-outlets for inland vessels that may be grouped in one enclosure?
     answers:
+      - Two
       - text: Four
         correct: true
-      - Two
       - Six
       - Eight
     hint: Look in Part 7, under the equipment rules for shore connections for inland navigation vessels.
@@ -8819,10 +8819,10 @@ questions:
   - id: q-6a52fbf2
     question: Shore socket-outlets for inland navigation vessels are placed in an enclosure complying with which standard?
     answers:
-      - text: BS EN 15869-2
-        correct: true
       - BS EN 15869-3
       - BS EN 60309-2
+      - text: BS EN 15869-2
+        correct: true
       - BS EN 60309-4
     hint: Look in Part 7, under the equipment rules for shore connections for inland navigation vessels.
     explanation: The standard for the socket-outlet enclosure is **BS EN 15869-2**. BS EN 15869-3 is noted for the onboard installation, and the BS EN 60309 parts are for socket-outlets.
@@ -8839,11 +8839,11 @@ questions:
   - id: q-d8261ef1
     question: At a fairground, which switchgear need not be in a cabinet that requires a key or tool to open?
     answers:
-      - text: Parts meant to be operated by ordinary persons
-        correct: true
       - Parts meant to be operated by instructed persons
       - Parts mounted less than 2.5 m above floor level
       - Parts supplying circuits rated 16 A or less
+      - text: Parts meant to be operated by ordinary persons
+        correct: true
     hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
     explanation: Switchgear and controlgear go in cabinets opened by key or tool, except parts designed and intended for **ordinary persons** (BA1) to operate.
     reference: BS 7671 Reg 740.51
@@ -8859,9 +8859,9 @@ questions:
   - id: q-1581790c
     question: At a fairground, below what mounting height must luminaires be firmly fixed and sited or guarded against injury and ignition?
     answers:
+      - 2.0 m
       - text: 2.5 m
         correct: true
-      - 2.0 m
       - 2.25 m
       - 3.0 m
     hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
@@ -8899,9 +8899,9 @@ questions:
   - id: q-1b3c703c
     question: What is required for the lamps in a shooting gallery at a fairground?
     answers:
+      - Supply through a safety isolating transformer
       - text: Suitable protection against accidental damage
         correct: true
-      - Supply through a safety isolating transformer
       - Control by their own emergency switching device
       - Connection with insulation-piercing lampholders
     hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
@@ -8938,11 +8938,11 @@ questions:
   - id: q-35ee8dd9
     question: The way fairground luminaires and floodlights are fixed and protected must prevent which cause of ignition?
     answers:
-      - text: Focusing or concentration of heat
-        correct: true
       - Build-up of static electricity
       - Arcing at a loose connection
       - Overheating from harmonic currents
+      - text: Focusing or concentration of heat
+        correct: true
     hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
     explanation: The danger is heat being **focused or concentrated** enough to set material alight, so fixing and protection must guard against it.
     reference: BS 7671 Reg 740.55.1.5
@@ -8958,11 +8958,11 @@ questions:
   - id: q-ed2a241e
     question: Above what operating voltage do the special rules for luminous tubes and signs on a fairground stand apply?
     answers:
-      - text: 230/400 V AC
-        correct: true
       - 50 V AC
       - 400/690 V AC
       - 1000 V AC
+      - text: 230/400 V AC
+        correct: true
     hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
     explanation: Luminous tubes, signs and lamps working above **230/400 V AC** must meet the extra rules on location and emergency switching.
     reference: BS 7671 Reg 740.55.3
@@ -8978,10 +8978,10 @@ questions:
   - id: q-7d54536e
     question: A luminous sign on a fairground booth, working above normal mains voltage, is within arm's reach. What is required?
     answers:
-      - text: Adequate protection to reduce the risk of injury
-        correct: true
       - A 30 mA RCD instead of any physical protection
       - A warning notice instead of any physical protection
+      - text: Adequate protection to reduce the risk of injury
+        correct: true
       - Supply from the booth's general lighting circuit
     hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
     explanation: Such a sign is placed beyond reach, **or else protected well enough**, so that people are less likely to be hurt.
@@ -9018,11 +9018,11 @@ questions:
   - id: q-2d28700c
     question: What kind of protective device must protect the secondary circuit of a transformer or electronic convertor at a fairground?
     answers:
-      - text: A manually reset device
-        correct: true
       - An automatically resetting device
       - A remotely reset device
       - A non-resettable thermal link
+      - text: A manually reset device
+        correct: true
     hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
     explanation: The secondary circuit of each transformer or convertor is protected by a **manually reset** protective device.
     reference: BS 7671 Reg 740.55.5
@@ -9077,9 +9077,9 @@ questions:
   - id: q-d946be79
     question: What are the highest voltages at which electric dodgems may be operated?
     answers:
+      - 25 V AC or 60 V DC
       - text: 50 V AC or 120 V DC
         correct: true
-      - 25 V AC or 60 V DC
       - 50 V AC or 75 V DC
       - 120 V AC or 50 V DC
     hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
@@ -9097,10 +9097,10 @@ questions:
   - id: q-285a0a11
     question: How often must a fairground installation be inspected and tested between its origin and the electrical equipment?
     answers:
-      - text: After each assembly on site
-        correct: true
       - Once at the start of each season
       - At intervals of twelve months
+      - text: After each assembly on site
+        correct: true
       - Before first use and after repairs
     hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
     explanation: The installation between the origin and the equipment is inspected and tested to Part 6 **after each assembly** on site.
@@ -9117,9 +9117,9 @@ questions:
   - id: q-12e5a2a6
     question: In the zone where floor heating units are installed in a building, to what maximum temperature must measures limit them?
     answers:
+      - 60 °C
       - text: 80 °C
         correct: true
-      - 60 °C
       - 70 °C
       - 90 °C
     hint: Look in Part 7, under protection against overheating for embedded heating systems.
