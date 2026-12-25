@@ -723,7 +723,7 @@ questions:
       - With an engraved label on the enclosure
       - With a coloured cable gland
     hint: Look at Regulation 514.4.6, bare conductors.
-    explanation: Where a bare conductor needs identifying, a tape, sleeve or disc of the colour given in Table 51, or paint of that colour, is applied to it. Labels and glands on the enclosure do not identify the conductor itself.
+    explanation: Where a bare conductor needs identifying, a tape, sleeve or disc of the **colour given in Table 51**, or paint of that colour, is applied to it. Labels and glands on the enclosure do not identify the conductor itself.
     reference: BS 7671 Reg 514.4.6
     find:
       keys: [bare conductor, identification]
@@ -802,7 +802,7 @@ questions:
       - Insulated protective conductors
       - Line conductors of three-phase circuits
     hint: Look at Regulation 514.6.1, where identification is not required.
-    explanation: Concentric conductors of cables are in the list that needs no colour or marking. Insulated neutral, protective and line conductors are identified as set out in Table 51.
+    explanation: "**Concentric conductors of cables** are in the list that needs no colour or marking. Insulated neutral, protective and line conductors are identified as set out in Table 51."
     reference: BS 7671 Reg 514.6.1
     find:
       keys: [identification, colour or marking]
@@ -842,7 +842,7 @@ questions:
       - The date each circuit was installed
       - The name of the contractor for each circuit
     hint: Look at Regulation 514.9.1, diagrams and charts.
-    explanation: The information must show the type and composition of each circuit, such as the points served, the number and size of conductors and the wiring type. It also covers the devices for protection, isolation and switching. Test results and installation dates are not in the list.
+    explanation: The information must show the **type and composition of each circuit**, such as the points served, the number and size of conductors and the wiring type. It also covers the devices for protection, isolation and switching. Test results and installation dates are not in the list.
     reference: BS 7671 Reg 514.9.1
     find:
       keys: [diagram, chart or table]
@@ -862,7 +862,7 @@ questions:
       - Domestic premises with a three-phase supply
       - Any installation with fewer than six circuits
     hint: Look at the last paragraph of Regulation 514.9.1.
-    explanation: Domestic and similar installations are exempt once the initial verification certificate, with its Appendix 6 guidance, has gone to whoever ordered the work.
+    explanation: Domestic and similar installations are exempt once the **initial verification certificate**, with its Appendix 6 guidance, has gone to whoever ordered the work.
     reference: BS 7671 Reg 514.9.1
     find:
       keys: [diagram, chart or table]
@@ -901,7 +901,7 @@ questions:
       - Where equipment is supplied through a fuse
       - Where a distribution board has a spare way
     hint: Look at Regulation 514.11.1, warning notice for isolation.
-    explanation: A durable notice is needed in each position where live parts cannot all be isolated by one device. Where one device isolates everything, this notice is not needed.
+    explanation: A durable notice is needed in each position where live parts **cannot all be isolated by one device**. Where one device isolates everything, this notice is not needed.
     reference: BS 7671 Reg 514.11.1
     find:
       keys: [warning notice, isolation]
@@ -921,7 +921,7 @@ questions:
       - At the main earthing terminal
       - At the earth electrode
     hint: Look at Regulation 514.12.1, periodic inspection notice.
-    explanation: The notice sits somewhere prominent, beside the distribution board concerned. It is durable and its lettering is indelible.
+    explanation: The notice sits somewhere prominent, **beside the distribution board concerned**. It is durable and its lettering is indelible.
     reference: BS 7671 Reg 514.12.1
     find:
       keys: [notice, periodic inspection]
@@ -941,7 +941,7 @@ questions:
       - The terminals of the main switch
       - The connection of a line conductor to a protective device
     hint: Look at Regulation 514.13.1, notice for earthing and bonding connections.
-    explanation: Every point where a bonding conductor joins an extraneous-conductive-part needs the notice. So does each earth electrode connection, and a main earthing terminal kept apart from the switchgear.
+    explanation: Every point where a bonding conductor **joins an extraneous-conductive-part** needs the notice. So does each earth electrode connection, and a main earthing terminal kept apart from the switchgear.
     reference: BS 7671 Reg 514.13.1
     find:
       keys: [Safety Electrical Connection, notice]
@@ -981,7 +981,7 @@ questions:
       - The earth electrode
       - Each lighting point
     hint: Look at Regulation 514.15.1, alternative or additional sources of supply.
-    explanation: Notices go at the origin, at a meter position away from the origin, at the board the sources feed, and at every point of isolation.
+    explanation: Notices go at the origin, **at a meter position away from the origin**, at the board the sources feed, and at every point of isolation.
     reference: BS 7671 Reg 514.15.1
     find:
       keys: [additional source of supply, warning notice]
@@ -1233,7 +1233,7 @@ questions:
   - id: q-42d01d99
     question: Why must the line and neutral conductors of one final circuit be electrically separate from those of another?
     answers:
-      - text: To prevent a circuit that has been isolated being energized indirectly
+      - text: To prevent a circuit that has been isolated being energised indirectly
         correct: true
       - To limit the voltage drop in each circuit
       - To keep the earth fault loop impedance low
@@ -2076,7 +2076,7 @@ questions:
       - Corrosive atmospheres
       - Wind loading
     hint: Look in Section 522, at the regulation on seismic hazards (AP).
-    explanation: Seismic hazards at the location must be taken into account in choosing and erecting the wiring system.
+    explanation: "**Seismic hazards** at the location must be taken into account in choosing and erecting the wiring system."
     reference: BS 7671 Reg 522.12.1
     find:
       keys: [hazard of the location, wiring system]
@@ -2316,7 +2316,7 @@ questions:
       - Earthing conductor
       - Main protective bonding conductor
     hint: Look in Section 523, at the end of the regulation on the number of conductors to be considered.
-    explanation: A PEN conductor carries load current, so it is counted like a neutral. A conductor that only serves as a protective conductor carries no load current in normal service and is left out of the count.
+    explanation: A PEN conductor **carries load current**, so it is counted like a neutral. A conductor that only serves as a protective conductor carries no load current in normal service and is left out of the count.
     reference: BS 7671 Reg 523.6.4
     find:
       keys: [loaded conductors, neutral conductor]
@@ -2376,7 +2376,7 @@ questions:
       - The conditions at the origin end
       - The conditions at the load end
     hint: Look in Section 523, at the regulation on variation of installation conditions along a route.
-    explanation: Each part of the route has to be considered for its own heat dissipation, so the capacity at each part must be appropriate for that part. An average over the whole route is not what the regulation asks for.
+    explanation: "**Each part of the route** has to be considered for its own heat dissipation, so the capacity at each part must be appropriate for that part. An average over the whole route is not what the regulation asks for."
     reference: BS 7671 Reg 523.8
     find:
       keys: [heat dissipation, cable route]
@@ -2576,7 +2576,7 @@ questions:
       - The cable is one size larger than calculated
       - The motor has a reduced-voltage starter
     hint: Look in Section 525, at the regulation on motors and equipment with high inrush currents.
-    explanation: The larger drop is accepted only if the voltage variations stay within the limits of the product standard or, without one, the manufacturer's recommendations.
+    explanation: The larger drop is accepted only if the voltage variations stay **within the limits of the product standard** or, without one, the manufacturer's recommendations.
     reference: BS 7671 Reg 525.203
     find:
       keys: [voltage drop, motor, starting]
@@ -2656,7 +2656,7 @@ questions:
       - A sleeve slid over the joint
       - A cavity formed by combustible timber
     hint: Look in Section 526, at the regulation listing where joints and terminations are made.
-    explanation: Joints and terminations must be inside an accessory or an equipment enclosure that complies with its product standard, or an enclosure formed with non-combustible building material, or a combination. Tape or a loose sleeve is not an enclosure.
+    explanation: Joints and terminations must be inside an accessory or an equipment enclosure that **complies with its product standard**, or an enclosure formed with non-combustible building material, or a combination. Tape or a loose sleeve is not an enclosure.
     reference: BS 7671 Reg 526.5
     find:
       keys: [termination or joint, live conductor]
@@ -2716,7 +2716,7 @@ questions:
       - Covered with insulating tape only
       - Left open if inside the trunking
     hint: Look in Section 526, at the regulation on bare cores and the one it refers to for enclosures.
-    explanation: Cores with the sheath removed, and non-sheathed cables at the end of conduit, ducting or trunking, must be enclosed in the same way as any termination or joint in a live conductor.
+    explanation: Cores with the sheath removed, and non-sheathed cables at the end of conduit, ducting or trunking, must be enclosed in the same way as any termination or **joint in a live conductor**.
     reference: BS 7671 Reg 526.8
     find:
       keys: [sheath is removed, cores, trunking]
@@ -2776,7 +2776,7 @@ questions:
       - At a connection inside a junction box
       - At a connection made in a luminaire
     hint: Look in Section 526, at the regulation on soldered ends of fine wire conductors.
-    explanation: Tinned ends are not allowed where, in service, the soldered part of the conductor can move against the part that is not soldered. Where a connection is made says nothing about this; the movement is what matters.
+    explanation: Tinned ends are not allowed where, in service, the soldered part of the conductor **can move against the part that is not soldered**. Where a connection is made says nothing about this; the movement is what matters.
     reference: BS 7671 Reg 526.9.3
     find:
       keys: [tinned ends, fine wire conductors]
@@ -2796,7 +2796,7 @@ questions:
       - A space where only non-combustible cables are installed
       - An escape route with a protected lighting circuit
     hint: Look at the start of Section 527, under the first regulation and its note.
-    explanation: The note describes a fire-segregated compartment as an enclosed space, which may be divided further, separated from the spaces next to it in the building by construction with a specified fire resistance. Detection, cable type and lighting do not define it.
+    explanation: The note describes a fire-segregated compartment as an enclosed space, which may be divided further, separated from the spaces next to it in the building by **construction with a specified fire resistance**. Detection, cable type and lighting do not define it.
     reference: BS 7671 Reg 527.1.1
     find:
       keys: [Section 527, fire-segregated compartment]
@@ -3931,7 +3931,7 @@ questions:
       - The current-carrying capacity of the cable in service
       - The rated current of the protective device
     hint: Look in Section 533, at the regulation on choosing the rated current of the protective device.
-    explanation: I2 is the current that makes the overload device trip effectively inside its conventional time. The design current is Ib, the cable capacity is Iz and the device rating is In.
+    explanation: I2 is the current that makes the overload device **trip effectively inside its conventional time**. The design current is Ib, the cable capacity is Iz and the device rating is In.
     reference: BS 7671 Reg 533.2.1
     find:
       keys: [Regulation 433.1, I2]
@@ -4491,7 +4491,7 @@ questions:
       - A surge protective device
       - An arc fault detection device
     hint: Look at the general regulation at the start of Section 536, which lists the devices.
-    explanation: Section 536 lists overcurrent protective devices, control and protective switching devices, RCDs, contactors and starters, and switches and disconnectors. Coordination of monitoring devices is still under consideration, and SPDs are dealt with in Section 534.
+    explanation: Section 536 lists overcurrent protective devices, control and protective switching devices, RCDs, **contactors and starters**, and switches and disconnectors. Coordination of monitoring devices is still under consideration, and SPDs are dealt with in Section 534.
     reference: BS 7671 Reg 536.1
     find:
       keys: [coordination, Section 536]
@@ -4531,7 +4531,7 @@ questions:
       - The length of the cable between the devices
       - The frequency of the supply
     hint: Look in Section 536, at the general requirements for selectivity between OCPDs.
-    explanation: Tripping curves are drawn for a reference ambient temperature, and the load before the overcurrent also matters. The voltage matters instead for energy limitation curves, which are used for short-circuit selectivity.
+    explanation: Tripping curves are drawn for a **reference ambient temperature**, and the load before the overcurrent also matters. The voltage matters instead for energy limitation curves, which are used for short-circuit selectivity.
     reference: BS 7671 Reg 536.4.1.2.1
     find:
       keys: [selectivity, OCPDs]
@@ -5209,7 +5209,7 @@ questions:
       - By a label at the origin of the installation
       - By a flashing indicator lamp
     hint: Look in Section 537, at switching off for mechanical maintenance.
-    explanation: Such a device must be recognisable for what it does, either from where it is fitted or from a lasting marking. A red handle belongs to emergency switching, which is a different duty.
+    explanation: Such a device must be recognisable for what it does, either from **where it is fitted or from a lasting marking**. A red handle belongs to emergency switching, which is a different duty.
     reference: BS 7671 Reg 537.3.2.4
     find:
       keys: [mechanical maintenance, identified]
@@ -5349,7 +5349,7 @@ questions:
       - When the device serves a single motor
       - When the device is fitted in a plant room
     hint: Look in Section 537, at the operation of emergency switching devices.
-    explanation: Latching is required unless the same person controls both the emergency switching off and the re-energising. Remote operation does not remove the need, and the release of a remote device must not re-energise the circuit.
+    explanation: Latching is required **unless the same person controls both** the emergency switching off and the re-energising. Remote operation does not remove the need, and the release of a remote device must not re-energise the circuit.
     reference: BS 7671 Reg 537.3.3.7
     find:
       keys: [emergency switching device, latch]
@@ -5629,7 +5629,7 @@ questions:
       - It must be connected to a separate earth electrode
       - It must have its own main protective bonding conductors
     hint: Look at the general requirements at the start of Chapter 54.
-    explanation: "Subdividing the earthing system does not relax anything: every part created is treated as an earthing system in its own right and must meet the chapter's requirements. Nothing in the text demands a separate electrode or separate bonding for each part."
+    explanation: "Subdividing the earthing system does not relax anything: every part created is treated as an earthing system in its own right and **must meet the chapter's requirements**. Nothing in the text demands a separate electrode or separate bonding for each part."
     reference: BS 7671 Reg 541.2
     find:
       keys: [earthing system, subdivided]
@@ -5668,7 +5668,7 @@ questions:
       - Functional purposes only
       - Protective purposes, with functional earthing kept separate
     hint: Look at the start of Section 542, on general earthing arrangements.
-    explanation: The arrangements may serve both protective and functional purposes, together or apart, as the installation requires. They are not restricted to protection against shock.
+    explanation: The arrangements may serve **both protective and functional purposes**, together or apart, as the installation requires. They are not restricted to protection against shock.
     reference: BS 7671 Reg 542.1.1
     find:
       keys: [earthing arrangements, purposes]
@@ -5748,7 +5748,7 @@ questions:
       - Limit earth fault current to 30 mA
       - Disconnect the supply within 0.4 s
     hint: Look in Section 542, at the conditions the earthing arrangements must satisfy.
-    explanation: The arrangements must carry earth fault and protective conductor currents without danger from thermal, thermomechanical and electromechanical stresses. They are not required to limit the fault current to a set figure, and disconnection time belongs to protective devices.
+    explanation: The arrangements must carry earth fault and protective conductor currents without danger from **thermal, thermomechanical and electromechanical stresses**. They are not required to limit the fault current to a set figure, and disconnection time belongs to protective devices.
     reference: BS 7671 Reg 542.1.3.1
     find:
       keys: [earthing arrangements]
@@ -5788,7 +5788,7 @@ questions:
       - The conductor is earthed at its midpoint
       - The conductor is replaced by a bonding conductor
     hint: Look in Section 542, at installations with separate earthing arrangements.
-    explanation: The common conductor must either carry the maximum fault current that could flow through it, or be earthed at a single installation with insulation from the other earths. Earthing it at each installation would let fault current flow between their earths.
+    explanation: The common conductor must either carry the maximum fault current that could flow through it, or be **earthed at a single installation** with insulation from the other earths. Earthing it at each installation would let fault current flow between their earths.
     reference: BS 7671 Reg 542.1.3.3
     find:
       keys: [separate earthing arrangements, protective conductor]
@@ -5828,7 +5828,7 @@ questions:
       - A gas pipe buried in the ground
       - A metal object immersed in water
     hint: Look in Section 542, at the list of recognised earth electrodes.
-    explanation: Welded reinforcement of ordinary concrete embedded in the ground is on the list, but pre-stressed concrete is excluded. Gas pipes and objects immersed in water are not allowed as electrodes.
+    explanation: "**Welded reinforcement of ordinary concrete** embedded in the ground is on the list, but pre-stressed concrete is excluded. Gas pipes and objects immersed in water are not allowed as electrodes."
     reference: BS 7671 Reg 542.2.2
     find:
       keys: [earth electrode]
@@ -5888,7 +5888,7 @@ questions:
       - The cable carries no load current
       - The sheath is bonded to a gas pipe
     hint: Look in Section 542, at the conditions for cable sheaths used as electrodes.
-    explanation: The owner of the cable must consent, the sheath must be in effective contact with Earth, corrosion must be prevented, and the installation owner must be warned of any change to the cable that could affect it. The other options are not conditions in the text.
+    explanation: "**The owner of the cable must consent**, the sheath must be in effective contact with Earth, corrosion must be prevented, and the installation owner must be warned of any change to the cable that could affect it. The other options are not conditions in the text."
     reference: BS 7671 Reg 542.2.5
     find:
       keys: [lead sheath, earth electrode]
@@ -5908,7 +5908,7 @@ questions:
       - A metallic pipe for gas
       - A water utility's own supply pipe
     hint: Look in Section 542, at metal pipes and earth electrodes.
-    explanation: Metallic pipes for gas or flammable liquids and the water utility's own supply pipe are barred outright. Other metallic water pipework may be used only if it cannot be removed unnoticed and its use has been considered.
+    explanation: Metallic pipes for gas or flammable liquids and the water utility's own supply pipe are barred outright. **Other metallic water pipework** may be used only if it cannot be removed unnoticed and its use has been considered.
     reference: BS 7671 Reg 542.2.6
     find:
       keys: [earth electrode]
@@ -6868,7 +6868,7 @@ questions:
       - Wave generators
       - Flywheel stores
     hint: Look at the list of power sources near the start of Section 551.
-    explanation: Photovoltaic cells appear in the list of power sources considered. The other options are not named in it.
+    explanation: "**Photovoltaic cells** appear in the list of power sources considered. The other options are not named in it."
     reference: BS 7671 Reg 551.1.1
     find:
       keys: [power source, generating sets]
@@ -6888,7 +6888,7 @@ questions:
       - Separately excited asynchronous generators
       - Line-commutated rotary convertors
     hint: Look at the list of electrical characteristics near the start of Section 551.
-    explanation: Asynchronous generators are listed as mains-excited or self-excited, and synchronous generators as mains-excited or separately excited. So self-excited asynchronous is listed, but self-excited synchronous and separately excited asynchronous are not.
+    explanation: Asynchronous generators are listed as mains-excited or self-excited, and synchronous generators as mains-excited or separately excited. So **self-excited asynchronous** is listed, but self-excited synchronous and separately excited asynchronous are not.
     reference: BS 7671 Reg 551.1.2
     find:
       keys: [electrical characteristics, generating set]
@@ -6908,7 +6908,7 @@ questions:
       - Supply to a distributor's substation
       - Supply to a transmission network
     hint: Look at the list of purposes near the start of Section 551.
-    explanation: The uses listed are supplies to permanent and temporary installations and to mobile equipment or mobile units. Feeding a distributor's or transmission network is not one of them.
+    explanation: The uses listed are supplies to **permanent and temporary installations** and to mobile equipment or mobile units. Feeding a distributor's or transmission network is not one of them.
     reference: BS 7671 Reg 551.1.3
     find:
       keys: [uses, generating sets]

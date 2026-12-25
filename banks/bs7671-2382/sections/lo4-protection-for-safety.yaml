@@ -1305,7 +1305,7 @@ questions:
       - It is fixed with metal screws
       - It is marked with the Class I symbol
     hint: Look at the last regulation about the insulating enclosure.
-    explanation: "Protection by enclosure must not get in the way of how the equipment works. The other options go against the measure: enclosed conductive parts are not connected to a protective conductor, and fixings that could be replaced by metal ones are avoided."
+    explanation: "Protection by enclosure **must not get in the way of how the equipment works**. The other options go against the measure: enclosed conductive parts are not connected to a protective conductor, and fixings that could be replaced by metal ones are avoided."
     reference: BS 7671 Reg 412.2.2.5
     find:
       keys: [insulating enclosure, equipment]
@@ -1325,7 +1325,7 @@ questions:
       - Disturb the marking on the equipment
       - Change the rated voltage of the circuit
     hint: Look at the installation requirements that follow the insulating enclosure rules in 412.2.
-    explanation: Installation work must leave the protection built into the equipment as its specification intends, so fixing and connecting must not impair it.
+    explanation: Installation work must leave the protection built into the equipment as its specification intends, so fixing and connecting **must not impair it**.
     reference: BS 7671 Reg 412.2.3.1
     find:
       keys: [double-insulated equipment, fixing and connecting]
@@ -2063,7 +2063,7 @@ questions:
       - The main earthing terminal and each extraneous-conductive-part
       - Each live conductor and the circuit protective conductor
     hint: Look at Regulation 418.2.2.
-    explanation: The bonding must tie together all the exposed and extraneous conductive parts a person could touch at the same time, so no dangerous voltage can appear between them.
+    explanation: The bonding must tie together all the exposed and extraneous conductive parts a person could **touch at the same time**, so no dangerous voltage can appear between them.
     reference: BS 7671 Reg 418.2.2
     find:
       keys: [earth-free equipotential location, protective bonding conductors]
@@ -2639,7 +2639,7 @@ questions:
       - A motor starter
       - A distribution board
     hint: Look at the paragraph after Regulation 422.2.2.
-    explanation: Items installed to help people leave, such as a **fire alarm call point**, are exempt. Other switchgear in an escape route must be limited to authorized persons and enclosed.
+    explanation: Items installed to help people leave, such as a **fire alarm call point**, are exempt. Other switchgear in an escape route must be limited to authorised persons and enclosed.
     reference: BS 7671 Reg 422.2.2
     find:
       keys: [switchgear, escape route]
@@ -3034,7 +3034,7 @@ questions:
       - Disconnection of the neutral conductor
       - Disconnection of all the live conductors
     hint: Look at Regulation 431.1.1.
-    explanation: Detection must disconnect the line conductor in which the overcurrent is found. The others need not be disconnected unless disconnecting just one could cause damage or danger, as with a three-phase motor.
+    explanation: Detection must disconnect the **line conductor in which the overcurrent is found**. The others need not be disconnected unless disconnecting just one could cause damage or danger, as with a three-phase motor.
     reference: BS 7671 Reg 431.1.1
     find:
       keys: [overcurrent, line conductor]
@@ -3472,7 +3472,7 @@ questions:
       - A fixing or support
       - A change of direction
     hint: Look at Regulation 433.4.
-    explanation: Branch circuits, and devices for isolation or switching, must not be in the parallel conductors. Ring final circuits, with or without spurs, are specifically not ruled out, so a spur is not the answer.
+    explanation: "**Branch circuits**, and devices for isolation or switching, must not be in the parallel conductors. Ring final circuits, with or without spurs, are specifically not ruled out, so a spur is not the answer."
     reference: BS 7671 Reg 433.4
     find:
       keys: [conductors in parallel, overload device]
@@ -4902,7 +4902,7 @@ questions:
     answers:
       - text: Introduce a further danger
         correct: true
-      - Re-energize the circuit
+      - Re-energise the circuit
       - Disconnect all live conductors
       - Act directly on the supply conductors
     hint: Look at the end of Section 465.

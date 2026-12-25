@@ -227,7 +227,7 @@ questions:
       - To reduce the prospective fault current at the origin
       - To avoid the need for main protective bonding
     hint: Regulation 314.1 gives a list of reasons; read it beside Chapter 43 and Chapter 46.
-    explanation: Splitting the installation keeps the standing protective conductor current on each RCD low, so it is less likely to trip when there is no fault. Division of circuits does not remove the need for bonding or alter the fault current at the origin.
+    explanation: Splitting the installation keeps the standing protective conductor current on each RCD low, so it is **less likely to trip when there is no fault**. Division of circuits does not remove the need for bonding or alter the fault current at the origin.
     reference: BS 7671 Reg 314.1
     find:
       keys: [dividing an installation, circuits]

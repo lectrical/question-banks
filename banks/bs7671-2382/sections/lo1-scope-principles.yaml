@@ -128,7 +128,7 @@ questions:
       - The insurer's
       - The equipment manufacturer's
     hint: Look at the regulation on premises subject to licensing, in Chapter 11.
-    explanation: Where an authority has statutory control over the premises, its requirements must be found out and met in both the design and the execution of the work.
+    explanation: Where an authority has **statutory control over the premises**, its requirements must be found out and met in both the design and the execution of the work.
     reference: BS 7671 Reg 115.1
     find:
       keys: [licensing control, premises]
@@ -188,7 +188,7 @@ questions:
       - In the distributor's connection agreement
       - In the operation and maintenance manual
     hint: Look at the end of Regulation 120.3.
-    explanation: A departure needs special consideration by the designer and must be recorded on the certification that Part 6 specifies. The safety achieved must be no less than by compliance.
+    explanation: A departure needs special consideration by the designer and must be **recorded on the certification that Part 6 specifies**. The safety achieved must be no less than by compliance.
     reference: BS 7671 Reg 120.3
     find:
       keys: [intended departure, recorded]
