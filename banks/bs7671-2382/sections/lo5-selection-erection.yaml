@@ -10399,8 +10399,8 @@ questions:
     find:
       keys: [protective conductor, joint]
       why: Section 543 covers protective conductors, including how they and their connections are kept in good order.
-      not_here: "526"
-      not_here_why: Section 526 deals with electrical connections in general and lists the exceptions, not the rule for protective conductors.
+      not_here: "544"
+      not_here_why: Section 544 covers protective bonding conductors, their sizes and where they connect, not protective conductor joints in general.
       index: Protective conductors, accessibility of connections
     difficulty: 1
     tags: [earthing-arrangements]
