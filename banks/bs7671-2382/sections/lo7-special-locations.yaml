@@ -6568,6 +6568,126 @@ questions:
     difficulty: 3
     tags: [ev-charging]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c470dcd7
+    question: A switchroom gangway falls under the special rules for restricted access areas. To which persons is access restricted?
+    answers:
+      - text: Skilled or instructed persons
+        correct: true
+      - Ordinary or instructed persons
+      - Skilled persons and no others
+      - Ordinary persons issued with a key
+    hint: Look in Part 7, at the start of the section on operating and maintenance gangways.
+    explanation: The rules are written for areas that admit **skilled or instructed persons**. Ordinary persons are not among them.
+    reference: BS 7671 Reg 729.1
+    find:
+      keys: [gangway, restricted access areas]
+      why: Section 729 deals with operating and maintenance gangways, and opens by saying where its requirements apply.
+      not_here: "513"
+      not_here_why: Section 513 is about the accessibility of equipment in general, not restricted areas containing gangways.
+      index: Operating and maintenance gangways, scope and assessment
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dea88a2c
+    question: What is required of a door on a closed restricted access area, so that people can get out easily?
+    answers:
+      - It opens with a key kept beside it
+      - text: It opens without a key or tool
+        correct: true
+      - It opens with a tool hung beside it
+      - It stays fixed open during any work
+    hint: Look in Part 7, at the general characteristics of restricted access areas.
+    explanation: The door must allow easy evacuation by opening **without a key or tool**, or any other device that is not part of the opening mechanism.
+    reference: BS 7671 Reg 729.3
+    find:
+      keys: [door, closed restricted access area]
+      why: Section 729 lists what restricted access areas must provide, including how people get out of them.
+      not_here: "513"
+      not_here_why: Section 513 is about reaching equipment to work on it, not about the doors of a restricted area.
+      index: Operating and maintenance gangways, closed restricted access areas
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-18976fb3
+    question: Through what angle, at least, must a gangway in a restricted access area allow equipment doors or hinged panels to open?
+    answers:
+      - 60 degrees
+      - text: 90 degrees
+        correct: true
+      - 120 degrees
+      - 180 degrees
+    hint: Look in Part 7, at the requirements for operating and maintenance gangways.
+    explanation: A gangway has to let equipment doors and hinged panels open through **at least 90 degrees**.
+    reference: BS 7671 Reg 729.513.2
+    find:
+      keys: [gangway, equipment doors, hinged panels]
+      why: Section 729 sets the space a gangway needs for work, access and evacuation.
+      not_here: "513"
+      not_here_why: Section 513 asks in general for equipment to be accessible, without setting gangway requirements.
+      index: Operating and maintenance gangways
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0ec6ac1d
+    question: Barriers give basic protection in a restricted access area. What is the minimum gangway width between a barrier and a switch handle in its most onerous position?
+    answers:
+      - 500 mm
+      - 600 mm
+      - text: 700 mm
+        correct: true
+      - 800 mm
+    hint: Look in Part 7, at gangway dimensions where barriers or enclosures are used.
+    explanation: The gangway must be at least **700 mm** wide, measured with switch handles and circuit-breakers in their most onerous position.
+    reference: BS 7671 Reg 729.513.2.1
+    find:
+      keys: [Barriers, gangway width, restricted access area]
+      why: Section 729 gives the minimum gangway dimensions for each kind of protection, including barriers and enclosures.
+      not_here: "416"
+      not_here_why: Section 416 sets out barriers and enclosures as a protective measure, not the width of gangways beside them.
+      index: Operating and maintenance gangways, accessibility, protection by barriers or enclosures
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9729898e
+    question: Obstacles are the protective measure in a restricted access area. What is the minimum height of gangway to the obstacles above the floor?
+    answers:
+      - 1800 mm
+      - text: 2000 mm
+        correct: true
+      - 2250 mm
+      - 2500 mm
+    hint: Look in Part 7, at gangway dimensions where obstacles are used.
+    explanation: The height of gangway to obstacles is at least **2000 mm**. The 2500 mm figure in the same list is for live parts placed out of reach.
+    reference: BS 7671 Reg 729.513.2.2
+    find:
+      keys: [Obstacles, height of gangway]
+      why: Section 729 gives the minimum gangway dimensions where obstacles are the protective measure.
+      not_here: "417"
+      not_here_why: Section 417 describes obstacles and placing out of reach, but the gangway dimensions are set out with the gangway rules.
+      index: Operating and maintenance gangways, accessibility, protection by obstacles
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e5025012
+    question: Above what length must a gangway in a restricted access area be accessible from both ends?
+    answers:
+      - 6 m
+      - text: 10 m
+        correct: true
+      - 15 m
+      - 20 m
+    hint: Look in Part 7, at access to operating and maintenance gangways.
+    explanation: A gangway **longer than 10 m** must be accessible from both ends. The 6 m and 20 m figures relate to the length of a closed restricted access area.
+    reference: BS 7671 Reg 729.513.2.3
+    find:
+      keys: [gangway, accessible from both ends]
+      why: Section 729 covers access to gangways, including when one way in is not enough.
+      not_here: "513"
+      not_here_why: Section 513 is about the accessibility of equipment in general, not how many ends of a gangway can be entered.
+      index: Operating and maintenance gangways, accessibility, gangways, access to
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a94103d6
     question: Which of these falls outside the scope of the special rules for electric surface heating?
     answers:
