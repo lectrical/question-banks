@@ -6568,3 +6568,399 @@ questions:
     difficulty: 3
     tags: [ev-charging]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a94103d6
+    question: Which of these falls outside the scope of the special rules for electric surface heating?
+    answers:
+      - text: An industrial heating system complying with BS EN 62395
+        correct: true
+      - A frost prevention system under a football pitch
+      - A de-icing system fitted in a roof gutter
+      - A heating system embedded in the walls of a house
+    hint: Look in Part 7, under heating cables and surface heating, at the scope.
+    explanation: "**Industrial and commercial systems** complying with BS EN 60519, BS EN 62395 or BS EN 60079 are left out. Outdoor de-icing and frost prevention are included, as is heating built into walls."
+    reference: BS 7671 Reg 753.1
+    find:
+      keys: [scope, surface heating]
+      why: Section 753 opens by saying which heating systems it takes in and which it leaves to other standards.
+      not_here: "554"
+      not_here_why: Section 554 deals with water heaters and heating conductors as equipment, not which surface heating systems have special rules.
+      index: Embedded heating systems, application, scope of
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5aa82798
+    question: Which pair of protective measures against electric shock must not be used for electric surface heating systems?
+    answers:
+      - Barriers and enclosures
+      - text: Obstacles and placing out of reach
+        correct: true
+      - SELV and PELV
+      - Automatic disconnection and RCDs
+    hint: Look in Part 7, under heating cables and surface heating, at the general requirements for shock protection.
+    explanation: "**Obstacles and placing out of reach** are ruled out for these heating systems."
+    reference: BS 7671 Reg 753.410.3.5
+    find:
+      keys: [protective measures, electric surface heating]
+      why: Section 753 says which of the usual protective measures cannot be relied on for surface heating.
+      not_here: "417"
+      not_here_why: Section 417 explains these measures in general, but not whether a particular special installation may use them.
+      index: Embedded heating systems, protective measures not permitted
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-44f066dc
+    question: Which of these protective measures is not permitted for an embedded electric heating system?
+    answers:
+      - Automatic disconnection of supply
+      - Separated extra-low voltage (SELV)
+      - text: Earth-free local equipotential bonding
+        correct: true
+      - Protective extra-low voltage (PELV)
+    hint: Look in Part 7, under heating cables and surface heating, at the general requirements for shock protection.
+    explanation: "**Earth-free local equipotential bonding** must not be used, and nor may a non-conducting location."
+    reference: BS 7671 Reg 753.410.3.6
+    find:
+      keys: [protective measures, embedded electric heating]
+      why: Section 753 lists the protective measures that are not allowed for these heating systems.
+      not_here: "418"
+      not_here_why: Section 418 describes measures for supervised installations, not which of them a heating system may use.
+      index: Embedded heating systems, protective measures not permitted
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7a7897ca
+    question: Floor heating units are delivered without exposed-conductive-parts, so a metal grid is added on site. What is the largest spacing the grid may have?
+    answers:
+      - 10 mm
+      - 50 mm
+      - 100 mm
+      - text: 30 mm
+        correct: true
+    hint: Look in Part 7, under heating cables and surface heating, at automatic disconnection of supply.
+    explanation: The grid spacing must be **no more than 30 mm**. It goes above floor elements and is connected to the protective conductor.
+    reference: BS 7671 Reg 753.411.3.2
+    find:
+      keys: [Floor heating units, metal grid]
+      why: Section 753 deals with what automatic disconnection needs when heating units have no metal parts of their own.
+      not_here: "554"
+      not_here_why: Section 554 covers heating cables as equipment, not the conductive covering needed for shock protection.
+      index: Embedded heating systems, mesh metallic grid
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-55629f75
+    question: For which heating system is double or reinforced insulation not permitted as the sole protective measure?
+    answers:
+      - A floor heating system
+      - text: A wall heating system
+        correct: true
+      - A ceiling heating system
+      - A gutter de-icing system
+    hint: Look in Part 7, under heating cables and surface heating, at double or reinforced insulation.
+    explanation: It may not be the sole protective measure for **wall heating**. Floor and ceiling units of this kind may rely on it, and then need no metal grid.
+    reference: BS 7671 Reg 753.412.1.201
+    find:
+      keys: [double or reinforced insulation, heating system]
+      why: Section 753 limits where this protective measure can be used on its own for surface heating.
+      not_here: "412"
+      not_here_why: Section 412 sets out the measure in general, without the limits that apply to surface heating.
+      index: Embedded heating systems, protection by double insulation
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-608cb8d1
+    question: Which protective measure must not be used for a wall heating system?
+    answers:
+      - Automatic disconnection of supply
+      - text: Electrical separation
+        correct: true
+      - Separated extra-low voltage (SELV)
+      - Protective extra-low voltage (PELV)
+    hint: Look in Part 7, under heating cables and surface heating, at the protective measures against electric shock.
+    explanation: "**Electrical separation** must not be used for wall heating."
+    reference: BS 7671 Reg 753.413
+    find:
+      keys: [protective measure, wall heating system]
+      why: Section 753 says which protective measures cannot be used for particular heating systems.
+      not_here: "413"
+      not_here_why: Section 413 explains a protective measure in general, not which heating systems may use it.
+      index: Electrical separation, not for wall heating systems
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-65f66a3c
+    question: Circuits supplying heating units need additional protection by RCD. Which kind of RCD must not be used for this?
+    answers:
+      - A Type A RCD
+      - A Type F RCD
+      - text: A time-delayed RCD
+        correct: true
+      - A Type B RCD
+    hint: Look in Part 7, under heating cables and surface heating, at additional protection.
+    explanation: "**Time-delayed RCDs** must not be used. The device has to meet the requirements for additional protection."
+    reference: BS 7671 Reg 753.415.1
+    find:
+      keys: [heating units, additional protection]
+      why: Section 753 has its own requirement for RCDs on heating circuits.
+      not_here: "531"
+      not_here_why: Section 531 covers choosing RCDs in general, not the restriction for surface heating circuits.
+      index: Embedded heating systems, additional protection by RCD
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-04a88fc5
+    question: What example limit is given for floor surface temperature where skin or footwear can touch a heated floor?
+    answers:
+      - 60 °C
+      - 80 °C
+      - 45 °C
+      - text: 35 °C
+        correct: true
+    hint: Look in Part 7, under heating cables and surface heating, at protection against burns.
+    explanation: A note gives **35 °C** as an example for floor heating. 80 °C is a different limit, against overheating where the units are installed.
+    reference: BS 7671 Reg 753.423
+    find:
+      keys: [floor surface temperature, heated floor]
+      why: Section 753 deals with burns from heated floors, with an example figure in a note.
+      not_here: "423"
+      not_here_why: Section 423 limits the temperature of accessible equipment surfaces, not of heated floors.
+      index: Temperature, floor and ceiling heating systems
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dd977416
+    question: Heating units are separated from an ignitable structure by an air gap. What is the minimum distance?
+    answers:
+      - text: 10 mm
+        correct: true
+      - 5 mm
+      - 30 mm
+      - 50 mm
+    hint: Look in Part 7, under heating cables and surface heating, at protection against overheating.
+    explanation: The gap in air must be **at least 10 mm**, and adjacent materials may call for more.
+    reference: BS 7671 Reg 753.424.101
+    find:
+      keys: [Heating units, ignitable structure]
+      why: Section 753 gives ways to stop heating elements raising nearby material to high temperatures.
+      not_here: "422"
+      not_here_why: Section 422 deals with locations with particular fire risks, not spacing heating units from the structure.
+      index: Embedded heating systems, overheating, protection against
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-731c8bf6
+    question: A wall heating unit has a metal sheath, metal enclosure or fine metallic grid. What must this metalwork be connected to?
+    answers:
+      - The main earthing terminal by a separate bonding conductor
+      - text: The supply circuit's protective conductor
+        correct: true
+      - A separate earth electrode beside the heated wall
+      - The supply circuit's neutral conductor
+    hint: Look in Part 7, under heating cables and surface heating, at protection against overheating.
+    explanation: It is connected to **the supply circuit's protective conductor**, which protects against overheating if a penetrated unit short-circuits.
+    reference: BS 7671 Reg 753.424.102
+    find:
+      keys: [wall heating unit, metal sheath]
+      why: Section 753 sets out the metal covering that wall heating needs and how it is connected.
+      not_here: "544"
+      not_here_why: Section 544 covers protective bonding conductors, not the metal covering of a heating unit.
+      index: Embedded heating systems, mesh metallic grid
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c7fa7440
+    question: Which standard must flexible sheet heating elements comply with?
+    answers:
+      - IEC 60800
+      - BS EN 60519
+      - text: BS EN 60335-2-96
+        correct: true
+      - BS EN 62395
+    hint: Look in Part 7, under heating cables and surface heating, at compliance with standards.
+    explanation: Flexible sheet elements follow **BS EN 60335-2-96**. IEC 60800 is the standard for heating cables.
+    reference: BS 7671 Reg 753.511
+    find:
+      keys: [flexible sheet heating elements]
+      why: Section 753 names the product standards for the two kinds of heating element.
+      not_here: "511"
+      not_here_why: Section 511 is the general rule on meeting standards and does not name those for heating elements.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3f7d6a47
+    question: Where must the documentation for an embedded heating system be fixed?
+    answers:
+      - To, or next to, the consumer's main switch
+      - To, or next to, the thermostat in each heated room
+      - To, or next to, the junction boxes of the heating units
+      - text: To, or next to, the heating system's distribution board
+        correct: true
+    hint: Look in Part 7, under heating cables and surface heating, at identification.
+    explanation: The documentation goes **on or beside the heating system's distribution board**.
+    reference: BS 7671 Reg 753.514.1
+    find:
+      keys: [documentation, embedded heating system]
+      why: Section 753 lists what the documentation for each heating system holds and where it is kept.
+      not_here: "514"
+      not_here_why: Section 514 covers identification and notices in general, not the record for a heating system.
+      index: Embedded heating systems, documentation to be provided
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1cf1296e
+    question: Materials other than those recommended are to be used around embedded heating units. What must be done?
+    answers:
+      - text: The manufacturer must be consulted
+        correct: true
+      - The distributor must be consulted
+      - The circuit rating must be reduced
+      - The RCD rating must be reduced
+    hint: Look in Part 7, under heating cables and surface heating, at the prevention of harmful influences.
+    explanation: Where other materials are used around the units, **the manufacturer must be consulted**.
+    reference: BS 7671 Reg 753.515.1
+    find:
+      keys: [Materials, embedded heating units]
+      why: Section 753 deals with avoiding harmful effects between a heating system and what surrounds it.
+      not_here: "515"
+      not_here_why: Section 515 covers harmful influences in general, not the materials placed around heating units.
+      index: Embedded heating systems, prevention of harmful influences
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e6f279f5
+    question: Which feature of a building must heating units not cross?
+    answers:
+      - A damp-proof course
+      - text: An expansion joint
+        correct: true
+      - A fire barrier
+      - A ceiling joist
+    hint: Look in Part 7, under heating cables and surface heating, at the prevention of harmful influences.
+    explanation: Heating units must not be run across a building's **expansion joints**.
+    reference: BS 7671 Reg 753.515.101
+    find:
+      keys: [building, heating units]
+      why: Section 753 includes where heating units must not run in a building.
+      not_here: "528"
+      not_here_why: Section 528 is about wiring close to other services, not the parts of a building that heating units may cross.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-740b1d87
+    question: Heating-free areas are provided for attaching room fittings. What must this arrangement ensure?
+    answers:
+      - The fittings can be fed from the heating circuit
+      - The fittings are warmed evenly by the heated surface
+      - text: The fittings do not prevent the heat from being given off
+        correct: true
+      - The fittings can be moved to any part of the surface
+    hint: Look in Part 7, under heating cables and surface heating, at wiring systems, under heating-free areas.
+    explanation: The areas are placed so that **fittings do not block the heat emission**.
+    reference: BS 7671 Reg 753.520.4
+    find:
+      keys: [Heating-free areas, room fittings]
+      why: Section 753 explains why parts of a heated surface are left without heating.
+      not_here: "554"
+      not_here_why: Section 554 covers heating cables as equipment, not leaving room for fittings on heated surfaces.
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a61a0f9a
+    question: Cold leads and control leads run in the zone of a heated surface. What must be taken into account for them?
+    answers:
+      - The increase in voltage drop from their length
+      - text: The increase in ambient temperature
+        correct: true
+      - The increase in earth leakage current
+      - The increase in mechanical stress from expansion
+    hint: Look in Part 7, under heating cables and surface heating, at wiring systems and ambient temperature.
+    explanation: The **higher ambient temperature** in the heated zone must be allowed for.
+    reference: BS 7671 Reg 753.522.1.3
+    find:
+      keys: [Cold leads, heated surface]
+      why: Section 753 has wiring rules for surroundings, starting with temperature.
+      not_here: "523"
+      not_here_why: Section 523 covers current-carrying capacity in general, not the leads near heated surfaces.
+      index: Embedded heating systems, conductors and cables
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-28791bb1
+    question: Which work must the heating-free areas of a heating installation allow without risk of damaging the heating units?
+    answers:
+      - Chasing in new cables and back boxes
+      - Cutting openings for recessed luminaires
+      - text: Drilling and fixing with screws
+        correct: true
+      - Lifting and relaying the floor covering
+    hint: Look in Part 7, under heating cables and surface heating, at wiring systems, under solid foreign bodies.
+    explanation: Heating-free areas are where **drilling and screw fixing** can be done without harming the units.
+    reference: BS 7671 Reg 753.522.4.3
+    find:
+      keys: [heating-free areas, heating units]
+      why: Section 753 covers the risk to heating units from things that penetrate the surface.
+      not_here: "522"
+      not_here_why: Section 522 deals with wiring and its surroundings in general, not the unheated parts of a heated surface.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e4a9ba14
+    question: Where floor or ceiling heating is installed, what is required of its heating-free areas?
+    answers:
+      - text: They must be readily identifiable
+        correct: true
+      - They must be of equal size
+      - They must be beside the walls
+      - They must be covered by metal grid
+    hint: Look in Part 7, under heating cables and surface heating, at wiring systems, under impact.
+    explanation: The heating-free areas must be **readily identifiable**, so people know where they are.
+    reference: BS 7671 Reg 753.522.6.201
+    find:
+      keys: [heating-free areas, floor or ceiling heating]
+      why: Section 753 gives a rule on the unheated areas to guard against impact damage.
+      not_here: "514"
+      not_here_why: Section 514 covers identification and notices in general, not unheated areas of floors and ceilings.
+      index: Heating-free areas, identification of
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0aa3214b
+    question: A heating cable is to be laid directly in concrete. Besides mechanical damage during installation, what must its material resist?
+    answers:
+      - Ultraviolet light and ozone
+      - text: Dampness and/or corrosion
+        correct: true
+      - Oils and organic solvents
+      - Rodents and mould growth
+    hint: Look in Part 7, under heating cables and surface heating, at heating conductors and cables.
+    explanation: The material must resist damage from **dampness and/or corrosion** in normal service.
+    reference: BS 7671 Reg 753.554.4.201
+    find:
+      keys: [heating cable, concrete]
+      why: Section 753 says what heating cables laid straight into building materials must withstand.
+      not_here: "554"
+      not_here_why: Section 554 covers heating cables as equipment generally, while those built into surface heating have this rule.
+      index: Corrosion, heating cables
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f592ad02
+    question: How must a heating cable laid directly in a road be placed in the material it is intended to heat?
+    answers:
+      - text: Completely embedded in it
+        correct: true
+      - Resting on its upper surface
+      - Partly embedded with one face exposed
+      - Loose in a duct running through it
+    hint: Look in Part 7, under heating cables and surface heating, at heating conductors and cables.
+    explanation: The cable must be **completely embedded**, and able to take the movement normally expected.
+    reference: BS 7671 Reg 753.554.4.202
+    find:
+      keys: [heating cable, road]
+      why: Section 753 gives the installation conditions for cables laid straight into soil, roads or buildings.
+      not_here: "522"
+      not_here_why: Section 522 deals with wiring and its surroundings in general, not cables whose job is to heat what is around them.
+      index: Embedded heating systems, heating cables
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
