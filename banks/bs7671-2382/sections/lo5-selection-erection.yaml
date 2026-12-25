@@ -48,7 +48,7 @@ questions:
       - text: Every six months
         correct: true
       - Every year
-    hint: The 18th Edition (2018) changed this from quarterly.
+    hint: Look in Section 514, at the wording of the notice for RCDs.
     explanation: The RCD notice tells users to test it by pressing the test button **every six months**.
     reference: BS 7671 Reg 514.12.2
     find:
@@ -858,7 +858,7 @@ questions:
     question: For which installation need the requirement for a diagram, chart or table not be applied?
     answers:
       - Commercial premises with a single distribution board
-      - Domestic premises with a three-phase supply
+      - Domestic premises whose installer has kept the initial verification certificate on file
       - Any installation with fewer than six circuits
       - text: Domestic premises whose initial verification certificate was issued with the Appendix 6 guidance
         correct: true
@@ -1352,8 +1352,8 @@ questions:
   - id: q-84561c90
     question: Which support for cables clipped to a surface fails the requirement about early collapse in a fire?
     answers:
-      - Steel saddles
-      - Copper clips
+      - Suitably spaced steel saddles as the only support
+      - Suitably spaced copper clips as the only support
       - Steel ties
       - text: Non-metallic cable clips as the only support
         correct: true
@@ -1595,7 +1595,7 @@ questions:
       - Conductors of different lengths
       - text: Materials that damage each other or break each other down
         correct: true
-      - Cables from different manufacturers
+      - Cables from different manufacturers, made to different standards
     hint: Look at Regulation 522.5.3, harmful contact between materials.
     explanation: Materials that **harm each other**, or break down dangerously, must not touch. Colour, length or manufacturer alone is not the concern.
     reference: BS 7671 Reg 522.5.3
@@ -3032,12 +3032,12 @@ questions:
     question: Band I and Band II circuits are to share a trunking system. Which arrangement is acceptable?
     answers:
       - Both in one compartment with the Band I cables sleeved
-      - Both in one compartment with the Band I circuit on an RCD
+      - Cables insulated for their system voltage, together in one compartment
       - text: Cables insulated for their system voltage in separate compartments
         correct: true
       - Both in one compartment at least 50 mm apart
     hint: Look in Section 528, at the regulation on proximity to electrical services.
-    explanation: One accepted method is cables insulated for their system voltage installed in **separate compartments** of the trunking. Sleeving, RCD protection or spacing inside one compartment is not on the list.
+    explanation: One accepted method is cables insulated for their system voltage installed in **separate compartments** of the trunking. Sharing one compartment with that insulation, sleeving or spacing is not on the list.
     reference: BS 7671 Reg 528.1
     find:
       keys: [Band I, Band II, trunking system]
@@ -3437,8 +3437,8 @@ questions:
     find:
       keys: [overcurrent device, fault protection, TT system]
       why: Section 531 sets the conditions for using overcurrent devices to disconnect in the different earthing systems.
-      not_here: "411"
-      not_here_why: Section 411 sets the protective measure as a whole, while the question is about relying on a particular kind of device.
+      not_here: "434"
+      not_here_why: Section 434 is about protecting conductors against fault current, not about using a device for protection against electric shock.
       index: Overcurrent protective devices, shock protection, as
     difficulty: 2
     tags: [automatic-disconnection]
@@ -4472,7 +4472,7 @@ questions:
       - text: 16 mm²
         correct: true
     hint: Look in Section 534, at the regulation on connecting conductors of SPDs.
-    explanation: A Type 1 SPD at or near the origin needs at least **16 mm²** copper to earth. 6 mm² is the figure for a Type 2 SPD, and the live-conductor sizes are smaller again.
+    explanation: A Type 1 SPD at or near the origin needs at least **16 mm²** copper to earth. 6 mm² is the figure for the earth conductor of a Type 2 SPD.
     reference: BS 7671 Reg 534.4.10
     find:
       keys: [Type 1 SPD, conductor]
@@ -4967,10 +4967,10 @@ questions:
       - Its breaking capacity is not less than the prospective fault current
       - text: Its isolation function is recognised by its product standard or by Table 537.4
         correct: true
-      - It is rated at no less than the circuit's design current
+      - It can make and break the circuit's full load current
       - It operates automatically on an overcurrent
     hint: Look in Section 537, at the selection of devices for isolation.
-    explanation: A device may be used for **isolation** only if its product standard explicitly recognises that function, or Table 537.4 identifies it as suitable. Breaking capacity and rating matter, but do not make a device an isolator.
+    explanation: A device may be used for **isolation** only if its product standard explicitly recognises that function, or Table 537.4 identifies it as suitable. Breaking ability does not make a device an isolator, and some isolators are off-load devices.
     reference: BS 7671 Reg 537.2.1
     find:
       keys: [device used for isolation]
@@ -5665,8 +5665,8 @@ questions:
     answers:
       - text: Protective and functional, jointly or separately
         correct: true
-      - Protective purposes only
-      - Functional purposes only
+      - Protective purposes, not functional ones
+      - Functional purposes, not protective ones
       - Protective purposes, with functional earthing kept separate
     hint: Look at the start of Section 542, on general earthing arrangements.
     explanation: The arrangements may serve **both protective and functional purposes**, together or apart, as the installation requires. They are not restricted to protection against shock.
@@ -5745,7 +5745,7 @@ questions:
     answers:
       - Keep every exposed-conductive-part at zero volts
       - Limit earth fault current to 30 mA
-      - Disconnect the supply within 0.4 s
+      - Disconnect the supply to a faulty circuit within 0.4 s in both TN and TT types of system
       - text: Carry earth fault currents without thermal, thermomechanical or electromechanical danger
         correct: true
     hint: Look in Section 542, at the conditions the earthing arrangements must satisfy.
@@ -6609,7 +6609,7 @@ questions:
       - In the earth electrode trench
       - At least 50 mm from the live conductors
     hint: Look at the regulation on the protective conductor and overcurrent devices in Section 543.
-    explanation: When fault protection depends on an overcurrent device, the protective conductor must travel **with the live conductors, in their wiring system or right beside it**, so the fault current path stays low in impedance.
+    explanation: When fault protection depends on an overcurrent device, the protective conductor must travel with the live conductors, **in their wiring system or right beside it**, so the fault current path stays low in impedance.
     reference: BS 7671 Reg 543.6.1
     find:
       keys: [overcurrent device, protective conductor]

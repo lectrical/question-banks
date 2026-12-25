@@ -15,7 +15,7 @@ questions:
       keys: [basic protection]
       why: Section 416 deals with the provisions that give basic protection, so it is where the ways of keeping people away from live parts are set out.
       not_here: "411"
-      not_here_why: Section 411 covers protection by automatic disconnection, which deals with faults rather than normal-use contact.
+      not_here_why: Section 411 mentions basic protection but sends you on to other sections for how to provide it; most of it deals with faults.
       index: Basic protection, barriers or enclosures, requirements for
     difficulty: 1
     tags: [other-shock-protection]
@@ -1382,7 +1382,7 @@ questions:
         correct: true
       - Automatic disconnection by an overcurrent device
       - Supplementary equipotential bonding of exposed parts
-      - Separation by barriers from other circuits only
+      - Earthing the circuit and putting barriers around other circuits
     hint: Look at how Regulation 413.1.1 defines the protective measure.
     explanation: "Fault protection comes from **simple separation** between that circuit and both other circuits and Earth. Basic protection is separate: it comes from basic insulation, barriers or enclosures."
     reference: BS 7671 Reg 413.1.1
@@ -2060,7 +2060,7 @@ questions:
       - Every exposed-conductive-part in the building
       - text: Every exposed-conductive-part and extraneous-conductive-part that can be touched simultaneously
         correct: true
-      - The main earthing terminal and each extraneous-conductive-part
+      - The main earthing terminal and every extraneous-conductive-part that can be touched simultaneously
       - Each live conductor and the circuit protective conductor
     hint: Look at Regulation 418.2.2.
     explanation: The bonding must tie together all the exposed and extraneous conductive parts a person could **touch at the same time**, so no dangerous voltage can appear between them.
@@ -2255,7 +2255,7 @@ questions:
     tags: [other-shock-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f616c518
-    question: In a separated circuit, which flexible cable need not include a protective conductor for bonding?
+    question: In a separated circuit supplying more than one item of equipment, which flexible cable need not include a protective conductor for bonding?
     answers:
       - One supplying equipment fitted with a protective conductor contact
       - text: One supplying equipment with double or reinforced insulation
@@ -3086,7 +3086,7 @@ questions:
     tags: [overcurrent-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-7f7fb95e
-    question: In an IT system, an RCD protecting a circuit with a distributed neutral must have a rated residual operating current not exceeding what multiple of the neutral's current-carrying capacity?
+    question: In an IT system, where an RCD is the measure that permits a distributed neutral, its rated residual operating current must not exceed what multiple of the neutral's current-carrying capacity?
     answers:
       - 0.1 times
       - 0.5 times

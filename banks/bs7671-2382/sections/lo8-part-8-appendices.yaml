@@ -67,7 +67,7 @@ questions:
       - Appendix 3
       - Appendix 4
       - Appendix 6
-    hint: It comes first.
+    hint: Compare the titles of the appendices in the contents.
     explanation: "**Appendix 1** lists the British Standards and other documents referred to. Appendix 3 is time/current characteristics, 4 is current-carrying capacity and 6 is model forms."
     reference: BS 7671 Appendix 1
     find:
@@ -4716,8 +4716,8 @@ questions:
     find:
       keys: [parallel, short-circuit]
       why: Appendix 10 discusses faults within the parallel part of a circuit and where devices are needed.
-      not_here: "434"
-      not_here_why: Section 434 gives the fault current requirements, while the appendix explains the parallel case.
+      not_here: "433"
+      not_here_why: Section 433 covers conductors in parallel under overload, while the question is about a short-circuit.
       index: Conductors, parallel
     difficulty: 2
     tags: [overcurrent-protection]

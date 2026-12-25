@@ -938,7 +938,7 @@ questions:
     answers:
       - Colour, size, cost and appearance
       - Voltage drop, diversity, rating and length
-      - Accessibility, labelling, testing and cost
+      - Accessibility, identification, inspection, testing and maintenance
       - text: Conductance, insulation, mechanical strength and protection
         correct: true
     hint: Look at Section 134, the regulation on joints and connections.
