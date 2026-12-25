@@ -8557,6 +8557,482 @@ questions:
     difficulty: 1
     tags: [other-equipment]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-55b018b9
+    question: Luminaires with no transformer or convertor have extra-low voltage lamps wired in series to a low voltage supply. How is this equipment classed?
+    answers:
+      - text: As low voltage equipment
+        correct: true
+      - As extra-low voltage equipment
+      - As SELV equipment
+      - As PELV equipment
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: The lamps are extra-low voltage, but the series string is fed at low voltage, so the luminaire counts as **low voltage** equipment and must be Class I or Class II.
+    reference: BS 7671 Reg 559.3.2
+    find:
+      keys: [Luminaires, lamps wired in series]
+      why: Section 559 sets general requirements for luminaires, including how unusual lamp arrangements are classed.
+      not_here: "414"
+      not_here_why: Section 414 sets the conditions for SELV and PELV systems, not how a luminaire with series lamps is classed.
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-86859dfc
+    question: A luminaire is installed in a pelmet. The presence or operation of which items must cause no adverse effects?
+    answers:
+      - text: Curtains or blinds
+        correct: true
+      - Windows or shutters
+      - Shelves or ornaments
+      - Radiators or heaters
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: A pelmet hides the top of a window covering, so the luminaire must suffer no adverse effects from **curtains or blinds** being there or being moved.
+    reference: BS 7671 Reg 559.3.3
+    find:
+      keys: [luminaire, pelmet]
+      why: Section 559 sets general requirements for where and how luminaires are installed.
+      not_here: "422"
+      not_here_why: Section 422 deals with locations that carry a particular fire risk, not with one mounting position for a luminaire.
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-11bb0d10
+    question: With which standard must a track system for luminaires comply?
+    answers:
+      - text: BS EN 60570
+        correct: true
+      - BS EN 60598
+      - BS EN 61535
+      - BS EN 61995-1
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: Track systems have their own standard, **BS EN 60570**. BS EN 60598 is the standard series for luminaires themselves.
+    reference: BS 7671 Reg 559.3.4
+    find:
+      keys: [track system, luminaires]
+      why: Section 559 covers luminaires and names the standards for the parts of a lighting installation.
+      not_here: "711"
+      not_here_why: Section 711 deals with exhibitions, shows and stands, not the product standard for lighting track in general.
+      index: Luminaire track system
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bd463472
+    question: Which of these must be taken into account for the thermal effects of a luminaire on its surroundings?
+    answers:
+      - text: The maximum power dissipated by the lamps
+        correct: true
+      - The daily number of switching operations
+      - The colour rendering index of the lamps
+      - The voltage drop at the lighting point
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: Heat on the surroundings depends on the **power the lamps may dissipate**, along with the fire resistance of nearby material, distance to combustibles and the luminaire's markings.
+    reference: BS 7671 Reg 559.4.1
+    find:
+      keys: [thermal effects, luminaire]
+      why: Section 559 has its own part on protecting the surroundings from the heat of luminaires.
+      not_here: "421"
+      not_here_why: Section 421 covers fire caused by electrical equipment in general, not the list of points for choosing a luminaire.
+      index: Luminaires, thermal effects, protection against
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c91bd690
+    question: A socket-outlet terminates the wiring at a fixed lighting point. With which of these standards may it comply?
+    answers:
+      - text: BS 546
+        correct: true
+      - BS 67
+      - BS 5733
+      - BS 6972
+    hint: Look at the permitted terminations for fixed lighting points in Section 559.
+    explanation: "**BS 546** is one of the accepted socket-outlet standards, as are BS 1363-2 and BS EN 60309-2. BS 67 is for ceiling roses, BS 5733 for plug-in lighting distribution units and BS 6972 for supporting couplers."
+    reference: BS 7671 Reg 559.5.1
+    find:
+      keys: [socket-outlet, fixed lighting point]
+      why: Section 559 lists what may end the wiring system at a fixed lighting point, with the standard for each.
+      not_here: "553"
+      not_here_why: Section 553 covers plugs and socket-outlets in general, not which of them may serve a fixed lighting point.
+      index: Lighting points, at fixed
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-42ed9c4f
+    question: What is the highest normal operating voltage of a circuit in which a ceiling rose or lampholder may be installed?
+    answers:
+      - text: 250 V
+        correct: true
+      - 230 V
+      - 400 V
+      - 50 V
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: Ceiling roses and lampholders must not go in circuits normally operating above **250 V**. The limit is not the 230 V supply value.
+    reference: BS 7671 Reg 559.5.1.201
+    find:
+      keys: [ceiling rose, lampholder, operating voltage]
+      why: Section 559 sets limits on the lighting accessories that connect to the fixed wiring.
+      not_here: "553"
+      not_here_why: Section 553 deals with plugs, socket-outlets and couplers rather than ceiling roses and lampholders.
+      index: Lampholders, voltage limit
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eb55b933
+    question: When may a ceiling rose have more than one outgoing flexible cable attached to it?
+    answers:
+      - text: When it is specially designed for multiple pendants
+        correct: true
+      - When both cables are supplied from the same circuit
+      - When the total load is within the rating of the rose
+      - When the rose is mounted on a suitable fixed box
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: One outgoing flex is the limit unless the rose is **designed for multiple pendants**. A shared circuit or a small load does not change that.
+    reference: BS 7671 Reg 559.5.1.202
+    find:
+      keys: [ceiling rose, flexible cable]
+      why: Section 559 covers how luminaires and pendants are connected to the fixed wiring.
+      not_here: "526"
+      not_here_why: Section 526 deals with electrical connections in general, not how many flexes a ceiling rose may take.
+      index: Ceiling roses, multiple pendants
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-56630997
+    question: Which of these may be connected using a luminaire supporting coupler?
+    answers:
+      - text: A wall or ceiling luminaire
+        correct: true
+      - A small extractor fan
+      - A mains smoke detector
+      - A doorbell transformer
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: Supporting couplers are designed for **luminaires** and must not be used to connect any other equipment, however small its load.
+    reference: BS 7671 Reg 559.5.1.203
+    find:
+      keys: [luminaire supporting coupler]
+      why: Section 559 covers the devices used to connect luminaires and what they are meant for.
+      not_here: "553"
+      not_here_why: Section 553 deals with plugs, socket-outlets and general couplers, not the special couplers for lighting points.
+      index: Luminaire supporting couplers, purpose of
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8ce43a4e
+    question: What is the maximum rating of the overcurrent device protecting a lighting circuit with B22 or E27 lampholders?
+    answers:
+      - text: 16 A
+        correct: true
+      - 6 A
+      - 10 A
+      - 20 A
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: Lighting circuits with B15, B22, E14, E27 or E40 lampholders are limited to a **16 A** protective device. The lower ratings offered are within the limit but are not the maximum.
+    reference: BS 7671 Reg 559.5.1.204
+    find:
+      keys: [overcurrent device, lighting circuit, lampholders]
+      why: Section 559 sets conditions for circuits that supply common kinds of lampholder.
+      not_here: "433"
+      not_here_why: Section 433 matches devices to the load and the cable for overload, but does not set a cap for lampholder circuits.
+      index: Lampholders, overcurrent protection of
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9e55918b
+    question: Which temperature rating must B15 and B22 bayonet lampholders have?
+    answers:
+      - text: T2
+        correct: true
+      - T1
+      - T3
+      - T4
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: B15 and B22 lampholders must comply with BS EN 61184 and carry the **T2** temperature rating from that standard.
+    reference: BS 7671 Reg 559.5.1.205
+    find:
+      keys: [temperature rating, bayonet lampholders]
+      why: Section 559 states the standard and rating required of lampholders.
+      not_here: "512"
+      not_here_why: Section 512 deals with choosing equipment for its conditions in general, not the rating of a particular lampholder.
+      index: Lampholders, temperature rating
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-88959da4
+    question: In a TN system, to which conductor is the outer contact of an E40 Edison screw lampholder connected?
+    answers:
+      - text: The neutral conductor
+        correct: true
+      - The line conductor
+      - The protective conductor
+      - The switched line conductor
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: In TN and TT systems the outer contact goes to the **neutral**, not to the line or protective conductor. Only E14 and E27 lampholders to BS EN 60238 are excepted.
+    reference: BS 7671 Reg 559.5.1.206
+    find:
+      keys: [outer contact, Edison screw lampholder]
+      why: Section 559 covers how lampholders are wired into the fixed installation.
+      not_here: "526"
+      not_here_why: Section 526 deals with the quality of electrical connections, not which conductor goes to which lampholder contact.
+      index: Lampholders, Edison screw
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-946f8529
+    question: What is required regarding the control of a lighting installation?
+    answers:
+      - text: It has an appropriate form of control
+        correct: true
+      - It has a switch at every room entrance
+      - It has an automatic presence detector
+      - It has a switch breaking all live conductors
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: The requirement is that lighting be **appropriately controlled**; it does not prescribe switch positions, detectors or poles. The note points to a table of suitable devices.
+    reference: BS 7671 Reg 559.5.1.207
+    find:
+      keys: [control, lighting installation]
+      why: Section 559 covers lighting installations, including the general requirement about their control.
+      not_here: "463"
+      not_here_why: Section 463 gives the general rules for functional switching, not the requirement specific to lighting installations.
+      index: Lighting installations, control of
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-420a8b30
+    question: Which conductor should be considered for provision at each switch position so that electronic switching devices can be fitted?
+    answers:
+      - text: The neutral conductor
+        correct: true
+      - The circuit protective conductor
+      - The functional earthing conductor
+      - The permanent line conductor
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: Providing the **neutral** at each switch position should be considered, so that electronic switching devices can be installed easily.
+    reference: BS 7671 Reg 559.5.1.208
+    find:
+      keys: [switch position, electronic switching devices]
+      why: Section 559 covers wiring for lighting installations, including what to provide at switches.
+      not_here: "537"
+      not_here_why: Section 537 deals with devices for isolation and switching, not the conductors to run to a lighting switch.
+      index: Luminaires, switching for
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-23f130ed
+    question: What is the smallest mass that a fixing means for a luminaire must be able to carry?
+    answers:
+      - text: 5 kg
+        correct: true
+      - 2 kg
+      - 3 kg
+      - 10 kg
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: The fixing must carry at least **5 kg**, and more where the luminaire itself is heavier than that.
+    reference: BS 7671 Reg 559.5.2
+    find:
+      keys: [fixing means, luminaire, mass]
+      why: Section 559 has a part on fixing luminaires, including the strength of the support.
+      not_here: "522"
+      not_here_why: Section 522 deals with outside influences on wiring, not how strong a luminaire fixing must be.
+      index: Luminaires, fixing of
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a1beb9c7
+    question: When is through wiring permitted in a luminaire?
+    answers:
+      - text: When the luminaire is designed for it
+        correct: true
+      - When heat-resistant cable is used for it
+      - When the circuit device is rated at 16 A or less
+      - When all the luminaires are on one circuit
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: Through wiring is allowed only in a luminaire **designed for such wiring**; choosing a better cable or smaller device does not make an unsuitable luminaire acceptable.
+    reference: BS 7671 Reg 559.5.3.1
+    find:
+      keys: [through wiring, luminaire]
+      why: Section 559 has a part on through wiring within luminaires.
+      not_here: "526"
+      not_here_why: Section 526 covers electrical connections in general, not whether a luminaire may carry a circuit onwards.
+      index: Luminaires, through wiring in
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-79c7a895
+    question: A luminaire to BS EN 60598 has a temperature marking. How is the cable for through wiring chosen?
+    answers:
+      - text: To suit the marked temperature
+        correct: true
+      - To suit the room temperature
+      - To suit the usual 70 °C rating
+      - To suit the lamp surface temperature
+    hint: Look at the through wiring requirements for luminaires in Section 559.
+    explanation: Where the luminaire carries a temperature marking, the cable must be **suitable for that temperature**. The room or a typical cable rating is not the test.
+    reference: BS 7671 Reg 559.5.3.2
+    find:
+      keys: [temperature marking, through wiring]
+      why: Section 559 says how to select cable that runs through a luminaire.
+      not_here: "523"
+      not_here_why: Section 523 deals with current-carrying capacity, not the temperature information given on a luminaire.
+      index: Luminaires, through wiring in
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7c54d843
+    question: A luminaire has no connecting device of its own and terminals are used. With which standard must the terminals comply?
+    answers:
+      - text: BS EN 60998
+        correct: true
+      - BS EN 61995-1
+      - BS EN 61535
+      - BS 5733
+    hint: Look at the devices for connecting luminaires to the supply in Section 559.
+    explanation: Terminals are to **BS EN 60998**. BS EN 61995-1 is for DCL devices, BS EN 61535 for installation couplers and BS 5733 for plug-in lighting distribution units.
+    reference: BS 7671 Reg 559.5.4
+    find:
+      keys: [luminaire, connecting device, terminals]
+      why: Section 559 lists the devices that may connect a luminaire to the supply, each with its standard.
+      not_here: "526"
+      not_here_why: Section 526 gives general rules for connections, not the list of connecting devices for luminaires.
+      index: Devices for connecting luminaires
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3b8c296a
+    question: Groups of luminaires on a three-phase circuit share a single neutral. What must at least one device do?
+    answers:
+      - text: Disconnect all line conductors at once
+        correct: true
+      - Disconnect the common neutral on its own
+      - Disconnect each line conductor in turn
+      - Disconnect the most heavily loaded line
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: With a shared neutral, at least one device must **disconnect all the line conductors simultaneously**, so no phase is left live on that neutral.
+    reference: BS 7671 Reg 559.5.5
+    find:
+      keys: [Groups of luminaires, single neutral]
+      why: Section 559 has a part on groups of luminaires, including those sharing a neutral.
+      not_here: "462"
+      not_here_why: Section 462 gives the general rules for isolation, not the particular rule for luminaire groups with a shared neutral.
+      index: Luminaires, groups having common neutral for polyphase installations
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d935d113
+    question: Cables passing through a luminaire must not be damaged by which effects of the luminaire or its lamps?
+    answers:
+      - text: Heat and UV radiation
+        correct: true
+      - Heat and mechanical vibration
+      - Moisture and UV radiation
+      - Heat and electromagnetic radiation
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: Lamps give off **heat and ultraviolet radiation**, either of which can degrade insulation, so cables may need resistant sleeving or shielding.
+    reference: BS 7671 Reg 559.5.6
+    find:
+      keys: [Cables, luminaire, lamps]
+      why: Section 559 covers protecting the cables inside luminaires from what the luminaire produces.
+      not_here: "522"
+      not_here_why: Section 522 deals with outside influences on wiring in general, not effects generated within a luminaire.
+      index: Luminaires, parts of cable within
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-342dd3a4
+    question: Which kind of independent lamp ballast may be fixed to a flammable surface?
+    answers:
+      - text: A class P thermally protected ballast
+        correct: true
+      - A short-circuit proof isolating ballast
+      - A rough service high-frequency ballast
+      - A thermally insulated electronic ballast
+    hint: Look at the requirements for independent lamp controlgear in Section 559.
+    explanation: Only **class P** or temperature declared thermally protected ballasts and transformers may go on a flammable surface.
+    reference: BS 7671 Reg 559.6
+    find:
+      keys: [independent lamp ballast, flammable surface]
+      why: Section 559 has a part on lamp controlgear used outside a luminaire.
+      not_here: "422"
+      not_here_why: Section 422 deals with locations with particular fire risks, not which ballasts may sit on a flammable surface.
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-85a01046
+    question: Compensation capacitors, not forming part of equipment, exceed the set limit of total capacitance. What must be used with them?
+    answers:
+      - text: Discharge resistors
+        correct: true
+      - Series fuses
+      - Series inductors
+      - Surge protective devices
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: Above the limit, compensation capacitors need **discharge resistors**. Capacitors forming part of equipment are excluded.
+    reference: BS 7671 Reg 559.7
+    find:
+      keys: [Compensation capacitors, total capacitance]
+      why: Section 559 has a short part on compensation capacitors used with lighting.
+      not_here: "46"
+      not_here_why: Chapter 46 deals with isolation and switching, not the discharging of lighting capacitors.
+      index: Compensation capacitors
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fc884649
+    question: Which of these is a permitted means of shock protection for a circuit supplying a display stand for luminaires?
+    answers:
+      - text: A SELV or PELV supply
+        correct: true
+      - A FELV supply
+      - Placing out of reach
+      - Protective obstacles
+    hint: Look at the requirements for luminaire display stands in Section 559.
+    explanation: The choice is a **SELV or PELV** supply, or an RCD of no more than 30 mA giving both disconnection and additional protection. FELV is not on that list.
+    reference: BS 7671 Reg 559.8
+    find:
+      keys: [shock protection, display stand, luminaires]
+      why: Section 559 has its own part on shock protection for stands that display luminaires.
+      not_here: "711"
+      not_here_why: Section 711 covers exhibitions, shows and stands as locations, not stands whose purpose is displaying luminaires.
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1fc63809
+    question: In premises with moving machinery, which of these can help avoid stroboscopic effects from the lighting?
+    answers:
+      - text: Spreading the lighting across all phases
+        correct: true
+      - Connecting all the lighting to one phase
+      - Fitting compensation capacitors to lamps
+      - Supplying the lamps from a SELV source
+    hint: Look in Section 559, on luminaires and lighting installations.
+    explanation: Sharing the lighting between **all the phases**, or using suitable controlgear such as high-frequency types, avoids moving parts appearing still.
+    reference: BS 7671 Reg 559.9
+    find:
+      keys: [moving machinery, stroboscopic effects, lighting]
+      why: Section 559 deals with lighting installations, including flicker effects near moving machines.
+      not_here: "552"
+      not_here_why: Section 552 covers motors and other machines themselves, not the lighting around them.
+      index: Luminaires, stroboscopic effect, avoidance of
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dba98c9f
+    question: Which standard holds the table of guidance to be taken into account for ground-recessed luminaires?
+    answers:
+      - text: BS EN 60598-2-13
+        correct: true
+      - BS EN 60598-2-24
+      - BS EN 60570
+      - BS EN 61347-1
+    hint: Look for ground-recessed luminaires at the end of Section 559.
+    explanation: The guidance is in **BS EN 60598-2-13**. BS EN 60598-2-24 concerns luminaires with limited surface temperature.
+    reference: BS 7671 Reg 559.10
+    find:
+      keys: [ground-recessed luminaires]
+      why: Section 559 ends with a short part on luminaires set into the ground.
+      not_here: "714"
+      not_here_why: Section 714 deals with outdoor lighting installations, but the point about ground-recessed luminaires is not there.
+      index: Ground-recessed luminaires
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5ad88939
     question: Which of these is outside the scope of the chapter on safety services?
     answers:
