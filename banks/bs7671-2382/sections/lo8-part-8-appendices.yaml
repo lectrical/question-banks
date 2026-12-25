@@ -1853,7 +1853,7 @@ questions:
     tags: [other-appendix-tables]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-062c66da
-    question: Which of these is not considered to form part of a prosumer's electrical installation (PEI)?
+    question: Which of these does not count as part of a prosumer's electrical installation (PEI)?
     answers:
       - A battery storage system
       - A load shedding device
