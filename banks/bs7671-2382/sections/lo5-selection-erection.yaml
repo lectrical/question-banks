@@ -3172,7 +3172,7 @@ questions:
     question: A protective measure has to be removed for maintenance. What must be provided?
     answers:
       - A temporary equivalent measure at the same place
-      - text: A means of reinstating it to the original degree of protection
+      - text: A way to reinstate it without lowering protection
         correct: true
       - A second inspection after reinstatement
       - A record in the installation certificate
@@ -3236,7 +3236,7 @@ questions:
       - The one marked for the last line conductor
       - The one marked for the protective conductor
     hint: Look in Section 530, at the regulations on switching devices.
-    explanation: Only the moving contact marked for connection of the **neutral or midpoint** is allowed to make first and break last. The line contacts must not do this.
+    explanation: Only the moving contact marked for connection of the **neutral or midpoint** is allowed to make first and break last. The permission does not extend to the other contacts.
     reference: BS 7671 Reg 530.3.2
     find:
       keys: [multipole switching device, contact]
@@ -3248,13 +3248,13 @@ questions:
     tags: [common-rules-identification]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5922b408
-    question: In which conductor must a switching device not be inserted on its own?
+    question: In which live conductor must a switching device not be inserted on its own?
     answers:
-      - The line conductor
+      - A single line conductor
       - text: The neutral conductor
         correct: true
-      - The protective conductor
-      - The earthing conductor
+      - A switched line conductor
+      - Any line conductor
     hint: Look in Section 530, at the general requirements for switching devices.
     explanation: A switching device must not be placed in the **neutral conductor alone**. A device in the neutral only would leave the line conductors live when it is open.
     reference: BS 7671 Reg 530.3.3
@@ -3289,7 +3289,7 @@ questions:
   - id: q-2236bca6
     question: Which marking on a protective device shows that it is unidirectional?
     answers:
-      - Supply and demand
+      - L1 and L2
       - Phase and neutral
       - Live and earth
       - text: Line and load
@@ -3386,11 +3386,11 @@ questions:
   - id: q-5e239d82
     question: In a TN-S system, which conductor need not be disconnected if it can be considered reliably at earth potential?
     answers:
-      - A line conductor
+      - Any one line conductor
       - text: The neutral
         correct: true
-      - The protective conductor
-      - The cable armour
+      - Each of the line conductors
+      - The neutral and one line conductor
     hint: Look in Section 531, at the regulation on overcurrent devices in TN systems.
     explanation: The **neutral** of a TN-S system may stay connected when the supply makes it dependably sit at earth potential. The PEN conductor of a TN-C system must not be disconnected.
     reference: BS 7671 Reg 531.2.2
@@ -3408,7 +3408,7 @@ questions:
     answers:
       - TT and IT
       - TN and IT
-      - IT only
+      - IT
       - text: TT and TN
         correct: true
     hint: Look in Section 531, at the regulation numbered 201 after the TN system one.
@@ -3446,7 +3446,7 @@ questions:
   - id: q-14ba3e56
     question: In an IT system, what must provide fault protection if an overcurrent device cannot disconnect on a second earth fault?
     answers:
-      - text: One or more RCDs
+      - text: One or more residual current devices
         correct: true
       - An insulation monitoring device
       - A residual current monitor
@@ -3490,7 +3490,7 @@ questions:
         correct: true
       - IT and TN
       - IT and TT
-      - IT only
+      - IT
     hint: Look in Section 531, at the regulation numbered 201 under general RCD requirements.
     explanation: Where the RCD is giving shock protection, the neutral need not be switched in **TT or TN** installations. Otherwise an RCD disconnects all live conductors.
     reference: BS 7671 Reg 531.3.1.201
@@ -3504,7 +3504,7 @@ questions:
     tags: [rcd-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-91d1f10c
-    question: Which of these is permitted with an RCD?
+    question: Adding an external link just to make an RCD trip is forbidden. Which of these does that ban still allow?
     answers:
       - A link from a line conductor to earth to cause tripping
       - A neutral-to-earth connection downstream to cause tripping
@@ -3626,9 +3626,9 @@ questions:
   - id: q-55899874
     question: Where an installation has more than one origin, where must RCDs be erected?
     answers:
-      - At the origin with the largest demand
-      - At the main earthing terminal
-      - At the point furthest from each origin
+      - At the busiest origin
+      - At the earth terminal
+      - At the furthest point
       - text: At each origin
         correct: true
     hint: Look in Section 531, at the regulation on the location of RCDs, and read its note.
@@ -3657,14 +3657,14 @@ questions:
     find:
       keys: [residual operating current, earth resistance]
       why: Section 531 covers selecting the rating of an RCD to suit the earth resistance of the installation.
-      not_here: "411"
-      not_here_why: Section 411 gives the disconnection conditions, but the selection of the device's rating is dealt with with the device.
+      not_here: "542"
+      not_here_why: Section 542 is about the earthing arrangements themselves, not the rating of the device that relies on them.
       index: TT system, RCDs
     difficulty: 2
     tags: [rcd-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-46f482a6
-    question: Where RCDs are used for the second-fault case with all exposed-conductive-parts interconnected, how many RCDs are required?
+    question: In an IT system using RCDs for a second fault, with all exposed-conductive-parts interconnected, how many RCDs are required?
     answers:
       - One per installation
       - text: One per circuit
@@ -3684,10 +3684,10 @@ questions:
     tags: [rcd-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-33335fc9
-    question: Where exposed-conductive-parts are not all interconnected, one RCD must protect which of these?
+    question: In an IT system where exposed-conductive-parts are not all interconnected, one RCD must protect which of these?
     answers:
       - Each distribution board
-      - text: Each group of interconnected exposed-conductive-parts
+      - text: Each group of interconnected parts
         correct: true
       - Each extraneous-conductive-part
       - Each earth electrode
@@ -3786,7 +3786,7 @@ questions:
   - id: q-0d3c468f
     question: Which of these may also be used with an IMD for fire protection in an IT system?
     answers:
-      - text: A fault location system able to find the faulty circuit
+      - text: A fault location system
         correct: true
       - A neutral earthing resistor
       - A voltage-operated earth leakage unit
@@ -3804,9 +3804,9 @@ questions:
     tags: [fire-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-256b4a84
-    question: Which of these may be selected in a switchgear assembly to extinguish a fault arc?
+    question: Which of these, with a protection system, may be selected in a switchgear assembly to extinguish a fault arc?
     answers:
-      - text: Optical detection with a protection system
+      - text: An optical detection system
         correct: true
       - A thermal overload relay
       - A surge protective device
@@ -3926,7 +3926,7 @@ questions:
   - id: q-135cdc82
     question: In Regulation 433.1 terms, what is I2?
     answers:
-      - text: The current that makes an overload device trip effectively inside its conventional time
+      - text: The current that makes the overload device operate
         correct: true
       - The design current of the circuit
       - The current-carrying capacity of the cable in service
@@ -3946,7 +3946,7 @@ questions:
   - id: q-416fe77b
     question: Where a standard gives both service and ultimate short-circuit breaking capacities, which may be used to select a device for maximum fault current conditions?
     answers:
-      - The rated service capacity
+      - The rated peak withstand current
       - The rated short-time withstand current
       - The rated making capacity
       - text: The rated ultimate capacity
@@ -3968,7 +3968,7 @@ questions:
     answers:
       - Type 1 SPDs
       - Type 2 SPDs
-      - text: Portable surge protective devices
+      - text: Portable SPDs
         correct: true
       - Type 3 SPDs
     hint: Look in Section 534, at the general regulation, near the end.
@@ -3984,7 +3984,7 @@ questions:
     tags: [surge-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-235365b3
-    question: Which pair of SPD types may be installed at the origin of an installation?
+    question: Where SPDs are required, which types may be installed at the origin of an installation?
     answers:
       - Type 1 or Type 3
       - Type 2 or Type 3
@@ -3995,7 +3995,7 @@ questions:
     explanation: At the origin the choice is **Type 1 or Type 2**. Type 2 or Type 3 are the ones fitted close to sensitive equipment, to deal with switching transients from inside the building.
     reference: BS 7671 Reg 534.4.1.1
     find:
-      keys: [SPD types, origin]
+      keys: [SPDs, origin]
       why: Section 534 covers which types of surge protective device are used and where in the installation they go.
       not_here: "443"
       not_here_why: Section 443 decides whether protection is needed, not which device goes where.
@@ -4044,7 +4044,7 @@ questions:
     tags: [surge-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d344eb26
-    question: Section 443 requires SPDs and the structure has no external lightning protection system. Which type goes nearest the origin?
+    question: Section 443 requires SPDs, and the structure has no external lightning protection system and needs no protection against direct lightning. Which type goes nearest the origin?
     answers:
       - Type 1
       - text: Type 2
@@ -4088,7 +4088,7 @@ questions:
     answers:
       - Cables run in a conduit
       - Equipment with a Class II construction
-      - text: Metallic telecommunication services entering the installation
+      - text: Incoming metal telecommunication lines
         correct: true
       - Circuits protected by an RCD
     hint: Look in Section 534, at the regulation on sources other than the main supply.
