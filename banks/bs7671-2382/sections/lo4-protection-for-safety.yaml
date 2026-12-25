@@ -2827,18 +2827,18 @@ questions:
     tags: [fire-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-968f36d4
-    question: What is the minimum distance from combustible materials for a 250 W small spotlight, unless the manufacturer recommends otherwise?
+    question: A building is made mainly of combustible materials. Unless the manufacturer says otherwise, how far from them must a 400 W projector be kept, at least?
     answers:
       - 0.5 m
-      - text: 0.8 m
+      - text: 1.0 m
         correct: true
-      - 1.0 m
-      - 0.3 m
+      - 0.8 m
+      - 1.5 m
     hint: Look at the list of ratings in Regulation 422.4.2.
-    explanation: A rating over 100 W and up to 300 W falls in the middle band, which needs **0.8 m**. Up to 100 W needs less, and over 300 W up to 500 W needs more.
+    explanation: A rating over 300 W and up to 500 W is in the top band, which needs **1.0 m**. The 0.5 m and 0.8 m figures are for lower ratings.
     reference: BS 7671 Reg 422.4.2
     find:
-      keys: [spotlight, combustible materials]
+      keys: [projector, combustible materials]
       why: Section 422 covers installations near combustible materials, including how far lamps and projectors must be kept from them.
       not_here: "559"
       not_here_why: Section 559 is about choosing and fixing luminaires in general, not the clearances needed from burnable surfaces.
