@@ -6549,7 +6549,7 @@ questions:
     tags: [ev-charging]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2efa6f53
-    question: A device disconnects an EV on a PEN fault within a prosumer's installation. In island mode, when need it not disconnect the vehicle?
+    question: A device disconnects an EV on a PEN fault within a prosumer's installation. In island mode, when need the vehicle not be disconnected?
     answers:
       - text: When its maker confirms it still protects
         correct: true
