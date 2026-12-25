@@ -9134,3 +9134,262 @@ questions:
     difficulty: 1
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b3bf91ca
+    question: Which of these rooms is given in the examples of medical locations as Group 2 only?
+    answers:
+      - Haemodialysis room
+      - Delivery room
+      - text: Intensive care room
+        correct: true
+      - Endoscopic room
+    hint: Look in the Part 7 section for medical locations, at the annex of example rooms.
+    explanation: The examples mark an **intensive care room** as Group 2. Haemodialysis, delivery and endoscopic rooms are marked Group 1.
+    reference: BS 7671 Section 710, Table A710 (group)
+    find:
+      keys: [medical locations, Group 2]
+      why: Section 710 has an annex listing example medical rooms against their groups.
+      not_here: "560"
+      not_here_why: Section 560 covers supplies for safety services in general, not the grouping of medical rooms.
+      index: Medical locations
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a3f92030
+    question: In the examples of medical locations, which room is marked only for a safety supply changeover time of over 0.5 s and up to 15 s?
+    answers:
+      - Delivery room
+      - text: Physiotherapy room
+        correct: true
+      - Examination or treatment room
+      - Operating preparation room
+    hint: Look in the Part 7 section for medical locations, at the classification columns in its annex.
+    explanation: A **physiotherapy room** is marked only in the longer changeover column. The other three rooms are also marked for 0.5 s or less.
+    reference: BS 7671 Section 710, Table A710 (changeover time)
+    find:
+      keys: [medical locations, safety supply changeover time]
+      why: Section 710 has an annex showing example rooms with their classification for safety services.
+      not_here: "560"
+      not_here_why: Section 560 covers safety service supplies in general, not which class each medical room is given.
+      index: Medical locations, safety services
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d31d87e0
+    question: A PV array has UOC MAX of 849 V and no information is provided on withstand voltage. What rated impulse withstand voltage is taken for the inverter?
+    answers:
+      - text: 4 000 V
+        correct: true
+      - 2 500 V
+      - 5 000 V
+      - 6 000 V
+    hint: Look in the Part 7 section for solar PV, at the table used when choosing surge protective devices.
+    explanation: At 849 V the inverter figure is **4 000 V**. The figure of 6 000 V on that row is for the PV generator and other equipment.
+    reference: BS 7671 Table 712.1
+    find:
+      keys: [PV array, impulse withstand voltage, inverter]
+      why: Section 712 has a table of withstand voltages for the PV generator and the inverter.
+      not_here: "443"
+      not_here_why: Section 443 deals with surge protection in general, not these values for the DC side of a PV array.
+      index: Solar photovoltaic (PV) power supply systems, overvoltage protection
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ad2ef42e
+    question: The total peak power of a PV array is 200 kW. What is the largest rated current allowed for the automatic disconnecting device in its functional bonding conductor?
+    answers:
+      - 2 A
+      - 3 A
+      - text: 4 A
+        correct: true
+      - 5 A
+    hint: Look in the Part 7 section for solar PV, at the table for the device in the bonding conductor.
+    explanation: For an array over 100 kW and up to 250 kW the device is rated at **4 A** at most.
+    reference: BS 7671 Table 712.2
+    find:
+      keys: [PV array, automatic disconnecting device, functional bonding conductor]
+      why: Section 712 sets the rating of this device according to the total power of the array.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets in general, not the device in a PV functional bonding conductor.
+      index: Earthing of DC live conductor
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3581823a
+    question: The flexible cable that connects a caravan to the pitch socket-outlet is for a rated current of 32 A. What is its minimum cross-sectional area?
+    answers:
+      - 4 mm²
+      - text: 6 mm²
+        correct: true
+      - 10 mm²
+      - 16 mm²
+    hint: Look in the Part 7 section for the inside of caravans, at the means of connection to the pitch.
+    explanation: A 32 A caravan connection cable needs at least **6 mm²**. 4 mm² is the figure for 25 A and 16 mm² for 63 A.
+    reference: BS 7671 Section 721, Table 721
+    find:
+      keys: [flexible cable, caravan, pitch socket-outlet]
+      why: Section 721 deals with the installation in caravans, including the lead that connects them to the pitch.
+      not_here: "708"
+      not_here_why: Section 708 covers the caravan park and its pitch supplies, not the lead supplied with the caravan.
+      index: Caravan installations, connectors
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-39db47cb
+    question: In the flexible cable from a caravan to the towing vehicle, what minimum cross-sectional area should the core for the continuous power supply have?
+    answers:
+      - 1.5 mm²
+      - 4 mm²
+      - 6 mm²
+      - text: 2.5 mm²
+        correct: true
+    hint: Look in the annex to the Part 7 section for caravans, at the connection to the towing vehicle.
+    explanation: The continuous power supply core should be at least **2.5 mm²**. 1.5 mm² is the size for the lighting cores, such as the stop lights.
+    reference: BS 7671 Section 721, Table A721
+    find:
+      keys: [caravan, towing vehicle, continuous power supply]
+      why: The annex to Section 721 lists what each core of the towing vehicle connection does and its size.
+      not_here: "708"
+      not_here_why: Section 708 covers supplies to caravan pitches, not the cable between a caravan and its towing vehicle.
+      index: Caravan installations, connectors
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-80fb4e54
+    question: An extra-low voltage DC installation in a caravan is fed from a low voltage DC supply. Through what should that supply be obtained?
+    answers:
+      - An autotransformer unit
+      - A voltage-dropping resistor
+      - text: A transformer/rectifier unit
+        correct: true
+      - An electronic dimmer unit
+    hint: Look in the annex to the Part 7 section for caravans, at the sources of supply.
+    explanation: A low voltage DC source should feed the installation through a **transformer/rectifier unit** complying with the relevant standards.
+    reference: BS 7671 Section 721, Annex A721 (supplies)
+    find:
+      keys: [extra-low voltage DC installation, caravan, low voltage DC supply]
+      why: The annex to Section 721 gives guidance on extra-low voltage DC installations, including where their supply may come from.
+      not_here: "414"
+      not_here_why: Section 414 covers SELV and PELV as protective measures, not the supply sources for a caravan's DC installation.
+      index: Caravan installations, supplies
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7892bffa
+    question: In a caravan's extra-low voltage installation, what voltage drop should not be exceeded between the towing vehicle connector plug and the auxiliary battery?
+    answers:
+      - text: 0.3 V
+        correct: true
+      - 0.5 V
+      - 0.8 V
+      - 1.2 V
+    hint: Look in the annex to the Part 7 section for caravans, under voltage drop.
+    explanation: The drop from the connector plug to the auxiliary battery should be no more than **0.3 V**. 0.8 V is an allowance for the run from the supply to equipment.
+    reference: BS 7671 Section 721, Annex A721 (wiring)
+    find:
+      keys: [caravan, voltage drop, auxiliary battery]
+      why: The annex to Section 721 has its own guidance on voltage drop for the extra-low voltage wiring.
+      not_here: "525"
+      not_here_why: Section 525 sets voltage drop in general, not the limit for charging a caravan's auxiliary battery.
+      index: Caravan installations, wiring
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-83a82148
+    question: A caravan's extra-low voltage supply from the towing vehicle has an overcurrent protective device near the auxiliary battery. At most how far from the battery should it be?
+    answers:
+      - 0.5 m
+      - text: 1 m
+        correct: true
+      - 1.5 m
+      - 2 m
+    hint: Look in the annex to the Part 7 section for caravans, at the devices against overcurrent.
+    explanation: The device should be close to the battery, as close as can be managed, with a limit of **1 m**.
+    reference: BS 7671 Section 721, Annex A721 (overcurrent protection)
+    find:
+      keys: [caravan, overcurrent protective device, auxiliary battery]
+      why: The annex to Section 721 says where overcurrent devices go in the extra-low voltage installation.
+      not_here: "533"
+      not_here_why: Section 533 covers overcurrent devices in general, not their position in a caravan's DC installation.
+      index: Auxiliary batteries for caravans
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2106e4c7
+    question: A device for electric vehicle charging detects 200 V between the circuit protective conductor and Earth. What maximum disconnection time does the guidance give as an example?
+    answers:
+      - 0.04 s
+      - 0.4 s
+      - 0.7 s
+      - text: 0.2 s
+        correct: true
+    hint: Look in the annex to the Part 7 section for electric vehicle charging, at voltage monitoring devices.
+    explanation: At 200 V the example time is **0.2 s**. 0.7 s applies at 100 V and 0.04 s at 400 V.
+    reference: BS 7671 Section 722, Table A722
+    find:
+      keys: [electric vehicle charging, circuit protective conductor, disconnection time]
+      why: The annex to Section 722 gives guidance on voltage monitoring devices, with example times against voltage.
+      not_here: "411"
+      not_here_why: Section 411 gives the general disconnection times, not those for a device that senses this voltage at a charging point.
+      index: Protective multiple earthing (PME), electric vehicle charging installations
+    difficulty: 2
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-df7e48e7
+    question: A three-phase installation for electric vehicle charging has line currents of 30 A, 20 A and 10 A, with similar power factors and no triple harmonics. What is the neutral current?
+    answers:
+      - text: 17 A
+        correct: true
+      - 20 A
+      - 37 A
+      - 60 A
+    hint: Look in the annex to the Part 7 section for electric vehicle charging, for the neutral current formula.
+    explanation: Add the squares of the three currents (1400), take away the three products of pairs (1100), and the square root of 300 is about **17 A**.
+    reference: BS 7671 Section 722, Annex A722 (neutral current)
+    find:
+      keys: [electric vehicle charging, three-phase installation, neutral current]
+      why: The annex to Section 722 has a formula for working out neutral current from the three line currents.
+      not_here: "311"
+      not_here_why: Section 311 deals with maximum demand and diversity, not how to work out this neutral current.
+    difficulty: 3
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-46d2f1eb
+    question: A single-phase electric vehicle charging installation on a PME supply uses an earth electrode. With UoCmax 253 V and Iinst 32 A, what is the highest total resistance of the electrode and its protective conductor?
+    answers:
+      - 2.2 Ω
+      - 5.7 Ω
+      - text: 3.0 Ω
+        correct: true
+      - 7.9 Ω
+    hint: Look in the annex to the Part 7 section for electric vehicle charging, at earth electrode resistance.
+    explanation: The limit is 70 × 253 divided by 32 × (253 − 70), which is 17 710 divided by 5 856, or about **3.0 Ω**.
+    reference: BS 7671 Section 722, Annex A722 (earth electrode)
+    find:
+      keys: [electric vehicle charging, PME supply, earth electrode]
+      why: The annex to Section 722 has the formulae for the electrode resistance used with a PME supply.
+      not_here: "411"
+      not_here_why: Section 411 gives the general rules for earthing systems, not this calculation for a charging installation.
+      index: Protective multiple earthing (PME), electric vehicle charging installations
+    difficulty: 3
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ab905e4e
+    question: In the examples of a direct mains connection from the shore to an inland vessel, which protective devices are shown?
+    answers:
+      - Overcurrent protective device and AFDDs
+      - text: Overcurrent protective device and RCDs
+        correct: true
+      - Surge protective device and RCDs
+      - Surge protective device and AFDDs
+    hint: Look in the annex to the Part 7 section for shore connections, at its example diagrams.
+    explanation: The examples show an **overcurrent protective device and RCDs** between the shore supply and the vessel.
+    reference: BS 7671 Section 730, Annex A730
+    find:
+      keys: [shore, inland vessel, direct mains connection]
+      why: The annex to Section 730 shows example ways of obtaining a supply on board from the shore.
+      not_here: "709"
+      not_here_why: Section 709 is about supplies to craft in marinas, not the example connections for inland navigation vessels.
+      index: Onshore supplies for inland navigation vessels, supplies
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]

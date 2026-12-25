@@ -5600,3 +5600,143 @@ questions:
     difficulty: 1
     tags: [other-appendix-tables]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0ee4536c
+    question: In the concept of a prosumer's electrical installation (PEI), whose role is kept as central?
+    answers:
+      - The distribution system operator
+      - The distribution network operator
+      - text: The end user
+        correct: true
+      - The electrical installer
+    hint: Look in the annexes to Chapter 82, at the objectives of the concept.
+    explanation: The concept keeps the **end user** central, controlling how electrical energy is used.
+    reference: BS 7671 Chapter 82, Annex A82
+    find:
+      keys: [concept, prosumer's electrical installation]
+      why: Annex A82 in Chapter 82 sets out the objectives and concept behind these installations.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets, not the aims behind prosumer installations.
+      index: Prosumer’s electrical installation (PEI), objectives and concept
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b7a04b85
+    question: A prosumer's installation is supplied from the public network and acts as a consumer. Which operating mode is this?
+    answers:
+      - Reverse feeding mode
+      - text: Direct feeding mode
+        correct: true
+      - Island mode
+      - Shared mode
+    hint: Look in the annexes to Chapter 82, at the operating modes.
+    explanation: Taking supply from the public network and acting as a consumer is **direct feeding mode**.
+    reference: BS 7671 Chapter 82, Annex B82 (direct feeding mode)
+    find:
+      keys: [public network, consumer, operating mode]
+      why: Annex B82 in Chapter 82 describes each operating mode of an individual prosumer installation.
+      not_here: "712"
+      not_here_why: Section 712 covers solar PV systems, not the operating modes of a prosumer installation.
+      index: Prosumer’s electrical installation (PEI), direct feeding mode
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dd59ec0e
+    question: How does a prosumer's installation stand in relation to the public network when it is in island mode?
+    answers:
+      - text: It is disconnected from the public network
+        correct: true
+      - It is supplying the public network
+      - It draws on the public network to charge storage
+      - It draws on the public network at peak demand
+    hint: Look in the annexes to Chapter 82, at the operating modes.
+    explanation: In island mode the installation is **disconnected** from the public network and relies on its local power supplies or storage.
+    reference: BS 7671 Chapter 82, Annex B82 (island mode)
+    find:
+      keys: [island mode, public network]
+      why: Annex B82 in Chapter 82 describes each operating mode of an individual prosumer installation.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets, not what each prosumer operating mode means.
+      index: Prosumer’s electrical installation (PEI), island mode
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cf7979e3
+    question: In reverse feeding mode, as what does a prosumer's electrical installation act?
+    answers:
+      - A consumer
+      - A distributor
+      - A system operator
+      - text: A producer
+        correct: true
+    hint: Look in the annexes to Chapter 82, at the operating modes.
+    explanation: In reverse feeding mode the installation supplies the public network, so it acts as a **producer**.
+    reference: BS 7671 Chapter 82, Annex B82 (reverse feeding mode)
+    find:
+      keys: [reverse feeding mode, prosumer's electrical installation]
+      why: Annex B82 in Chapter 82 describes each operating mode of an individual prosumer installation.
+      not_here: "722"
+      not_here_why: Section 722 covers electric vehicle charging, not the operating modes of a prosumer installation.
+      index: Prosumer’s electrical installation (PEI), operating modes
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b9ec5eda
+    question: Frequency control for a local power supply in a prosumer's installation should adapt the frequency to its nominal value on which change?
+    answers:
+      - Connecting to the public network for direct feeding
+      - Changing to reverse feeding of the public network
+      - text: Disconnecting from the public network for island mode
+        correct: true
+      - Shedding loads when the system operator asks
+    hint: Look in the annexes to Chapter 82, at frequency control.
+    explanation: The frequency is brought to nominal when the installation disconnects from the public network to run in **island mode**.
+    reference: BS 7671 Chapter 82, Annex C82 (voltage and frequency)
+    find:
+      keys: [frequency control, local power supply]
+      why: Annex C82 in Chapter 82 covers voltage and frequency control for these installations.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets in general, not this guidance on frequency control for a prosumer installation.
+      index: Prosumer’s electrical installation (PEI), island mode
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6d01acbe
+    question: A prosumer's energy management system changes consumption or generation at the request of the DSO. In accordance with what may it do so?
+    answers:
+      - The maximum demand assessed by the designer
+      - text: A contract between the prosumer and the DSO
+        correct: true
+      - The settings supplied by the system's maker
+      - The agreement between the prosumer and installer
+    hint: Look in the annexes to Chapter 82, at the load shedding strategy.
+    explanation: The system may adapt consumption or generation as their **contract** with the DSO allows.
+    reference: BS 7671 Chapter 82, Annex C82 (load shedding)
+    find:
+      keys: [energy management system, DSO]
+      why: Annex C82 in Chapter 82 deals with load shedding in response to the needs of the public network.
+      not_here: "311"
+      not_here_why: Section 311 covers maximum demand and diversity, not load shedding at the request of the system operator.
+      index: Electrical energy management system (EEMS)
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2447b2aa
+    question: In which prosumer's installation architecture does a community of end users share common local power supplies and storage units?
+    answers:
+      - text: Collective
+        correct: true
+      - Individual
+      - Shared
+      - Distributed
+    hint: Look in the annexes to Chapter 82, at the architectures.
+    explanation: In the **collective** architecture a community has common supplies and storage. A shared one links individual installations, each with its own, to one public network.
+    reference: BS 7671 Chapter 82, Annex D82
+    find:
+      keys: [community of end users, common local power supplies]
+      why: Annex D82 in Chapter 82 shows the architecture of each type of prosumer installation.
+      not_here: "712"
+      not_here_why: Section 712 covers solar PV systems, not how prosumer installations are arranged.
+      index: Prosumer’s electrical installation (PEI), architecture
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
