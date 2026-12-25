@@ -7659,6 +7659,464 @@ questions:
     difficulty: 2
     tags: [other-equipment]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e8947043
+    question: At which end of a cable is the connector part of a cable coupler to be fitted?
+    answers:
+      - text: The end away from the supply
+        correct: true
+      - The end nearer the supply
+      - Either end, if the coupler is non-reversible
+      - Both ends, if the cable is detachable
+    hint: Look in Section 553, where cable couplers are covered.
+    explanation: The connector goes on the cable end **furthest from the supply**. Fitting it at the supply end is the arrangement this rules out.
+    reference: BS 7671 Reg 553.2.2
+    find:
+      keys: [cable coupler, connector]
+      why: Section 553 deals with plugs, socket-outlets and cable couplers, including how a coupler is arranged on its cable.
+      not_here: "411"
+      not_here_why: Section 411 is about disconnecting a supply under fault, not which way round a coupler goes.
+      index: Cable, couplers
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-210a29c6
+    question: To which kind of supply may an electrode boiler be connected?
+    answers:
+      - text: AC only
+        correct: true
+      - DC only
+      - AC or DC
+      - SELV only
+    hint: Look in Section 554, at the start of the rules for electrode water heaters and boilers.
+    explanation: An electrode water heater or boiler is to be connected to an **AC system only**, so a DC supply is not permitted.
+    reference: BS 7671 Reg 554.1.1
+    find:
+      keys: [electrode boiler, supply]
+      why: Section 554 covers current-using equipment, beginning with electrode water heaters and boilers.
+      not_here: "551"
+      not_here_why: Section 551 is about generating sets as sources, not what an electrode boiler may be fed from.
+      index: Electrode boilers (and electrode water heaters)
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ac1f684d
+    question: Which device is required to control the supply to an electrode water heater?
+    answers:
+      - text: A linked circuit-breaker
+        correct: true
+      - A single-pole circuit-breaker in each line
+      - A fused switch in the line conductors
+      - A contactor with a single overload relay
+    hint: Look in Section 554, at the control of electrode water heaters and boilers.
+    explanation: A **linked circuit-breaker** is needed, so that all electrodes are disconnected together, with overcurrent protection in each conductor feeding an electrode. Single-pole devices could leave some electrodes live.
+    reference: BS 7671 Reg 554.1.2
+    find:
+      keys: [supply, electrode water heater]
+      why: Section 554 sets out how the supply to electrode water heaters and boilers is controlled and protected.
+      not_here: "537"
+      not_here_why: Section 537 covers isolating and switching devices in general, not the particular control an electrode heater needs.
+      index: Circuit-breakers, electrode water heaters and boilers, for
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-40dd5c5e
+    question: In addition to meeting Chapter 54, to what must the shell of an electrode boiler be bonded?
+    answers:
+      - text: The sheath and armour of the incoming supply cable
+        correct: true
+      - The nearest extraneous-conductive-part in the room
+      - The metal enclosure of the controlling circuit-breaker
+      - The frame of the nearest item of fixed equipment
+    hint: Look in Section 554, at the earthing of electrode water heaters and boilers.
+    explanation: The shell is bonded to the **metallic sheath and armour**, where there is any, of the incoming supply cable.
+    reference: BS 7671 Reg 554.1.3
+    find:
+      keys: [shell, electrode boiler, bonded]
+      why: Section 554 adds its own earthing and bonding rule for electrode water heaters and boilers.
+      not_here: "544"
+      not_here_why: Section 544 sizes bonding conductors generally and does not say what an electrode boiler shell is bonded to.
+      index: Earthing, conductors, electrode boilers
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-65600027
+    question: An electrode boiler is fed directly at a voltage above low voltage. Above what sustained earth leakage current must the RCD normally disconnect it?
+    answers:
+      - text: 10 % of the rated current
+        correct: true
+      - 5 % of the rated current
+      - 15 % of the rated current
+      - 20 % of the rated current
+    hint: Look in Section 554, at electrode boilers on supplies above low voltage.
+    explanation: The normal setting is above **10 % of rated current**. 15 % is the most allowed, and only where stable operation makes a higher value essential.
+    reference: BS 7671 Reg 554.1.4
+    find:
+      keys: [voltage above low voltage, earth leakage current, RCD]
+      why: Section 554 gives the residual current protection needed by an electrode boiler on a high voltage supply.
+      not_here: "531"
+      not_here_why: Section 531 covers choosing RCDs in general, not the setting for this kind of boiler.
+      index: Residual current devices (RCDs), HV electrode water heaters and boilers
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-17b88505
+    question: An electrode boiler is on a three-phase low voltage supply. The current-carrying capacity of the neutral to its shell must be at least that of which conductor?
+    answers:
+      - text: The largest line conductor to the equipment
+        correct: true
+      - The smallest line conductor to the equipment
+      - The protective conductor to the shell
+      - The bonding conductor to the cable armour
+    hint: Look in Section 554, at the connection of the shell of an electrode boiler.
+    explanation: The neutral must carry **at least as much** as the biggest of the line conductors serving the boiler, so sizing it to a smaller conductor is not enough.
+    reference: BS 7671 Reg 554.1.5
+    find:
+      keys: [three-phase, neutral, shell]
+      why: Section 554 says how the shell of an electrode boiler is connected on different kinds of supply, and what that requires of the neutral.
+      not_here: "524"
+      not_here_why: Section 524 sizes conductors in ordinary circuits and does not deal with the neutral to an electrode boiler shell.
+      index: Neutral, conductor, electrode water heaters and boilers
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1c51a4d7
+    question: A single-phase electrode water heater has one electrode on a neutral earthed by the distributor. Apart from the earthing conductor, to what is its shell normally connected?
+    answers:
+      - text: The neutral of the supply
+        correct: true
+      - The line conductor of the supply
+      - A separate earth electrode at the heater
+      - The exposed metalwork of the controlling switch
+    hint: Look in Section 554, at single-phase electrode water heaters.
+    explanation: The shell is connected to the **supply neutral** as well as to the earthing conductor, unless the special shielded and unearthed arrangement applies.
+    reference: BS 7671 Reg 554.1.6
+    find:
+      keys: [single-phase electrode water heater, neutral earthed by the distributor, shell]
+      why: Section 554 says how the shell of an electrode water heater is connected, depending on the supply.
+      not_here: "542"
+      not_here_why: Section 542 covers earth electrodes and earthing conductors generally, not the connections to this shell.
+      index: Neutral of supply
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ff672a74
+    question: An electrode boiler with no piped water supply touches no earthed metal and has its electrodes shielded by insulation. What may replace the circuit-breaker?
+    answers:
+      - text: A fuse in the line conductor
+        correct: true
+      - A fuse in the neutral conductor
+      - A single-pole switch in the line conductor
+      - A plug and socket-outlet with a fused plug
+    hint: Look in Section 554, at the relaxation for electrode boilers that cannot be touched while live.
+    explanation: A **line conductor fuse** may be used instead of the linked circuit-breaker in this case, and the shell then need not be connected to the supply neutral.
+    reference: BS 7671 Reg 554.1.7
+    find:
+      keys: [electrode boiler, piped, shielded]
+      why: Section 554 gives the conditions under which the usual control and protection of an electrode boiler may be relaxed.
+      not_here: "533"
+      not_here_why: Section 533 deals with choosing overcurrent devices, not when an electrode boiler may do without a circuit-breaker.
+    difficulty: 3
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1521b6f6
+    question: What must every heater for a liquid have to guard against a dangerous rise in temperature?
+    answers:
+      - text: An automatic device
+        correct: true
+      - A warning lamp
+      - A manual reset switch nearby
+      - A temperature gauge on the shell
+    hint: Look in Section 554, at heaters for liquids and other substances.
+    explanation: The heater must include, or be provided with, an **automatic device**. A lamp or gauge only tells someone and does not itself prevent overheating.
+    reference: BS 7671 Reg 554.2.1
+    find:
+      keys: [heater for a liquid, temperature]
+      why: Section 554 covers current-using equipment, including protection built into heaters.
+      not_here: "423"
+      not_here_why: Section 423 limits surface temperatures to prevent burns, while the device a heater of liquids needs is with current-using equipment.
+      index: Temperature, limiting devices, heaters for liquids
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cb690407
+    question: How is a single-phase water heater with an uninsulated element immersed in the water classed?
+    answers:
+      - text: It is not an electrode water heater
+        correct: true
+      - It is a type of electrode water heater
+      - It is an instantaneous electrode boiler
+      - It is a high voltage electrode boiler
+    hint: Look in Section 554, at water heaters with immersed heating elements.
+    explanation: Such a heater is **not counted as an electrode type**; it has its own requirements instead.
+    reference: BS 7671 Reg 554.3.1
+    find:
+      keys: [uninsulated element, water heater]
+      why: Section 554 separates water heaters with bare immersed elements from electrode heaters and gives them their own rules.
+      not_here: "2"
+      not_here_why: Part 2 gives general definitions, while how this heater is treated is stated with its requirements.
+      index: Water, having immersed heating elements
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7c509f15
+    question: A heater has an uninsulated immersed element. How must the metal water pipe feeding it be connected to the main earthing terminal?
+    answers:
+      - text: Independently of the circuit protective conductor
+        correct: true
+      - Through the circuit protective conductor of the heater
+      - Through the neutral conductor of the supply
+      - Through the earthing terminal of the controlling switch
+    hint: Look in Section 554, at the earthing of water heaters with immersed elements.
+    explanation: The supply water pipe is connected to the main earthing terminal by a means **independent of the circuit protective conductor**. The metal parts touching the water are also solidly connected to that pipe.
+    reference: BS 7671 Reg 554.3.2
+    find:
+      keys: [uninsulated immersed element, metal water pipe, main earthing terminal]
+      why: Section 554 has its own earthing arrangement for water heaters with bare immersed elements.
+      not_here: "544"
+      not_here_why: Section 544 covers protective bonding conductors generally, not the connection required for this type of heater.
+      index: Water, bonded metal, for instantaneous water heaters
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e71b6503
+    question: Through which device must a water heater with an uninsulated immersed element be permanently connected to the supply?
+    answers:
+      - text: A double-pole linked switch
+        correct: true
+      - A single-pole switch in the line
+      - A fused plug and socket-outlet
+      - A single-pole circuit-breaker in the neutral
+    hint: Look in Section 554, at the supply connection of water heaters with immersed elements.
+    explanation: A **double-pole linked switch** is needed, built in or within easy reach, wired directly with no plug and socket-outlet.
+    reference: BS 7671 Reg 554.3.3
+    find:
+      keys: [water heater, permanently connected]
+      why: Section 554 says how water heaters with bare immersed elements are connected and switched.
+      not_here: "537"
+      not_here_why: Section 537 describes switching devices in general, not which one this heater must have.
+      index: Switch, linked, instantaneous water heaters/boilers
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a3bf048f
+    question: Before connecting a water heater with an uninsulated immersed element, what must the installer confirm is absent from the neutral?
+    answers:
+      - text: Any single-pole switch or fuse
+        correct: true
+      - Any double-pole linked switch
+      - Any joint or cable coupler
+      - Any linked circuit-breaker
+    hint: Look in Section 554, at the checks before this type of water heater is connected.
+    explanation: "**No single-pole switch, non-linked breaker or fuse** may be in the neutral anywhere back to the origin, as it could break the neutral while the line stays connected. Linked devices are not excluded."
+    reference: BS 7671 Reg 554.3.4
+    find:
+      keys: [uninsulated immersed element, installer, neutral]
+      why: Section 554 requires a check of the neutral all the way back to the origin for water heaters with bare immersed elements.
+      not_here: "643"
+      not_here_why: Section 643 lists the tests at first verification, while this check before connection is with the heater rules.
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-155c2ae2
+    question: A heating cable has to pass close to material which is a fire hazard. What is required besides enclosing it in material of ignitability characteristic P?
+    answers:
+      - text: Protection from foreseeable mechanical damage
+        correct: true
+      - Protection by an arc fault detection device
+      - A warning notice at the consumer unit
+      - A separate overload device for the cable
+    hint: Look in Section 554, at heating conductors and cables.
+    explanation: The cable must also be adequately **protected against physical damage** that could be expected while it is installed and used.
+    reference: BS 7671 Reg 554.4.1
+    find:
+      keys: [heating cable, fire hazard]
+      why: Section 554 covers heating conductors and cables, including where they run near material that could catch fire.
+      not_here: "753"
+      not_here_why: Section 753 covers floor and ceiling heating systems, while this rule for cables near fire hazards is in the general heating cable rules.
+      index: Heating conductors and cables
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4de74449
+    question: An autotransformer is connected to a circuit with a neutral conductor. To what must the common terminal of its winding be connected?
+    answers:
+      - text: The neutral conductor
+        correct: true
+      - A line conductor
+      - The protective conductor
+      - An earth electrode
+    hint: Look in Section 555, which covers transformers.
+    explanation: The common terminal of the winding is joined to the **neutral conductor** of the circuit, not to earth or a line.
+    reference: BS 7671 Reg 555.1.1
+    find:
+      keys: [autotransformer, common terminal]
+      why: Section 555 covers autotransformers and step-up transformers, including how their windings are connected.
+      not_here: "551"
+      not_here_why: Section 551 is about generating sets, not how a transformer winding is connected.
+      index: Autotransformers
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-488a0f14
+    question: To which type of system must a step-up autotransformer not be connected?
+    answers:
+      - text: IT
+        correct: true
+      - TT
+      - TN-S
+      - TN-C-S
+    hint: Look in Section 555, at autotransformers.
+    explanation: A step-up autotransformer **must not be connected to an IT system**.
+    reference: BS 7671 Reg 555.1.2
+    find:
+      keys: [step-up autotransformer]
+      why: Section 555 covers transformers, including a restriction on where step-up autotransformers may be used.
+      not_here: "312"
+      not_here_why: Section 312 describes the earthing systems, not which equipment may be connected to them.
+      index: IT system, autotransformer, step-up prohibited
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1b9db3f6
+    question: What must a linked switch for a step-up transformer disconnect from the supply?
+    answers:
+      - text: All live conductors
+        correct: true
+      - All line conductors, but not the neutral
+      - The neutral conductor alone
+      - The protective conductor and lines
+    hint: Look in Section 555, at step-up transformers.
+    explanation: The linked switch disconnects the transformer from **every live conductor**, and the neutral is a live conductor as well as the lines.
+    reference: BS 7671 Reg 555.1.3
+    find:
+      keys: [linked switch, step-up transformer]
+      why: Section 555 says what switching a step-up transformer must be given.
+      not_here: "537"
+      not_here_why: Section 537 covers switching devices in general, not the switch a step-up transformer calls for.
+      index: Switch, linked, step-up transformers
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f9c45e70
+    question: Which auxiliary circuits fall outside the BS 7671 rules for auxiliary circuits?
+    answers:
+      - text: Ones governed by their own product or system standard
+        correct: true
+      - Those supplied from the main circuit by a transformer
+      - Those supplied by a source independent of the main circuit
+      - Those operated without a connection to earth
+    hint: Look at the scope of Section 557.
+    explanation: Circuits already dealt with by a **product or system standard**, such as those inside BS EN 61439 assemblies, are excluded. Transformer-fed, independent and unearthed circuits are all dealt with.
+    reference: BS 7671 Reg 557.1
+    find:
+      keys: [auxiliary circuits]
+      why: Section 557 opens by saying which auxiliary circuits it applies to.
+      not_here: "46"
+      not_here_why: Chapter 46 covers isolation and switching, including for control, not which auxiliary circuits have these rules.
+      index: Auxiliary circuits, scope
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-afa16176
+    question: An auxiliary circuit signals the status of a main circuit. What is required of the signalling circuit?
+    answers:
+      - text: It can operate independently of the main circuit
+        correct: true
+      - It is supplied directly from the main circuit
+      - It is disconnected when the main circuit is
+      - It shares the protective device of the main circuit
+    hint: Look in Section 557, at the general requirements for auxiliary circuits.
+    explanation: A circuit that reports the state of the main circuit must be able to **work independently of it**, otherwise a loss of the main circuit could also lose the signal.
+    reference: BS 7671 Reg 557.3.1
+    find:
+      keys: [auxiliary circuit, signals the status, main circuit]
+      why: Section 557 gives general rules on how an auxiliary circuit may be powered in relation to the main circuit.
+      not_here: "537"
+      not_here_why: Section 537 is about isolating and switching devices, not how a signalling circuit is powered.
+      index: Auxiliary circuits, general
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c3524bdd
+    question: An auxiliary circuit fed from the main AC circuit supplies mainly electronic equipment. What is recommended as the least separation between them?
+    answers:
+      - text: Simple separation
+        correct: true
+      - Basic insulation alone
+      - Protective separation
+      - A direct connection
+    hint: Look in Section 557, at auxiliary circuits supplied from the main circuit.
+    explanation: For mainly electronic equipment it is recommended that the supply is not direct but has **at least simple separation** from the main circuit.
+    reference: BS 7671 Reg 557.3.2.1
+    find:
+      keys: [auxiliary circuit, main AC circuit, electronic equipment]
+      why: Section 557 sets out the ways an auxiliary circuit may be connected to the main circuit, with a recommendation for electronics.
+      not_here: "444"
+      not_here_why: Section 444 deals with electromagnetic interference in general, not how an auxiliary circuit is fed.
+      index: Auxiliary circuits, requirements for
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ba6d1180
+    question: Several transformers feed one auxiliary circuit. How must the transformers be connected?
+    answers:
+      - text: In parallel on both primary and secondary sides
+        correct: true
+      - In parallel on the primary side and series on the secondary
+      - In series on the primary side and parallel on the secondary
+      - In series on both primary and secondary sides
+    hint: Look in Section 557, at auxiliary circuits supplied through transformers.
+    explanation: The transformers are **paralleled on the primary side and on the secondary side**.
+    reference: BS 7671 Reg 557.3.2.2
+    find:
+      keys: [auxiliary circuit, transformers]
+      why: Section 557 deals with auxiliary circuits fed from the main circuit through transformers.
+      not_here: "555"
+      not_here_why: Section 555 covers autotransformers and step-up transformers, not transformers feeding an auxiliary circuit.
+      index: Auxiliary circuits, requirements for
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2dd79bfd
+    question: An auxiliary circuit has an independent source. What must be detected on the main circuit source?
+    answers:
+      - text: Loss of supply or undervoltage
+        correct: true
+      - Overvoltage or surge
+      - Earth leakage or insulation failure
+      - Overload or short-circuit
+    hint: Look in Section 557, at auxiliary circuits with an independent source.
+    explanation: A **failed or low voltage** main source has to be detected, and the independent circuit must not create a hazard.
+    reference: BS 7671 Reg 557.3.3
+    find:
+      keys: [auxiliary circuit, independent source]
+      why: Section 557 has its own rule for auxiliary circuits powered independently of the main circuit, such as from batteries.
+      not_here: "445"
+      not_here_why: Section 445 gives general undervoltage protection, not what an independently fed auxiliary circuit must detect.
+      index: Auxiliary circuits, requirements for
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8376c411
+    question: When should an unearthed auxiliary circuit be considered?
+    answers:
+      - text: Where high reliability is required
+        correct: true
+      - Where fast disconnection is required
+      - Where the supply voltage is very low
+      - Where the circuit is supplied directly
+    hint: Look in Section 557, at auxiliary circuits with or without a connection to earth.
+    explanation: An unearthed circuit is worth considering where **high reliability** matters, because a first earth fault only gives a signal. An earthed circuit is disconnected by such a fault.
+    reference: BS 7671 Reg 557.3.4.1
+    find:
+      keys: [unearthed auxiliary circuit]
+      why: Section 557 discusses whether an auxiliary circuit is run earthed or unearthed.
+      not_here: "411"
+      not_here_why: Section 411 covers disconnection and IT systems, not the choice of earthing for an auxiliary circuit.
+      index: Unearthed auxiliary circuit
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9e5758a5
     question: Where must an earthed auxiliary circuit supplied through a transformer be connected to earth?
     answers:
