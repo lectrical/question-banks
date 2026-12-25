@@ -5141,7 +5141,7 @@ questions:
     tags: [overcurrent-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1f8a998d
-    question: A household radial circuit of BS 1363 socket-outlets, wired in flat twin and earth, is on a 32 A device. What size are its live conductors?
+    question: A household radial circuit of BS 1363 socket-outlets, wired in flat twin and earth, is on a 32 A device. What minimum size does the standard arrangement give for its live conductors?
     answers:
       - 1.5 mm²
       - 2.5 mm²
@@ -5343,11 +5343,11 @@ questions:
   - id: q-074f15bd
     question: What should be made so that the achievement of electrical energy efficiency measures can be benchmarked?
     answers:
-      - A periodic inspection and test report
-      - An assessment of demand and diversity
+      - A periodic energy consumption report
+      - An assessment of energy demand and diversity
       - text: An overall energy efficiency assessment
         correct: true
-      - A comparison of supplier tariff structures
+      - A comparison of energy tariff structures
     hint: Look in Appendix 17, at the design requirements.
     explanation: Benchmarking calls for **an overall energy efficiency assessment**. The tariff structure is one thing the designer considers, not the benchmark itself.
     reference: BS 7671 Appendix 17 (17.3 design requirements)
@@ -5586,7 +5586,7 @@ questions:
       - A new design to replace the existing installation
       - An electrical installation condition report
       - A new specification agreed with the supplier
-      - text: An action plan to reach the required efficiency
+      - text: An action plan for improvement
         correct: true
     hint: Look in Appendix 17, at periodic assessment.
     explanation: A shortfall typically calls for **an action plan** to reach the required or desired efficiency class, rather than starting again.
