@@ -3050,9 +3050,9 @@ questions:
     answers:
       - text: Differential protection that disconnects all the line conductors
         correct: true
-      - An RCD of 30 mA on each line conductor
-      - Overcurrent detection in the neutral conductor
-      - An isolating switch in each line conductor
+      - A 30 mA RCD that is fitted in each of the line conductors
+      - Overcurrent detection provided in the neutral conductor instead
+      - A linked isolating switch that opens all the line conductors
     hint: Look at the two conditions in Regulation 431.1.2.
     explanation: "One condition is differential protection, in the circuit or on the supply side, that detects unbalanced loads and disconnects **all the line conductors**. The other concerns the neutral: none may be taken from an artificial neutral point on the load side of that device."
     reference: BS 7671 Reg 431.1.2
@@ -3112,7 +3112,7 @@ questions:
       - A neutral conductor larger than the line conductors
       - text: Harmonic content that may take the neutral current above its capacity
         correct: true
-      - A circuit that supplies only three-phase motors
+      - A circuit supplying balanced three-phase motors
     hint: Look at Regulation 431.2.3, headed with a kind of current.
     explanation: Where **harmonic currents** could push the neutral current above the neutral's current-carrying capacity, detection is needed. The line conductors must be disconnected; the neutral need not be.
     reference: BS 7671 Reg 431.2.3
@@ -3147,9 +3147,9 @@ questions:
   - id: q-8ba299be
     question: A device giving both overload and fault protection must be able to break, and for a circuit-breaker make, up to which current?
     answers:
-      - The design current of the circuit
-      - The current-carrying capacity of the cable
-      - The rated current of the device
+      - The design current of the circuit that it is protecting
+      - The current-carrying capacity of the smallest cable
+      - The rated current or current setting of the device
       - text: The maximum prospective fault current at its location
         correct: true
     hint: Look at Regulation 432.1.
@@ -3408,7 +3408,7 @@ questions:
     answers:
       - An RCD that operates immediately on the first fault
       - An insulation monitoring device in any installation
-      - A fault current device at the origin only
+      - A fault current device at the origin of the installation
       - text: An RCD that operates immediately on the second fault
         correct: true
     hint: Look at the list in Regulation 433.3.2.1.
@@ -3430,9 +3430,9 @@ questions:
       - Every line conductor
       - text: One line conductor
         correct: true
-      - One line conductor and the neutral
+      - None of the line conductors
     hint: Look at Regulation 433.3.2.2.
-    explanation: The device may be omitted in **one** line conductor when there is no neutral and each circuit has an RCD. The other options leave too much of the circuit without overload protection.
+    explanation: The device may be omitted in **one** line conductor when there is no neutral and each circuit has an RCD. The permission does not extend to any further line conductor.
     reference: BS 7671 Reg 433.3.2.2
     find:
       keys: [IT system, overload device]
@@ -3524,7 +3524,7 @@ questions:
     tags: [overcurrent-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-34f8f375
-    question: Which set of methods may be used to determine the prospective fault current?
+    question: For protection against fault current, which set of methods may be used to determine the prospective fault current?
     answers:
       - Calculation, testing or inspection
       - text: Calculation, measurement or enquiry
@@ -3537,8 +3537,8 @@ questions:
     find:
       keys: [prospective fault current]
       why: Section 434 deals with fault current protection, and its first part is about finding out how large the fault current could be.
-      not_here: "643"
-      not_here_why: Chapter 64 covers testing an installation that is finished, not how the figure is established in design.
+      not_here: "533"
+      not_here_why: Section 533 is about selecting devices to suit the fault current, not the ways of finding out what that current is.
       index: Prospective fault current, determination of
     difficulty: 1
     tags: [overcurrent-protection]
@@ -3548,7 +3548,7 @@ questions:
     answers:
       - Where the circuit leaves the distribution board
       - Where the prospective fault current is at its highest
-      - text: Where a change reduces the current-carrying capacity of the conductors
+      - text: Where the current-carrying capacity is reduced
         correct: true
       - Where the circuit divides into branch circuits
     hint: Look at Regulation 434.2.
@@ -3622,15 +3622,15 @@ questions:
     tags: [overcurrent-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d5ac5f9d
-    question: For more than two conductors in parallel, where one device may not be effective, where are fault current devices needed?
+    question: Where fault current devices are the measure used for more than two conductors in parallel, where must they be provided?
     answers:
-      - Only at the supply end of every conductor
-      - Only at the load end of every conductor
-      - At the supply end of the group
-      - text: Both at the supply and at the load end of every conductor
+      - At the supply end of each conductor, not the load end
+      - At the load end of each conductor, not the supply end
+      - At each end of the group, taken as a single conductor
+      - text: At both ends of each one of the conductors
         correct: true
     hint: Look at the measures listed in Regulation 434.4.
-    explanation: With three or more conductors a device is needed at **both ends** of each. With two, the supply end of each is enough.
+    explanation: With three or more conductors a device goes at **both ends** of each. With two, one at the supply end of each is enough.
     reference: BS 7671 Reg 434.4
     find:
       keys: [parallel, fault current devices]
@@ -3650,7 +3650,7 @@ questions:
         correct: true
       - The minimum prospective fault current where it is installed
     hint: Look at Regulation 434.5.1.
-    explanation: The breaking capacity must be at least the **maximum prospective fault current at the device's own position**. A lower value is allowed only with a suitably rated, co-ordinated device on the supply side.
+    explanation: The breaking capacity must be at least the **maximum prospective fault current** at the device's own position. A lower value is allowed only with a suitably rated, co-ordinated device on the supply side.
     reference: BS 7671 Reg 434.5.1
     find:
       keys: [breaking capacity, fault current device]
@@ -3684,11 +3684,11 @@ questions:
   - id: q-2c55434e
     question: When may an overload device be assumed to give fault current protection to the conductors on its load side?
     answers:
-      - text: When its breaking capacity is at least the maximum prospective fault current at its position
+      - text: When its breaking capacity is at least the maximum prospective fault current there
         correct: true
-      - When it is a current-limiting type
-      - When it is installed at the origin of the installation
-      - When it protects only one circuit
+      - When it is a current-limiting type, with any breaking capacity at all
+      - When it is installed at the origin of the installation, ahead of the others
+      - When it protects a single circuit with no branches or socket-outlets along it
     hint: Look at Regulation 435.1.
     explanation: An overload device meeting 433.1 may be assumed to give fault protection if its breaking capacity is **not less than the maximum prospective fault current** where it is installed. The assumption is checked where there is doubt, such as for conductors in parallel.
     reference: BS 7671 Reg 435.1
@@ -3804,10 +3804,10 @@ questions:
     question: When must the high voltage and low voltage earthing systems be interconnected?
     answers:
       - When the two earthing systems are in proximity to each other
-      - text: When the low voltage system lies entirely inside the area of the high voltage earth
+      - text: When the low voltage system is wholly within the high voltage earthing area
         correct: true
-      - When the low voltage system is a TT system
-      - When the substation supplies more than one building
+      - When the low voltage system is arranged as a TT system
+      - When the substation supplies more than one separate building
     hint: Look at the end of Regulation 442.2, after Figure 44.1.
     explanation: Interconnection is the general method, but it is **required** when the low voltage system lies entirely inside the area of the high voltage earth. Being close to each other only means either interconnection or separation may be used.
     reference: BS 7671 Reg 442.2
