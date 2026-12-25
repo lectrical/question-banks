@@ -1091,6 +1091,367 @@ questions:
     difficulty: 1
     tags: [cable-ratings]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-93ec16c7
+    question: What is the tabulated current-carrying capacity of 95 mm² single-core armoured 70 °C copper cables on a three-phase circuit, touching in trefoil on a perforated tray?
+    answers:
+      - 285 A
+      - text: 280 A
+        correct: true
+      - 269 A
+      - 313 A
+    hint: Look in Appendix 4 at the current rating tables for single-core armoured cables.
+    explanation: For three cables touching in trefoil by Reference Method F, 95 mm² is rated at **280 A**. 285 A is for flat touching cables and 269 A for clipped direct.
+    reference: BS 7671 Table 4D3A
+    find:
+      keys: [single-core armoured, trefoil, perforated tray]
+      why: Appendix 4 rates single-core armoured cables by size, reference method and arrangement.
+      not_here: "523"
+      not_here_why: Section 523 gives the rules on current-carrying capacity, but not the figure for each cable size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-82089395
+    question: What is the z voltage drop, in mV/A/m, for 185 mm² single-core armoured 70 °C copper cables, clipped direct in touching trefoil on a three-phase circuit?
+    answers:
+      - "0.34"
+      - "0.32"
+      - text: "0.27"
+        correct: true
+      - "0.22"
+    hint: Look in Appendix 4 at the voltage drop tables for single-core armoured cables.
+    explanation: For touching trefoil the z value is **0.27**. 0.22 is only the r value and 0.34 is for flat touching cables.
+    reference: BS 7671 Table 4D3B
+    find:
+      keys: [voltage drop, single-core armoured, trefoil]
+      why: Appendix 4 gives voltage drop for single-core armoured cables by size and arrangement.
+      not_here: "525"
+      not_here_why: Section 525 deals with voltage drop requirements, not the tabulated value for each cable size.
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c0f1ee2e
+    question: A 16 mm² four-core armoured 70 °C thermoplastic copper cable on a three-phase circuit is laid direct in the ground. What is its tabulated current-carrying capacity?
+    answers:
+      - text: 64 A
+        correct: true
+      - 78 A
+      - 77 A
+      - 83 A
+    hint: Look in Appendix 4 at the current rating tables for multicore armoured cables.
+    explanation: By Reference Method D a three- or four-core 16 mm² cable is rated at **64 A**. 78 A is the two-core figure in the ground and 77 A is for clipped direct.
+    reference: BS 7671 Table 4D4A
+    find:
+      keys: [four-core armoured, direct in the ground]
+      why: Appendix 4 tabulates multicore armoured cables by size, number of cores and reference method, including buried ones.
+      not_here: "523"
+      not_here_why: Section 523 gives the rules on current-carrying capacity, but not the figure for each cable size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-993f9dd3
+    question: What is the z voltage drop, in mV/A/m, for a 95 mm² four-core armoured 70 °C thermoplastic copper cable on a three-phase circuit?
+    answers:
+      - "0.50"
+      - "0.41"
+      - "0.46"
+      - text: "0.43"
+        correct: true
+    hint: Look in Appendix 4 at the voltage drop tables for multicore armoured cables.
+    explanation: A 95 mm² four-core cable on three-phase has a z value of **0.43**. 0.50 is the two-core single-phase figure and 0.41 is only the r value.
+    reference: BS 7671 Table 4D4B
+    find:
+      keys: [voltage drop, four-core armoured]
+      why: Appendix 4 pairs the multicore armoured cable ratings with a voltage drop table.
+      not_here: "525"
+      not_here_why: Section 525 deals with voltage drop requirements, not the tabulated value for each cable size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-48259920
+    question: What is the tabulated current-carrying capacity of 10 mm² single-core 90 °C thermosetting copper cables in trunking on a wall, feeding a three-phase circuit?
+    answers:
+      - 75 A
+      - 54 A
+      - text: 66 A
+        correct: true
+      - 74 A
+    hint: Look in Appendix 4 at the current rating tables for single-core 90 °C cables.
+    explanation: By Reference Method B, three-phase, 10 mm² is rated at **66 A**. 75 A is the single-phase figure and 74 A is for clipped direct.
+    reference: BS 7671 Table 4E1A
+    find:
+      keys: [single-core 90 °C, trunking, current-carrying capacity]
+      why: Appendix 4 tabulates single-core thermosetting cables by size and reference method.
+      not_here: "523"
+      not_here_why: Section 523 gives the rules on current-carrying capacity, but not the figure for each cable size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0e5e17f9
+    question: What is the z voltage drop, in mV/A/m, for 240 mm² single-core 90 °C thermosetting copper cables, clipped direct in touching trefoil on a three-phase circuit?
+    answers:
+      - text: "0.22"
+        correct: true
+      - "0.29"
+      - "0.24"
+      - "0.25"
+    hint: Look in Appendix 4 at the voltage drop tables for single-core 90 °C cables.
+    explanation: For touching trefoil the z value is **0.22**. 0.24 is for flat touching cables and 0.29 for cables in conduit or trunking.
+    reference: BS 7671 Table 4E1B
+    find:
+      keys: [voltage drop, single-core 90 °C, trefoil]
+      why: Appendix 4 gives voltage drop for single-core thermosetting cables by method and arrangement.
+      not_here: "525"
+      not_here_why: Section 525 deals with voltage drop requirements, not the tabulated value for each cable size.
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-02848a86
+    question: A multicore 90 °C thermosetting cable is to be connected to an accessory designed for a lower temperature. Which temperature should the cable be rated at?
+    answers:
+      - The cable's operating limit
+      - text: The accessory's operating limit
+        correct: true
+      - The ambient used in the table
+      - The average of those two limits
+    hint: Look in Appendix 4 at the notes to the tables for multicore 90 °C cables.
+    explanation: The accessory sets the limit, so rate the cable at **the highest temperature the accessory is made to work at**, not the higher one the cable could stand.
+    reference: BS 7671 Table 4E2A
+    find:
+      keys: [multicore 90 °C, lower temperature]
+      why: Appendix 4 adds notes under the thermosetting cable tables on connecting them to equipment and accessories.
+      not_here: "523"
+      not_here_why: Section 523 gives the rules on current-carrying capacity, but not the figure for each cable size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-91d072bb
+    question: What voltage drop, in mV/A/m, is tabulated for a 6 mm² four-core 90 °C thermosetting copper cable on a three-phase circuit?
+    answers:
+      - "7.9"
+      - "6.4"
+      - text: "6.8"
+        correct: true
+      - "4.0"
+    hint: Look in Appendix 4 at the voltage drop tables for multicore 90 °C cables.
+    explanation: A 6 mm² four-core 90 °C cable on three-phase has **6.8 mV/A/m**. 7.9 is the single-phase figure and 4.0 is for 10 mm².
+    reference: BS 7671 Table 4E2B
+    find:
+      keys: [voltage drop, four-core 90 °C]
+      why: Appendix 4 has a voltage drop table alongside the ratings of multicore thermosetting cables.
+      not_here: "525"
+      not_here_why: Section 525 deals with voltage drop requirements, not the tabulated value for each cable size.
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5aa71bb0
+    question: What is the current-carrying capacity of 150 mm² single-core armoured 90 °C copper cables, three-phase, spaced one diameter apart on a vertical perforated tray?
+    answers:
+      - 549 A
+      - 463 A
+      - 539 A
+      - text: 510 A
+        correct: true
+    hint: Look in Appendix 4 at the current rating tables for single-core armoured 90 °C cables.
+    explanation: Spaced and vertical on three-phase, 150 mm² is rated at **510 A**. 549 A is for horizontal spacing and 463 A for touching trefoil.
+    reference: BS 7671 Table 4E3A
+    find:
+      keys: [single-core armoured, spaced, perforated tray]
+      why: Appendix 4 rates single-core armoured thermosetting cables by arrangement, spacing and direction.
+      not_here: "523"
+      not_here_why: Section 523 gives the rules on current-carrying capacity, but not the figure for each cable size.
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-adb7f741
+    question: What is the z voltage drop, in mV/A/m, for two 95 mm² single-core armoured 90 °C copper cables, clipped direct and touching on a single-phase circuit?
+    answers:
+      - "0.60"
+      - text: "0.55"
+        correct: true
+      - "0.51"
+      - "0.47"
+    hint: Look in Appendix 4 at the voltage drop tables for single-core armoured 90 °C cables.
+    explanation: Two touching cables on single-phase have a z value of **0.55**. 0.60 is for spaced cables, 0.51 is only the r value and 0.47 is for three-phase trefoil.
+    reference: BS 7671 Table 4E3B
+    find:
+      keys: [voltage drop, single-core armoured, touching]
+      why: Appendix 4 gives voltage drop for single-core armoured thermosetting cables by arrangement.
+      not_here: "525"
+      not_here_why: Section 525 deals with voltage drop requirements, not the tabulated value for each cable size.
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-56165eab
+    question: The buried ratings for multicore armoured 90 °C thermosetting cables are based on which ground ambient temperature?
+    answers:
+      - text: 20 °C
+        correct: true
+      - 30 °C
+      - 25 °C
+      - 15 °C
+    hint: Look in Appendix 4 at the conditions stated for the multicore armoured 90 °C cable ratings.
+    explanation: The ratings for cables in the ground assume a ground temperature of **20 °C**. 30 °C is the air temperature used for the same table.
+    reference: BS 7671 Table 4E4A
+    find:
+      keys: [multicore armoured, ground ambient temperature]
+      why: Appendix 4 states the air and ground temperatures on which each set of ratings is based.
+      not_here: "523"
+      not_here_why: Section 523 gives the rules on current-carrying capacity, but not the figure for each cable size.
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3e25ce3f
+    question: What is the z voltage drop, in mV/A/m, for a 120 mm² four-core armoured 90 °C thermosetting copper cable on a three-phase circuit?
+    answers:
+      - "0.42"
+      - "0.34"
+      - text: "0.37"
+        correct: true
+      - "0.39"
+    hint: Look in Appendix 4 at the voltage drop tables for multicore armoured 90 °C cables.
+    explanation: A 120 mm² four-core cable on three-phase has a z value of **0.37**. 0.42 is the single-phase figure and 0.34 is only the r value.
+    reference: BS 7671 Table 4E4B
+    find:
+      keys: [voltage drop, four-core armoured]
+      why: Appendix 4 pairs the multicore armoured thermosetting ratings with a voltage drop table.
+      not_here: "525"
+      not_here_why: Section 525 deals with voltage drop requirements, not the tabulated value for each cable size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6e5e1dbc
+    question: A 60 °C thermosetting flexible cable is used on a ventilated cylindrical reeling drum with two layers of cable. By what percentage is its current rating multiplied?
+    answers:
+      - 85 %
+      - text: 65 %
+        correct: true
+      - 45 %
+      - 75 %
+    hint: Look in Appendix 4 at the notes to the tables for 60 °C flexible cables.
+    explanation: Two layers on a ventilated cylindrical drum give **65 %**. 85 % is for one layer and 45 % for three.
+    reference: BS 7671 Table 4F1A
+    find:
+      keys: [flexible cable, reeling drum]
+      why: Appendix 4 gives reduction factors for flexible cables on reeling drums in the notes to their rating table.
+      not_here: "522"
+      not_here_why: Section 522 deals with wiring and its surroundings, not the factors for cable drums.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-58073e0b
+    question: What is the z voltage drop, in mV/A/m, for two touching 95 mm² single-core 60 °C thermosetting flexible cables on a single-phase AC circuit?
+    answers:
+      - "0.49"
+      - "0.44"
+      - "0.43"
+      - text: "0.53"
+        correct: true
+    hint: Look in Appendix 4 at the voltage drop tables for 60 °C flexible cables.
+    explanation: Two touching 95 mm² single-core flexible cables on AC have a z value of **0.53**. 0.49 is only the r value and 0.43 is for 120 mm².
+    reference: BS 7671 Table 4F1B
+    find:
+      keys: [voltage drop, flexible cables]
+      why: Appendix 4 gives voltage drop for flexible cables by size, cores and type of supply.
+      not_here: "525"
+      not_here_why: Section 525 deals with voltage drop requirements, not the tabulated value for each cable size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-94bc792b
+    question: A 180 °C thermosetting insulated flexible cable is used where the ambient temperature is 115 °C. Which rating factor applies?
+    answers:
+      - text: "0.76"
+        correct: true
+      - "0.81"
+      - "0.70"
+      - "0.86"
+    hint: Look in Appendix 4 at the ambient temperature factors beside the flexible cable ratings.
+    explanation: For a 180 °C cable at 115 °C the factor is **0.76**. 0.81 is for 110 °C and 0.70 for 120 °C.
+    reference: BS 7671 Table 4F2A
+    find:
+      keys: [180 °C, flexible cable, ambient temperature]
+      why: Appendix 4 gives ambient temperature factors with the table for high-temperature flexible cables.
+      not_here: "523"
+      not_here_why: Section 523 gives the rules on current-carrying capacity, but not the figure for each cable size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ba61556e
+    question: 180 °C flexible cables run with a conductor temperature of 150 °C. By what factor are the tabulated resistive voltage drop values increased?
+    answers:
+      - "1.1"
+      - text: "1.2"
+        correct: true
+      - "1.3"
+      - "1.5"
+    hint: Look in Appendix 4 at the notes to the voltage drop table for high-temperature flexible cables.
+    explanation: The tabulated figures assume 90 °C, so at 150 °C the resistive values are multiplied by **1.2**.
+    reference: BS 7671 Table 4F2B
+    find:
+      keys: [180 °C flexible cables, voltage drop]
+      why: Appendix 4 notes under the voltage drop table how to allow for a hotter conductor.
+      not_here: "525"
+      not_here_why: Section 525 deals with voltage drop requirements, not the tabulated value for each cable size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d86bd590
+    question: What is the maximum mass that a 0.75 mm² twin flexible cable may support?
+    answers:
+      - 2 kg
+      - 5 kg
+      - text: 3 kg
+        correct: true
+      - 6 kg
+    hint: Look in Appendix 4 at the table for non-armoured flexible cables.
+    explanation: A 0.75 mm² twin flexible cable may support **3 kg**. 2 kg is for 0.5 mm², and 5 kg needs 1 mm² or more.
+    reference: BS 7671 Table 4F3A
+    find:
+      keys: [maximum mass, twin flexible cable]
+      why: Appendix 4 lists the mass each size of twin flexible cable can support beside its current rating.
+      not_here: "559"
+      not_here_why: Section 559 covers luminaires and their suspension, but the figure for each flex size is tabulated in Appendix 4.
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d56a84d1
+    question: The voltage drop values for 60 °C flexible cables are being applied to a 90 °C thermosetting flexible cable. By what factor are they multiplied?
+    answers:
+      - text: "1.09"
+        correct: true
+      - "1.17"
+      - "1.31"
+      - "1.43"
+    hint: Look in Appendix 4 at the note below the voltage drop table for flexible cables.
+    explanation: For 90 °C thermoplastic or thermosetting flexible cable the values are multiplied by **1.09**. The larger factors are for hotter types of cable.
+    reference: BS 7671 Table 4F3B
+    find:
+      keys: [voltage drop, 90 °C thermosetting flexible cable]
+      why: Appendix 4 has a note under the flexible cable voltage drop table for other temperature types.
+      not_here: "525"
+      not_here_why: Section 525 deals with voltage drop requirements, not the tabulated value for each cable size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2a2ebc70
+    question: Bare mineral insulated cables are installed where they are exposed to touch. By what factor are the tabulated current-carrying capacities multiplied?
+    answers:
+      - "0.8"
+      - "0.85"
+      - "0.95"
+      - text: "0.9"
+        correct: true
+    hint: Look in Appendix 4 at the notes to the tables for mineral insulated cables.
+    explanation: If a bare cable can be touched, take the table rating and multiply it by **0.9**.
+    reference: BS 7671 Table 4G1A
+    find:
+      keys: [mineral insulated cables, exposed to touch]
+      why: Appendix 4 gives the ratings for mineral insulated cables with notes on when to adjust them.
+      not_here: "523"
+      not_here_why: Section 523 gives the rules on current-carrying capacity, but not the figure for each cable size.
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-be2172cc
     question: What minimum text size is recommended for a general label on an electrical installation that is lettered in white on a red background?
     answers:
