@@ -9430,3 +9430,402 @@ questions:
     difficulty: 1
     tags: [safety-services]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bb1c7854
+    question: Which state of a source for safety services must be monitored, as well as readiness for operation and fault conditions?
+    answers:
+      - text: Feeding from the safety source
+        correct: true
+      - Charging from the normal supply
+      - Switched off for maintenance
+      - Running on a test load
+    hint: Look in Chapter 56, among the requirements for safety sources.
+    explanation: "Monitoring covers three states: **ready for operation**, under fault conditions and **feeding from the safety source**."
+    reference: BS 7671 Reg 560.6.14
+    find:
+      keys: [source for safety services, monitored]
+      why: Section 560 deals with supplies for safety services, including what has to be watched on their sources.
+      not_here: "538"
+      not_here_why: Section 538 covers insulation and residual current monitoring devices, not the state of a safety source.
+      index: Safety services, monitoring
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-58f187fe
+    question: Circuits of safety services have to be independent of other circuits. What does this mean for a modification made to one system?
+    answers:
+      - text: It must not affect the correct working of the other
+        correct: true
+      - It must be recorded on the diagrams of the other
+      - It must be made with the other system isolated
+      - It must be followed by testing of both systems
+    hint: Look in Chapter 56, at the circuits of safety services and the note on independence.
+    explanation: Independence means that a fault, alteration or other work on one system **must leave the other working properly**.
+    reference: BS 7671 Reg 560.7.1
+    find:
+      keys: [safety services, independent]
+      why: Section 560 has its own requirements for the circuits of safety services, including how they relate to other circuits.
+      not_here: "528"
+      not_here_why: Section 528 is about wiring near other services, not the independence of safety circuits.
+      index: Safety services, independence of
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ccf08552
+    question: Through which of these must a circuit of a safety service not pass, even if it is fire-resistant?
+    answers:
+      - text: A zone exposed to explosion risk (BE3)
+        correct: true
+      - A location exposed to fire risk (BE2)
+      - A location with combustible building materials (CA2)
+      - A building shaped to help fire spread (CB2)
+    hint: Look in Chapter 56, at the requirements on where safety circuits may run.
+    explanation: Circuits of safety services must not pass through **BE3** zones in any case. A BE2 location may be crossed if the circuit is fire-resistant.
+    reference: BS 7671 Reg 560.7.2
+    find:
+      keys: [safety service, fire-resistant]
+      why: Section 560 sets out where the circuits of safety services may and may not be routed.
+      not_here: "422"
+      not_here_why: Section 422 covers installations in locations with fire risks generally, not the routing of safety service circuits.
+      index: Locations exposed to fire risk, safety services in
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0161e1eb
+    question: Overload protection is omitted from a safety service circuit because losing the supply may cause a greater hazard. What is then required?
+    answers:
+      - text: Any overload must be monitored
+        correct: true
+      - Fault protection must be omitted as well
+      - The device rating must be doubled
+      - The circuit must be RCD protected
+    hint: Look in Chapter 56, at the protection of safety service circuits.
+    explanation: Overload protection may be left out where loss of supply is the greater hazard, but the **occurrence of an overload has to be monitored**.
+    reference: BS 7671 Reg 560.7.3
+    find:
+      keys: [Overload protection, safety service circuit]
+      why: Section 560 deals with safety service circuits and what applies to them when overload protection is left out.
+      not_here: "433"
+      not_here_why: Section 433 allows overload protection to be left out in general, but the particular rule for safety services is elsewhere.
+      index: Overload, protection against, omission, for safety services
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-552ae787
+    question: What must the choice and installation of overcurrent protective devices prevent where there are circuits of safety services?
+    answers:
+      - text: An overcurrent in one circuit impairing a safety circuit
+        correct: true
+      - An overload on a safety circuit going without protection
+      - A safety circuit using the same type of device as others
+      - A safety circuit device being rated above its load current
+    hint: Look in Chapter 56, at the requirements for safety service circuits.
+    explanation: The devices are chosen and installed so that an overcurrent in one circuit does not **impair the correct operation** of safety service circuits.
+    reference: BS 7671 Reg 560.7.4
+    find:
+      keys: [overcurrent protective devices, safety services]
+      why: Section 560 includes requirements for protective devices where safety service circuits are present.
+      not_here: "536"
+      not_here_why: Section 536 covers how protective devices work together generally, not this requirement for safety services.
+      index: Overcurrent protective devices, safety services
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cbc173af
+    question: Switchgear and controlgear for safety services are grouped in places accessible only to which persons?
+    answers:
+      - text: Skilled or instructed persons
+        correct: true
+      - Ordinary persons under supervision
+      - Members of the fire and rescue service
+      - Persons in charge of evacuation
+    hint: Look in Chapter 56, at the circuits of safety services.
+    explanation: They must be clearly identified and grouped where only **skilled or instructed persons** (BA5 or BA4) have access.
+    reference: BS 7671 Reg 560.7.5
+    find:
+      keys: [Switchgear and controlgear, safety services]
+      why: Section 560 says how the switchgear and controlgear of safety services are identified and located.
+      not_here: "513"
+      not_here_why: Section 513 is about access to equipment in general, not who may reach safety service switchgear.
+      index: Safety services, switchgear, location of
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9cb6ea6c
+    question: Safety service equipment is supplied by two different circuits. Where necessary, to which protective conductors is it connected?
+    answers:
+      - text: Those of both circuits
+        correct: true
+      - Those of the normal supply circuit
+      - Those of the safety supply circuit
+      - Those of the larger circuit
+    hint: Look in Chapter 56, at equipment fed by two circuits.
+    explanation: If need be, the equipment has the protective conductors of **both circuits** connected to it, so a fault in one does not impair the shock protection or working of the other.
+    reference: BS 7671 Reg 560.7.6
+    find:
+      keys: [two different circuits, protective conductors]
+      why: Section 560 covers equipment in safety services that is fed by two circuits.
+      not_here: "543"
+      not_here_why: Section 543 deals with sizes and types of protective conductor, not equipment fed by two safety service circuits.
+      index: Electric shock, safety services
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f289accc
+    question: Which safety circuit cables are excepted from the need to be separated from other cables by distance or barriers?
+    answers:
+      - text: Metallic screened, fire-resistant cables
+        correct: true
+      - Unscreened, fire-resistant cables
+      - Metallic screened cables that are not fire-resistant
+      - Unscreened cables that are not fire-resistant
+    hint: Look in Chapter 56, at the separation of safety circuit cables.
+    explanation: Only cables that are both **metallic screened and fire-resistant** are excepted. Others are separated from all other circuit cables, including other safety circuits.
+    reference: BS 7671 Reg 560.7.7
+    find:
+      keys: [safety circuit cables, separated]
+      why: Section 560 sets out how safety circuit cables are kept apart from other cables.
+      not_here: "528"
+      not_here_why: Section 528 deals with wiring near other services and circuits generally, not this rule for safety circuits.
+      index: Circuits, separation of
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8385bdbf
+    question: Which of these safety service cables may be installed in a lift well?
+    answers:
+      - text: Fire and rescue service lift supply cables
+        correct: true
+      - Emergency lighting final circuit cables
+      - Fire alarm sounder circuit cables
+      - Sprinkler pump supply cables
+    hint: Look in Chapter 56, at where safety service circuits may be run.
+    explanation: Safety circuits are kept out of lift wells and other flue-like openings, except wiring for **fire and rescue service lift supplies** and for lifts with special requirements.
+    reference: BS 7671 Reg 560.7.8
+    find:
+      keys: [safety service cables, lift well]
+      why: Section 560 restricts the routes that circuits for safety services may take.
+      not_here: "528"
+      not_here_why: Section 528 covers wiring near other services, but not which safety circuits may run in a lift well.
+      index: Lift wells, cables in
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-baf7e1b4
+    question: Where must the details of the electrical safety sources be kept?
+    answers:
+      - text: Next to the distribution board
+        correct: true
+      - Next to the safety source itself
+      - At the origin of the installation
+      - With the installation certificate
+    hint: Look in Chapter 56, at the information to be provided for safety services.
+    explanation: Full details of the safety sources are kept **adjacent to the distribution board**, and a single-line diagram is enough.
+    reference: BS 7671 Reg 560.7.9
+    find:
+      keys: [electrical safety sources]
+      why: Section 560 lists the diagrams and information that go with safety services.
+      not_here: "514"
+      not_here_why: Section 514 covers diagrams and notices for installations generally, not the particular details of safety sources.
+      index: Diagrams, provision of, for safety services
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d9640216
+    question: What must the drawings of electrical safety installations show for safety equipment, besides its final circuit designation?
+    answers:
+      - text: Its particulars and purpose
+        correct: true
+      - Its starting current and duration
+      - Its date of last inspection
+      - Its maker and serial number
+    hint: Look in Chapter 56, at the drawings to be made available.
+    explanation: For safety equipment the drawings give the final circuit designation with the **particulars and purpose** of the equipment. Starting current and duration belong to the separate equipment list.
+    reference: BS 7671 Reg 560.7.10
+    find:
+      keys: [drawings, safety equipment]
+      why: Section 560 says what the drawings of safety installations have to show.
+      not_here: "514"
+      not_here_why: Section 514 deals with diagrams and documentation in general, not the contents of safety installation drawings.
+      index: Drawings for safety installations
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-745bbedf
+    question: Which of these goes in the list of equipment that is permanently fed by the safety power supply?
+    answers:
+      - text: Starting current
+        correct: true
+      - Prospective fault current
+      - Protective conductor current
+      - Residual operating current
+    hint: Look in Chapter 56, at the list of equipment on the safety power supply.
+    explanation: Each item's power, voltage, current and **starting current** are listed, along with how long it runs.
+    reference: BS 7671 Reg 560.7.11
+    find:
+      keys: [list of equipment, safety power supply]
+      why: Section 560 sets out the information kept about equipment fed by the safety power supply.
+      not_here: "514"
+      not_here_why: Section 514 covers general documentation for an installation, not this equipment list for safety supplies.
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c37e7609
+    question: What must the operating instructions for safety equipment and safety services take into account?
+    answers:
+      - text: All the particulars of the installation
+        correct: true
+      - The preferences of the building owner
+      - The requirements of the electricity distributor
+      - The experience of the people using them
+    hint: Look in Chapter 56, at the information to be made available.
+    explanation: The instructions have to be on hand and reflect **every particular of that installation**.
+    reference: BS 7671 Reg 560.7.12
+    find:
+      keys: [operating instructions, safety services]
+      why: Section 560 includes the documents and instructions that safety services need.
+      not_here: "132"
+      not_here_why: Section 132 covers design principles and general information, not the instructions for safety services.
+      index: Operating instructions, safety equipment and services
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5211333e
+    question: A mineral insulated cable system is used for a safety service that must work in fire conditions. Which of these standards must it comply with?
+    answers:
+      - text: BS EN 60702-1
+        correct: true
+      - BS EN 50200
+      - BS 8434
+      - BS 8491
+    hint: Look in Chapter 56, at the wiring systems for safety services.
+    explanation: Mineral insulated systems comply with **BS EN 60702-1** and -2 and BS EN 60332-1-2. The other three are test standards given for fire-resistant cables.
+    reference: BS 7671 Reg 560.8.1
+    find:
+      keys: [mineral insulated cable system, fire conditions]
+      why: Section 560 lists the wiring systems that safety services needed in a fire may use.
+      not_here: "422"
+      not_here_why: Section 422 covers locations with fire risks, not the cables that keep safety services working in a fire.
+      index: Safety services, wiring systems
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-675e3202
+    question: Control and bus system wiring of safety services need not meet the same requirements as the safety wiring in which case?
+    answers:
+      - text: It cannot adversely affect the safety equipment
+        correct: true
+      - It operates at extra-low voltage
+      - It runs in its own separate enclosure
+      - It is shorter than the power wiring it serves
+    hint: Look in Chapter 56, at the wiring systems for safety services.
+    explanation: A circuit is excepted where it **cannot harm the working** of the safety equipment.
+    reference: BS 7671 Reg 560.8.2
+    find:
+      keys: [Control and bus system, safety services]
+      why: Section 560 has the wiring requirements for safety services, including their control and bus circuits.
+      not_here: "557"
+      not_here_why: Section 557 covers auxiliary circuits generally, not the control wiring of safety services.
+      index: Safety services, wiring systems
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-564ce980
+    question: What overcurrent protection is required for a circuit for safety services that can be supplied by direct current?
+    answers:
+      - text: Two-pole protection
+        correct: true
+      - Single-pole protection
+      - Positive-pole protection
+      - Negative-pole protection
+    hint: Look in Chapter 56, at the wiring of safety service circuits.
+    explanation: Where a safety service circuit can be fed with DC, it has **two-pole** overcurrent protection.
+    reference: BS 7671 Reg 560.8.4
+    find:
+      keys: [safety services, direct current]
+      why: Section 560 gives extra requirements for safety service circuits that can run on direct current.
+      not_here: "431"
+      not_here_why: Section 431 covers protecting line and neutral conductors generally, not DC safety service circuits.
+      index: Overcurrent protective devices, safety services
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1d887c95
+    question: Switchgear is used for both the AC and DC supply sources of a safety service. What must it be suitable for?
+    answers:
+      - text: Both AC and DC operation
+        correct: true
+      - AC operation with a DC isolator
+      - DC operation with an AC rating
+      - The operation used for most of the time
+    hint: Look in Chapter 56, near the end of the wiring requirements.
+    explanation: Where one set of switchgear or controlgear serves both kinds of source, it has to cope with **AC and DC** alike.
+    reference: BS 7671 Reg 560.8.5
+    find:
+      keys: [Switchgear, safety service]
+      why: Section 560 covers the switchgear and controlgear of safety service supplies.
+      not_here: "537"
+      not_here_why: Section 537 deals with isolating and switching devices generally, not those shared between safety service sources.
+      index: Switchgear, for safety services
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-df9b3427
+    question: Which of these British Standards must emergency lighting systems comply with, in its relevant parts?
+    answers:
+      - text: BS 5266
+        correct: true
+      - BS 5839
+      - BS 8519
+      - BS 7846
+    hint: Look in Chapter 56, under the heading for this kind of system.
+    explanation: Emergency lighting follows **BS 5266** and BS EN 1838. BS 5839 is for fire detection and alarm systems.
+    reference: BS 7671 Reg 560.9
+    find:
+      keys: [emergency lighting systems]
+      why: Section 560 has a short part on emergency lighting that names the standards to follow.
+      not_here: "559"
+      not_here_why: Section 559 covers luminaires and lighting installations, but not the standards for emergency lighting systems.
+      index: Emergency lighting, standards for
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-00809b5d
+    question: Which British Standard series covers fire detection and fire alarm systems?
+    answers:
+      - text: BS 5839
+        correct: true
+      - BS 5266
+      - BS 8434
+      - BS 8519
+    hint: Look in Chapter 56, under the heading for this kind of system.
+    explanation: For fire detection and alarm systems, follow the **BS 5839** series. BS 5266 is for emergency lighting.
+    reference: BS 7671 Reg 560.10
+    find:
+      keys: [fire detection, fire alarm systems]
+      why: Section 560 has a short part on fire detection and alarm systems that names the standard to follow.
+      not_here: "422"
+      not_here_why: Section 422 is about precautions in locations with fire risks, not the standard for alarm systems.
+      index: Fire alarm systems, standard for
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e1c12d4f
+    question: Cable systems for firefighting applications must keep their circuit integrity. Which standard governs their selection and installation?
+    answers:
+      - text: BS 8519
+        correct: true
+      - BS 5839
+      - BS 5266
+      - BS EN 1838
+    hint: Look in Chapter 56, under life safety and firefighting.
+    explanation: Power and control cable systems that must keep circuit integrity for life safety and firefighting follow the relevant parts of **BS 8519**.
+    reference: BS 7671 Reg 560.11
+    find:
+      keys: [firefighting applications, circuit integrity]
+      why: Section 560 ends with a short part on life safety and firefighting applications and the standard to follow.
+      not_here: "527"
+      not_here_why: Section 527 is about limiting fire spread along wiring, not keeping circuits working during a fire.
+      index: Cables, for life safety systems
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
