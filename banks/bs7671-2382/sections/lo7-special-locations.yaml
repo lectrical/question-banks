@@ -8239,3 +8239,440 @@ questions:
     difficulty: 1
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-39e45500
+    question: At an exhibition, which parts of the switchgear and controlgear need not be shut inside a cabinet opened by key or tool?
+    answers:
+      - text: Those meant to be worked by ordinary persons
+        correct: true
+      - Those meant to be worked by skilled persons
+      - Those supplying extra-low voltage circuits
+      - Those rated at no more than 32 A
+    hint: Look in Part 7, in the section for exhibitions, shows and stands.
+    explanation: The exception covers parts **designed for ordinary persons to operate**. Current rating and circuit voltage do not decide it.
+    reference: BS 7671 Reg 711.51
+    find:
+      keys: [exhibition, switchgear and controlgear]
+      why: Section 711 adds rules for equipment at exhibitions, including how switchgear is enclosed.
+      not_here: "740"
+      not_here_why: Section 740 covers fairgrounds, amusement parks and circuses, not exhibitions.
+      index: Switchgear and controlgear, access to only by key or tool
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ae6ad9d2
+    question: What is the minimum cross-sectional area of the copper wiring cables used for an exhibition stand?
+    answers:
+      - text: 1.5 mm²
+        correct: true
+      - 1.0 mm²
+      - 2.5 mm²
+      - 4 mm²
+    hint: Look in Part 7, in the section for exhibitions, shows and stands.
+    explanation: Wiring cables for these temporary installations must be copper of at least **1.5 mm²**.
+    reference: BS 7671 Reg 711.52
+    find:
+      keys: [wiring cables, exhibition stand]
+      why: Section 711 has its own requirements for the wiring systems used at exhibitions and stands.
+      not_here: "740"
+      not_here_why: Section 740 is for fairgrounds, amusement parks and circuses, not exhibition stands.
+      index: Exhibitions, shows and stands, wiring systems for
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-24028858
+    question: A motor on an exhibition stand might give rise to a hazard. Where must its means of isolation be?
+    answers:
+      - text: Next to the motor that it controls
+        correct: true
+      - At the origin of the stand installation
+      - At the board that supplies its circuit
+      - At the main entrance to the stand
+    hint: Look in Part 7, in the section for exhibitions, shows and stands.
+    explanation: The motor needs isolation on all poles, placed **adjacent to the motor** itself, not further back in the installation.
+    reference: BS 7671 Reg 711.55.4.1
+    find:
+      keys: [motor, exhibition stand, isolation]
+      why: Section 711 deals with other equipment at exhibitions, including the isolation of motors.
+      not_here: "740"
+      not_here_why: Section 740 is about fairgrounds, amusement parks and circuses rather than exhibition stands.
+      index: Motors, exhibitions, isolation
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bd7d81ff
+    question: Besides protection against water getting in, what must a floor-mounted socket-outlet on an exhibition stand have?
+    answers:
+      - text: Enough strength for the expected traffic load
+        correct: true
+      - A shutter that locks when no plug is inserted
+      - An isolator fitted directly alongside the outlet
+      - A warning label showing its supply voltage
+    hint: Look in Part 7, in the section for exhibitions, shows and stands.
+    explanation: A socket-outlet in the floor may be walked or driven over, so it needs **strength for the traffic load** expected there.
+    reference: BS 7671 Reg 711.55.7
+    find:
+      keys: [floor-mounted socket-outlet, exhibition stand]
+      why: Section 711 gives the extra requirements for socket-outlets used at exhibitions and stands.
+      not_here: "411"
+      not_here_why: Section 411 is about automatic disconnection of supply, not how sturdy a socket-outlet is.
+      index: Socket-outlets, floor mounted
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fe0d56f9
+    question: Which standard series must an electronic converter used for extra-low voltage on an exhibition stand conform with?
+    answers:
+      - text: BS EN 61347
+        correct: true
+      - BS EN 61558
+      - BS EN 61439
+      - BS EN 60598
+    hint: Look in Part 7, in the section for exhibitions, shows and stands.
+    explanation: Electronic converters must conform with **BS EN 61347**. BS EN 61558 is the series named for multiple connection ELV transformers.
+    reference: BS 7671 Reg 711.55.101
+    find:
+      keys: [electronic converter, exhibition stand]
+      why: Section 711 has a short part on ELV transformers and electronic converters at exhibitions.
+      not_here: "559"
+      not_here_why: Section 559 covers luminaires and lighting generally, not converters used at exhibitions.
+      index: Extra-low voltage (ELV) transformers and electronic converters
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ed463aef
+    question: When must the temporary electrical installation of an exhibition stand be inspected and tested on site?
+    answers:
+      - text: After each time it is assembled on site
+        correct: true
+      - Once a year, wherever it has been set up
+      - At first use and then every three months
+      - After each change made to its design
+    hint: Look in Part 7, in the section for exhibitions, shows and stands.
+    explanation: These installations are inspected and tested on site **after each assembly**, following Chapter 64.
+    reference: BS 7671 Reg 711.6
+    find:
+      keys: [temporary electrical installation, exhibition stand, inspected and tested]
+      why: Section 711 ends by saying when exhibition installations have to be inspected and tested.
+      not_here: "740"
+      not_here_why: Section 740 is for fairgrounds, amusement parks and circuses, which have their own inspection rules.
+      index: Exhibitions, shows and stands, inspection and testing after each assembly
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b2388988
+    question: PV modules must be installed so that heat can escape adequately under which condition at the site?
+    answers:
+      - text: Maximum solar radiation
+        correct: true
+      - Average solar radiation
+      - Standard test conditions
+      - Minimum ambient temperature
+    hint: Look in Part 7, in the section for solar PV power supply systems.
+    explanation: Heat dissipation has to be adequate at the **maximum solar radiation** for the site, when the modules are heated most.
+    reference: BS 7671 Reg 712.512.2.1
+    find:
+      keys: [PV modules, heat]
+      why: Section 712 covers how PV modules are selected and installed to suit their surroundings.
+      not_here: "551"
+      not_here_why: Section 551 is about generating sets, not the mounting of PV modules.
+      index: Solar radiation, PV power supplies
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7b16de61
+    question: When do SPDs built into a PV inverter count as providing surge protection on the DC side?
+    answers:
+      - text: When the inverter maker states they suit PV DC use
+        correct: true
+      - When they are varistors mounted inside the inverter
+      - When the inverter sits next to the PV generator
+      - When their protection level matches the AC side SPDs
+    hint: Look in Part 7, in the section for solar PV power supply systems.
+    explanation: Built-in SPDs count only if the **inverter manufacturer specifies** that they suit the DC side of a PV installation; otherwise external SPDs are needed. Varistors in the inverter are not counted as SPDs.
+    reference: BS 7671 Reg 712.534
+    find:
+      keys: [SPDs, PV inverter, DC side]
+      why: Section 712 has its own rules on choosing surge protective devices for the DC side of a PV installation.
+      not_here: "82"
+      not_here_why: Chapter 82 deals with prosumer installations, not the choice of SPDs for PV equipment.
+      index: Surge protection, overvoltage, solar PV
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-043e8b42
+    question: Which standard series gives additional requirements for the documentation and commissioning tests of a PV system?
+    answers:
+      - text: BS EN 62446
+        correct: true
+      - BS EN 62109
+      - BS EN 61215
+      - BS EN 61557
+    hint: Look in Part 7, in the section for solar PV power supply systems.
+    explanation: Once Part 6 has been met, the **BS EN 62446** series adds requirements for documentation, commissioning tests and inspection.
+    reference: BS 7671 Reg 712.6.101
+    find:
+      keys: [documentation, commissioning tests, PV system]
+      why: Section 712 ends with inspection and testing, and points to further requirements for PV systems.
+      not_here: "82"
+      not_here_why: Chapter 82 is about prosumer installations, not the commissioning of PV equipment.
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-39cee953
+    question: The supplies a mobile unit might be connected to place a limitation on it. Where must this be clearly stated?
+    answers:
+      - text: In the user documentation
+        correct: true
+      - In the schedule of test results
+      - On the installation certificate
+      - In the periodic inspection report
+    hint: Look in Part 7, in the section for mobile or transportable units.
+    explanation: The design has to allow for the variety of possible supplies, and any limitation is to be stated in the **user documentation**.
+    reference: BS 7671 Reg 717.132
+    find:
+      keys: [mobile unit, supplies, limitation]
+      why: Section 717 starts with what the design of a mobile unit has to take into account.
+      not_here: "721"
+      not_here_why: Section 721 covers the inside of caravans and motor caravans, not mobile or transportable units.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b1f37ca5
+    question: A mobile unit has a power inverter. In which case must the inverter include electrical separation?
+    answers:
+      - text: Its DC side and AC neutral are both earthed
+        correct: true
+      - Its DC side and AC neutral are both unearthed
+      - Its DC side is earthed but its AC neutral is not
+      - Its AC neutral is earthed but its DC side is not
+    hint: Look in Part 7, in the section for mobile or transportable units.
+    explanation: Power inverters and frequency convertors need separation built in when earth connections are present on **both** the DC side and the AC neutral.
+    reference: BS 7671 Reg 717.313
+    find:
+      keys: [mobile unit, power inverter, electrical separation]
+      why: Section 717 sets out the ways of supplying a mobile unit, including from inverters.
+      not_here: "721"
+      not_here_why: Section 721 is about caravan and motor caravan installations, not mobile or transportable units.
+      index: Mobile or transportable units
+    difficulty: 3
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-12eac8ec
+    question: A mobile unit is supplied through a plug and socket-outlet. What is the minimum copper size of the connecting flexible cable?
+    answers:
+      - text: 2.5 mm²
+        correct: true
+      - 1.5 mm²
+      - 4 mm²
+      - 6 mm²
+    hint: Look in Part 7, in the section for mobile or transportable units.
+    explanation: The flexible cable connecting the unit to its supply must be at least **2.5 mm²** copper, of type H07RN-F or an equivalent design.
+    reference: BS 7671 Reg 717.52.1
+    find:
+      keys: [mobile unit, flexible cable, plug and socket-outlet]
+      why: Section 717 gives the wiring rules for mobile units, starting with the cable to the supply.
+      not_here: "721"
+      not_here_why: Section 721 gives rules for caravans, which have their own connecting cable requirements.
+      index: Cables, flexible, for mobile or transportable units, supply connection
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9c682e66
+    question: Which standard is the minimum that all cables in the wiring system of a mobile unit must meet?
+    answers:
+      - text: BS EN 60332-1-2
+        correct: true
+      - BS EN 61386-21
+      - BS EN 50525-2-21
+      - BS EN 50085-1
+    hint: Look in Part 7, in the section for mobile or transportable units.
+    explanation: Every cable must at least meet **BS EN 60332-1-2**. BS EN 61386-21 is for conduit and BS EN 50085 for trunking and ducting.
+    reference: BS 7671 Reg 717.52.2
+    find:
+      keys: [cables, wiring system, mobile unit]
+      why: Section 717 lists the permitted wiring systems for mobile units and what their cables must meet.
+      not_here: "721"
+      not_here_why: Section 721 covers wiring in caravans and motor caravans, not other mobile units.
+      index: Mobile units, installations of, wiring systems
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8d5f5f61
+    question: A plug and socket-outlet outside a mobile unit connects it to the supply. What protection is needed when it is not connected?
+    answers:
+      - text: IP55
+        correct: true
+      - IP44
+      - IP54
+      - IP4X
+    hint: Look in Part 7, in the section for mobile or transportable units.
+    explanation: At least **IP55** is needed when not connected, such as when the unit is in transit. IP44 is the minimum when in use or connected.
+    reference: BS 7671 Reg 717.55.1
+    find:
+      keys: [outside a mobile unit, plug and socket-outlet, not connected]
+      why: Section 717 deals with the connectors used outside mobile units, including their degree of protection.
+      not_here: "721"
+      not_here_why: Section 721 is for caravan installations, whose inlets have different requirements.
+      index: Plugs and connectors for supply connection
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-38e0996e
+    question: A mobile unit carries a 230 V generating set. Automatic switch-off in an accident is hard to implement. What must be installed instead?
+    answers:
+      - text: An easily accessible emergency switch
+        correct: true
+      - A lockable isolator in a closed cabinet
+      - A firefighter's switch outside the unit
+      - A 30 mA RCD at the generator terminals
+    hint: Look in Part 7, in the section for mobile or transportable units.
+    explanation: The set should switch off automatically if the unit has an accident. Where that is difficult, an **easily accessible emergency switch** is fitted.
+    reference: BS 7671 Reg 717.55.3
+    find:
+      keys: [mobile unit, generating set, accident]
+      why: Section 717 includes what must happen to a generating set carried in a unit that has an accident.
+      not_here: "721"
+      not_here_why: Section 721 is about caravans and motor caravans, not generating sets in mobile units.
+      index: Mobile units, installations of, generators, additional requirements for
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f44bd985
+    question: What must the overcurrent protective device of each final circuit in a caravan disconnect?
+    answers:
+      - text: All the live conductors
+        correct: true
+      - The line conductor alone
+      - The line and protective conductors
+      - The neutral and protective conductors
+    hint: Look in Part 7, in the section for electrical installations in caravans and motor caravans.
+    explanation: The device has to disconnect **all live conductors** of the circuit, so the neutral is included as well as the line.
+    reference: BS 7671 Reg 721.43.1
+    find:
+      keys: [overcurrent protective device, final circuit, caravan]
+      why: Section 721 sets its own overcurrent protection rule for the final circuits in a caravan.
+      not_here: "708"
+      not_here_why: Section 708 covers the supplies at caravan parks, not the circuits inside a caravan.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-74aadcd7
+    question: Interchangeability is required for the AC inlet on a caravan. Which standard must the inlet comply with?
+    answers:
+      - text: BS EN 60309-2
+        correct: true
+      - BS EN 60309-1
+      - BS EN 60320-1
+      - BS 1363-2
+    hint: Look in Part 7, in the section for electrical installations in caravans and motor caravans.
+    explanation: An appliance inlet to BS EN 60309-1 is the basic rule, but where interchangeability is required it must comply with **BS EN 60309-2**.
+    reference: BS 7671 Reg 721.55.1.1
+    find:
+      keys: [inlet, caravan, Interchangeability]
+      why: Section 721 gives the requirements for the electrical inlet on a caravan.
+      not_here: "708"
+      not_here_why: Section 708 deals with the pitch equipment on a caravan park, not the inlet on the caravan.
+      index: Inlet, caravan
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fe9ecbc5
+    question: What is the greatest height above ground level at which the electrical inlet of a caravan may be installed?
+    answers:
+      - text: 1.8 m
+        correct: true
+      - 1.5 m
+      - 1.2 m
+      - 2.0 m
+    hint: Look in Part 7, in the section for electrical installations in caravans and motor caravans.
+    explanation: The inlet on a caravan may be no more than **1.8 m** above the ground. It must also be readily accessible.
+    reference: BS 7671 Reg 721.55.1.2
+    find:
+      keys: [electrical inlet, caravan]
+      why: Section 721 says where and how the inlet on a caravan is to be installed.
+      not_here: "708"
+      not_here_why: Section 708 gives heights for socket-outlets on caravan pitches, not for the inlet on the caravan.
+      index: Inlet, caravan
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9fe986be
+    question: What must be visibly marked on every extra-low voltage socket-outlet in a caravan?
+    answers:
+      - text: Its voltage
+        correct: true
+      - Its rated current
+      - Its circuit number
+      - Its supply source
+    hint: Look in Part 7, in the section for electrical installations in caravans and motor caravans.
+    explanation: A socket-outlet supplied at extra-low voltage has to show its **voltage**.
+    reference: BS 7671 Reg 721.55.2.2
+    find:
+      keys: [extra-low voltage socket-outlet, caravan]
+      why: Section 721 covers the accessories fitted in caravans, including extra-low voltage socket-outlets.
+      not_here: "708"
+      not_here_why: Section 708 is about socket-outlets on caravan park pitches, not those inside a caravan.
+      index: Socket-outlets, caravans, in
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0f90241b
+    question: An accessory in a caravan is exposed to moisture. What is the minimum degree of protection it must provide?
+    answers:
+      - text: IP44
+        correct: true
+      - IP4X
+      - IP54
+      - IP55
+    hint: Look in Part 7, in the section for electrical installations in caravans and motor caravans.
+    explanation: Where moisture can affect it, an accessory must be built or enclosed to give at least **IP44**.
+    reference: BS 7671 Reg 721.55.2.3
+    find:
+      keys: [accessory, caravan, moisture]
+      why: Section 721 gives the requirements for accessories installed in caravans.
+      not_here: "708"
+      not_here_why: Section 708 covers equipment on the caravan park, not accessories inside the caravan.
+      index: Caravan installations, accessories
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ed454898
+    question: A caravan is to have a luminaire of the pendant type. What provision must be made for it?
+    answers:
+      - text: A means of securing it against damage in motion
+        correct: true
+      - A guard giving the lamp at least IP44 protection
+      - A separate switch built into its suspension
+      - A supply from a separated extra-low voltage source
+    hint: Look in Part 7, in the section for electrical installations in caravans and motor caravans.
+    explanation: A pendant has to be capable of being **secured** so that it is not damaged while the caravan is moving.
+    reference: BS 7671 Reg 721.55.2.4
+    find:
+      keys: [luminaire, pendant, caravan]
+      why: Section 721 has a short part on the luminaires used in caravans.
+      not_here: "708"
+      not_here_why: Section 708 is about caravan and camping parks, not the lighting inside a caravan.
+      index: Luminaires, caravans
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3764dbb1
+    question: A caravan's flexible connecting cable is rated at 25 A. What is its minimum cross-sectional area?
+    answers:
+      - text: 4 mm²
+        correct: true
+      - 2.5 mm²
+      - 6 mm²
+      - 10 mm²
+    hint: Look in Part 7, at the table for caravan connecting cables.
+    explanation: The table of flexible cables for caravan connection gives **4 mm²** for 25 A; 2.5 mm² is for 16 A and 6 mm² for 32 A.
+    reference: BS 7671 Reg 721.55.2.6
+    find:
+      keys: [caravan, flexible connecting cable]
+      why: Section 721 says what the connection to the pitch socket-outlet is made up of, with a table of cable sizes.
+      not_here: "708"
+      not_here_why: Section 708 covers the pitch supply equipment, not the cable supplied with the caravan.
+      index: Connectors, caravan
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
