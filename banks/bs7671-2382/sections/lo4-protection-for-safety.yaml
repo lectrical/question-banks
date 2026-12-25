@@ -979,9 +979,9 @@ questions:
   - id: q-3e0a18fe
     question: When may a reduced low voltage system be used?
     answers:
-      - When SELV or PELV is required but costs more
-      - When an RCD cannot be fitted to the circuit
-      - When the supply is from a generator
+      - When SELV or PELV is required for the circuit but would cost considerably more
+      - When an RCD cannot be fitted to give fault protection to the circuit concerned
+      - When the supply available to the circuit is taken from a standby generator
       - text: When extra-low voltage is impracticable and SELV or PELV is not required
         correct: true
     hint: Look at the general rule that opens the reduced low voltage regulations.
@@ -1083,7 +1083,7 @@ questions:
         correct: true
       - One line conductor
       - The primary winding neutral
-      - The transformer core only
+      - The transformer's core
     hint: Look at the source requirements for reduced low voltage.
     explanation: It is the **star point** on the secondary side that is earthed. For a single-phase source, the secondary midpoint is earthed instead.
     reference: BS 7671 Reg 411.8.4.2
@@ -1099,11 +1099,11 @@ questions:
   - id: q-cdde64c5
     question: Which contact must every plug and socket-outlet of a reduced low voltage system have?
     answers:
-      - A neutral contact
+      - A switched neutral contact
       - text: A protective conductor contact
         correct: true
-      - A shuttered contact
-      - A bonding contact
+      - A shuttered line contact
+      - A supplementary bonding contact
     hint: Look at the circuit requirements for reduced low voltage.
     explanation: Each one needs **a protective conductor contact**, and it must not fit the plugs and sockets of any other system used in the same premises.
     reference: BS 7671 Reg 411.8.5
@@ -1129,7 +1129,7 @@ questions:
     reference: BS 7671 Reg 412.1.1
     find:
       keys: [basic and fault protection, insulation]
-      why: Section 412 deals with double or reinforced insulation as a protective measure, and its opening rule describes how the measure is built up.
+      why: Section 412 is the protective measure that relies on how equipment is insulated, and its opening rule describes how the measure is built up.
       not_here: "416"
       not_here_why: Section 416 covers basic protection by insulation and barriers, not this measure that gives both kinds of protection.
       index: Double or reinforced insulation, description of protective measure
@@ -1209,7 +1209,7 @@ questions:
     reference: BS 7671 Reg 412.2.1.3
     find:
       keys: [uninsulated live parts, during erection]
-      why: Section 412 deals with protection by double or reinforced insulation, including the extra insulation added on site when equipment is erected.
+      why: Section 412 has the equipment rules for its protective measure, including what has to be added on site when equipment is erected.
       not_here: "416"
       not_here_why: Section 416 is about basic insulation, barriers and enclosures in general, not the on-site insulation of this measure.
       index: Double or reinforced insulation, reinforced insulation during erection
@@ -1336,7 +1336,7 @@ questions:
     tags: [other-shock-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-82518d11
-    question: Which conductor must be run to and terminated at every point and accessory on a circuit supplying Class II equipment?
+    question: Which conductor must normally be run to and terminated at every point and accessory on a circuit supplying Class II equipment?
     answers:
       - A main protective bonding conductor
       - text: A circuit protective conductor
@@ -1463,12 +1463,12 @@ questions:
       - Supplementary insulation
       - Reinforced insulation
       - Functional insulation
-    hint: Look at the note under the rule on connections of live parts of a separated circuit.
+    hint: Look at the second sentence of the rule on connections of live parts of a separated circuit.
     explanation: Live parts of the separated circuit are not connected to another circuit, to Earth or to a protective conductor, and **basic insulation** is achieved between circuits as set out in Reg 416.1.
     reference: BS 7671 Reg 413.3.3
     find:
       keys: [separated circuit, insulation]
-      why: Section 413 covers how a separated circuit is kept apart from other circuits, with a note pointing on to the insulation rules.
+      why: Section 413 covers how a separated circuit is kept apart from other circuits, and points on to the insulation rules.
       not_here: "416"
       not_here_why: Section 416 is where basic insulation is described, but the separation requirement for the circuit is set out in Section 413.
       index: Electrical separation, protection by, separation of circuit
@@ -1480,11 +1480,11 @@ questions:
     answers:
       - They are enclosed in metallic conduit
       - They are protected by a 30 mA RCD
-      - text: They are visible along their whole length
+      - text: They are visible along every such part
         correct: true
       - They are buried in the wall
     hint: Look at the requirements for separated circuits in 413.3.
-    explanation: Where damage is possible the flexible cable must be **visible throughout** the exposed length, so a fault in it can be noticed.
+    explanation: A flexible cable must be **visible throughout** any part of its length where mechanical damage is possible. It need not be visible elsewhere.
     reference: BS 7671 Reg 413.3.4
     find:
       keys: [flexible cables, separated circuit, mechanical damage]
@@ -1575,7 +1575,7 @@ questions:
     tags: [other-shock-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-45f3569f
-    question: What is the highest charging voltage allowed for a DC system with batteries, according to the notes?
+    question: According to the notes, what value should the charging voltage of a DC system with batteries not exceed?
     answers:
       - 120 V DC
       - text: 150 V DC
@@ -1603,7 +1603,7 @@ questions:
         correct: true
       - A rectifier fed directly from the mains
     hint: Look at the list of sources in Regulation 414.3.
-    explanation: Sources must be independent of a higher voltage circuit. A **battery** (an electrochemical source) qualifies, as does a safety isolating transformer. An autotransformer, a divider or a rectifier fed directly from the mains gives no such separation.
+    explanation: A **battery** (an electrochemical source) is on the list, as is a safety isolating transformer. An autotransformer, a resistive divider or a rectifier fed directly from the mains does not separate its output safely from the higher voltage.
     reference: BS 7671 Reg 414.3
     find:
       keys: [source, SELV system]
@@ -1728,8 +1728,8 @@ questions:
     find:
       keys: [residual operating current, additional protection]
       why: Section 415 deals with additional protection, and its first part covers RCDs used for that purpose.
-      not_here: "531"
-      not_here_why: Section 531 is about selecting and installing the RCD itself, not what counts as additional protection.
+      not_here: "532"
+      not_here_why: Section 532 is about devices for protection against the risk of fire, where a different residual current limit applies.
       index: Residual operating current, additional protection
     difficulty: 1
     tags: [rcd-protection]
@@ -1741,7 +1741,7 @@ questions:
         correct: true
       - A 30 mA RCD may take the place of one of those measures
       - An RCD may take the place of those measures in a TT system
-      - An RCD may take the place of those measures for socket-outlets
+      - An RCD cannot be used together with any of those measures
     hint: Look at the second regulation in Section 415.
     explanation: RCDs are not recognised as a sole means of protection. One of the protective measures in Sections 411 to 414 must still be applied, and the **RCD adds to it**.
     reference: BS 7671 Reg 415.1.2
@@ -1797,11 +1797,11 @@ questions:
   - id: q-e2470e03
     question: Which of these is accepted as basic insulation of live parts?
     answers:
-      - A coat of paint
+      - A coat of paint applied evenly over the whole of the part
       - text: A covering that can be removed only by destroying it
         correct: true
-      - Tape that can be unwound with a tool
-      - A coat of varnish
+      - Tape that can be unwound again with a suitable tool
+      - A coat of varnish brushed over the whole of the part
     hint: Look at Regulation 416.1 and its note.
     explanation: Basic insulation must cover live parts completely and be removable only by **destruction**. Paint, varnish and lacquer are generally not considered adequate for basic protection in normal service.
     reference: BS 7671 Reg 416.1
@@ -1877,11 +1877,11 @@ questions:
   - id: q-21437d1a
     question: Which of these applies to removing an obstacle?
     answers:
-      - It needs a key to remove it
+      - It must be removable by using a key or tool and by no other means
       - text: It may be removed without a key or tool but must resist unintentional removal
         correct: true
-      - It needs a tool to remove it
-      - It needs no securing because it can be removed freely
+      - It must not be removed until the live parts behind it are isolated
+      - It may be removed without a key or tool and needs no other securing
     hint: Look at Regulation 417.2.2.
     explanation: An obstacle **may be removed without a key or tool**, but it must be secured so that it cannot be removed unintentionally.
     reference: BS 7671 Reg 417.2.2
@@ -1899,9 +1899,9 @@ questions:
     answers:
       - text: Electricity Safety, Quality and Continuity Regulations
         correct: true
-      - Electricity at Work Regulations
-      - Building Regulations
-      - Health and Safety at Work etc. Act
+      - Electricity at Work Regulations and their guidance
+      - Building Regulations and their approved documents
+      - Health and Safety at Work etc. Act and its guidance
     hint: Look at the text under the placing out of reach heading in Section 417.
     explanation: An overhead line, bare or insulated, for distribution between buildings and structures must be installed to the standard of the **Electricity Safety, Quality and Continuity Regulations**.
     reference: BS 7671 Reg 417.3
@@ -1981,7 +1981,7 @@ questions:
       - It is recognised wherever an RCD is fitted
       - text: It is not recognised for general application
         correct: true
-      - It is recognised in all dry locations
+      - It is not permitted in any installation
     hint: Look at the first regulation in Section 418.
     explanation: A non-conducting location is **not recognised for general application**. Its aim is to stop a person touching parts at different potentials at the same time after basic insulation fails.
     reference: BS 7671 Reg 418.1
