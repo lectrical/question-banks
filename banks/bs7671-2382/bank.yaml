@@ -116,6 +116,8 @@ book:
             title: Installing and first checks
           - id: "135"
             title: Regular inspection and testing
+  - id: "2"
+    title: What the words mean
   - id: "3"
     title: Assessing the installation
     children:
@@ -320,6 +322,17 @@ book:
         children:
           - id: "551"
             title: Generators
+          - id: "552"
+            title: Motors and other machines
+            confused_with: ["445"]
+          - id: "553"
+            title: Plugs, socket-outlets and connections
+            confused_with: ["411"]
+          - id: "554"
+            title: Water heaters and heating cables
+            confused_with: ["753"]
+          - id: "555"
+            title: Transformers
           - id: "557"
             title: Auxiliary (control) circuits
           - id: "559"
@@ -337,33 +350,102 @@ book:
         title: Checking a new installation
         confused_with: ["65"]
         children:
+          - id: "641"
+            title: "New installations: general"
+          - id: "642"
+            title: Inspecting before testing
           - id: "643"
             title: Tests at first verification
+          - id: "644"
+            title: Certificates for new work
+            confused_with: ["653"]
       - id: "65"
         title: Inspecting and testing in service
+        children:
+          - id: "651"
+            title: "In service: general"
+          - id: "652"
+            title: How often to inspect and test
+          - id: "653"
+            title: Reports on installations in service
   - id: "7"
     title: Special locations and installations
     children:
       - id: "701"
         title: Bathrooms and shower rooms
         confused_with: ["411", "415"]
+      - id: "702"
+        title: Swimming pools and other basins
+        confused_with: ["701"]
+      - id: "703"
+        title: Saunas
+        confused_with: ["701"]
       - id: "704"
         title: Building and demolition sites
         confused_with: ["411", "537"]
+      - id: "705"
+        title: Farms and growing premises
+        confused_with: ["411", "415"]
+      - id: "706"
+        title: Cramped conducting spaces
+        confused_with: ["413", "414"]
       - id: "708"
         title: Caravan and camping parks
         confused_with: ["411", "415"]
+      - id: "709"
+        title: Marinas
+        confused_with: ["708"]
+      - id: "710"
+        title: Medical locations
+        confused_with: ["560"]
       - id: "711"
         title: Exhibitions and show stands
         confused_with: ["411"]
+      - id: "712"
+        title: Solar PV systems
+        confused_with: ["551", "82"]
       - id: "714"
         title: Outdoor lighting
         confused_with: ["411", "537"]
+      - id: "715"
+        title: Extra-low voltage lighting
+        confused_with: ["414", "559"]
+      - id: "717"
+        title: Mobile and transportable units
+        confused_with: ["721"]
+      - id: "721"
+        title: Inside caravans and motor caravans
+        confused_with: ["708"]
+      - id: "722"
+        title: Electric vehicle charging
+        confused_with: ["411", "82"]
+      - id: "729"
+        title: Gangways for operating and maintenance
+        confused_with: ["513"]
+      - id: "730"
+        title: Shore connections for inland vessels
+        confused_with: ["709"]
+      - id: "740"
+        title: Fairgrounds, amusement parks and circuses
+        confused_with: ["711"]
+      - id: "753"
+        title: Heating cables and surface heating
   - id: "8"
     title: How installations must perform
     children:
       - id: "82"
         title: Installations that make and use power
+        children:
+          - id: "822"
+            title: Prosumer installations and the smart grid
+          - id: "823"
+            title: What a prosumer installation is
+          - id: "824"
+            title: Types of prosumer installation
+          - id: "825"
+            title: Energy management systems
+          - id: "826"
+            title: Technical rules for prosumer installations
 guide:
   - title: A special location named? Try Part 7 first
     text: When a question names a special location or installation, such as a bathroom, a building site, a caravan park, an exhibition stand or outdoor lighting, open its section in Part 7 first. Part 7 adds to or changes the general rules for that place only, and where it says nothing on a point, the general rule elsewhere in the book still applies. The number after the section number usually matches the general rule it changes, so 701.411.3.3 changes 411.3.3.
