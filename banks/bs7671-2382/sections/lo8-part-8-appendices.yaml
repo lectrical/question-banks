@@ -103,3 +103,364 @@ questions:
     explanation: As a rule of thumb, the three-phase symmetrical fault current is about **twice** the single-phase line-to-neutral value.
     reference: IET Guidance Note 3 and On-Site Guide
     labels: [pfc, testing, paper-q60]
+  - id: q-b0c29100
+    question: A four-core cable carries a third harmonic content of 40 % of the line current. Which sizing basis and rating factor does Appendix 4 give?
+    answers:
+      - Line current, factor 0.86
+      - Neutral current, factor 1.0
+      - text: Neutral current, factor 0.86
+        correct: true
+      - Line current, factor 1.0
+    hint: Look in Appendix 4 at the rating factors for triple harmonic currents.
+    explanation: Above 33 % and up to 45 %, the size is chosen on the neutral current with a factor of 0.86. A factor of 0.86 on the line current is for more than 15 % up to 33 %.
+    reference: BS 7671 Table 4A
+    find:
+      keys: [four-core cable, third harmonic]
+      why: Appendix 4 has the factors that allow for harmonics when a cable has four or five cores.
+      not_here: "523"
+      not_here_why: Section 523 gives the general rules on current-carrying capacity, but the factors for each band of harmonic content are tabulated in Appendix 4.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ffd5d612
+    question: Which reference method is used for a multicore cable run on an unperforated cable tray?
+    answers:
+      - Reference Method B
+      - text: Reference Method C
+        correct: true
+      - Reference Method E
+      - Reference Method A
+    hint: Look in Appendix 4 at the schedule of installation methods.
+    explanation: An unperforated tray (Installation Method 30) is rated by Reference Method C, used with the grouping factor for a single layer. Method E or F is for a perforated tray.
+    reference: BS 7671 Table 4A2
+    find:
+      keys: [multicore cable, unperforated cable tray]
+      why: Appendix 4 lists each installation method with the reference method used to find its current-carrying capacity.
+      not_here: "521"
+      not_here_why: Section 521 deals with which kinds of wiring system may be used, not which reference method rates each arrangement.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b98d9c90
+    question: Non-sheathed circuit cables are run in trunking whose cover can only be removed with a tool. What is the minimum degree of protection the trunking must give?
+    answers:
+      - IPXXB or IP2X
+      - IPXXC or IP3X
+      - text: IPXXD or IP4X
+        correct: true
+      - IPXXA or IP1X
+    hint: Look in Appendix 4 at the installation methods permitted for each type of cable.
+    explanation: Non-sheathed cables are accepted in trunking giving at least IPXXD or IP4X, with a cover removable only by a tool or a deliberate action.
+    reference: BS 7671 Table 4A1
+    find:
+      keys: [Non-sheathed, trunking]
+      why: Appendix 4 has a schedule showing which installation methods each type of conductor and cable may use, with notes on the conditions.
+      not_here: "521"
+      not_here_why: Section 521 covers types of wiring system, but the condition for this trunking is a footnote to the schedule in Appendix 4.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a5ce90e1
+    question: What conductor operating temperature applies to fire-resistant multicore cable manufactured to BS 7629-1?
+    answers:
+      - 60 °C
+      - text: 70 °C
+        correct: true
+      - 90 °C
+      - 105 °C
+    hint: Look in Appendix 4 at the schedule of cable specifications.
+    explanation: The schedule gives 70 °C for BS 7629-1 cable, with its current ratings in the 4D2 tables. Being fire-resistant does not make it a 90 °C cable.
+    reference: BS 7671 Table 4A3
+    find:
+      keys: [BS 7629-1, operating temperature]
+      why: Appendix 4 lists cable specifications with their current rating tables and conductor operating temperatures.
+      not_here: "511"
+      not_here_why: Section 511 requires equipment to meet standards but does not list the operating temperature for each cable specification.
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0b12edd9
+    question: What rating factor applies to 70 °C thermoplastic insulated cable in an ambient air temperature of 40 °C?
+    answers:
+      - text: "0.87"
+        correct: true
+      - "0.82"
+      - "0.91"
+      - "0.85"
+    hint: Look in Appendix 4 at the factors for ambient air temperature.
+    explanation: The 70 °C thermoplastic column gives 0.87 at 40 °C. 0.82 is for 60 °C insulation and 0.91 is for 90 °C thermosetting insulation.
+    reference: BS 7671 Table 4B1
+    find:
+      keys: [ambient air temperature, rating factor]
+      why: Appendix 4 tabulates the factors for air temperatures other than the one the current ratings assume.
+      not_here: "523"
+      not_here_why: Section 523 requires account to be taken of temperature, but the factor for each insulation type is in Appendix 4.
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bffcc9b6
+    question: A 90 °C thermosetting cable is buried where the ground temperature is 35 °C. What rating factor applies for this temperature?
+    answers:
+      - "0.84"
+      - "0.96"
+      - text: "0.89"
+        correct: true
+      - "0.93"
+    hint: Look in Appendix 4 at the factors for ground temperature.
+    explanation: For ground at 35 °C, 90 °C thermosetting insulation has a factor of 0.89. 0.84 is for 70 °C thermoplastic, and 0.96 is the factor for air at 35 °C.
+    reference: BS 7671 Table 4B2
+    find:
+      keys: [buried, ground temperature]
+      why: Appendix 4 tabulates temperature factors separately for cables in the ground and cables in air.
+      not_here: "522"
+      not_here_why: Section 522 deals with how wiring copes with its surroundings, not the rating factor for each ground temperature.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e3fa8f8d
+    question: Cables are buried direct in soil with a thermal resistivity of 1.5 K.m/W. What rating factor applies for the soil?
+    answers:
+      - "1.1"
+      - text: "1.28"
+        correct: true
+      - "1.12"
+      - "1.40"
+    hint: Look in Appendix 4 at the factors for soil thermal resistivity.
+    explanation: Direct buried cables in soil of 1.5 K.m/W have a factor of 1.28. 1.1 is the figure for cables in buried ducts.
+    reference: BS 7671 Table 4B3
+    find:
+      keys: [buried direct, thermal resistivity]
+      why: Appendix 4 gives factors for soils that differ from the resistivity assumed for Reference Method D.
+      not_here: "523"
+      not_here_why: Section 523 gives the general rules on current-carrying capacity, but the soil factors are tabulated in Appendix 4.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-de434fe6
+    question: What depth of laying factor applies to a cable buried direct in the ground at 1.25 m?
+    answers:
+      - "0.96"
+      - "0.97"
+      - "0.94"
+      - text: "0.95"
+        correct: true
+    hint: Look in Appendix 4 at the factors for depth of laying.
+    explanation: At 1.25 m a direct buried cable has a factor of 0.95. 0.96 is for a cable in a buried duct at that depth.
+    reference: BS 7671 Table 4B4
+    find:
+      keys: [depth of laying, buried direct]
+      why: Appendix 4 gives factors for laying depths that differ from the standard one.
+      not_here: "522"
+      not_here_why: Section 522 covers protecting buried wiring against damage, not how depth changes its current rating.
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4c8f0ff7
+    question: What rating factor is given for a multicore cable having 12 loaded cores?
+    answers:
+      - "0.56"
+      - "0.51"
+      - text: "0.53"
+        correct: true
+      - "0.45"
+    hint: Look in Appendix 4 at the factors for cables with many loaded cores.
+    explanation: The factor for 12 loaded cores is 0.53. 0.56 is for 10 cores and 0.51 for 14.
+    reference: BS 7671 Table 4B5
+    find:
+      keys: [multicore cable, loaded cores]
+      why: Appendix 4 has factors for cables with more than four loaded cores.
+      not_here: "523"
+      not_here_why: Section 523 gives the general rules on loaded conductors, but the factor for each number of cores is in Appendix 4.
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c251ba46
+    question: Four equally loaded circuits are bunched together and enclosed in trunking. What group rating factor applies?
+    answers:
+      - "0.75"
+      - text: "0.65"
+        correct: true
+      - "0.70"
+      - "0.77"
+    hint: Look in Appendix 4 at the rating factors for grouping.
+    explanation: Four circuits bunched or enclosed have a factor of 0.65. 0.75 is for a single layer on a wall or floor, and 0.77 for a single layer on perforated tray.
+    reference: BS 7671 Table 4C1
+    find:
+      keys: [bunched, group rating factor]
+      why: Appendix 4 tabulates grouping factors by arrangement and number of circuits.
+      not_here: "523"
+      not_here_why: Section 523 covers cables carrying current together in general terms, while the grouping factors themselves are in Appendix 4.
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-089b7a5b
+    question: Three multicore cables are buried direct in the ground with 0.25 m clearance between cables. What grouping factor applies?
+    answers:
+      - "0.75"
+      - "0.85"
+      - text: "0.80"
+        correct: true
+      - "0.70"
+    hint: Look in Appendix 4 at grouping factors for cables laid directly in the ground.
+    explanation: Three circuits with 0.25 m clearance have a factor of 0.80. 0.75 is for 0.125 m clearance and 0.85 for 0.5 m.
+    reference: BS 7671 Table 4C2
+    find:
+      keys: [buried direct, grouping factor]
+      why: Appendix 4 has grouping factors for buried cables, set out by the clearance between them.
+      not_here: "523"
+      not_here_why: Section 523 gives the general rules for grouped cables, not the factor for each clearance in the ground.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-71838ac2
+    question: Four single-way ducts, each holding a multicore cable, are buried with 0.5 m between ducts. What grouping factor applies?
+    answers:
+      - text: "0.85"
+        correct: true
+      - "0.80"
+      - "0.90"
+      - "0.75"
+    hint: Look in Appendix 4 at grouping factors for cables in buried ducts.
+    explanation: Four ducts with 0.5 m clearance have a factor of 0.85. 0.80 is for 0.25 m clearance and 0.90 for 1.0 m.
+    reference: BS 7671 Table 4C3
+    find:
+      keys: [ducts, grouping factor]
+      why: Appendix 4 gives grouping factors for cables in buried ducts, set out by the clearance between ducts.
+      not_here: "522"
+      not_here_why: Section 522 deals with wiring and its surroundings, not the grouping factor for buried ducts.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b47fc40c
+    question: Two horizontal perforated trays, at the standard spacing, each carry three touching multicore cables in one layer. What group rating factor applies?
+    answers:
+      - "0.82"
+      - text: "0.80"
+        correct: true
+      - "0.79"
+      - "0.96"
+    hint: Look in Appendix 4 at grouping factors for multicore cables in free air.
+    explanation: With two trays and three touching cables on each, the factor is 0.80. 0.79 is for three trays, and 0.96 is for spaced cables.
+    reference: BS 7671 Table 4C4
+    find:
+      keys: [perforated trays, multicore cables, group rating factor]
+      why: Appendix 4 has grouping factors for multicore cables in free air by type of support, number of trays and cables on each.
+      not_here: "523"
+      not_here_why: Section 523 gives the general rules for grouped cables, while the factors for trays and ladders are tabulated in Appendix 4.
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-62bdedcf
+    question: Two cable ladders each carry two three-phase circuits of touching single-core cables in horizontal formation. What rating factor applies?
+    answers:
+      - "0.87"
+      - "0.95"
+      - text: "0.93"
+        correct: true
+      - "0.97"
+    hint: Look in Appendix 4 at grouping factors for single-core cables in free air.
+    explanation: For cable ladders with touching cables in horizontal formation, two ladders of two circuits give 0.93. 0.87 is for perforated tray and 0.95 for trefoil formation.
+    reference: BS 7671 Table 4C5
+    find:
+      keys: [cable ladders, single-core cables, horizontal formation]
+      why: Appendix 4 has grouping factors for single-core circuits in free air by support, arrangement and number of circuits.
+      not_here: "523"
+      not_here_why: Section 523 covers grouped cables in general, not the factor for each ladder arrangement.
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4fcdfc50
+    question: Five single-core 35 mm² cables are installed by Installation Method 118 in an infloor concrete trough. What rating factor should be used?
+    answers:
+      - "0.81"
+      - "0.78"
+      - "0.80"
+      - text: "0.75"
+        correct: true
+    hint: Look in Appendix 4 at the factors for concrete troughs, including the notes below them.
+    explanation: "Five cables are not a listed number, so the factor for the next higher number, six, is used: 0.75. 0.81 is the figure for four cables."
+    reference: BS 7671 Table 4C6
+    find:
+      keys: [single-core, concrete trough]
+      why: Appendix 4 has factors for cables in infloor troughs, with a note on numbers of cables that are not listed.
+      not_here: "523"
+      not_here_why: Section 523 gives the general rules on current-carrying capacity, but the trough factors and their notes are in Appendix 4.
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6b984e73
+    question: Single-core 70 °C thermoplastic copper cables of 10 mm² feed a three-phase circuit in trunking on a wall. What is the tabulated current-carrying capacity?
+    answers:
+      - 57 A
+      - text: 50 A
+        correct: true
+      - 42 A
+      - 59 A
+    hint: Look in Appendix 4 at the tables for single-core 70 °C cables.
+    explanation: Under Reference Method B, three-phase, 10 mm² is rated at 50 A. 57 A is the single-phase figure and 42 A is for Reference Method A.
+    reference: BS 7671 Table 4D1A
+    find:
+      keys: [Single-core, current-carrying capacity]
+      why: Appendix 4 tabulates current-carrying capacities by cable type, size and reference method.
+      not_here: "523"
+      not_here_why: Section 523 sets the rules on current-carrying capacity, but the figures for each size are in the Appendix 4 tables.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cda8aa93
+    question: What is the z voltage drop, in mV/A/m, for 50 mm² single-core 70 °C copper cables, clipped direct in touching trefoil on a three-phase circuit?
+    answers:
+      - "0.80"
+      - "0.84"
+      - text: "0.82"
+        correct: true
+      - "0.85"
+    hint: Look in Appendix 4 at the voltage drop table for single-core 70 °C cables.
+    explanation: For touching trefoil the z value is 0.82. 0.80 is the r value alone, 0.84 is for flat touching cables and 0.85 for cables in conduit or trunking.
+    reference: BS 7671 Table 4D1B
+    find:
+      keys: [voltage drop, single-core, trefoil]
+      why: Appendix 4 pairs each current rating table with a voltage drop table split by method and arrangement.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop limits, not the value per ampere per metre for each cable.
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2c614206
+    question: What is the tabulated current-carrying capacity of a 6 mm² two-core 70 °C thermoplastic copper cable, non-armoured, clipped direct on a single-phase circuit?
+    answers:
+      - text: 46 A
+        correct: true
+      - 41 A
+      - 38 A
+      - 51 A
+    hint: Look in Appendix 4 at the tables for multicore 70 °C thermoplastic cables.
+    explanation: Clipped direct (Reference Method C), a 6 mm² two-core cable is rated at 46 A. 38 A is for Reference Method B and 51 A for Reference Method E.
+    reference: BS 7671 Table 4D2A
+    find:
+      keys: [two-core, current-carrying capacity, clipped direct]
+      why: Appendix 4 tabulates the ratings of multicore cables by size, number of cores and reference method.
+      not_here: "523"
+      not_here_why: Section 523 gives the rules on current-carrying capacity, but the rating for each cable size is in Appendix 4.
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c704281d
+    question: What voltage drop per ampere per metre is tabulated for a 10 mm² four-core 70 °C thermoplastic copper cable on a three-phase circuit?
+    answers:
+      - 4.4 mV
+      - 2.4 mV
+      - text: 3.8 mV
+        correct: true
+      - 6.4 mV
+    hint: Look in Appendix 4 at the voltage drop table for multicore 70 °C cables.
+    explanation: A 10 mm² four-core cable on three-phase has 3.8 mV/A/m. 4.4 mV is the single-phase two-core figure.
+    reference: BS 7671 Table 4D2B
+    find:
+      keys: [voltage drop, four-core]
+      why: Appendix 4 has a voltage drop table alongside the current ratings for each cable type.
+      not_here: "525"
+      not_here_why: Section 525 gives the voltage drop requirements, not the tabulated value for each cable size.
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
