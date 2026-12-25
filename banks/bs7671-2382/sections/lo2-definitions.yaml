@@ -3344,3 +3344,478 @@ questions:
     difficulty: 1
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e202c120
+    question: What makes a non-conformity count as a non-compliance?
+    answers:
+      - It was a deliberate choice made by the designer
+      - text: It may give rise to danger
+        correct: true
+      - It was found during periodic inspection
+      - It affects how well equipment performs
+    hint: Look up this term in Part 2.
+    explanation: A non-compliance is a non-conformity that **may give rise to danger**. A deliberate, declared decision not to comply fully is a departure.
+    reference: "BS 7671 Part 2 (Definitions): Non-compliance"
+    find:
+      keys: [non-conformity, non-compliance]
+      why: Part 2 defines the terms used for falling short of the requirements.
+      not_here: "65"
+      not_here_why: Chapter 65 deals with inspecting and reporting on installations in service, not with what the term means.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cebd9976
+    question: How does a non-flame propagating item behave when a flame is applied to it?
+    answers:
+      - It cannot be set alight while the flame is applied
+      - It may ignite and goes on burning slowly once the flame is removed
+      - text: It may ignite but puts itself out once the flame is removed
+        correct: true
+      - It melts without igniting and gives off very little smoke
+    hint: Look up this term in Part 2.
+    explanation: It can catch fire, but after the flame is taken away the burning **does not spread and dies out** within a limited time. It is not the same as being unable to ignite.
+    reference: "BS 7671 Part 2 (Definitions): Non-flame propagating"
+    find:
+      keys: [non-flame propagating, flame]
+      why: Part 2 defines the terms that describe how things behave in fire.
+      not_here: "42"
+      not_here_why: Chapter 42 sets out protection against fire, but the meaning of this property is in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-debeddba
+    question: Which part stops someone touching live parts by accident but does not stop them doing so on purpose?
+    answers:
+      - A barrier
+      - An enclosure
+      - text: An obstacle
+        correct: true
+      - Basic insulation
+    hint: Look up the protective parts defined in Part 2.
+    explanation: An **obstacle** guards against unintentional contact only. A barrier gives a defined degree of protection from any usual direction of access.
+    reference: "BS 7671 Part 2 (Definitions): Obstacle"
+    find:
+      keys: [live parts, by accident]
+      why: Part 2 defines the parts that keep people away from live parts and how far each goes.
+      not_here: "41"
+      not_here_why: Chapter 41 says when such protective measures may be used, rather than naming the part from its description.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-78e4e791
+    question: A PV generator is unloaded and under standard test conditions. Which symbol stands for the voltage across it?
+    answers:
+      - Uoc max
+      - Isc STC
+      - text: Uoc STC
+        correct: true
+      - U0
+    hint: Look up the open-circuit terms in Part 2.
+    explanation: "**Uoc STC** is the unloaded voltage under standard test conditions. Uoc max is the maximum open-circuit voltage, and Isc STC is a short-circuit current."
+    reference: "BS 7671 Part 2 (Definitions): Open-circuit voltage under standard test conditions Uoc STC"
+    find:
+      keys: [PV generator, standard test conditions]
+      why: Part 2 defines the voltages and currents used for PV systems, with their symbols.
+      not_here: "712"
+      not_here_why: Section 712 gives the requirements for PV systems, but the symbols are defined with the other terms.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8c55e269
+    question: What does the open-circuit maximum voltage of a PV array refer to?
+    answers:
+      - text: The maximum voltage across it while it is unloaded
+        correct: true
+      - The maximum voltage across it while it supplies its rated load
+      - The maximum voltage on the AC side of the inverter it feeds
+      - The maximum voltage from one of its live conductors to Earth
+    hint: Look up the open-circuit terms in Part 2.
+    explanation: It is the maximum voltage across the PV module, string or array **when unloaded (open)**, and it also applies to the DC side of the PV power conversion equipment.
+    reference: "BS 7671 Part 2 (Definitions): Open-circuit maximum voltage"
+    find:
+      keys: [open-circuit maximum voltage, PV array]
+      why: Part 2 defines the voltage terms used for PV equipment.
+      not_here: "712"
+      not_here_why: Section 712 gives the rules for PV installations, not the meaning of this voltage.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cc022e48
+    question: Which activity is an operating and maintenance gangway meant to give access for?
+    answers:
+      - Storing spare parts for the equipment
+      - Evacuating the whole building in an emergency
+      - text: Observing and setting electrical equipment
+        correct: true
+      - Delivering new equipment to the premises
+    hint: Look up this kind of gangway in Part 2.
+    explanation: Such a gangway lets people reach equipment to work it and look after it, which includes **observing and setting** it.
+    reference: "BS 7671 Part 2 (Definitions): Operating and maintenance gangway"
+    find:
+      keys: [operating and maintenance gangway, access]
+      why: Part 2 defines this route by what people need to reach it for.
+      not_here: "513"
+      not_here_why: Section 513 is about access to equipment in general, not what this route is for.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-79a77ec8
+    question: The operating mode of an installation describes its operation with respect to which of these?
+    answers:
+      - The load demand and the diversity between circuits
+      - text: The energy sources and the flow of energy
+        correct: true
+      - The external influences and the use of the building
+      - The system earthing and the live conductors
+    hint: Look up this term in Part 2.
+    explanation: Operating mode is about how the installation works in relation to the **different sources of energy and energy flow**.
+    reference: "BS 7671 Part 2 (Definitions): Operating mode"
+    find:
+      keys: [operating mode]
+      why: Part 2 defines this term, which matters where an installation has more than one source.
+      not_here: "31"
+      not_here_why: Chapter 31 is about assessing demand, supplies and layout, not what this term means.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e461e90c
+    question: Who is an ordinary person?
+    answers:
+      - text: Someone who is neither skilled nor instructed
+        correct: true
+      - Someone advised or supervised by a skilled person
+      - Someone with the training and skills to avoid electrical hazards
+      - Someone who is not skilled but has been instructed
+    hint: Look up the kinds of person in Part 2.
+    explanation: An ordinary person is one who is **not skilled and not instructed**. Someone advised or supervised by a skilled person is an instructed person.
+    reference: "BS 7671 Part 2 (Definitions): Ordinary person"
+    find:
+      keys: [ordinary person]
+      why: Part 2 defines the kinds of person by their knowledge and supervision.
+      not_here: "41"
+      not_here_why: Chapter 41 uses these kinds of person in its protective measures but leaves their meanings to the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-615353dc
+    question: Which position is the origin of an installation?
+    answers:
+      - Where the first final circuit leaves the distribution board
+      - text: Where the installation receives its electrical energy
+        correct: true
+      - Where the earthing conductor joins the earth electrode
+      - Where the supply transformer is connected to Earth
+    hint: Look up this term in Part 2.
+    explanation: The origin is where the installation **receives its electrical energy**.
+    reference: "BS 7671 Part 2 (Definitions): Origin of an installation"
+    find:
+      keys: [origin, installation]
+      why: Part 2 defines this position, which many other requirements are measured from.
+      not_here: "31"
+      not_here_why: Chapter 31 has the supply characteristics to assess, not the meaning of this position.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3a36629c
+    question: Where is the origin of a temporary electrical installation?
+    answers:
+      - At the last socket-outlet of the temporary installation
+      - text: At the point on the source of supply that delivers energy to it
+        correct: true
+      - At the earth electrode installed for the temporary installation
+      - At the first item of current-using equipment that it supplies
+    hint: Look up the terms beginning with Origin in Part 2.
+    explanation: The temporary installation starts at the **supplying point**, on the permanent installation or another source.
+    reference: "BS 7671 Part 2 (Definitions): Origin of a temporary electrical installation"
+    find:
+      keys: [origin, temporary electrical installation]
+      why: Part 2 has a separate definition of the origin for temporary installations.
+      not_here: "7"
+      not_here_why: Part 7 gives rules for particular temporary installations, but not what this point is.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-04a98058
+    question: A current in a conductor is an overcurrent once it exceeds which value?
+    answers:
+      - The design current of the circuit
+      - The rated current of the connected load
+      - text: The current-carrying capacity of the conductor
+        correct: true
+      - The operating current of the protective device
+    hint: Look up this term in Part 2.
+    explanation: An overcurrent exceeds the rated value, and for conductors that is the **current-carrying capacity**.
+    reference: "BS 7671 Part 2 (Definitions): Overcurrent"
+    find:
+      keys: [overcurrent, conductor]
+      why: Part 2 defines this term and says what the limit is for conductors.
+      not_here: "43"
+      not_here_why: Chapter 43 sets out protection against these currents, not the meaning of the term.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-59e79e57
+    question: What does overcurrent detection establish about the current in a circuit?
+    answers:
+      - text: That it exceeds a set value for a set length of time
+        correct: true
+      - That it exceeds a set value at any single instant
+      - That it differs between the live conductors by a set value
+      - That it stays below a set value for a set length of time
+    hint: Look up the terms beginning with Overcurrent in Part 2.
+    explanation: Detection shows the current is above a chosen value **and has been for a given time**, not merely at an instant.
+    reference: "BS 7671 Part 2 (Definitions): Overcurrent detection"
+    find:
+      keys: [overcurrent detection]
+      why: Part 2 defines this method alongside the other overcurrent terms.
+      not_here: "43"
+      not_here_why: Chapter 43 says where detection and disconnection are needed, not what detection means.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c289d367
+    question: When is an overcurrent protective device (OCPD) provided to interrupt a circuit?
+    answers:
+      - When the residual current reaches a set value
+      - text: When the conductor current is above a set value for a set time
+        correct: true
+      - When the voltage to Earth is above a set value for a set time
+      - When the conductor temperature is above a set value
+    hint: Look up the device's name in Part 2.
+    explanation: An OCPD interrupts the circuit when the **conductor current** stays above a chosen value for a set time. Operation on residual current is what an RCD does.
+    reference: "BS 7671 Part 2 (Definitions): Overcurrent protective device (OCPD)"
+    find:
+      keys: [overcurrent protective device, interrupt]
+      why: Part 2 defines the device by what makes it operate.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing these devices, not the meaning of the term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7ff86759
+    question: An overcurrent flows in a circuit that is electrically sound. What is it called?
+    answers:
+      - A fault current
+      - A short-circuit current
+      - text: An overload current
+        correct: true
+      - A residual current
+    hint: Look up the kinds of current in Part 2.
+    explanation: An **overload current** is an overcurrent in a sound circuit. Fault and short-circuit currents come from something having gone wrong.
+    reference: "BS 7671 Part 2 (Definitions): Overload current"
+    find:
+      keys: [overcurrent, electrically sound]
+      why: Part 2 defines each kind of current by how it arises.
+      not_here: "43"
+      not_here_why: Chapter 43 sets the protection needed against it, not the name for the current.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d6d56b7d
+    question: With partial selectivity, up to what level of overcurrent is selectivity achieved?
+    answers:
+      - text: A given level below the downstream device's breaking capacity
+        correct: true
+      - The full breaking capacity of the downstream device
+      - A given level above the upstream device's breaking capacity
+      - The rated current of the upstream device
+    hint: Look up the selectivity terms in Part 2.
+    explanation: Partial selectivity reaches only to a given overcurrent **below the downstream breaking capacity**. Selectivity right up to that capacity is total selectivity.
+    reference: "BS 7671 Part 2 (Definitions): Partial selectivity"
+    find:
+      keys: [partial selectivity]
+      why: Part 2 defines the different degrees of selectivity between devices.
+      not_here: "536"
+      not_here_why: Section 536 deals with co-ordinating devices, but the limit that makes selectivity partial is in the definition.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7bf4b6c3
+    question: Which two functions does a PEL conductor combine?
+    answers:
+      - Protective earthing and neutral
+      - Protective earthing and midpoint
+      - text: Protective earthing and line
+        correct: true
+      - Functional earthing and line
+    hint: Look up the abbreviation in Part 2.
+    explanation: PEL joins the protective earthing job with that of a **line conductor**. PEN combines protection with neutral, and PEM with midpoint.
+    reference: "BS 7671 Part 2 (Definitions): PEL"
+    find:
+      keys: [PEL conductor]
+      why: Part 2 defines the abbreviations for combined conductors.
+      not_here: "54"
+      not_here_why: Chapter 54 covers earthing and protective conductors, but the letters are explained in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b1294d70
+    question: What sets a PELV system apart from a SELV system?
+    answers:
+      - text: It is not electrically separated from Earth
+        correct: true
+      - It may work at a low voltage instead of extra-low voltage
+      - It does not need separation from higher voltage circuits
+      - It is used for functional reasons and not for protection
+    hint: Look up both extra-low voltage systems in Part 2.
+    explanation: PELV is **not electrically separated from Earth**, but otherwise meets all the requirements for SELV.
+    reference: "BS 7671 Part 2 (Definitions): PELV (protective extra-low voltage)"
+    find:
+      keys: [PELV system, SELV system]
+      why: Part 2 defines each extra-low voltage system and how they differ.
+      not_here: "41"
+      not_here_why: Chapter 41 gives the detailed requirements, while the basic difference is stated most directly in the definitions.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-45dfb492
+    question: What is a conductor that serves as both protective earthing conductor and midpoint conductor called?
+    answers:
+      - PEN
+      - PEL
+      - text: PEM
+        correct: true
+      - FE
+    hint: Look up the combined conductor abbreviations in Part 2.
+    explanation: "**PEM** combines the protective earthing and midpoint functions. PEN has the neutral function and PEL the line function."
+    reference: "BS 7671 Part 2 (Definitions): PEM"
+    find:
+      keys: [protective earthing conductor, midpoint conductor]
+      why: Part 2 defines the abbreviations for combined conductors.
+      not_here: "54"
+      not_here_why: Chapter 54 gives requirements for these conductors, not the list of what each abbreviation means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-10de8253
+    question: A PEN conductor combines the functions of which two conductors?
+    answers:
+      - Protective and line
+      - text: Protective and neutral
+        correct: true
+      - Neutral and functional earthing
+      - Protective and midpoint
+    hint: Look up this conductor in Part 2.
+    explanation: A PEN conductor is both the **protective conductor and the neutral conductor**.
+    reference: "BS 7671 Part 2 (Definitions): PEN conductor"
+    find:
+      keys: [PEN conductor]
+      why: Part 2 defines this conductor by the functions it combines.
+      not_here: "54"
+      not_here_why: Chapter 54 covers where such a conductor may be used and its size, not what the term means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-71a24a30
+    question: Which of these is needed for a floating craft to count as a pleasure craft?
+    answers:
+      - text: It is used exclusively for sport or leisure
+        correct: true
+      - It is moored in a marina for most of the year
+      - It has living accommodation on board
+      - It takes its electrical supply from the shore
+    hint: Look up this term in Part 2.
+    explanation: A pleasure craft is any floating craft used **only for sport or leisure**, including a houseboat.
+    reference: "BS 7671 Part 2 (Definitions): Pleasure craft"
+    find:
+      keys: [floating craft, pleasure craft]
+      why: Part 2 defines which boats and vessels the term takes in.
+      not_here: "709"
+      not_here_why: Section 709 gives the rules for marinas, not which craft the term covers.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7443990d
+    question: An accessory has pins to engage with a socket-outlet and holds and connects a flexible cable. What is it?
+    answers:
+      - A connector
+      - A cable coupler
+      - A luminaire supporting coupler
+      - text: A plug
+        correct: true
+    hint: Look up the accessories in Part 2.
+    explanation: A **plug** has pins and takes a flexible cable. A connector has female contacts, and a cable coupler is the connector and plug together.
+    reference: "BS 7671 Part 2 (Definitions): Plug"
+    find:
+      keys: [accessory, pins, flexible cable]
+      why: Part 2 defines the accessories used to connect cables and equipment.
+      not_here: "553"
+      not_here_why: Section 553 is about choosing and fitting these accessories, not telling their names apart.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-304e05fc
+    question: In wiring, what is a point?
+    answers:
+      - A joint between two lengths of cable in the fixed wiring
+      - text: A termination of fixed wiring for connecting current-using equipment
+        correct: true
+      - A position where electrical energy is delivered to the installation
+      - A connection between a protective conductor and an exposed part
+    hint: Look up this term in Part 2.
+    explanation: A point is where the **fixed wiring ends** ready for current-using equipment. The place where energy is delivered to the installation is its origin.
+    reference: "BS 7671 Part 2 (Definitions): Point (in wiring)"
+    find:
+      keys: [wiring, point]
+      why: Part 2 defines this everyday word in its wiring sense.
+      not_here: "52"
+      not_here_why: Chapter 52 covers wiring systems and connections, not what this word means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-225b788d
+    question: Which component is generally a linear assembly of spaced, supported busbars to which accessories connect?
+    answers:
+      - text: A powertrack
+        correct: true
+      - A busbar trunking system
+      - A prefabricated wiring system
+      - A cable ducting system
+    hint: Look up the wiring components in Part 2.
+    explanation: A **powertrack** is the busbar component that accessories connect to. Busbar trunking is defined as a type-tested enclosed conductor system.
+    reference: "BS 7671 Part 2 (Definitions): Powertrack"
+    find:
+      keys: [linear assembly, busbars, accessories]
+      why: Part 2 defines the components and systems built around busbars.
+      not_here: "521"
+      not_here_why: Section 521 covers types of wiring system and their use, not the name that fits this description.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ef9206a3
+    question: What is the largest current rating a powertrack system can have?
+    answers:
+      - 32 A
+      - text: 63 A
+        correct: true
+      - 100 A
+      - 125 A
+    hint: Look up the system in Part 2, including its note.
+    explanation: The note to the definition limits a powertrack system to **63 A**.
+    reference: "BS 7671 Part 2 (Definitions): Powertrack system"
+    find:
+      keys: [powertrack system]
+      why: Part 2 defines this system and notes its limit of rating.
+      not_here: "52"
+      not_here_why: Chapter 52 covers wiring systems generally, while this rating is noted with the definition.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-66a728c4
+    question: A prefabricated wiring system joins its wiring sections using parts that include which of these?
+    answers:
+      - Cable couplers
+      - Appliance couplers
+      - Luminaire supporting couplers
+      - text: Installation couplers
+        correct: true
+    hint: Look up this wiring system in Part 2.
+    explanation: The sections have their own means of interconnection, and the system incorporates **installation couplers** made to their British Standard.
+    reference: "BS 7671 Part 2 (Definitions): Prefabricated wiring system"
+    find:
+      keys: [prefabricated wiring system, wiring sections]
+      why: Part 2 defines this system by the way its sections are put together.
+      not_here: "521"
+      not_here_why: Section 521 covers types of wiring system and their use, not what this one is made up of.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
