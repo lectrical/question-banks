@@ -46,8 +46,8 @@ questions:
       - text: Without dismantling, or with partial dismantling where needed
         correct: true
       - With everything fully dismantled
-      - Remotely, from the records only
-      - With the whole installation switched off throughout
+      - From the records of the previous inspection, without a visit
+      - With the whole installation switched off for the entire visit
     hint: Inspection shouldn't cause more risk than it finds.
     explanation: Periodic inspection is done **without dismantling, or with partial dismantling as needed**, together with testing.
     reference: BS 7671 Chapter 65
@@ -63,13 +63,13 @@ questions:
   - id: q-6944dece
     question: Why does BS 7671 set an order for the tests in Regulations 643.2 to 643.6?
     answers:
-      - To finish faster by doing the live tests first
-      - So the supply never needs to be isolated
-      - text: Because a fault found by one test could make later tests invalid
+      - So that the live tests can be finished first, saving time
+      - So that the supply can stay connected while testing
+      - text: So a fault does not make later test results unreliable
         correct: true
-      - To follow the order of the test instrument's dial
-    hint: Imagine testing earth loop impedance with a broken protective conductor.
-    explanation: The tests are done in order because a **fault not found by an earlier test could affect the results of later ones**, or make them dangerous.
+      - To match the order of the settings on the test instrument
+    hint: Imagine testing insulation resistance to Earth when a protective conductor is broken.
+    explanation: The tests are done in order because a fault that an earlier test should catch could **affect later results**. If a test fails, it and any earlier test the fault may have influenced are repeated after the repair.
     reference: BS 7671 Reg 643.1
     find:
       keys: [order, tests]

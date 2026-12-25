@@ -87,7 +87,7 @@ questions:
         correct: true
       - 800 A
     hint: Type B is 5 × In, Type C 10 × In.
-    explanation: Type D breakers need **20 × In**, so 20 × 32 A = **640 A**.
+    explanation: To operate within 0.4 s, Type D breakers need **20 × In**, so 20 × 32 A = **640 A**.
     reference: BS 7671 Appendix 3
     find:
       keys: [Type D circuit-breaker, 0.4 s]
@@ -111,8 +111,8 @@ questions:
     find:
       keys: [schedules, Electrical Installation Certificate]
       why: Appendix 6 has the model forms for certification, with notes on what goes with each.
-      not_here: "644"
-      not_here_why: Section 644 says when certificates are needed, while the forms and their attachments are shown in the appendix.
+      not_here: "653"
+      not_here_why: Section 653 is about reporting on a periodic inspection, which uses a report rather than this certificate.
     difficulty: 1
     tags: [other-appendix-tables]
     labels: [claude-draft, certification, appendices, paper-q58, "source: A2:2022+A3:2024"]

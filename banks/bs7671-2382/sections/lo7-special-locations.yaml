@@ -23,10 +23,10 @@ questions:
   - id: q-c747ee4d
     question: On a construction site, what does ACS mean in relation to devices for isolation?
     answers:
-      - Automatic Changeover Switch
+      - Automatic Changeover for Sites
       - text: Assembly for Construction Sites
         correct: true
-      - Approved Cable System
+      - Approved Construction Supply
       - Alternating Current Supply
     hint: It is the site distribution equipment.
     explanation: An **ACS (assembly for construction sites)** contains the devices for isolation and switching of the site supply.
@@ -49,7 +49,7 @@ questions:
         correct: true
       - 1.0 m
     hint: Tent pegs and ground anchors go into pitches.
-    explanation: Buried cables on caravan parks should be at least **0.6 m** deep. Cables that run under pitches also need extra protection, because of tent pegs and ground anchors.
+    explanation: Without extra mechanical protection, an underground distribution circuit is buried deep enough to escape damage, generally at least **0.6 m**. The alternative is to route it clear of pitches and other places where pegs or anchors go in.
     reference: BS 7671 Reg 708.521.7.2
     find:
       keys: [buried, caravan park]
@@ -81,7 +81,7 @@ questions:
     tags: [bathrooms]
     labels: [claude-draft, bathrooms, socket-outlets, paper-q49, "source: A2:2022+A3:2024"]
   - id: q-6fdc1a33
-    question: Which statutory regulations forbid using a PME earthing terminal to supply a caravan?
+    question: Which statutory regulations forbid connecting a PME earthing facility to the metalwork of a caravan?
     answers:
       - Electricity at Work Regulations (EAWR)
       - text: Electricity Safety, Quality and Continuity Regulations (ESQCR)
@@ -92,7 +92,7 @@ questions:
     explanation: The **ESQCR** prohibit connecting a PME earthing facility to a caravan or boat.
     reference: ESQCR 2002 Reg 9(4); BS 7671 Section 708
     find:
-      keys: [PME earthing terminal, caravan]
+      keys: [PME earthing facility, caravan]
       why: Section 708 covers caravan and camping parks, including the limits on using PME and where they come from.
       not_here: "411"
       not_here_why: Section 411 gives the general rules for earthing systems, not the legal ban for caravans.
@@ -129,7 +129,7 @@ questions:
         correct: true
       - 10.0 mm²
     hint: There is a fixed minimum for supply neutrals up to 10 mm².
-    explanation: On a PME supply the earthing conductor may carry neutral current if the supply neutral breaks. For supply neutrals up to **10 mm²**, it must be at least **6 mm²** copper. Larger neutrals use Table 54.8.
+    explanation: On a PME supply the earthing conductor may carry neutral current if the supply neutral breaks. For supply neutrals up to **10 mm²**, it must be at least **6 mm²** copper. With larger neutrals, the main bonding follows Table 54.8.
     reference: BS 7671 Reg 714.411.203
     find:
       keys: [street light column, PME network]
