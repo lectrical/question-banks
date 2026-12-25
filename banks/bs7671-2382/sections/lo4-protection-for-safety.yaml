@@ -259,7 +259,7 @@ questions:
     tags: [overcurrent-protection]
     labels: [claude-draft, fault-current, adiabatic, calculation, paper-q25, "source: A2:2022+A3:2024"]
   - id: q-60782c16
-    question: A main earthing busbar is chosen for functional earthing of an ICT installation, with a 250 A per phase supply. Considering electromagnetic interference, what is its smallest copper csa?
+    question: An earthing busbar is chosen for functional earthing of an ICT installation, with a 250 A per phase supply. Considering electromagnetic interference, what is its smallest copper csa?
     answers:
       - 10 mm²
       - 25 mm²
@@ -270,7 +270,7 @@ questions:
     explanation: The size depends on the supply. For ICT installations supplied at **200 A or more per phase**, the copper earthing busbar must be at least **50 mm²**. This supply is 250 A, so that applies.
     reference: BS 7671 Section 444
     find:
-      keys: [main earthing busbar, electromagnetic interference]
+      keys: [earthing busbar, electromagnetic interference]
       why: Section 444 covers measures against electromagnetic disturbances, including how earthing and bonding arrangements are made for information technology equipment.
       not_here: "542"
       not_here_why: Section 542 covers earth electrodes, earthing conductors and the main earthing terminal in general, not the extra steps taken against interference.
@@ -539,7 +539,7 @@ questions:
     tags: [automatic-disconnection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-dcdcdeec
-    question: What is the maximum disconnection time for a 32 A final circuit in a TT system with Uo of 230 V AC?
+    question: What is the maximum disconnection time for a 32 A final circuit in a TT system with Uo of 230 V AC, where an RCD provides the disconnection?
     answers:
       - 0.07 s
       - text: 0.2 s
@@ -3188,7 +3188,7 @@ questions:
     answers:
       - A thermal overload relay
       - A motor starter overload release
-      - An RCD with no overcurrent protection
+      - An RCD that has no overcurrent protection built into it
       - text: A breaker fitted with a short-circuit release trip
         correct: true
     hint: Look at the note to Regulation 432.3.
@@ -4542,7 +4542,7 @@ questions:
     answers:
       - Neutral conductor
       - Line conductor
-      - Protective conductor
+      - Control circuit conductor
       - text: PEN conductor
         correct: true
     hint: Look in Section 461, the general requirements for isolation and switching.

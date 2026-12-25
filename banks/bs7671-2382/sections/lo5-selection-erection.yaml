@@ -917,7 +917,7 @@ questions:
     question: Where must the notice about periodic inspection and testing be fixed?
     answers:
       - At the meter position
-      - At the main earthing terminal
+      - At or near the main earthing terminal
       - text: At or near the relevant distribution board
         correct: true
       - At the earth electrode
@@ -3367,8 +3367,8 @@ questions:
     question: Automatic reclosing devices may be installed only where access is restricted to which persons?
     answers:
       - Ordinary persons or instructed persons
-      - Skilled persons only
-      - Ordinary persons only
+      - Skilled persons but not instructed persons
+      - Ordinary persons or skilled persons
       - text: Instructed persons or skilled persons
         correct: true
     hint: Look in Section 531, at the opening general regulation.
@@ -5783,13 +5783,13 @@ questions:
   - id: q-54fb57f1
     question: Several installations have separate earthing arrangements and share a protective conductor. What is one acceptable arrangement?
     answers:
-      - The conductor is earthed at every installation it serves
+      - The conductor is earthed at each installation, however small its size
       - The conductor is earthed at its midpoint
       - The conductor is replaced by a bonding conductor
       - text: The conductor is earthed at a single installation and insulated from the other earths
         correct: true
     hint: Look in Section 542, at installations with separate earthing arrangements.
-    explanation: The common conductor must either carry the maximum fault current that could flow through it, or be **earthed at a single installation** with insulation from the other earths. Earthing it at each installation would let fault current flow between their earths.
+    explanation: The common conductor must either carry the maximum fault current that could flow through it, or be **earthed at a single installation** with insulation from the other earths. If it is earthed at more than one installation, it must be able to carry that current.
     reference: BS 7671 Reg 542.1.3.3
     find:
       keys: [separate earthing arrangements, protective conductor]
@@ -6805,7 +6805,7 @@ questions:
     answers:
       - text: A conductive part that is permanent and reliable
         correct: true
-      - A temporary jumper lead
+      - A temporary jumper lead clipped between the two parts
       - A flexible metal hose
       - A spare core of the neutral
     hint: Look at the regulations on supplementary bonding in Section 544.

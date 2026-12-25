@@ -242,7 +242,7 @@ questions:
   - id: q-d3e34c62
     question: Which of these is described as an important principle in connection with fault protection?
     answers:
-      - Double insulation
+      - Double or reinforced insulation of equipment
       - text: Protective equipotential bonding
         correct: true
       - Electrical separation
