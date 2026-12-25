@@ -11,8 +11,15 @@ questions:
     hint: 2.25 m is a height, not a width.
     explanation: Zone 2 extends **0.6 m** horizontally from the boundary of zone 1.
     reference: BS 7671 Section 701
+    find:
+      keys: [bathroom, zone 2]
+      why: Section 701 covers locations with a bath or shower and describes the extent of each zone.
+      not_here: "415"
+      not_here_why: Section 415 deals with additional protection, not the size of zones.
+      index: Bathrooms, installations in, zones
+    difficulty: 1
     tags: [bathrooms]
-    labels: [bathrooms, zones, paper-q46]
+    labels: [claude-draft, bathrooms, zones, paper-q46, "source: A2:2022+A3:2024"]
   - id: q-c747ee4d
     question: On a construction site, what does ACS mean in relation to devices for isolation?
     answers:
@@ -24,8 +31,15 @@ questions:
     hint: It is the site distribution equipment.
     explanation: An **ACS (assembly for construction sites)** contains the devices for isolation and switching of the site supply.
     reference: BS 7671 Section 704
+    find:
+      keys: [construction site, ACS]
+      why: Section 704 covers building and demolition sites, including the equipment that distributes the supply there.
+      not_here: "537"
+      not_here_why: Section 537 deals with isolating and switching devices in general, not the site equipment named here.
+      index: Construction site installations, assembly for construction sites (ACS)
+    difficulty: 1
     tags: [construction-agricultural]
-    labels: [construction-sites, paper-q47]
+    labels: [claude-draft, construction-sites, paper-q47, "source: A2:2022+A3:2024"]
   - id: q-d48fa8d4
     question: An SWA cable is buried directly in the ground under pitches on a caravan park. What is the usual minimum depth?
     answers:
@@ -37,8 +51,15 @@ questions:
     hint: Tent pegs and ground anchors go into pitches.
     explanation: Buried cables on caravan parks should be at least **0.6 m** deep. Cables that run under pitches also need extra protection, because of tent pegs and ground anchors.
     reference: BS 7671 Reg 708.521.7.2
+    find:
+      keys: [buried, caravan park]
+      why: Section 708 covers caravan and camping parks, including how underground supplies to pitches are run.
+      not_here: "522"
+      not_here_why: Section 522 gives general rules for buried cables, not the depth usual on a caravan park.
+      index: Underground cables, installation
+    difficulty: 1
     tags: [other-special-locations]
-    labels: [caravan-parks, paper-q48]
+    labels: [claude-draft, caravan-parks, paper-q48, "source: A2:2022+A3:2024"]
   - id: q-51a3f735
     question: How far, horizontally, must a BS 1363 socket-outlet be from the boundary of zone 1 in a bathroom?
     answers:
@@ -50,8 +71,15 @@ questions:
     hint: The 18th Edition reduced this from 3 m.
     explanation: Apart from shaver supply units and SELV sockets, no socket-outlet may be nearer than **2.5 m** to zone 1, measured along the horizontal.
     reference: BS 7671 Reg 701.512.3
+    find:
+      keys: [socket-outlet, zone 1, bathroom]
+      why: Section 701 covers locations with a bath or shower and says where socket-outlets may be placed.
+      not_here: "553"
+      not_here_why: Section 553 gives general rules for socket-outlets, not distances from bathroom zones.
+      index: Bathrooms, installations in, socket-outlets
+    difficulty: 1
     tags: [bathrooms]
-    labels: [bathrooms, socket-outlets, paper-q49]
+    labels: [claude-draft, bathrooms, socket-outlets, paper-q49, "source: A2:2022+A3:2024"]
   - id: q-6fdc1a33
     question: Which statutory regulations forbid using a PME earthing terminal to supply a caravan?
     answers:
@@ -63,8 +91,15 @@ questions:
     hint: These regulations govern the distributor.
     explanation: The **ESQCR** prohibit connecting a PME earthing facility to a caravan or boat.
     reference: ESQCR 2002 Reg 9(4); BS 7671 Section 708
+    find:
+      keys: [PME earthing terminal, caravan]
+      why: Section 708 covers caravan and camping parks, including the limits on using PME and where they come from.
+      not_here: "411"
+      not_here_why: Section 411 gives the general rules for earthing systems, not the legal ban for caravans.
+      index: Protective multiple earthing (PME), on caravan parks
+    difficulty: 1
     tags: [other-special-locations]
-    labels: [caravans, pme, paper-q50]
+    labels: [claude-draft, caravans, pme, paper-q50, "source: A2:2022+A3:2024"]
   - id: q-37873cbd
     question: Which protective measure against electric shock may be used for final circuits on an exhibition stand?
     answers:
@@ -76,8 +111,15 @@ questions:
     hint: The measures for skilled-person-only locations are not allowed.
     explanation: Obstacles, placing out of reach, non-conducting locations and earth-free bonding are not permitted. **Automatic disconnection (Section 411)** is used.
     reference: BS 7671 Section 711
+    find:
+      keys: [final circuits, exhibition stand]
+      why: Section 711 covers exhibitions and show stands, including which protective measures may be used there.
+      not_here: "411"
+      not_here_why: Section 411 describes one measure in general, not which measures a stand allows.
+      index: Final circuits, exhibitions, shows and stands
+    difficulty: 2
     tags: [other-special-locations]
-    labels: [exhibitions, paper-q51]
+    labels: [claude-draft, exhibitions, paper-q51, "source: A2:2022+A3:2024"]
   - id: q-df41bdf9
     question: A street light column has a 4 mm² supply neutral connected straight to the distributor's PME network. What is the smallest earthing conductor allowed?
     answers:
@@ -89,8 +131,15 @@ questions:
     hint: There is a fixed minimum for supply neutrals up to 10 mm².
     explanation: On a PME supply the earthing conductor may carry neutral current if the supply neutral breaks. For supply neutrals up to **10 mm²**, it must be at least **6 mm²** copper. Larger neutrals use Table 54.8.
     reference: BS 7671 Reg 714.411.203
+    find:
+      keys: [street light column, PME network]
+      why: Section 714 covers outdoor lighting, including street furniture connected to a distributor's network.
+      not_here: "54"
+      not_here_why: Chapter 54 sizes earthing conductors generally, not the particular minimum for street furniture.
+      index: Protective multiple earthing (PME), outdoor lighting
+    difficulty: 2
     tags: [other-special-locations]
-    labels: [outdoor-lighting, pme, paper-q52]
+    labels: [claude-draft, outdoor-lighting, pme, paper-q52, "source: A2:2022+A3:2024"]
   - id: q-ba013a46
     question: Which of these locations falls outside the particular requirements for bathrooms and shower rooms?
     answers:
