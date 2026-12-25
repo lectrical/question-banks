@@ -7225,3 +7225,423 @@ questions:
     difficulty: 1
     tags: [other-equipment]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-139611bd
+    question: Which of these is a way of limiting circulating harmonic currents between generating sets running in parallel?
+    answers:
+      - text: Selecting sets with compensated windings
+        correct: true
+      - Fitting a larger neutral conductor on each set
+      - Fitting a surge protective device at each set
+      - Giving each set its own separate earth electrode
+    hint: Look in Section 551, at the requirements for sets that run in parallel.
+    explanation: Compensated windings are among the measures given for limiting circulating harmonic currents. The other options are not listed measures for this problem. The regulation's aim is to keep the thermal rating of the conductors from being exceeded.
+    reference: BS 7671 Reg 551.5.2
+    find:
+      keys: [circulating harmonic currents, generating sets]
+      why: Section 551 covers generating sets, including the problems that can arise when they run alongside other sources.
+      not_here: "523"
+      not_here_why: Section 523 deals with how much current cables carry, not with harmonics passing between generators.
+      index: Generating sets, harmonic currents, circulating, effects to be limited
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-904f4922
+    question: Which of these is a suitable precaution against a standby generator running in parallel with the public supply?
+    answers:
+      - text: A changeover switch with a centre-off position that breaks before it makes
+        correct: true
+      - A changeover switch with two positions that makes before it breaks
+      - A single-pole switch in the line conductor coming from the generator
+      - A time-delay relay fitted in the output circuit of the generator
+    hint: Look at the standby systems requirements in Section 551.
+    explanation: A changeover that breaks one supply before making the other cannot connect both at once, so it keeps the generator from paralleling with the public supply. A make-before-break arrangement would do the opposite.
+    reference: BS 7671 Reg 551.6.1
+    find:
+      keys: [standby generator, public supply]
+      why: Section 551 covers generating sets, with a part on sets used as a switched alternative to the public supply.
+      not_here: "537"
+      not_here_why: Section 537 is about isolating and switching devices in general, while the standby generator precautions are set out with generating sets.
+      index: Generating sets, parallel operation, precautions to prevent
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9775e7c9
+    question: Why must an RCD be positioned with care in a TN-S standby system where the neutral is not isolated?
+    answers:
+      - text: A parallel neutral-earth path could cause incorrect operation
+        correct: true
+      - Harmonic currents could overheat its coil
+      - The generator could feed back through its test circuit
+      - Its operating time would exceed that of the generator protection
+    hint: Look at the standby systems requirements in Section 551.
+    explanation: Where the neutral is not isolated, a parallel neutral-earth path can carry current that the RCD misreads. The RCD is therefore placed so that it does not operate incorrectly because of that path.
+    reference: BS 7671 Reg 551.6.2
+    find:
+      keys: [RCD, TN-S standby system]
+      why: Section 551 covers generating sets, including what to watch for in standby arrangements.
+      not_here: "531"
+      not_here_why: Section 531 is about choosing RCDs generally, not the neutral paths that a standby generator can create.
+      index: Generating sets, alternative to distributor’s network, additional requirements
+    difficulty: 3
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0117e581
+    question: An RCD gives additional protection to a circuit connecting a generating set that runs in parallel with another source. What must it disconnect?
+    answers:
+      - text: The line conductors and the neutral conductor
+        correct: true
+      - The line conductors, with the neutral left connected
+      - The neutral conductor and the protective conductor
+      - The line conductors and the protective conductor
+    hint: Look at the conditions for a set used as an additional source in parallel.
+    explanation: In this case the RCD must break all live conductors, and that includes the neutral. A device that opens only the line conductors does not meet the requirement.
+    reference: BS 7671 Reg 551.7.1
+    find:
+      keys: [additional protection, generating set, in parallel]
+      why: Section 551 covers generating sets, with extra requirements for a set that runs alongside another source.
+      not_here: "415"
+      not_here_why: Section 415 describes additional protection by RCD in general, not the extra point for a generator's circuit.
+      index: Generating sets, parallel operation
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a60edf33
+    question: A generating set is connected on the load side of a final circuit's overcurrent protective device. With In as the device's rating and Ig as the set's output rating, which expression sets the minimum for the circuit conductors' current-carrying capacity Iz?
+    answers:
+      - text: Iz ≥ In + Ig
+        correct: true
+      - Iz ≥ In
+      - Iz ≥ In − Ig
+      - Iz ≥ Ig
+    hint: Look at where a parallel generating set may be installed in relation to the final circuit protection.
+    explanation: The conductors must be able to carry the protective device's rating or setting **plus** the generator's rated output, because both sources can feed the circuit at once.
+    reference: BS 7671 Reg 551.7.2
+    find:
+      keys: [generating set, load side, final circuit]
+      why: Section 551 covers generating sets, including where a set running alongside another supply may be connected.
+      not_here: "433"
+      not_here_why: Section 433 relates cable capacity to the protective device for overload, without a second source feeding the circuit.
+      index: Generating sets, parallel operation
+    difficulty: 3
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2acab8e7
+    question: Where synchronisation is necessary for a generating set running in parallel with the public supply, which quantities should an automatic synchronising system take into account?
+    answers:
+      - text: Frequency, phase sequence and voltage
+        correct: true
+      - Frequency, power factor and current
+      - Voltage, harmonic distortion and unbalance
+      - Phase sequence, load and temperature
+    hint: Look at the care needed to avoid adverse effects on the distributor's system.
+    explanation: An automatic system that considers frequency, phase sequence and voltage is the preferred arrangement. Power factor, harmonic distortion and unbalance are effects to take care over, not things the synchronising system is said to consider.
+    reference: BS 7671 Reg 551.7.3
+    find:
+      keys: [generating set, in parallel, public supply]
+      why: Section 551 covers generating sets, including the care needed when one runs alongside the distributor's network.
+      not_here: "712"
+      not_here_why: Section 712 is about solar PV systems, not generating sets in general.
+      index: Generating sets, parallel operation, with distributor’s network
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2da7482b
+    question: A generating set rated above 16 A runs in parallel with the public supply. Who must agree its type of protection and operating times?
+    answers:
+      - text: The distributor
+        correct: true
+      - The installer
+      - The generating set manufacturer
+      - The local building control body
+    hint: Look at the automatic switching requirements for sets running in parallel.
+    explanation: Above 16 A, the protection and operating times depend on the distributor's own protection and the number of sets connected, so they are agreed with the **distributor**.
+    reference: BS 7671 Reg 551.7.4
+    find:
+      keys: [generating set, in parallel, public supply]
+      why: Section 551 covers generating sets, including the automatic switching needed when one runs alongside the public supply.
+      not_here: "82"
+      not_here_why: Chapter 82 is about prosumer installations as a whole, not the protection settings of a generator.
+      index: Generating sets, parallel operation, with distributor’s network
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7fe38d77
+    question: In what event must means prevent a generating set being connected to the public supply?
+    answers:
+      - text: Loss of that supply, or its voltage or frequency going out of limits
+        correct: true
+      - Overload of the generating set, or its temperature rising too high
+      - Operation of an RCD on a final circuit that is fed by the generating set
+      - A fault between line and neutral at the terminals of the generating set
+    hint: Look at the requirements that follow the automatic disconnection of a set.
+    explanation: The means to prevent connection acts when the public supply is lost or its voltage or frequency deviates from the values set for disconnection. The other options are not the conditions this regulation names.
+    reference: BS 7671 Reg 551.7.5
+    find:
+      keys: [generating set, public supply]
+      why: Section 551 covers generating sets, including when one must be kept from connecting to the distributor's network.
+      not_here: "445"
+      not_here_why: Section 445 deals with the effects of voltage dips and loss on equipment, not with connecting a generator to the public supply.
+      index: Generating sets, parallel operation, with distributor’s network
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0b41b250
+    question: A generating set rated at 16 A or less runs alongside the public supply. Which standard governs how accessible its means of isolation from that supply must be?
+    answers:
+      - text: BS EN 50549-1
+        correct: true
+      - BS EN 60309-2
+      - BS EN 61558-2-5
+      - BS 1363
+    hint: Look at the isolation requirements for sets running in parallel.
+    explanation: Up to 16 A, accessibility of the isolating means follows **BS EN 50549-1**. Above 16 A it follows national rules and distribution system operator requirements instead. The other standards belong to plugs, sockets and shaver units.
+    reference: BS 7671 Reg 551.7.6
+    find:
+      keys: [generating set, means of isolation]
+      why: Section 551 covers generating sets, including isolating one that runs alongside the public supply.
+      not_here: "537"
+      not_here_why: Section 537 is about isolating devices in general, not the accessibility rules for a generator.
+      index: Generating sets, isolation of
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cef14905
+    question: Who may have access to a stationary battery?
+    answers:
+      - text: Skilled or instructed persons
+        correct: true
+      - Skilled persons and ordinary persons
+      - Instructed persons and ordinary persons
+      - Ordinary persons if supervised
+    hint: Look at the requirements for batteries in Section 551.
+    explanation: Stationary batteries are placed so that only **skilled or instructed persons** can reach them, usually in a secure location or a secure enclosure that is adequately ventilated.
+    reference: BS 7671 Reg 551.8.1
+    find:
+      keys: [stationary battery, access]
+      why: Section 551 covers generating sets and ends with requirements for installations that have stationary batteries.
+      not_here: "560"
+      not_here_why: Section 560 is about supplies for safety services, not batteries in general.
+      index: Stationary batteries, access to
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-310ba998
+    question: A battery's connections are not given basic protection by insulation or enclosures. Above what potential difference between two bare parts must they be placed so that both cannot be touched at once by accident?
+    answers:
+      - text: 120 V
+        correct: true
+      - 50 V
+      - 230 V
+      - 25 V
+    hint: Look at the requirements for batteries in Section 551.
+    explanation: The figure in this regulation is **120 V**. The other values are familiar thresholds from elsewhere but are not the one set for battery connections.
+    reference: BS 7671 Reg 551.8.2
+    find:
+      keys: [battery, basic protection]
+      why: Section 551 covers generating sets and ends with requirements for installations that have stationary batteries.
+      not_here: "416"
+      not_here_why: Section 416 describes basic protection in general, not the voltage limit for bare battery parts.
+      index: Stationary batteries, installations incorporating
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1235c871
+    question: A circuit carries the starting and load currents of a motor. What is the lowest current that its cable and other equipment must be suitable for?
+    answers:
+      - text: The motor's full-load current rating
+        correct: true
+      - The motor's starting current
+      - The motor's no-load current
+      - The motor's locked-rotor current
+    hint: Look at Section 552 on rotating machines.
+    explanation: The minimum is the motor's **full-load current rating**. For a motor on intermittent duty with frequent starts and stops, the build-up of heat from starting or braking currents must also be allowed for.
+    reference: BS 7671 Reg 552.1.1
+    find:
+      keys: [motor, starting and load currents]
+      why: Section 552 covers rotating machines, including what the circuit feeding a motor has to withstand.
+      not_here: "433"
+      not_here_why: Section 433 covers overload protection of conductors in general, not the rating a motor circuit needs.
+      index: Motors, starting currents
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ae4b74c7
+    question: Above what rating must an electric motor have control equipment that includes overload protection?
+    answers:
+      - text: 0.37 kW
+        correct: true
+      - 0.18 kW
+      - 0.75 kW
+      - 1.5 kW
+    hint: Look at Section 552 on rotating machines.
+    explanation: A motor rated above **0.37 kW** needs control equipment with overload protection. The exception is a motor built into an appliance which, taken as a whole, meets a suitable British or Harmonised Standard.
+    reference: BS 7671 Reg 552.1.2
+    find:
+      keys: [electric motor, overload protection]
+      why: Section 552 covers rotating machines, including the control equipment that motors need.
+      not_here: "433"
+      not_here_why: Section 433 protects conductors against overload, not the motor itself.
+      index: Motors, overload protection
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-06f11cbd
+    question: In which case does a motor not need means to prevent automatic restarting after a supply failure?
+    answers:
+      - text: Where not starting again after a short break would bring more danger
+        correct: true
+      - Where the motor has a rating of 0.37 kW or less, as small motors do
+      - Where the motor is intended for intermittent duty and frequent starting
+      - Where the motor is built into an appliance that meets a product standard
+    hint: Look at Section 552 on rotating machines.
+    explanation: Restart prevention is not required where the motor staying stopped after a short interruption would itself be the greater danger. The other options borrow conditions from other motor requirements and are not exceptions to this one.
+    reference: BS 7671 Reg 552.1.3
+    find:
+      keys: [motor, automatic restarting, supply failure]
+      why: Section 552 covers rotating machines, including what a motor may do when its supply comes back.
+      not_here: "445"
+      not_here_why: Section 445 deals with voltage dips and loss for installations generally, not the exception for a motor.
+      index: Motors, automatic restarting, prevention of
+    difficulty: 3
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-665742c9
+    question: Which of these is a requirement for every plug and socket-outlet in an installation?
+    answers:
+      - text: A pin must not reach a live contact in another type of socket-outlet
+        correct: true
+      - Each contact of a socket-outlet must be covered by its own shutter
+      - A plug must contain a fuse that is rated to protect its flexible cable
+      - A plug must work properly whichever way round it has been put in
+    hint: Look at the start of the accessories requirements in Section 553.
+    explanation: A plug must not be able to make contact with a live contact of any socket-outlet in the same installation that is not the type it is designed for. Except in SELV circuits, no plug pin may touch a live contact while another pin is fully exposed.
+    reference: BS 7671 Reg 553.1.1
+    find:
+      keys: [plug, socket-outlet]
+      why: Section 553 covers accessories, starting with what all plugs and socket-outlets must do.
+      not_here: "411"
+      not_here_why: Section 411 says which socket-outlets need extra protection, not how plugs and sockets must be made.
+      index: Plugs and socket-outlets
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-48727344
+    question: Which type of circuit need not use non-reversible plugs and socket-outlets?
+    answers:
+      - text: SELV
+        correct: true
+      - PELV
+      - Class II
+      - Functional extra-low voltage
+    hint: Look at the accessories requirements in Section 553.
+    explanation: SELV circuits are excepted, as are the special circuits described in the regulation that follows. Class II comes from the exception for cable couplers, so it is not the one here.
+    reference: BS 7671 Reg 553.1.2
+    find:
+      keys: [non-reversible, plugs and socket-outlets]
+      why: Section 553 covers accessories, including the general form that plugs and socket-outlets must take.
+      not_here: "414"
+      not_here_why: Section 414 sets the SELV and PELV measure, not the general rule for the shape of plugs.
+      index: Socket-outlets, SELV systems
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-03aac50c
+    question: In a low voltage circuit, which of these is a listed rating for industrial type plugs and socket-outlets to BS EN 60309-2?
+    answers:
+      - text: 63 A
+        correct: true
+      - 13 A
+      - 30 A
+      - 100 A
+    hint: Look in Section 553, at the table of standards and ratings for plugs and sockets.
+    explanation: The industrial types are listed at 16, 32, **63** and 125 A. 13 A belongs to BS 1363, and 30 A is one of the BS 546 ratings.
+    reference: BS 7671 Reg 553.1.3
+    find:
+      keys: [low voltage circuit, industrial type, plugs and socket-outlets]
+      why: Section 553 covers accessories and tabulates the standards and ratings for plugs and socket-outlets.
+      not_here: "704"
+      not_here_why: Section 704 is about construction sites, not the general list of plug and socket-outlet ratings.
+      index: Industrial plugs and socket-outlets
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6ef2cec6
+    question: An electric clock is connected by a special clock plug and socket-outlet rather than one of the usual types. What is the highest fuse rating its plug may incorporate?
+    answers:
+      - text: 3 A
+        correct: true
+      - 2 A
+      - 5 A
+      - 13 A
+    hint: Look at the circumstances where other plugs and socket-outlets may be used.
+    explanation: For an electric clock the plug must have a fuse not exceeding **3 A**. 13 A is the familiar fuse in a BS 1363 plug, but it is not what this regulation allows.
+    reference: BS 7671 Reg 553.1.5
+    find:
+      keys: [electric clock, plug and socket-outlet, fuse]
+      why: Section 553 covers accessories, including the cases where other kinds of plug and socket-outlet are allowed.
+      not_here: "533"
+      not_here_why: Section 533 is about protective devices for circuits, not the fuse inside a special plug.
+      index: Clocks, plugs and socket-outlets for
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1040141c
+    question: Why must a wall socket-outlet be mounted at a suitable height above the floor or a working surface?
+    answers:
+      - text: To limit the risk of mechanical damage in use
+        correct: true
+      - To limit the voltage drop along the final circuit
+      - To limit the build-up of heat inside the accessory
+      - To limit interference from cables run near the floor
+    hint: Look at the requirements for the position of socket-outlets in Section 553.
+    explanation: The mounting height above the floor or a working surface is chosen to reduce the risk of damage when a plug is inserted, used or withdrawn.
+    reference: BS 7671 Reg 553.1.6
+    find:
+      keys: [wall socket-outlet, height]
+      why: Section 553 covers accessories, including where socket-outlets are positioned.
+      not_here: "513"
+      not_here_why: Section 513 is about access to equipment in general, not protecting a socket-outlet and plug from knocks.
+      index: Socket-outlets, height of
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8cad507e
+    question: When socket-outlets are placed so that mobile equipment can be fed from one nearby, what must be taken into account?
+    answers:
+      - text: The usual flex length on portable appliances
+        correct: true
+      - The rating of the circuit's protective device
+      - The number of socket-outlets on the circuit
+      - The cross-sectional area of the circuit cables
+    hint: Look at the requirements for the position of socket-outlets in Section 553.
+    explanation: The socket-outlet must be close by and easy to reach, bearing in mind the normal **flex length** of portable appliances and luminaires.
+    reference: BS 7671 Reg 553.1.7
+    find:
+      keys: [socket-outlets, mobile equipment]
+      why: Section 553 covers accessories, including providing socket-outlets where equipment will be used.
+      not_here: "411"
+      not_here_why: Section 411 deals with the protection of socket-outlet circuits, not where the outlets are put.
+      index: Mobile equipment, connection of
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2568d9cc
+    question: Which requirement applies to a cable coupler in a circuit that is neither SELV nor Class II?
+    answers:
+      - text: It must be non-reversible and able to take a protective conductor
+        correct: true
+      - It must have a shutter across the live contacts of its connector
+      - It must contain a fuse that is rated to protect the flexible cable
+      - It must have a latch that stops the two halves being pulled apart
+    hint: Look at the requirements for cable couplers in Section 553.
+    explanation: Outside SELV and Class II circuits a cable coupler must meet a suitable standard, be non-reversible and allow a protective conductor to be connected.
+    reference: BS 7671 Reg 553.2.1
+    find:
+      keys: [cable coupler, SELV, Class II]
+      why: Section 553 covers accessories, and it includes cable couplers as well as plugs and socket-outlets.
+      not_here: "526"
+      not_here_why: Section 526 is about joints and terminations, not the plug-in couplers used on cables.
+      index: Couplers, selection
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
