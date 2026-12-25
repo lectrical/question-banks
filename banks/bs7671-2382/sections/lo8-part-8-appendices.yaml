@@ -1944,8 +1944,8 @@ questions:
     find:
       keys: [British Standard, shaver socket-outlets]
       why: Appendix 1 lists the British Standards referred to in BS 7671, with what each one covers.
-      not_here: "553"
-      not_here_why: Section 553 deals with choosing and fitting accessories, while the titles of the standards are listed in the appendix.
+      not_here: "701"
+      not_here_why: Section 701 says where a shaver supply unit may go in a bathroom, not which standard covers this two-pin plug.
       index: British standards, reference in BS
     difficulty: 1
     tags: [other-appendix-tables]
@@ -1984,25 +1984,25 @@ questions:
     find:
       keys: [British Standard, distribution boards, ordinary persons]
       why: Appendix 1 lists the British Standards referred to in BS 7671, including the parts of each switchgear series.
-      not_here: "536"
-      not_here_why: Section 536 applies these assembly standards, but their titles are listed in the appendix.
+      not_here: "530"
+      not_here_why: Section 530 gives general rules for switchgear and enclosures, not which assembly standard suits boards for ordinary persons.
       index: British standards, reference in BS
     difficulty: 2
     tags: [other-appendix-tables]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-59d4995b
-    question: Which statutory regulations apply to non-domestic installations in places of work?
+    question: Which statutory regulations apply to non-domestic installations?
     answers:
       - text: Electricity at Work Regulations 1989
         correct: true
-      - Building Regulations 2010
+      - Cinematograph (Safety) Regulations 1955
       - Supply of Machinery (Safety) Regulations 2008
       - Electricity Safety, Quality and Continuity Regulations 2002
     hint: Look in Appendix 2, at the table of classes of installation.
     explanation: Work activity, places of work and non-domestic installations come under the **Electricity at Work Regulations**. The ESQCR apply to distributors' installations generally.
     reference: BS 7671 Appendix 2 (1. classes of installation and their laws)
     find:
-      keys: [non-domestic installations, places of work]
+      keys: [statutory regulations, non-domestic installations]
       why: Appendix 2 sets out which statutory regulations apply to each class of installation.
       not_here: "114"
       not_here_why: Section 114 explains how BS 7671 stands in law, not which statute covers each class of installation.
@@ -2017,9 +2017,9 @@ questions:
       - text: It need not start a supply to the installation
         correct: true
       - It must correct the installation at its own cost
-      - It must report the consumer to the licensing authority
+      - It may charge the consumer a higher tariff
     hint: Look in Appendix 2, at what follows from failure to comply.
-    explanation: The distributor is **not compelled to start** the supply, and in some circumstances need not continue it. Nothing requires immediate disconnection or repairs.
+    explanation: The distributor is **not compelled to start** the supply, and in some circumstances need not continue it. Appendix 2 does not say it must disconnect at once or put the fault right.
     reference: BS 7671 Appendix 2 (2. failure to comply)
     find:
       keys: [consumer's installation, distributor]
@@ -2722,8 +2722,8 @@ questions:
     find:
       keys: [symbol, tabulated current]
       why: Appendix 4 lists the current symbols used to relate cables to protective devices.
-      not_here: "2"
-      not_here_why: Part 2 defines terms, but this set of symbols is listed where the cable tables are explained.
+      not_here: "433"
+      not_here_why: Section 433 uses current symbols for overload protection, but does not explain the values taken from the cable tables.
       index: Current-carrying capacity, cables and conductors
     difficulty: 1
     tags: [cable-ratings]
