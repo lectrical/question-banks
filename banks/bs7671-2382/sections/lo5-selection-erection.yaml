@@ -5064,10 +5064,10 @@ questions:
   - id: q-b919f55e
     question: What is the preferred means of isolation?
     answers:
-      - text: A multipole switching device disconnecting all applicable poles
+      - text: A multipole device disconnecting all applicable poles
         correct: true
-      - A single-pole device in the line conductor
-      - A removable link in the neutral conductor
+      - A single-pole device fitted in the line conductor
+      - A removable link fitted in the neutral conductor
       - A control switch on the load side
     hint: Look in Section 537, at devices for isolation.
     explanation: A **multipole switching device** that disconnects all the applicable poles of the supply is preferred. Single-pole devices placed next to each other are not excluded.
@@ -5126,7 +5126,7 @@ questions:
     answers:
       - text: The most onerous duty it is intended to perform
         correct: true
-      - The prospective fault current at its position
+      - Interrupting the prospective fault current at its position
       - The normal duty of the circuit
       - The current-carrying capacity of the cable
     hint: Look in Section 537, at functional switching and control.
@@ -5167,7 +5167,7 @@ questions:
       - The prospective fault current at its position
       - The rated current of the upstream protective device
       - The starting current of the largest motor
-      - text: The complete load current of the part of the installation it serves
+      - text: The full load current of the part it serves
         correct: true
     hint: Look in Section 537, at switching off for mechanical maintenance.
     explanation: Such a switch goes in the main supply circuit and must cut off the **full load current** of the part it serves, not the fault current.
@@ -5224,11 +5224,11 @@ questions:
   - id: q-e296c684
     question: Emergency switching off is meant to remove the supply where there is a risk of what?
     answers:
-      - Overload of a final circuit
-      - Loss of continuity of supply
+      - Overload of a final circuit in the installation
+      - Loss of continuity of supply to equipment
       - text: Electric shock or another electrical danger
         correct: true
-      - Excessive voltage drop
+      - Excessive voltage drop along a long circuit
     hint: Look in Section 537, at the note on emergency switching off.
     explanation: It is an emergency action that cuts off electrical energy, to the whole installation or a part, when there is a risk of **electric shock or another danger of electrical origin**. It is not a way of protecting a circuit against overload.
     reference: BS 7671 Reg 537.3.3
@@ -5264,11 +5264,11 @@ questions:
   - id: q-9d28885f
     question: Which of these must not be provided as a means for emergency switching off?
     answers:
-      - text: A plug and socket-outlet
+      - text: A plug together with its socket-outlet
         correct: true
-      - A single switching device that cuts off the supply directly
-      - Several devices operated together by one action
-      - A hand-operated switch in the main circuit
+      - One device cutting the supply directly
+      - Several devices worked by one action
+      - A hand-operated main circuit switch
     hint: Look in Section 537, at the means that may be used for emergency switching off.
     explanation: Emergency switching off can use one device that cuts off the supply directly, or several devices operated by a single action. A **plug and socket-outlet** must not be provided for this purpose.
     reference: BS 7671 Reg 537.3.3.3
@@ -5289,7 +5289,7 @@ questions:
       - A remotely operated contactor
       - A semiconductor switching device
       - A device opened by an energised coil
-    hint: Look in Section 537, at emergency switching off of the main circuit.
+    hint: Look in Section 537, at the devices for emergency switching off.
     explanation: Where practicable, a **hand-operated** device that directly interrupts the main circuit is chosen. Where remote switching is used, the device opens by de-energising its coil or an equivalent failure-to-safety method, so an energised coil is the wrong way round.
     reference: BS 7671 Reg 537.3.3.4
     find:
@@ -5346,7 +5346,7 @@ questions:
     answers:
       - When the device is operated remotely
       - When the device serves a single motor
-      - text: When one person controls both emergency switching and re-energising
+      - text: When one person controls both switching off and on
         correct: true
       - When the device is fitted in a plant room
     hint: Look in Section 537, at the operation of emergency switching devices.
@@ -5604,11 +5604,11 @@ questions:
   - id: q-e24b6f18
     question: Which kind of RCM is recommended in an IT system where high leakage capacitances may exist downstream?
     answers:
-      - Time-delayed
+      - Time-delayed and adjustable
       - text: Directionally discriminating
         correct: true
-      - Frequency-selective
-      - Surge-proof
+      - Frequency-discriminating
+      - Voltage-independent
     hint: Look in Section 538, at RCMs installed in IT systems.
     explanation: A **directionally discriminating** RCM avoids unwanted signals caused by leakage current through high capacitances downstream of the RCM.
     reference: BS 7671 Reg 538.4.2
@@ -5624,7 +5624,7 @@ questions:
   - id: q-2aaa900e
     question: What must be true of each part when an installation's earthing system is subdivided?
     answers:
-      - It need only comply if it supplies a special location
+      - It is exempt unless it supplies a special location
       - It must be connected to a separate earth electrode
       - It must have its own main protective bonding conductors
       - text: It must comply with Chapter 54 itself
@@ -5769,7 +5769,7 @@ questions:
       - Damage through overheating
       - Damage through vibration
     hint: Look in Section 542, at the conditions the earthing arrangements must satisfy.
-    explanation: Earthing arrangements must not cause damage to other metalwork through **electrolysis**, so precautions are needed where dissimilar metals or buried parts are involved.
+    explanation: Earthing arrangements must not cause damage to other metalwork through **electrolysis**, so precautions have to be taken against that risk.
     reference: BS 7671 Reg 542.1.3.2
     find:
       keys: [metallic parts, earthing arrangements]
@@ -5807,9 +5807,9 @@ questions:
       - text: Possible increase in resistance due to corrosion
         correct: true
       - Possible fall in resistance due to rain
-      - Possible damage by rodents
+      - Possible fall in resistance due to corrosion
     hint: Look in Section 542, at earth electrodes.
-    explanation: The electrode must withstand damage and allow for resistance rising as it **corrodes**. Nothing in the text asks the designer to allow for lightning or rodents.
+    explanation: The electrode must withstand damage and allow for resistance rising, not falling, as it **corrodes**. Nothing in the text asks the designer to allow for lightning.
     reference: BS 7671 Reg 542.2.1
     find:
       keys: [earth electrode]
@@ -5823,8 +5823,8 @@ questions:
   - id: q-cfd4b787
     question: Which of these is a recognised type of earth electrode?
     answers:
-      - Pre-stressed concrete reinforcement in the ground
-      - text: Welded metal reinforcement of concrete, not pre-stressed, in the ground
+      - Welded metal reinforcement of pre-stressed concrete in the ground
+      - text: Welded metal reinforcement of ordinary concrete in the ground
         correct: true
       - A gas pipe buried in the ground
       - A metal object immersed in water
@@ -5909,7 +5909,7 @@ questions:
       - A metallic pipe for gas
       - A water utility's own supply pipe
     hint: Look in Section 542, at metal pipes and earth electrodes.
-    explanation: Metallic pipes for gas or flammable liquids and the water utility's own supply pipe are barred outright. **Other metallic water pipework** may be used only if it cannot be removed unnoticed and its use has been considered.
+    explanation: Metallic pipes for gas or flammable liquids and the water utility's own supply pipe are barred outright. **Other metallic water pipework** may be used only if precautions are taken against its removal and its use has been considered.
     reference: BS 7671 Reg 542.2.6
     find:
       keys: [earth electrode]
@@ -5923,11 +5923,11 @@ questions:
   - id: q-c449e1bf
     question: Which of these must an earth electrode not consist of?
     answers:
-      - An earth plate
-      - An earth tape
+      - An earth plate set in the soil
+      - A length of buried earth tape
       - text: A metal object immersed in water
         correct: true
-      - An earth rod
+      - An earth rod driven into the soil
     hint: Look in Section 542, at earth electrodes.
     explanation: A **metal object immersed in water** is ruled out as an electrode. Plates, tapes and rods are all recognised types.
     reference: BS 7671 Reg 542.2.7
@@ -5986,10 +5986,10 @@ questions:
       - text: It is protected against corrosion
         correct: true
       - It is left uninsulated and open to view
-      - It is made only by welding
+      - It is made by welding rather than clamping
       - It is concealed in the ground
     hint: Look in Section 542, at earthing conductors.
-    explanation: The connection must be sound, electrically and mechanically satisfactory, labelled, and **protected against corrosion**. Welding is one acceptable method of joining, not the only one.
+    explanation: The connection must be sound, electrically and mechanically satisfactory, labelled, and **protected against corrosion**. Nothing requires it to be welded, left visible or buried.
     reference: BS 7671 Reg 542.3.2
     find:
       keys: [joint, earthing conductor, earth electrode]
@@ -6089,7 +6089,7 @@ questions:
       - text: 5 s
         correct: true
     hint: Look at the note beside the formula in Section 543.
-    explanation: The note under the formula says it is an adiabatic equation, applicable for disconnection times not exceeding **5 s**. Beyond that time the heat is no longer assumed to stay in the conductor.
+    explanation: The note under the formula says it is an adiabatic equation, applicable for disconnection times not exceeding **5 s**.
     reference: BS 7671 Reg 543.1.3
     find:
       keys: [adiabatic equation, protective conductor]
