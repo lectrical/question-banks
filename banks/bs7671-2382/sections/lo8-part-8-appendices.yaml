@@ -739,7 +739,7 @@ questions:
         correct: true
       - Line current, factor 1.0
     hint: Look in Appendix 4 at the rating factors for triple harmonic currents.
-    explanation: Above 33 % and up to 45 %, the size is chosen on the neutral current with a factor of 0.86. A factor of 0.86 on the line current is for more than 15 % up to 33 %.
+    explanation: Above 33 % and up to 45 %, the size is chosen on the **neutral current with a factor of 0.86**. A factor of 0.86 on the line current is for more than 15 % up to 33 %.
     reference: BS 7671 Table 4A
     find:
       keys: [four-core cable, third harmonic]
@@ -758,7 +758,7 @@ questions:
       - Reference Method E
       - Reference Method A
     hint: Look in Appendix 4 at the schedule of installation methods.
-    explanation: An unperforated tray (Installation Method 30) is rated by Reference Method C, used with the grouping factor for a single layer. Method E or F is for a perforated tray.
+    explanation: An unperforated tray (Installation Method 30) is rated by **Reference Method C**, used with the grouping factor for a single layer. Method E or F is for a perforated tray.
     reference: BS 7671 Table 4A2
     find:
       keys: [multicore cable, unperforated cable tray]
@@ -777,13 +777,13 @@ questions:
         correct: true
       - IPXXA or IP1X
     hint: Look in Appendix 4 at the installation methods permitted for each type of cable.
-    explanation: Non-sheathed cables are accepted in trunking giving at least IPXXD or IP4X, with a cover removable only by a tool or a deliberate action.
+    explanation: Non-sheathed cables are accepted in trunking giving at least **IPXXD or IP4X**, with a cover removable only by a tool or a deliberate action.
     reference: BS 7671 Table 4A1
     find:
       keys: [Non-sheathed, trunking]
       why: Appendix 4 has a schedule showing which installation methods each type of conductor and cable may use, with notes on the conditions.
-      not_here: "521"
-      not_here_why: Section 521 covers types of wiring system, but the condition for this trunking is a footnote to the schedule in Appendix 4.
+      not_here: "416"
+      not_here_why: Section 416 gives degrees of protection for barriers and enclosures around live parts, not the condition for running non-sheathed cables in trunking.
     difficulty: 2
     tags: [cable-ratings]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
@@ -796,7 +796,7 @@ questions:
       - 90 °C
       - 105 °C
     hint: Look in Appendix 4 at the schedule of cable specifications.
-    explanation: The schedule gives 70 °C for BS 7629-1 cable, with its current ratings in the 4D2 tables. Being fire-resistant does not make it a 90 °C cable.
+    explanation: The schedule gives **70 °C** for BS 7629-1 cable, with its current ratings in the 4D2 tables. Being fire-resistant does not make it a 90 °C cable.
     reference: BS 7671 Table 4A3
     find:
       keys: [BS 7629-1, operating temperature]
@@ -815,7 +815,7 @@ questions:
       - "0.91"
       - "0.85"
     hint: Look in Appendix 4 at the factors for ambient air temperature.
-    explanation: The 70 °C thermoplastic column gives 0.87 at 40 °C. 0.82 is for 60 °C insulation and 0.91 is for 90 °C thermosetting insulation.
+    explanation: The 70 °C thermoplastic column gives **0.87** at 40 °C. 0.82 is for 60 °C insulation and 0.91 is for 90 °C thermosetting insulation.
     reference: BS 7671 Table 4B1
     find:
       keys: [ambient air temperature, rating factor]
@@ -834,7 +834,7 @@ questions:
         correct: true
       - "0.93"
     hint: Look in Appendix 4 at the factors for ground temperature.
-    explanation: For ground at 35 °C, 90 °C thermosetting insulation has a factor of 0.89. 0.84 is for 70 °C thermoplastic, and 0.96 is the factor for air at 35 °C.
+    explanation: For ground at 35 °C, 90 °C thermosetting insulation has a factor of **0.89**. 0.84 is for 70 °C thermoplastic, and 0.96 is the factor for air at 35 °C.
     reference: BS 7671 Table 4B2
     find:
       keys: [buried, ground temperature]
@@ -853,7 +853,7 @@ questions:
       - "1.12"
       - "1.40"
     hint: Look in Appendix 4 at the factors for soil thermal resistivity.
-    explanation: Direct buried cables in soil of 1.5 K.m/W have a factor of 1.28. 1.1 is the figure for cables in buried ducts.
+    explanation: Direct buried cables in soil of 1.5 K.m/W have a factor of **1.28**. 1.1 is the figure for cables in buried ducts.
     reference: BS 7671 Table 4B3
     find:
       keys: [buried direct, thermal resistivity]
@@ -872,7 +872,7 @@ questions:
       - text: "0.95"
         correct: true
     hint: Look in Appendix 4 at the factors for depth of laying.
-    explanation: At 1.25 m a direct buried cable has a factor of 0.95. 0.96 is for a cable in a buried duct at that depth.
+    explanation: At 1.25 m a direct buried cable has a factor of **0.95**. 0.96 is for a cable in a buried duct at that depth.
     reference: BS 7671 Table 4B4
     find:
       keys: [depth of laying, buried direct]
@@ -891,7 +891,7 @@ questions:
         correct: true
       - "0.45"
     hint: Look in Appendix 4 at the factors for cables with many loaded cores.
-    explanation: The factor for 12 loaded cores is 0.53. 0.56 is for 10 cores and 0.51 for 14.
+    explanation: The factor for 12 loaded cores is **0.53**. 0.56 is for 10 cores and 0.51 for 14.
     reference: BS 7671 Table 4B5
     find:
       keys: [multicore cable, loaded cores]
@@ -910,7 +910,7 @@ questions:
       - "0.70"
       - "0.77"
     hint: Look in Appendix 4 at the rating factors for grouping.
-    explanation: Four circuits bunched or enclosed have a factor of 0.65. 0.75 is for a single layer on a wall or floor, and 0.77 for a single layer on perforated tray.
+    explanation: Four circuits bunched or enclosed have a factor of **0.65**. 0.75 is for a single layer on a wall or floor, and 0.77 for a single layer on perforated tray.
     reference: BS 7671 Table 4C1
     find:
       keys: [bunched, group rating factor]
@@ -929,7 +929,7 @@ questions:
         correct: true
       - "0.70"
     hint: Look in Appendix 4 at grouping factors for cables laid directly in the ground.
-    explanation: Three circuits with 0.25 m clearance have a factor of 0.80. 0.75 is for 0.125 m clearance and 0.85 for 0.5 m.
+    explanation: Three circuits with 0.25 m clearance have a factor of **0.80**. 0.75 is for 0.125 m clearance and 0.85 for 0.5 m.
     reference: BS 7671 Table 4C2
     find:
       keys: [buried direct, grouping factor]
@@ -948,7 +948,7 @@ questions:
       - "0.90"
       - "0.75"
     hint: Look in Appendix 4 at grouping factors for cables in buried ducts.
-    explanation: Four ducts with 0.5 m clearance have a factor of 0.85. 0.80 is for 0.25 m clearance and 0.90 for 1.0 m.
+    explanation: Four ducts with 0.5 m clearance have a factor of **0.85**. 0.80 is for 0.25 m clearance and 0.90 for 1.0 m.
     reference: BS 7671 Table 4C3
     find:
       keys: [ducts, grouping factor]
@@ -967,7 +967,7 @@ questions:
       - "0.79"
       - "0.96"
     hint: Look in Appendix 4 at grouping factors for multicore cables in free air.
-    explanation: With two trays and three touching cables on each, the factor is 0.80. 0.79 is for three trays, and 0.96 is for spaced cables.
+    explanation: With two trays and three touching cables on each, the factor is **0.80**. 0.79 is for three trays, and 0.96 is for spaced cables.
     reference: BS 7671 Table 4C4
     find:
       keys: [perforated trays, multicore cables, group rating factor]
@@ -986,7 +986,7 @@ questions:
         correct: true
       - "0.97"
     hint: Look in Appendix 4 at grouping factors for single-core cables in free air.
-    explanation: For cable ladders with touching cables in horizontal formation, two ladders of two circuits give 0.93. 0.87 is for perforated tray and 0.95 for trefoil formation.
+    explanation: For cable ladders with touching cables in horizontal formation, two ladders of two circuits give **0.93**. 0.87 is for perforated tray and 0.95 for trefoil formation.
     reference: BS 7671 Table 4C5
     find:
       keys: [cable ladders, single-core cables, horizontal formation]
@@ -1005,7 +1005,7 @@ questions:
       - text: "0.75"
         correct: true
     hint: Look in Appendix 4 at the factors for concrete troughs, including the notes below them.
-    explanation: "Five cables are not a listed number, so the factor for the next higher number, six, is used: 0.75. 0.81 is the figure for four cables."
+    explanation: "Five cables are not a listed number, so the factor for the next higher number, six, is used: **0.75**. 0.81 is the figure for four cables."
     reference: BS 7671 Table 4C6
     find:
       keys: [single-core, concrete trough]
@@ -1024,7 +1024,7 @@ questions:
       - 42 A
       - 59 A
     hint: Look in Appendix 4 at the tables for single-core 70 °C cables.
-    explanation: Under Reference Method B, three-phase, 10 mm² is rated at 50 A. 57 A is the single-phase figure and 42 A is for Reference Method A.
+    explanation: Under Reference Method B, three-phase, 10 mm² is rated at **50 A**. 57 A is the single-phase figure and 42 A is for Reference Method A.
     reference: BS 7671 Table 4D1A
     find:
       keys: [Single-core, current-carrying capacity]
@@ -1043,7 +1043,7 @@ questions:
         correct: true
       - "0.85"
     hint: Look in Appendix 4 at the voltage drop table for single-core 70 °C cables.
-    explanation: For touching trefoil the z value is 0.82. 0.80 is the r value alone, 0.84 is for flat touching cables and 0.85 for cables in conduit or trunking.
+    explanation: For touching trefoil the z value is **0.82**. 0.80 is the r value alone, 0.84 is for flat touching cables and 0.85 for cables in conduit or trunking.
     reference: BS 7671 Table 4D1B
     find:
       keys: [voltage drop, single-core, trefoil]
@@ -1062,7 +1062,7 @@ questions:
       - 38 A
       - 51 A
     hint: Look in Appendix 4 at the tables for multicore 70 °C thermoplastic cables.
-    explanation: Clipped direct (Reference Method C), a 6 mm² two-core cable is rated at 46 A. 38 A is for Reference Method B and 51 A for Reference Method E.
+    explanation: Clipped direct (Reference Method C), a 6 mm² two-core cable is rated at **46 A**. 38 A is for Reference Method B and 51 A for Reference Method E.
     reference: BS 7671 Table 4D2A
     find:
       keys: [two-core, current-carrying capacity, clipped direct]
@@ -1081,7 +1081,7 @@ questions:
         correct: true
       - 6.4 mV
     hint: Look in Appendix 4 at the voltage drop table for multicore 70 °C cables.
-    explanation: A 10 mm² four-core cable on three-phase has 3.8 mV/A/m. 4.4 mV is the single-phase two-core figure.
+    explanation: A 10 mm² four-core cable on three-phase has **3.8 mV/A/m**. 4.4 mV is the single-phase two-core figure.
     reference: BS 7671 Table 4D2B
     find:
       keys: [voltage drop, four-core]
