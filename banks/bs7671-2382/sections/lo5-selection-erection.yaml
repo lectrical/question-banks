@@ -5,11 +5,11 @@ questions:
     answers:
       - The manufacturer must confirm the equipment is safer than the British Standard
       - It must not be used at all
-      - The installer only needs to check it has a CE mark
+      - The installer needs to check that it carries a CE mark
       - text: The designer must confirm any differences do not give a lower degree of safety
         correct: true
     hint: The person responsible for the design takes this on.
-    explanation: The designer, or whoever specifies the installation, must check that any differences from the British or Harmonized Standard do **not make it less safe**.
+    explanation: The designer, or whoever specifies the installation, must check that any differences from the British or Harmonised Standard do **not make it less safe**.
     reference: BS 7671 Reg 511.1
     find:
       keys: [Equipment, foreign national standard]
@@ -63,11 +63,11 @@ questions:
   - id: q-4783a6f3
     question: In which case may identification by colour or marking be left off?
     answers:
-      - Cores of a flexible cord
+      - Cores of a flexible cord feeding a portable appliance
       - text: A metal cable sheath used as a protective conductor
         correct: true
-      - The neutral of a lighting circuit
-      - Line conductors in trunking
+      - The neutral conductor of a single-phase lighting circuit
+      - Line conductors of a circuit run together in trunking
     hint: Its job is obvious from what it is.
     explanation: Identification is not needed for things like **metal sheaths or armour used as protective conductors**, concentric conductors and bare conductors where identification isn't practicable.
     reference: BS 7671 Section 514
@@ -83,11 +83,11 @@ questions:
   - id: q-aef41836
     question: Trunking holds non-sheathed 230 V cables. What is the lowest degree of protection it must give?
     answers:
-      - IP2X
-      - IP3X
-      - text: IP4X (or IPXXD)
+      - IP2X or IPXXB
+      - IP3X or IPXXC
+      - text: IP4X or IPXXD
         correct: true
-      - IPX4
+      - IPX4 or IPX5
     hint: Non-sheathed cables need protection against a wire getting in.
     explanation: "The trunking must give at least **IP4X or IPXXD**, and nobody should be able to take its cover off by accident: it needs a tool or a deliberate action."
     reference: BS 7671 Reg 521.10.1
@@ -154,8 +154,8 @@ questions:
     find:
       keys: [AFDD, fitted]
       why: Section 532 covers choosing and installing devices that guard against fire, arc fault detection devices among them.
-      not_here: "421"
-      not_here_why: Section 421 is about when fire precautions such as AFDDs are called for, rather than how the devices are installed.
+      not_here: "533"
+      not_here_why: Section 533 is about devices that protect against overcurrent, not those that detect arc faults.
       index: Arc fault detection devices (AFDD)
     difficulty: 1
     tags: [fire-protection]
@@ -163,11 +163,11 @@ questions:
   - id: q-45734a8e
     question: When may a Type AC RCD be used?
     answers:
-      - For circuits supplying EV charging points
-      - For circuits supplying inverters
+      - For circuits supplying electric vehicle charging points outdoors
+      - For circuits supplying inverters that feed power into the installation
       - text: For circuits supplying fixed equipment known to have no d.c. components
         correct: true
-      - For circuits supplying variable speed drives
+      - For circuits supplying variable speed drives for fixed motors
     hint: Type AC only responds to sinusoidal a.c.
     explanation: Type AC RCDs may only be used for **fixed equipment known not to contain d.c. components**.
     reference: BS 7671 Reg 531.3.3
@@ -220,7 +220,7 @@ questions:
     tags: [earthing-arrangements]
     labels: [claude-draft, bonding, pme, paper-q38, "source: A2:2022+A3:2024"]
   - id: q-7afd657f
-    question: A supply is chosen for a d.c. auxiliary control circuit. What is the highest voltage it should preferably use?
+    question: A d.c. control circuit is supplied from a power system. What is the highest nominal voltage it should preferably use?
     answers:
       - 110 V
       - text: 220 V
@@ -228,10 +228,10 @@ questions:
       - 400 V
       - 1000 V
     hint: The a.c. figure is 230 V.
-    explanation: For d.c. auxiliary circuits, the nominal voltage should preferably **not exceed 220 V**.
+    explanation: For d.c. control circuits supplied from a power system, the nominal voltage should preferably **not exceed 220 V**.
     reference: BS 7671 Section 557
     find:
-      keys: [auxiliary control circuit]
+      keys: [control circuit]
       why: Section 557 is the one devoted to auxiliary circuits, including how they are supplied.
       not_here: "414"
       not_here_why: Section 414 is about SELV and PELV as protective measures, not the supply of control circuits in general.
@@ -301,13 +301,13 @@ questions:
   - id: q-98d25d0a
     question: Which standards must equipment comply with, appropriate to its intended use?
     answers:
-      - text: The applicable British or Harmonized Standard
+      - text: The applicable British or Harmonised Standard
         correct: true
-      - Any national standard of the country of manufacture
+      - A national standard of the country of manufacture
       - The manufacturer's own specification
-      - Any IEC Standard, whatever its edition
+      - A superseded edition of an IEC Standard
     hint: Look at Section 511, compliance with standards.
-    explanation: Equipment should meet the relevant **British or Harmonized Standard**, in its current edition with amendments agreed between the parties to the contract. A foreign standard based on an IEC Standard is only an alternative once the designer has verified it gives no lesser safety.
+    explanation: Equipment should meet the relevant **British or Harmonised Standard**, in its current edition, with the amendments that apply at a date the parties to the contract agree. A foreign standard based on an IEC Standard is only an alternative once the designer has verified it gives no lesser safety.
     reference: BS 7671 Reg 511.1
     find:
       keys: [standards, equipment]
@@ -327,7 +327,7 @@ questions:
       - The distribution network operator
       - The person carrying out the first verification
     hint: Look at Section 511, after the rule on equipment standards.
-    explanation: The **specifier of the installation design** must confirm the equipment offers at least the same degree of safety, and the use is recorded on the appropriate Part 6 certification. The manufacturer cannot do this for equipment used outside its standard.
+    explanation: The **specifier of the installation design** must confirm the equipment offers at least the same degree of safety, and the use is recorded on the appropriate Part 6 certification.
     reference: BS 7671 Reg 511.2
     find:
       keys: [outside the scope, standard]
@@ -418,7 +418,7 @@ questions:
     tags: [common-rules-identification]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a0b6d59c
-    question: At what conductor temperature must equipment be suitable for connection, unless the manufacturer confirms otherwise?
+    question: Unless the manufacturer confirms it is suitable, an accessory must not be connected to conductors intended to run, at the accessory, above what temperature?
     answers:
       - 60 °C
       - 85 °C
@@ -429,10 +429,10 @@ questions:
     explanation: Switchgear, protective devices and accessories are not to be connected to conductors operating above **70 °C** at the equipment, unless the manufacturer confirms they are suitable. The limit is met when the conductor size is chosen from the 70 °C current rating.
     reference: BS 7671 Reg 512.1.5
     find:
-      keys: [conductor temperature, connection]
+      keys: [accessory, temperature]
       why: Section 512 sets operating conditions for equipment, including its compatibility with what is connected to it.
-      not_here: "523"
-      not_here_why: Section 523 is about how much current cables carry, not what the equipment they join can accept.
+      not_here: "133"
+      not_here_why: Section 133 gives the basic principles for choosing equipment, without a temperature limit for what it connects to.
       index: Equipment, compatibility of
     difficulty: 2
     tags: [common-rules-identification]
@@ -479,11 +479,11 @@ questions:
   - id: q-f196d82a
     question: Equipment lacks the right characteristics for its location's external influences. On what condition may it still be used?
     answers:
-      - The manufacturer is told in writing
+      - The manufacturer is told in writing where it will be installed
       - text: Appropriate additional protection is provided when erecting it
         correct: true
-      - It is inspected every year
-      - It is limited to a lower rated current
+      - It is inspected and tested every year while it remains in use
+      - It is run at a reduced share of its rated current
     hint: Look at Regulation 512.2.2, external influences, in Section 512.
     explanation: It may still be used if **appropriate additional protection** is provided during erection, and that protection must not harm the equipment's operation.
     reference: BS 7671 Reg 512.2.2
@@ -499,10 +499,10 @@ questions:
   - id: q-32051acd
     question: When different external influences occur at the same time, how may they act?
     answers:
-      - With independent effects only
-      - With mutual effects only
-      - With cancelling effects
-      - text: With independent or mutual effects
+      - They cancel one another out
+      - They act one at a time, in turn
+      - The most severe one replaces the rest
+      - text: They may have independent or mutual effects
         correct: true
     hint: Look at Regulation 512.2.3, external influences, in Section 512.
     explanation: Simultaneous influences may have **independent or mutual effects**, so the degree of protection must be provided to suit both possibilities.
@@ -541,9 +541,9 @@ questions:
     answers:
       - text: Operation, inspection and maintenance
         correct: true
-      - Operation and replacement only
-      - Inspection and testing only
-      - Maintenance and upgrading
+      - Replacement, upgrading and removal
+      - Labelling, testing and recording
+      - Design, delivery and storage
     hint: Look at Section 513, accessibility.
     explanation: Equipment must be arranged to ease **operation, inspection and maintenance**, with access to every connection, even when mounted in an enclosure or compartment. A cable joint may be inaccessible only where Section 526 permits.
     reference: BS 7671 Reg 513.1
@@ -559,9 +559,9 @@ questions:
   - id: q-61219580
     question: Where the operator cannot see the operation of switchgear and danger might result, what must be provided?
     answers:
-      - A warning notice on the enclosure
-      - A second operator
-      - A lockable cover
+      - A warning notice fixed on the front of the enclosure
+      - A second operator stationed beside the equipment
+      - A lockable cover fitted over the operating handle
       - text: An indicator fixed where the operator can see it
         correct: true
     hint: Look at Regulation 514.1.1, identification of switchgear and controlgear.
@@ -579,11 +579,11 @@ questions:
   - id: q-9807d6a5
     question: So far as is reasonably practicable, wiring must be arranged or marked so that it can be identified for which purposes?
     answers:
-      - Inspection and testing only
-      - Repair and alteration only
+      - Design, pricing or ordering of materials
+      - Operation, switching or load metering
       - text: Inspection, testing, repair or alteration work
         correct: true
-      - Initial verification only
+      - Cleaning, painting or redecoration work
     hint: Look at Regulation 514.1.2, identification, in Section 514.
     explanation: Wiring must be identifiable for **inspection, testing, repair or alteration work**, so far as is reasonably practicable.
     reference: BS 7671 Reg 514.1.2
@@ -638,9 +638,9 @@ questions:
   - id: q-8ce9dba7
     question: Where must every core of a cable be identifiable?
     answers:
-      - At every metre of its length
-      - At the origin only
-      - At accessories only
+      - At one metre intervals along its length
+      - At the origin of the installation
+      - Where it passes through a wall
       - text: At its terminations
         correct: true
     hint: Look at Regulation 514.3.2, core identification, in Section 514.
@@ -907,8 +907,8 @@ questions:
     find:
       keys: [warning notice, isolation]
       why: The question is about a notice, and Section 514 is where the warning notices are, including the one about isolating.
-      not_here: "537"
-      not_here_why: Section 537 is about the devices used to isolate and switch, not the notices that go with them.
+      not_here: "462"
+      not_here_why: Section 462 is about where means of isolation have to be provided, not the notices that warn about them.
       index: Notices, warning notice types and details, isolation of equipment
     difficulty: 2
     tags: [common-rules-identification]
@@ -1054,7 +1054,7 @@ questions:
     tags: [common-rules-identification]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f3d55d1a
-    question: Which of these is an item the designer must consider against the fundamental principles for a wiring system?
+    question: Which of these is an item of a wiring system for which the fundamental principles must be considered?
     answers:
       - The rating of the main switch
       - The location of the earth electrode
@@ -1075,13 +1075,13 @@ questions:
   - id: q-6a7364e2
     question: A cable installation method is not shown in Table 4A2. What is the position?
     answers:
-      - It is permitted only with the approval of the distributor
-      - It is permitted only after a type test of the cable
+      - It is permitted once the distributor has given its approval
+      - It is permitted once the cable has passed a type test
       - It is not permitted
       - text: It is permitted if it meets the requirements of the chapter
         correct: true
     hint: Look at Regulation 521.2, installation methods and situations.
-    explanation: Table 4A2 is a guide to installation methods for particular situations, but other methods are **permitted** if they fulfil the requirements of Chapter 52.
+    explanation: The installation method for a particular situation follows Table 4A2, but methods not included there are **permitted** if they fulfil the requirements of Chapter 52.
     reference: BS 7671 Reg 521.2
     find:
       keys: [cable installation method]
