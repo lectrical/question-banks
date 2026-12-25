@@ -5917,7 +5917,7 @@ questions:
         correct: true
       - It may be used under skilled supervision
       - It may be used with 30 mA RCD protection
-      - It may be used for a single socket-outlet
+      - It is not recommended, but is permitted
     hint: Look in the Part 7 section for caravans and motor caravans, at protection against electric shock.
     explanation: Earth-free local equipotential bonding **must not be used** in a caravan, and neither may a non-conducting location.
     reference: BS 7671 Reg 721.410.3.6
@@ -5995,7 +5995,7 @@ questions:
     answers:
       - text: Directly, with no junctions between them
         correct: true
-      - Through an accessible junction box
+      - Directly, except for one accessible junction
       - Through a fused connection unit
       - Through a plug-in cable connector
     hint: Look in the Part 7 section for caravans and motor caravans, at additional protection.
@@ -6015,7 +6015,7 @@ questions:
     answers:
       - text: Each by its own connecting device
         correct: true
-      - Both by one device with two RCDs
+      - Each by its own RCD from one shared device
       - Both by one inlet with two main switches
       - Both by one inlet with two consumer units
     hint: Look in the Part 7 section for caravans and motor caravans, at the common rules for equipment.
@@ -6173,7 +6173,7 @@ questions:
   - id: q-1a89fa7e
     question: A caravan installation has just one final circuit. What may serve as its main isolating switch?
     answers:
-      - text: A suitable overcurrent protective device
+      - text: The circuit’s overcurrent protective device
         correct: true
       - The test button of the supply RCD
       - The plug at the pitch socket-outlet
