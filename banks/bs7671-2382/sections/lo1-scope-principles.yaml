@@ -459,11 +459,11 @@ questions:
   - id: q-1aa8386e
     question: Which of these must be considered when working out a conductor's cross-sectional area?
     answers:
-      - The IP rating of the enclosure
+      - IP rating
       - text: Thermal insulation
         correct: true
-      - The type of luminaire supplied
-      - The size of the consumer unit
+      - Luminaire type
+      - Consumer unit size
     hint: Look at Section 132, Design, in the regulation on conductor sizes.
     explanation: Conductor size depends on several factors, including **thermal insulation** around the cable, as well as harmonics, method of installation and voltage drop. The other options do not decide the size of a conductor.
     reference: BS 7671 Reg 132.6
@@ -578,11 +578,11 @@ questions:
   - id: q-208e99ad
     question: Electrical equipment must be arranged to give sufficient space for which of these?
     answers:
-      - Extension of the building
-      - Storage of spare cable
+      - A future extension of the building
+      - Storage of spare cable and fittings
       - text: Later replacement of individual items
         correct: true
-      - A second supply
+      - Connection of a second supply in future
     hint: Look at Section 132, Design, in the regulation on accessibility.
     explanation: Equipment needs space for the initial installation and for **later replacement of individual items**, plus access for operation, inspection, testing and repair. Future building work or spares are not mentioned.
     reference: BS 7671 Reg 132.12

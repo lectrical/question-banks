@@ -108,8 +108,8 @@ questions:
       - The letters MF inside a square
       - The letters NM inside a circle
       - The CE mark
-    hint: MF stands for maintenance-free.
-    explanation: Joints not accessible for inspection must be in a **maintenance-free** accessory to BS 5733, marked with the **MF symbol (MF in a circle)**.
+    hint: Look in Section 526, at which connections may be left without access.
+    explanation: A junction box left without access has to be a **maintenance-free** accessory to BS 5733, marked with the **MF symbol (MF in a circle)**, unless its joints are of another exempt kind.
     reference: BS 7671 Reg 526.3
     find:
       keys: [junction box, reached]
@@ -2172,8 +2172,8 @@ questions:
     question: How are the current-carrying capacities in the Appendix 4 tables described?
     answers:
       - As exact limits with no tolerance
-      - As values for buried cables only
-      - As values for sheathed cables only
+      - As values to be confirmed by test on site
+      - As values set by each cable manufacturer
       - text: As guidance, with some tolerance
         correct: true
     hint: Look at the regulation and its note on using the Appendix 4 tables in Section 523.
@@ -2771,13 +2771,13 @@ questions:
   - id: q-1e71ced3
     question: Where are tinned ends on fine wire conductors not permitted?
     answers:
-      - At a connection in a distribution board
-      - At a connection inside a junction box
+      - At a connection that cannot be reached for inspection once the installation is complete
+      - At a connection where a fine wire conductor is joined to a solid or rigid conductor
       - text: At a connection where the soldered and unsoldered parts can move relative to each other
         correct: true
-      - At a connection made in a luminaire
+      - At a connection where the conductor normally carries more than half of its rated current
     hint: Look in Section 526, at the regulation on soldered ends of fine wire conductors.
-    explanation: Tinned ends are not allowed where, in service, the soldered part of the conductor **can move against the part that is not soldered**. Where a connection is made says nothing about this; the movement is what matters.
+    explanation: Tinned ends are not allowed where, in service, the soldered part of the conductor **can move against the part that is not soldered**. The other conditions are not part of this rule; the movement is what matters.
     reference: BS 7671 Reg 526.9.3
     find:
       keys: [tinned ends, fine wire conductors]
@@ -4424,7 +4424,7 @@ questions:
     tags: [surge-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-df716ad7
-    question: What is the least surge current immunity of an RCD on the load side of an SPD?
+    question: What is the least surge current immunity for an RCD that has an SPD on its load side?
     answers:
       - 1 kA 8/20
       - 5 kA 8/20
@@ -4432,7 +4432,7 @@ questions:
         correct: true
       - 10 kA 8/20
     hint: Look in Section 534, at the regulation on SPDs installed with RCDs.
-    explanation: The RCD on the load side of an SPD needs a surge rating of **3 kA 8/20** or more, or it may trip when the SPD conducts. A Type S RCD meets this.
+    explanation: Where the SPD is on the load side of the RCD, the RCD needs a surge immunity of **3 kA 8/20** or more. A Type S RCD meets this, though a surge above that level may still trip it.
     reference: BS 7671 Reg 534.4.7
     find:
       keys: [RCD, SPD]

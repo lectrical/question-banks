@@ -183,12 +183,12 @@ questions:
     question: Which a.c. final circuit must always have an AFDD to BS EN 62606?
     answers:
       - A socket-outlet circuit in a single-storey office
-      - text: A BS 1363 socket-outlet circuit in a house in multiple occupation (HMO)
+      - text: A socket-outlet circuit in a house in multiple occupation
         correct: true
-      - A lighting circuit in a detached house
-      - A cooker circuit in a flat
-    hint: Amendment 2 made AFDDs a "shall" for certain premises.
-    explanation: AFDDs **shall** be fitted to socket-outlet final circuits rated up to 32 A in **HMOs** (and some other premises such as higher-risk residential buildings).
+      - A lighting circuit in a detached family house
+      - A dedicated cooker circuit in a privately owned flat
+    hint: Look in Section 421, at the regulation on arc fault detection devices.
+    explanation: AFDDs **shall** be provided for single-phase a.c. final circuits supplying socket-outlets rated up to 32 A in **HMOs** (and some other premises such as higher-risk residential buildings).
     reference: BS 7671 Reg 421.1.7
     find:
       keys: [AFDD, final circuit]
@@ -501,13 +501,13 @@ questions:
   - id: q-abf064b8
     question: A circuit protective conductor is run to every point and accessory. Which of these is the exception?
     answers:
-      - A ceiling rose
-      - A switch with an insulating plate
+      - A ceiling rose with no exposed-conductive-parts, fixed to the ceiling
+      - A switch with an insulating plate, mounted in an insulating box
       - text: A lampholder with no exposed-conductive-parts, suspended from the point
         correct: true
-      - A fused connection unit
+      - A fused connection unit supplying equipment that has no earth terminal
     hint: Look at the protective earthing requirements at the start of the fault protection rules.
-    explanation: The only exception is a **lampholder with no exposed-conductive-parts that hangs from the point**. Ceiling roses, switches and connection units still need the circuit protective conductor terminated at them.
+    explanation: The only exception is a **lampholder with no exposed-conductive-parts** that hangs from the point. Ceiling roses, switches and connection units still need the circuit protective conductor terminated at them.
     reference: BS 7671 Reg 411.3.1.1
     find:
       keys: [circuit protective conductor, accessory]
@@ -1681,7 +1681,7 @@ questions:
         correct: true
       - PELV circuits
       - FELV circuits
-      - Separated circuits
+      - Reduced low voltage circuits
     hint: Look at Regulation 414.4.4 and compare it with 414.4.1.
     explanation: Exposed-conductive-parts of **SELV** circuits must not be connected to Earth, to protective conductors, or to the exposed-conductive-parts of another circuit. PELV circuits may be earthed.
     reference: BS 7671 Reg 414.4.4
@@ -4203,10 +4203,10 @@ questions:
   - id: q-bdffffdd
     question: In a TN system, which conductors must the multipole device switch when transferring to an alternative supply?
     answers:
-      - Line conductors only
-      - Neutral conductor only
-      - Line and protective conductors
-      - text: Line conductors and neutral conductor, if any
+      - The line conductors, leaving the neutral connected
+      - The neutral conductor, leaving the lines connected
+      - The line conductors and the protective conductor
+      - text: Every line conductor, plus the neutral where there is one
         correct: true
     hint: Look at Regulation 444.4.7, Transfer of supply.
     explanation: Transfer is by a multipole device that switches the **line conductors and the neutral, if any**. This prevents electromagnetic fields caused by stray currents in the supply system.
