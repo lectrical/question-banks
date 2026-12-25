@@ -1236,3 +1236,400 @@ questions:
     difficulty: 1
     tags: [construction-agricultural]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-607ec405
+    question: Which of these falls outside the special requirements for agricultural and horticultural premises?
+    answers:
+      - text: Electric fence installations
+        correct: true
+      - Outdoor lighting installations
+      - Livestock ventilation installations
+      - Cattle shed socket-outlet installations
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at its scope.
+    explanation: The scope note says **electric fence installations** are not covered and points to their own product standard. Fixed installations indoors and outdoors on such premises are covered.
+    reference: BS 7671 Reg 705.1
+    find:
+      keys: [agricultural and horticultural premises]
+      why: Section 705 covers agricultural and horticultural premises, and it opens by saying what it takes in and leaves out.
+      not_here: "11"
+      not_here_why: Part 1 gives the scope of the whole standard, not the limits of this special location.
+      index: Electric fence installations, the regulations not applicable to
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7733b9e0
+    question: Which of these protective measures must not be used in agricultural and horticultural premises?
+    answers:
+      - text: Placing out of reach
+        correct: true
+      - Barriers
+      - Enclosures
+      - Basic insulation
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at the general rules for shock protection.
+    explanation: Neither obstacles nor **placing out of reach** may be used there. Insulation, barriers and enclosures are not excluded.
+    reference: BS 7671 Reg 705.410.3.5
+    find:
+      keys: [protective measures, agricultural and horticultural premises]
+      why: Section 705 covers agricultural and horticultural premises and says which general shock protection measures are ruled out there.
+      not_here: "417"
+      not_here_why: Section 417 describes obstacles and placing out of reach, but not the farm premises where they are ruled out.
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9528503e
+    question: Which of these protective measures is not permitted in agricultural and horticultural premises?
+    answers:
+      - text: Earth-free local equipotential bonding
+        correct: true
+      - Automatic disconnection of supply
+      - Electrical separation
+      - Double or reinforced insulation
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at the measures it rules out.
+    explanation: Both a non-conducting location and **earth-free local equipotential bonding** are ruled out on these premises.
+    reference: BS 7671 Reg 705.410.3.6
+    find:
+      keys: [protective measures, agricultural and horticultural premises]
+      why: Section 705 covers agricultural and horticultural premises and lists the shock protection measures that may not be relied on there.
+      not_here: "418"
+      not_here_why: Section 418 explains the supervised measures themselves, not which special locations forbid them.
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-feea9fb5
+    question: On a farm, what is the highest RCD rating for a final circuit supplying a socket-outlet rated above 32 A?
+    answers:
+      - text: 100 mA
+        correct: true
+      - 30 mA
+      - 300 mA
+      - 500 mA
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at automatic disconnection of supply.
+    explanation: Socket-outlet final circuits rated above 32 A need an RCD of no more than **100 mA**. 300 mA is the limit for circuits without socket-outlets.
+    reference: BS 7671 Reg 705.411.1
+    find:
+      keys: [farm, RCD, socket-outlet]
+      why: Section 705 covers agricultural and horticultural premises and sets its own RCD ratings for each kind of circuit under any earthing system.
+      not_here: "411"
+      not_here_why: Section 411 gives the general disconnection rules, not the tighter RCD limits for farm circuits.
+      index: Agricultural premises, socket-outlet circuits to be protected by RCD
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9ebd42b8
+    question: Which system of earthing must not be used for the installation of agricultural or horticultural premises?
+    answers:
+      - text: TN-C
+        correct: true
+      - TN-S
+      - TN-C-S
+      - TT
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at what it says about TN systems.
+    explanation: A **TN-C** system is not allowed, including for dwellings and other places belonging to the premises. A note says this does not rule out TN-C-S.
+    reference: BS 7671 Reg 705.411.4
+    find:
+      keys: [system of earthing, agricultural or horticultural premises]
+      why: Section 705 covers agricultural and horticultural premises and states which earthing arrangement is barred there.
+      not_here: "312"
+      not_here_why: Section 312 describes the types of earthing system, not where one of them is barred.
+      index: TN-C system, prohibited for agricultural and horticultural premises
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-846500fb
+    question: A SELV circuit serves a horticultural building. Above what nominal voltage must basic protection be provided?
+    answers:
+      - text: It is needed at any voltage
+        correct: true
+      - It is needed above 12 V a.c.
+      - It is needed above 25 V a.c.
+      - It is needed above 50 V a.c.
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at SELV and PELV.
+    explanation: On these premises basic insulation, or barriers or enclosures, are required **whatever the nominal voltage** of the SELV or PELV circuit.
+    reference: BS 7671 Reg 705.414.4.5
+    find:
+      keys: [SELV, horticultural building, basic protection]
+      why: Section 705 covers agricultural and horticultural premises and has its own rule on basic protection for SELV and PELV.
+      not_here: "414"
+      not_here_why: Section 414 gives the general SELV rules with their voltage limits, not the stricter farm rule.
+      index: Agricultural premises, protection by SELV or PELV
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-63d6e086
+    question: In a location for livestock, which exposed and extraneous-conductive-parts must supplementary bonding connect?
+    answers:
+      - text: Those that livestock can touch
+        correct: true
+      - Those within 2.5 m of a water supply point
+      - Those within arm's reach of the stock keeper
+      - Those larger than 50 mm in any direction
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at additional protection by bonding.
+    explanation: It takes in every such part that **livestock can touch**, and any metal grid laid in the floor is included too.
+    reference: BS 7671 Reg 705.415.2.1
+    find:
+      keys: [livestock, supplementary bonding]
+      why: Section 705 covers agricultural and horticultural premises and says what the extra bonding in animal areas has to join.
+      not_here: "544"
+      not_here_why: Section 544 deals with sizing bonding conductors, not which parts in an animal area must be joined.
+      index: Agricultural premises, supplementary bonding for protection of livestock
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a9ca0bf2
+    question: A radiant heater is used for rearing livestock. Without other advice from its maker, what is the smallest clearance allowed?
+    answers:
+      - text: 0.5 m
+        correct: true
+      - 0.25 m
+      - 1.0 m
+      - 2.5 m
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at the precautions against fire.
+    explanation: A radiant heater needs at least **0.5 m** clearance, or whatever other clearance the manufacturer recommends, to limit burns and fire.
+    reference: BS 7671 Reg 705.422.6
+    find:
+      keys: [radiant heater, livestock, clearance]
+      why: Section 705 covers agricultural and horticultural premises and has fire precautions for heaters used with animals.
+      not_here: "554"
+      not_here_why: Section 554 covers water heaters and heating cables, not heaters for rearing animals.
+      index: Agricultural premises, heating appliances, fixing of
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-540341df
+    question: A farm needs better continuity of service. What must a fire protection RCD be, on a circuit that does not supply socket-outlets?
+    answers:
+      - text: Type S or time-delayed
+        correct: true
+      - Type AC or type A
+      - Type B or type F
+      - Type A and undelayed
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at the precautions against fire.
+    explanation: Such an RCD must be **type S or have a time delay**. It is still rated at no more than 300 mA and disconnects all live conductors.
+    reference: BS 7671 Reg 705.422.7
+    find:
+      keys: [farm, fire protection RCD]
+      why: Section 705 covers agricultural and horticultural premises and sets out what RCDs used there against fire must do.
+      not_here: "532"
+      not_here_why: Section 532 covers devices used against fire in general, not the continuity rule for farms.
+      index: Agricultural premises, residual current devices in
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bdeb4991
+    question: Extra-low voltage conductors in a farm fire risk area are protected by enclosures. What degree of protection must these give?
+    answers:
+      - text: IPXXD or IP4X
+        correct: true
+      - IPXXA or IP1X
+      - IPXXB or IP2X
+      - IPXXC or IP3X
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at the precautions against fire.
+    explanation: The barriers or enclosures must give **IPXXD or IP4X**. The other choice is an enclosure of insulating material over the basic insulation.
+    reference: BS 7671 Reg 705.422.8
+    find:
+      keys: [Extra-low voltage, farm fire risk area]
+      why: Section 705 covers agricultural and horticultural premises and has a fire precaution for extra-low voltage conductors.
+      not_here: "422"
+      not_here_why: Section 422 deals with fire risk locations generally, while farm premises have their own rule.
+      index: Agricultural premises, precautions for fire risks
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1708c46a
+    question: What is the minimum degree of protection for electrical equipment on agricultural premises used under normal conditions?
+    answers:
+      - text: IP44
+        correct: true
+      - IP21
+      - IP54
+      - IP55
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at external influences.
+    explanation: The minimum is **IP44**. Equipment not available with that rating goes inside an enclosure that meets it.
+    reference: BS 7671 Reg 705.512.2
+    find:
+      keys: [degree of protection, agricultural premises]
+      why: Section 705 covers agricultural and horticultural premises and gives the protection rating its equipment needs.
+      not_here: "512"
+      not_here_why: Section 512 gives the general rules on external influences, not a minimum rating for farms.
+      index: Degree of protection (IP), agricultural, horticultural premises
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-34980d00
+    question: A water basin with electrical parts cannot be kept away from cattle. What does this demand of the equipment?
+    answers:
+      - text: That it resists damage by them and limits injury to them
+        correct: true
+      - That it is supplied by SELV at no more than 12 V
+      - That it has its own RCD rated at no more than 10 mA
+      - That it has an enclosure rated at least IP65
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at accessibility.
+    explanation: Equipment that animals unavoidably reach must be built and installed to **avoid damage by livestock** and to keep the risk of injuring them as low as possible.
+    reference: BS 7671 Reg 705.513.2
+    find:
+      keys: [water basin, cattle]
+      why: Section 705 covers agricultural and horticultural premises and has a rule on equipment within the reach of animals.
+      not_here: "513"
+      not_here_why: Section 513 is about access to equipment for operation and maintenance, not about animals reaching it.
+      index: Agricultural premises, accessibility by livestock
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2b23a99a
+    question: Which of these must be in the documentation given to the user of an agricultural installation?
+    answers:
+      - text: An equipotential bonding diagram
+        correct: true
+      - A voltage drop calculation sheet
+      - A table of prospective fault currents
+      - A record of each building's maximum demand
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at diagrams and documentation.
+    explanation: The list is a plan of equipment locations, the routes of concealed cables, a single-line distribution diagram and **an equipotential bonding diagram** showing where connections are.
+    reference: BS 7671 Reg 705.514.9.3
+    find:
+      keys: [documentation, agricultural installation]
+      why: Section 705 covers agricultural and horticultural premises and lists the papers the user of such an installation must receive.
+      not_here: "514"
+      not_here_why: Section 514 gives the general rules on diagrams and notices, not the extra list for farms.
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0ca4b2b4
+    question: Where farm machines operate, what is the minimum burial depth for a cable in cultivated ground?
+    answers:
+      - text: 1 m
+        correct: true
+      - 0.45 m
+      - 0.6 m
+      - 1.5 m
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at wiring systems and external influences.
+    explanation: Cables in arable or cultivated ground go at least **1 m** down. The 0.6 m figure, with added mechanical protection, is the general depth where vehicles and machines operate.
+    reference: BS 7671 Reg 705.522
+    find:
+      keys: [farm machines, burial depth, cultivated ground]
+      why: Section 705 covers agricultural and horticultural premises and gives installation depths and heights for ground where machines work.
+      not_here: "522"
+      not_here_why: Section 522 covers wiring and its surroundings generally and gives no farm burial depths.
+      index: Agricultural premises, buried cables
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-590e6e73
+    question: When wiring systems are chosen for a farm, which of these is singled out for special attention?
+    answers:
+      - text: Animals such as rodents
+        correct: true
+      - Growth of plants or mould
+      - Effects of solar radiation
+      - Movement from seismic activity
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at wiring systems and external influences.
+    explanation: Wiring there needs particular care over **animal life of various kinds**, rodents being the example given.
+    reference: BS 7671 Reg 705.522.10
+    find:
+      keys: [wiring systems, farm]
+      why: Section 705 covers agricultural and horticultural premises and names a particular hazard to wiring on such premises.
+      not_here: "522"
+      not_here_why: Section 522 lists many external influences on wiring without picking one out for farms.
+      index: Agricultural premises, wiring systems
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4eddb6bb
+    question: Conduit on a farm may be struck by vehicles and mobile machinery. What minimum impact protection must it give?
+    answers:
+      - text: 5 J
+        correct: true
+      - 1 J
+      - 2 J
+      - 10 J
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at conduit and trunking systems.
+    explanation: Where vehicles and mobile machines may hit them, conduits must withstand an impact of **5 J**, and so must trunking and ducting.
+    reference: BS 7671 Reg 705.522.16
+    find:
+      keys: [Conduit, farm, impact protection]
+      why: Section 705 covers agricultural and horticultural premises and classifies the impact conditions its conduit and trunking must withstand.
+      not_here: "522"
+      not_here_why: Section 522 asks for wiring to suit impact generally, but gives no figure for farm conduit.
+      index: Agricultural premises, wiring systems
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0b5d5bff
+    question: A farm circuit is used only at harvest time. What must its means of isolation disconnect?
+    answers:
+      - text: All live conductors, including the neutral
+        correct: true
+      - All line conductors, leaving the neutral
+      - The neutral conductor, leaving the lines
+      - All live conductors and the protective one
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at isolation.
+    explanation: Circuits used occasionally need isolation of **all live conductors**, and the neutral is one of them.
+    reference: BS 7671 Reg 705.537.2
+    find:
+      keys: [farm circuit, harvest time, isolation]
+      why: Section 705 covers agricultural and horticultural premises and has isolation rules for circuits that stand idle for part of the year.
+      not_here: "462"
+      not_here_why: Section 462 gives the general isolation rules, not the rule for occasionally used farm circuits.
+      index: Agricultural premises, isolation, devices for
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5099a362
+    question: What is the smallest copper conductor given as suitable for supplementary bonding in agricultural premises?
+    answers:
+      - text: 4 mm²
+        correct: true
+      - 2.5 mm²
+      - 6 mm²
+      - 10 mm²
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at protective bonding conductors.
+    explanation: The example given is copper of at least **4 mm²**. Bonding conductors there must also be protected against mechanical damage and corrosion.
+    reference: BS 7671 Reg 705.544.2
+    find:
+      keys: [copper conductor, supplementary bonding, agricultural premises]
+      why: Section 705 covers agricultural and horticultural premises and gives examples of bonding materials that suit its conditions.
+      not_here: "544"
+      not_here_why: Section 544 sizes bonding conductors in general, not the examples for farm premises.
+      index: Agricultural premises, supplementary bonding conductors, protection of
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2e0174c4
+    question: Up to what rated current may a BS 1363 or BS 546 socket-outlet be used on agricultural premises?
+    answers:
+      - text: 20 A
+        correct: true
+      - 13 A
+      - 16 A
+      - 32 A
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at socket-outlets.
+    explanation: These household patterns are permitted if their rating does not exceed **20 A**. Otherwise the industrial BS EN 60309 types are used.
+    reference: BS 7671 Reg 705.553.1
+    find:
+      keys: [socket-outlet, agricultural premises]
+      why: Section 705 covers agricultural and horticultural premises and says which socket-outlet standards may be used there.
+      not_here: "553"
+      not_here_why: Section 553 covers socket-outlets in general, not the limit on farm premises.
+      index: Agricultural premises, socket-outlets, selection
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-76c3080b
+    question: Intensively reared livestock need powered ventilation and no standby source is fitted. What must be provided instead?
+    answers:
+      - text: Temperature and supply voltage monitoring
+        correct: true
+      - Temperature and relative humidity monitoring
+      - Supply voltage and frequency monitoring
+      - Humidity and load current monitoring
+    hint: Look in the Part 7 section for agricultural and horticultural premises, at life support for livestock.
+    explanation: The alternative to a standby source is **temperature and supply voltage monitoring**, giving a visible or audible signal and working independently of the normal supply.
+    reference: BS 7671 Reg 705.560.6
+    find:
+      keys: [livestock, powered ventilation, standby source]
+      why: Section 705 covers agricultural and horticultural premises and deals with keeping animals alive when the supply fails.
+      not_here: "560"
+      not_here_why: Section 560 is about supplies for safety services in general, not ventilation for livestock.
+      index: Agricultural premises, life support of livestock, systems for
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
