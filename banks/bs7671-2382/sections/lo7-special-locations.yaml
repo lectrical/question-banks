@@ -4005,7 +4005,7 @@ questions:
       - text: Class II
         correct: true
       - Class III
-    hint: Look at the double or reinforced insulation heading in the Part 7 section for solar PV.
+    hint: Look at the shock protection rules for DC side equipment in the Part 7 section for solar PV.
     explanation: PV modules, combiner boxes, cables and other DC side equipment, up to the inverter's DC connection, must be **Class II or equivalent**.
     reference: BS 7671 Reg 712.412.101
     find:
