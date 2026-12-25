@@ -79,7 +79,7 @@ questions:
     tags: [other-appendix-tables]
     labels: [claude-draft, appendices, paper-q56, "source: A2:2022+A3:2024"]
   - id: q-570eb9c4
-    question: What current makes a 32 A Type D circuit-breaker to BS EN 60898 operate within 0.4 s?
+    question: What is the lowest current given for operating a 32 A Type D circuit-breaker to BS EN 60898 within 0.4 s?
     answers:
       - 160 A
       - 320 A
