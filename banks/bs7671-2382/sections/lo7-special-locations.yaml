@@ -2770,7 +2770,7 @@ questions:
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-fe30aa43
-    question: A Group 2 medical location is on a TT system. Apart from on IT system circuits, which protective devices must be used?
+    question: A Group 2 medical location is on a TT system. Apart from on IT system circuits, which devices must provide automatic disconnection against electric shock?
     answers:
       - Overcurrent protective devices
       - text: Residual current devices
