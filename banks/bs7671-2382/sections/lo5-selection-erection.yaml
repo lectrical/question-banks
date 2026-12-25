@@ -8182,7 +8182,7 @@ questions:
     answers:
       - The direction of phase rotation
       - The level of harmonic voltages
-      - The capacitance of the cables
+      - The power factor of the load
       - text: The variation in frequency
         correct: true
     hint: Look at the requirements for the power supplies of auxiliary circuits.
@@ -8698,7 +8698,7 @@ questions:
   - id: q-56630997
     question: Which of these may be connected using a luminaire supporting coupler?
     answers:
-      - text: A wall or ceiling luminaire
+      - text: A wall-mounted light fitting
         correct: true
       - A small extractor fan
       - A mains smoke detector
@@ -8778,11 +8778,11 @@ questions:
   - id: q-946f8529
     question: What is required regarding the control of a lighting installation?
     answers:
-      - text: It has an appropriate form of control
+      - text: It is controlled in an appropriate way
         correct: true
-      - It has a switch at every room entrance
-      - It has an automatic presence detector
-      - It has a switch breaking all live conductors
+      - It is controlled from every room entrance
+      - It is controlled by a presence detector
+      - It is controlled by switching all live conductors
     hint: Look in Section 559, on luminaires and lighting installations.
     explanation: The requirement is that lighting be **appropriately controlled**; it does not prescribe switch positions, detectors or poles. The note points to a table of suitable devices.
     reference: BS 7671 Reg 559.5.1.207
