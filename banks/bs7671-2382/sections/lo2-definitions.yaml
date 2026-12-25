@@ -26,3 +26,459 @@ questions:
     reference: BS 7671 Part 2 (Definitions) and Appendix 2
     tags: [other-appendix-tables]
     labels: [definitions, voltage, paper-q06]
+  - id: q-972d6baf
+    question: A device linked with the wiring of an installation, but which is not itself current-using equipment, is known as what?
+    answers:
+      - An appliance
+      - text: An accessory
+        correct: true
+      - A luminaire
+      - An enclosure
+    hint: Look up the terms in Part 2, near the start of the alphabet.
+    explanation: An accessory goes with current-using equipment or with the wiring but does not use current in that sense itself. An appliance is an item of current-using equipment.
+    reference: "BS 7671 Part 2 (Definitions): Accessory"
+    find:
+      keys: [device, wiring, current-using equipment]
+      why: Part 2 defines the general names used for items in an installation, including those fitted to the wiring.
+      not_here: "55"
+      not_here_why: Chapter 55 gives rules for particular equipment rather than saying what each general name means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6308b890
+    question: Which of these falls within the meaning of agricultural and horticultural premises?
+    answers:
+      - text: A greenhouse where plants are grown
+        correct: true
+      - A garden centre car park
+      - A veterinary surgery's waiting room
+      - A farmhouse bedroom
+    hint: Look up the definition of these premises in Part 2.
+    explanation: The term covers places where livestock are kept, where feed, fertilisers or plant and animal products are produced, stored or processed, and where plants are grown, such as greenhouses.
+    reference: "BS 7671 Part 2 (Definitions): Agricultural and horticultural premises"
+    find:
+      keys: [agricultural and horticultural premises]
+      why: Part 2 sets out which rooms, locations and areas the term takes in.
+      not_here: "705"
+      not_here_why: Section 705 gives the extra requirements for these premises, while the meaning of the term is listed with the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f992ec10
+    question: What does the term ambient temperature refer to?
+    answers:
+      - The highest temperature a conductor's insulation may reach
+      - The temperature of the surface of equipment in normal use
+      - text: The temperature of the surroundings in which equipment will be used
+        correct: true
+      - The rise in temperature of a conductor caused by its load current
+    hint: Look up the term in Part 2.
+    explanation: Ambient temperature is that of the surroundings, whether air or another medium, at the place of use, not that of the equipment or conductor itself.
+    reference: "BS 7671 Part 2 (Definitions): Ambient temperature"
+    find:
+      keys: [ambient temperature]
+      why: Part 2 defines the term, which is used wherever surroundings affect the choice of equipment.
+      not_here: "512"
+      not_here_why: Section 512 requires equipment to suit its surroundings but is not where the term is defined.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-38c663f3
+    question: Which of these is included in the meaning of an amusement device?
+    answers:
+      - A public address system in a shop
+      - text: A side show intended to entertain the public
+        correct: true
+      - A games console in a private house
+      - A vending machine in a staff canteen
+    hint: Look up the term in Part 2.
+    explanation: Amusement devices are things such as rides, stands, side stalls, side shows, tents, booths and grandstands that are there to entertain the public.
+    reference: "BS 7671 Part 2 (Definitions): Amusement device"
+    find:
+      keys: [amusement device]
+      why: Part 2 lists the kinds of structure and attraction that the term takes in.
+      not_here: "740"
+      not_here_why: Section 740 gives the requirements for installations at fairgrounds and circuses, not the meaning of the term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-04e52db5
+    question: Which of these items of current-using equipment counts as an appliance, as Part 2 uses the word?
+    answers:
+      - A luminaire
+      - An independent motor
+      - text: An electric kettle
+        correct: true
+      - A recessed downlight
+    hint: Look up the term in Part 2 and note what it leaves out.
+    explanation: Luminaires and independent motors are left out of the term, so the kettle counts and the lights and the separate motor do not.
+    reference: "BS 7671 Part 2 (Definitions): Appliance"
+    find:
+      keys: [current-using equipment, appliance]
+      why: Part 2 says which current-using equipment the word covers and what it excludes.
+      not_here: "55"
+      not_here_why: Chapter 55 gives rules for particular equipment such as motors and luminaires but does not settle what counts as an appliance.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-43e24e5f
+    question: Which of these may be the protective device integrated in an AFDD?
+    answers:
+      - A fuse to BS 88-2
+      - A switch-disconnector to BS EN 60947-3
+      - A surge protective device to BS EN 61643-11
+      - text: A circuit-breaker to BS EN 60898-1
+        correct: true
+    hint: Read the note to the definition of this device in Part 2.
+    explanation: The integrated or declared protective device is a circuit-breaker to BS EN 60898-1, or else an RCD made to one of the RCD standards the note lists.
+    reference: "BS 7671 Part 2 (Definitions): Arc fault detection device (AFDD)"
+    find:
+      keys: [protective device, AFDD]
+      why: Part 2 defines the AFDD, and its note names the protective devices that may be combined with it.
+      not_here: "532"
+      not_here_why: Section 532 deals with using these devices against fire, not with which devices they may be built together with.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-88421707
+    question: From where is the zone of arm's reach measured?
+    answers:
+      - text: Any spot on a floor or surface that people normally occupy
+        correct: true
+      - The front face of the nearest item of electrical equipment
+      - The highest point that can be reached using a stepladder
+      - The centre of the room at a person's shoulder height
+    hint: Look up the term in Part 2.
+    explanation: It is measured from wherever people normally stand or walk, out to as far as a hand can reach unaided, in every direction.
+    reference: "BS 7671 Part 2 (Definitions): Arm’s reach"
+    find:
+      keys: [arm's reach]
+      why: Part 2 defines the zone and points to the figure that shows it.
+      not_here: "417"
+      not_here_why: Section 417 uses the zone as part of a protective measure, while its meaning is given with the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-26b70c81
+    question: Which of these is covered by the term arrangements for livestock keeping?
+    answers:
+      - A store holding sacks of animal feed
+      - A greenhouse used for raising plants
+      - text: A run used to house animals continuously
+        correct: true
+      - A trailer used to take animals to market
+    hint: Look up the term in Part 2.
+    explanation: The term means buildings and rooms housing animals, and cages, runs or other containers used to accommodate livestock continuously. Feed stores and greenhouses are not places where animals are kept.
+    reference: "BS 7671 Part 2 (Definitions): Arrangements for livestock keeping"
+    find:
+      keys: [arrangements for livestock keeping]
+      why: Part 2 defines which buildings and containers for animals the term takes in.
+      not_here: "705"
+      not_here_why: Section 705 sets requirements for farms and growing premises, but the meaning of this term is listed with the definitions.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f8be8c3e
+    question: A circuit carries signals used to supervise and measure the state of a main circuit. What is it called?
+    answers:
+      - A final circuit
+      - text: An auxiliary circuit
+        correct: true
+      - A distribution circuit
+      - A protective circuit
+    hint: Look up the kinds of circuit defined in Part 2.
+    explanation: An auxiliary circuit transmits signals for control, detection, supervision or measurement of a main circuit's functional status. Final and distribution circuits deliver power.
+    reference: "BS 7671 Part 2 (Definitions): Auxiliary circuit"
+    find:
+      keys: [signals, main circuit]
+      why: Part 2 defines the different kinds of circuit, including those that carry signals rather than feed loads.
+      not_here: "557"
+      not_here_why: Section 557 gives rules for designing and installing such circuits, so the plain name of the circuit is found among the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5ec1bcec
+    question: What is meant by back-up protection of a device?
+    answers:
+      - Protection from a second RCD fitted downstream of the device
+      - text: Protection given by coordination with an OCPD in series with it
+        correct: true
+      - Protection from a spare device of the same rating held on site
+      - Protection given by a surge protective device connected across it
+    hint: Look up the term in Part 2.
+    explanation: It relies on overcurrent coordination with an OCPD in series, usually on the supply side, so that the protected device is not stressed excessively.
+    reference: "BS 7671 Part 2 (Definitions): Back-up protection"
+    find:
+      keys: [back-up protection]
+      why: Part 2 defines the term and notes that it differs from a similar idea about short-circuits.
+      not_here: "536"
+      not_here_why: Section 536 deals with how devices are coordinated in practice, not with what this term means.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eb35bd5d
+    question: Which part protects, to a defined degree, against touching live parts when approached from any usual direction?
+    answers:
+      - An obstacle
+      - An enclosure
+      - An insulator
+      - text: A barrier
+        correct: true
+    hint: Compare the protective parts defined in Part 2.
+    explanation: This describes a barrier. An obstacle only prevents unintentional contact, and an enclosure also protects the equipment against external influences and surrounds it.
+    reference: "BS 7671 Part 2 (Definitions): Barrier"
+    find:
+      keys: [live parts, usual direction]
+      why: Part 2 defines each kind of protective part, so that similar terms can be told apart.
+      not_here: "416"
+      not_here_why: Section 416 says how barriers are used and what they must achieve, rather than naming a part from its description.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-892e079e
+    question: Why is basic insulation applied to live parts?
+    answers:
+      - To provide fault protection
+      - text: To provide basic protection
+        correct: true
+      - To provide additional protection
+      - To provide mechanical protection
+    hint: Look up this kind of insulation in Part 2.
+    explanation: Basic insulation is put on live parts to give basic protection. It does not necessarily include insulation that serves only a functional purpose.
+    reference: "BS 7671 Part 2 (Definitions): Basic insulation"
+    find:
+      keys: [basic insulation, live parts]
+      why: Part 2 defines the different kinds of insulation and what each is for.
+      not_here: "412"
+      not_here_why: Section 412 is about double and reinforced insulation as a protective measure, not the meaning of this term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9e42eb63
+    question: Under which conditions does basic protection guard against electric shock?
+    answers:
+      - Single-fault conditions
+      - text: Fault-free conditions
+        correct: true
+      - Short-circuit conditions
+      - Overload conditions
+    hint: Look up the term in Part 2.
+    explanation: Basic protection applies under fault-free conditions, and at low voltage generally means preventing contact with live parts. Protection under a fault is a separate matter.
+    reference: "BS 7671 Part 2 (Definitions): Basic protection"
+    find:
+      keys: [basic protection, electric shock]
+      why: Part 2 defines the two levels of shock protection by the conditions in which each works.
+      not_here: "416"
+      not_here_why: Section 416 gives the provisions that achieve this protection, while the definition of the term itself is elsewhere.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f6a9d245
+    question: Which requirements apply to the basin of a fountain that persons may occupy?
+    answers:
+      - text: Those for swimming pools
+        correct: true
+      - Those for rooms containing a bath
+      - Those for saunas
+      - Those for marinas
+    hint: Read the whole definition of this kind of basin in Part 2.
+    explanation: A basin of a fountain is one not meant to be occupied and not reachable without a ladder or similar. Where people may occupy it, the swimming pool requirements apply.
+    reference: "BS 7671 Part 2 (Definitions): Basin of fountain"
+    find:
+      keys: [basin, fountain]
+      why: Part 2 defines this kind of basin and says how one that people can occupy is treated.
+      not_here: "701"
+      not_here_why: Section 701 is about rooms with a bath or shower, which are not basins of fountains.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3ea3ed3e
+    question: What does a bonding conductor provide?
+    answers:
+      - Automatic disconnection
+      - Electrical separation
+      - text: Equipotential bonding
+        correct: true
+      - Basic insulation
+    hint: Look up the term in Part 2.
+    explanation: A bonding conductor is a protective conductor that provides equipotential bonding.
+    reference: "BS 7671 Part 2 (Definitions): Bonding conductor"
+    find:
+      keys: [bonding conductor]
+      why: Part 2 defines the various conductors by the job each one does.
+      not_here: "544"
+      not_here_why: Section 544 sizes bonding conductors, while what the term means is given with the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-34b1ee7f
+    question: Over what range of frequencies do the interconnected conductive parts of a bonding network (BN) provide a current path?
+    answers:
+      - From 50 Hz to the third harmonic
+      - From direct current to 50 Hz
+      - text: From direct current to radio frequency
+        correct: true
+      - From 50 Hz to radio frequency
+    hint: Look up the network in the definitions in Part 2.
+    explanation: A bonding network gives a path for currents from DC up to RF, intended to divert, block or impede electromagnetic energy.
+    reference: "BS 7671 Part 2 (Definitions): Bonding network (BN)"
+    find:
+      keys: [frequencies, bonding network]
+      why: Part 2 defines the network and states the span of frequencies it is meant to deal with.
+      not_here: "444"
+      not_here_why: Section 444 gives measures against electromagnetic disturbances, but the description of the network is among the definitions.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-38d89dc8
+    question: What form does a bonding ring conductor (BRC) take?
+    answers:
+      - A star of earthing conductors joined at one point
+      - text: A bus earthing conductor forming a closed ring
+        correct: true
+      - A single earthing conductor run open-ended along a wall
+      - A mesh of conductors buried around the building
+    hint: Look up this conductor in Part 2.
+    explanation: It is a bus earthing conductor made into a closed ring, normally with several connections to the common bonding network.
+    reference: "BS 7671 Part 2 (Definitions): Bonding ring conductor (BRC)"
+    find:
+      keys: [bonding ring conductor]
+      why: Part 2 defines this conductor and notes how it is normally connected.
+      not_here: "54"
+      not_here_why: Chapter 54 covers earthing arrangements and protective conductors generally, not the shape that defines this one.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-49c0e84d
+    question: Which term means a non-stationary unit intended to house equipment, generally for pleasure or demonstration?
+    answers:
+      - Stand
+      - Show
+      - Temporary supply unit
+      - text: Booth
+        correct: true
+    hint: Look up the terms for temporary structures in Part 2.
+    explanation: A booth is a unit that is not stationary and accommodates equipment, generally for pleasure or demonstration purposes.
+    reference: "BS 7671 Part 2 (Definitions): Booth"
+    find:
+      keys: [non-stationary unit, pleasure, demonstration]
+      why: Part 2 defines the names used for temporary units and structures.
+      not_here: "711"
+      not_here_why: Section 711 gives requirements for exhibitions and shows, but the name for this unit is found in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-17c74b2e
+    question: Which of these is an accessible building void?
+    answers:
+      - text: A space above a suspended ceiling that can be reached at certain points
+        correct: true
+      - A space within a wall with no ready means of getting into it
+      - A room with a door which is used for storing cleaning equipment
+      - A ventilated trench in the ground large enough for persons to walk along
+    hint: Compare the two kinds of building void in Part 2.
+    explanation: An accessible building void can be got at only at certain points, and includes spaces in partitions, suspended floors and ceilings. A space with no ready access is a non-accessible void.
+    reference: "BS 7671 Part 2 (Definitions): Building void, accessible"
+    find:
+      keys: [accessible building void]
+      why: Part 2 defines both kinds of void side by side and gives examples.
+      not_here: "522"
+      not_here_why: Section 522 is about wiring and its surroundings, not about what counts as a void of this kind.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-68101107
+    question: What makes a space within a building's structure a non-accessible building void?
+    answers:
+      - It can be reached at certain points
+      - text: It has no ready means of access
+        correct: true
+      - It is too small for a person to stand in
+      - It is sealed against the spread of fire
+    hint: Compare the two kinds of building void in Part 2.
+    explanation: A non-accessible void has no ready means of access. One that can be reached at certain points is an accessible void.
+    reference: "BS 7671 Part 2 (Definitions): Building void, non-accessible"
+    find:
+      keys: [non-accessible building void, space]
+      why: Part 2 defines both kinds of void, so the difference between them can be read off.
+      not_here: "527"
+      not_here_why: Section 527 deals with limiting fire spread along wiring, not with how voids are classed.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d90ed936
+    question: Which of these arrangements of cables is described as bunched?
+    answers:
+      - One cable run on its own in a conduit
+      - Two cables run in separate ducts
+      - text: Two cables contained in the same trunking
+        correct: true
+      - Two open cables kept apart by the specified distance
+    hint: Look up the term in Part 2.
+    explanation: Two or more cables in the same enclosure, such as one trunking, are bunched. Open cables count too if they are not kept the specified distance apart.
+    reference: "BS 7671 Part 2 (Definitions): Bunched"
+    find:
+      keys: [cables, bunched]
+      why: Part 2 states when cables are treated as grouped together in this way.
+      not_here: "523"
+      not_here_why: Section 523 deals with how grouping affects current-carrying capacity, but the meaning of the word is in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-48318618
+    question: A type-tested enclosed conductor system has solid conductors separated by insulating material. What is it?
+    answers:
+      - A prefabricated wiring system
+      - A cable ducting system
+      - A cable trunking system
+      - text: A busbar trunking system
+        correct: true
+    hint: Look up the wiring system terms in Part 2.
+    explanation: This is a busbar trunking system, which may be made up of units such as trunking lengths, tap-off units and expansion or end-feeder units. Ordinary trunking and ducting enclose cables, not built-in solid conductors.
+    reference: "BS 7671 Part 2 (Definitions): Busbar trunking system"
+    find:
+      keys: [type-tested, solid conductors]
+      why: Part 2 defines the named systems of enclosure and conductors.
+      not_here: "521"
+      not_here_why: Section 521 covers the types of wiring system and their use, rather than giving the name that fits this description.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6ff3ac2e
+    question: How is a bypass bonding conductor connected?
+    answers:
+      - In series with the neutral conductor
+      - text: In parallel with the screens of cables
+        correct: true
+      - Between the line conductor and Earth
+      - Across the terminals of an RCD
+    hint: Look up this conductor in Part 2.
+    explanation: A bypass bonding conductor is a bonding conductor connected in parallel with cable screens.
+    reference: "BS 7671 Part 2 (Definitions): Bypass bonding conductor"
+    find:
+      keys: [bypass bonding conductor]
+      why: Part 2 defines this conductor by the way it is connected.
+      not_here: "444"
+      not_here_why: Section 444 covers measures against electromagnetic disturbances, while the meaning of the term is in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2c7861c9
+    question: What distinguishes a cable channel, an enclosure above or in the ground, as regards access?
+    answers:
+      - Persons can enter it and walk along its whole length
+      - text: Cables are reachable along it, but persons cannot get inside
+        correct: true
+      - Cables can be reached at its two ends but not in between
+      - Persons can enter it at intervals through inspection chambers
+    hint: Look up the enclosures for cables defined in Part 2.
+    explanation: A cable channel is too small for persons to enter, yet allows access to conduits or cables throughout its length, during and after installation.
+    reference: "BS 7671 Part 2 (Definitions): Cable channel"
+    find:
+      keys: [cable channel, access]
+      why: Part 2 defines the different enclosures for cables by their size and the access they allow.
+      not_here: "521"
+      not_here_why: Section 521 covers types of wiring system and their installation, not what sets this enclosure apart.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
