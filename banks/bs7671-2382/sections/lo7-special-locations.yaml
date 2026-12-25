@@ -4665,7 +4665,7 @@ questions:
       - The electricity distributor
       - The installation designer
     hint: Look in the Part 7 section for solar PV, at residual current devices.
-    explanation: A Type B RCD is not needed if **the inverter manufacturer** states that the inverter does not require it. The other exceptions rest on at least simple separation between the AC and DC sides.
+    explanation: A Type B RCD is not needed if **the inverter manufacturer** states that the inverter does not require it. The other exceptions rest on at least simple separation, within the inverter or by a transformer before the RCD.
     reference: BS 7671 Reg 712.531.3.5.1
     find:
       keys: [RCD, AC supply circuit, PV installation]
