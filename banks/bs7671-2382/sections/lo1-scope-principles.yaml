@@ -11,8 +11,15 @@ questions:
     hint: Most of the others are listed in Regulation 110.2 as excluded.
     explanation: The scope of BS 7671 includes the **support of fibre-optic cabling systems**. Ships, lightning protection and railway traction equipment are excluded and covered by their own standards.
     reference: BS 7671 Regs 110.1 and 110.2
+    find:
+      keys: [scope]
+      why: Section 110 sets out which installations the Regulations cover and which they leave out.
+      not_here: "7"
+      not_here_why: Part 7 gives extra rules for particular locations, not the overall boundary of what is covered.
+      index: Exclusions from scope
+    difficulty: 2
     tags: [scope-principles]
-    labels: [scope, paper-q01]
+    labels: [claude-draft, scope, paper-q01, "source: A2:2022+A3:2024"]
   - id: q-1d99450b
     question: Which of these installations is outside the scope of BS 7671?
     answers:
@@ -24,8 +31,15 @@ questions:
     hint: It is a location at sea with its own standards.
     explanation: "**Offshore installations** are excluded from BS 7671. Marinas, swimming pools and construction sites are special locations covered in Part 7."
     reference: BS 7671 Reg 110.2
+    find:
+      keys: [outside the scope, installations]
+      why: Section 110 includes the list of things the Regulations do not apply to.
+      not_here: "7"
+      not_here_why: Part 7 deals with special locations that are covered, not with what is left out.
+      index: Offshore installations, regulations not applicable to
+    difficulty: 1
     tags: [scope-principles]
-    labels: [scope, paper-q02]
+    labels: [claude-draft, scope, paper-q02, "source: A2:2022+A3:2024"]
   - id: q-c529f2e7
     question: Under its object and effects, BS 7671 aims to give an installation which two things?
     answers:
@@ -37,8 +51,15 @@ questions:
     hint: Chapter 12 covers the object and effects of BS 7671. Cost is not part of it.
     explanation: Chapter 12 (Object and effects) says the rules are there to give **safety and proper functioning** for the intended use.
     reference: BS 7671 Chapter 12
+    find:
+      keys: [object and effects]
+      why: Chapter 12 deals with what the Regulations are for and what following them is meant to achieve.
+      not_here: "13"
+      not_here_why: Chapter 13 gives the principles of safety and design, not the statement of the object itself.
+      index: Object of the regulations
+    difficulty: 1
     tags: [scope-principles]
-    labels: [object-and-effects, paper-q03]
+    labels: [claude-draft, object-and-effects, paper-q03, "source: A2:2022+A3:2024"]
   - id: q-6293e3f3
     question: When a designer works out the nature of demand for an installation, what should they take into account?
     answers:
@@ -50,8 +71,14 @@ questions:
     hint: Think about what each circuit will actually have to supply.
     explanation: How many circuits are needed, and of what kind, depends on where power is wanted and on **what load each circuit will carry**. Changes in demand through the day and across the year also count.
     reference: BS 7671 Reg 132.3
+    find:
+      keys: [nature of demand, designer]
+      why: Section 132 lists what a designer needs to know, including what governs the number and type of circuits.
+      not_here: "311"
+      not_here_why: Section 311 is about assessing maximum demand and diversity, not this basic list for design.
+    difficulty: 1
     tags: [scope-principles]
-    labels: [design, paper-q04]
+    labels: [claude-draft, design, paper-q04, "source: A2:2022+A3:2024"]
   - id: q-dc8e2697
     question: For which aspect of electrical equipment do the Regulations set requirements?
     answers:
@@ -63,9 +90,15 @@ questions:
     hint: Look at Chapter 11, where the Regulations say what they apply to.
     explanation: The Regulations deal with how equipment is **selected and applied** in the installation. Building assemblies of equipment is left to the product standards.
     reference: BS 7671 Reg 113.1
+    find:
+      keys: [electrical equipment]
+      why: Section 113 says how far the Regulations reach where equipment is concerned.
+      not_here: "133"
+      not_here_why: Section 133 is about how to choose equipment, not which aspects of it the Regulations cover.
+      index: Equipment, applicability of the regulations to
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ea2b97cf
     question: What is the legal status of BS 7671?
     answers:
@@ -77,9 +110,15 @@ questions:
     hint: Look at the regulation on the relationship with statutory regulations, in Chapter 11.
     explanation: BS 7671 is **non-statutory**, but a court may accept compliance with it as evidence that a statutory requirement has been met. Appendix 2 lists the statutory provisions.
     reference: BS 7671 Reg 114.1
+    find:
+      keys: [legal status]
+      why: Section 114 explains how the Regulations relate to the law.
+      not_here: "115"
+      not_here_why: Section 115 is about premises under licensing control, not the standing of the Regulations themselves.
+      index: Relationship with statutory regulations
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-beb469f8
     question: For premises under statutory licensing control, whose requirements must also be met?
     answers:
@@ -91,9 +130,15 @@ questions:
     hint: Look at the regulation on premises subject to licensing, in Chapter 11.
     explanation: Where an authority has statutory control over the premises, its requirements must be found out and met in both the design and the execution of the work.
     reference: BS 7671 Reg 115.1
+    find:
+      keys: [licensing control, premises]
+      why: Section 115 deals with premises where an authority has its own statutory control.
+      not_here: "114"
+      not_here_why: Section 114 is about the legal standing of the Regulations in general, not licensed premises.
+      index: Premises subject to licensing
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-715d9958
     question: Which activities do the requirements of BS 7671 cover?
     answers:
@@ -105,9 +150,15 @@ questions:
     hint: Look at the first regulation of Chapter 12, on object and effects.
     explanation: BS 7671 covers the **design, erection and verification** of installations, so that they are safe and function properly for the intended use.
     reference: BS 7671 Reg 120.1
+    find:
+      keys: [activities, requirements]
+      why: Section 120 opens the chapter on the object of the Regulations by saying what work they set requirements for.
+      not_here: "6"
+      not_here_why: Part 6 covers inspection and testing only, not the whole range of work.
+      index: Object of the regulations
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-69dea2d7
     question: What does Chapter 13 of BS 7671 contain?
     answers:
@@ -119,9 +170,15 @@ questions:
     hint: Look at Regulation 120.2 and the heading of Chapter 13.
     explanation: Chapter 13 sets out the **fundamental principles** only. The detailed requirements, which may change with technology, are in the later Parts.
     reference: BS 7671 Reg 120.2
+    find:
+      keys: [Chapter 13]
+      why: Section 120 introduces the chapters that follow and says what each level of the book is for.
+      not_here: "13"
+      not_here_why: Chapter 13 gives the material itself, while the short description of what it holds comes in Section 120.
+      index: Object of the regulations
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-55a5eacb
     question: Where must an intended departure from the technical Parts be recorded?
     answers:
@@ -133,9 +190,15 @@ questions:
     hint: Look at the end of Regulation 120.3.
     explanation: A departure needs special consideration by the designer and must be recorded on the certification that Part 6 specifies. The safety achieved must be no less than by compliance.
     reference: BS 7671 Reg 120.3
+    find:
+      keys: [intended departure, recorded]
+      why: Section 120 explains how the technical Parts relate to the principles, and what happens if a designer departs from them.
+      not_here: "644"
+      not_here_why: Section 644 is about issuing certificates for new work, not the general rule on departures.
+      index: Departures from the regulations
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e8e61628
     question: Which of these is listed as a way an installation can cause injury?
     answers:
@@ -147,9 +210,15 @@ questions:
     hint: Look at the list of risks in Regulation 131.1.
     explanation: Regulation 131.1 lists shock currents, excessive temperatures, explosive atmospheres, voltage disturbances, mechanical movement, supply interruption, and **arcing or burning** that causes blinding, pressure or toxic gases.
     reference: BS 7671 Reg 131.1
+    find:
+      keys: [cause injury, installation]
+      why: Section 131 opens the principles of protection by listing the ways an installation can do harm.
+      not_here: "41"
+      not_here_why: Chapter 41 deals with electric shock only, not the full range of risks.
+      index: Injury from
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-aeff85c8
     question: Basic protection guards against danger from contact with which of these?
     answers:
@@ -161,9 +230,15 @@ questions:
     hint: Look at the headings in Regulation 131.2.
     explanation: Basic protection concerns **live parts**. Exposed-conductive-parts during a fault are the concern of fault protection.
     reference: BS 7671 Reg 131.2.1
+    find:
+      keys: [Basic protection]
+      why: Section 131 states the principles of protection, with basic and fault protection set out side by side.
+      not_here: "416"
+      not_here_why: Section 416 gives the practical provisions for basic protection, not the principle of what it guards against.
+      index: Basic protection, fundamental principle
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d3e34c62
     question: Which of these is described as an important principle in connection with fault protection?
     answers:
@@ -175,9 +250,15 @@ questions:
     hint: Look at the end of Regulation 131.2.2.
     explanation: Regulation 131.2.2 names **protective equipotential bonding** as an important principle. The others are protective measures, not the principle named there.
     reference: BS 7671 Reg 131.2.2
+    find:
+      keys: [fault protection, important principle]
+      why: Section 131 states the principle of fault protection and what matters alongside it.
+      not_here: "411"
+      not_here_why: Section 411 gives the detailed rules for automatic disconnection, not this statement of principle.
+      index: Fault protection, fundamental principle
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0f1722d6
     question: During normal operation of equipment, which risk to persons and livestock must be minimal?
     answers:
@@ -189,9 +270,15 @@ questions:
     hint: Look at the regulation on protection against thermal effects in Chapter 13.
     explanation: The installation must be arranged so that there is only a **minimal risk of burns** in normal operation, as well as little risk of fire from heat or arcing.
     reference: BS 7671 Reg 131.3.1
+    find:
+      keys: [normal operation, persons and livestock]
+      why: Section 131 includes the basic principle of protection against heat in the running of an installation.
+      not_here: "423"
+      not_here_why: Section 423 gives detailed limits for hot surfaces, not the general principle.
+      index: Thermal effects, protection against
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-dca20161
     question: Which of these harmful effects of heat on adjacent materials must be prevented?
     answers:
@@ -203,9 +290,15 @@ questions:
     hint: Look at the list in Regulation 131.3.2.
     explanation: Nearby materials must be protected from combustion, ignition and **degradation**, and equipment must not be a fire hazard to them.
     reference: BS 7671 Reg 131.3.2
+    find:
+      keys: [effects of heat, adjacent materials]
+      why: Section 131 includes the principle of protecting what is near equipment from its heat.
+      not_here: "421"
+      not_here_why: Section 421 gives detailed measures against fire from equipment, not this list of harmful effects.
+      index: Thermal effects, protection against
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8ea20f8f
     question: Overcurrent protection aims to prevent injury and damage from which pair of effects?
     answers:
@@ -217,9 +310,15 @@ questions:
     hint: Look at Regulation 131.4, on protection against overcurrent.
     explanation: Overcurrents in live conductors cause **excessive temperature** and **electromechanical stress**. Protection can limit their value, their duration, or both.
     reference: BS 7671 Reg 131.4
+    find:
+      keys: [Overcurrent protection, injury and damage]
+      why: Section 131 states what protection against overcurrent is meant to guard against.
+      not_here: "43"
+      not_here_why: Chapter 43 gives the detailed rules for protective devices and conductors, not the basic aim.
+      index: Overcurrent, protection against, fundamental principle
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8df2f4c4
     question: Which conductors must be able to carry a fault current without reaching an excessive temperature?
     answers:
@@ -231,9 +330,14 @@ questions:
     hint: Look at Regulation 131.5, on protection against fault current.
     explanation: Conductors that are **not live conductors**, and any other parts meant to carry fault current, must cope with it without overheating.
     reference: BS 7671 Reg 131.5
+    find:
+      keys: [fault current, conductors]
+      why: Section 131 includes the basic principle of protection against fault current.
+      not_here: "543"
+      not_here_why: Section 543 is about sizing and choosing protective conductors, not the principle for every part carrying fault current.
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-362345bc
     question: When must suitable provision be made for interruption of the supply?
     answers:
@@ -245,9 +349,14 @@ questions:
     hint: Look at Regulation 131.7, on power supply interruption.
     explanation: Provision is needed **where danger or damage is expected** from loss of supply. A safety services supply is the subject of Regulation 132.4.
     reference: BS 7671 Reg 131.7
+    find:
+      keys: [interruption of the supply]
+      why: Section 131 ends its principles of protection with loss of supply.
+      not_here: "36"
+      not_here_why: Chapter 36 is about assessing which circuits need continuity of service, not the principle of when provision is needed.
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-073e5bb6
     question: Who must design an electrical installation?
     answers:
@@ -259,9 +368,14 @@ questions:
     hint: Look at the first regulation of Section 132, on design.
     explanation: The design must be carried out by **skilled persons**, a defined term, so that it protects persons, livestock and property and works properly.
     reference: BS 7671 Reg 132.1
+    find:
+      keys: [design, electrical installation]
+      why: Section 132 holds the basic principles of design, starting with who does it and what it must provide.
+      not_here: "134"
+      not_here_why: Section 134 is about erection and initial verification, not who carries out the design.
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-4c023d42
     question: Which of these is a supply characteristic that must be determined for the design?
     answers:
@@ -273,9 +387,15 @@ questions:
     hint: Look at the list of characteristics in Regulation 132.2.
     explanation: Supply characteristics include the nature of current, conductors, voltage and frequency, prospective fault current and **external earth fault loop impedance**. The others are decisions made within the installation.
     reference: BS 7671 Reg 132.2
+    find:
+      keys: [supply characteristic, design]
+      why: Section 132 lists the information about the supply that a design starts from.
+      not_here: "313"
+      not_here_why: Section 313 deals with assessing the supply in Part 3, while the basic design list is among the principles.
+      index: Characteristics of sources of supply
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-528b0b6e
     question: Which two things must be determined where a safety services supply is specified?
     answers:
@@ -287,9 +407,15 @@ questions:
     hint: Look at Regulation 132.4, on supplies for safety services and standby.
     explanation: The designer determines the **characteristics** of the supply and **which circuits** the safety source will feed.
     reference: BS 7671 Reg 132.4
+    find:
+      keys: [safety services supply]
+      why: Section 132 covers what the designer must find out, including for safety and standby supplies.
+      not_here: "56"
+      not_here_why: Chapter 56 gives the detailed rules for safety service supplies, not this basic design step.
+      index: Safety services, determination of
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e39d8471
     question: Which of these must the design of the installation take into account?
     answers:
@@ -301,9 +427,15 @@ questions:
     hint: Look at the first regulation on environment in Section 132, Design.
     explanation: The designer must allow for the **environmental conditions** the installation will be subjected to, which affect the equipment and protection chosen.
     reference: BS 7671 Reg 132.5.1
+    find:
+      keys: [design, take into account]
+      why: Section 132 holds the basic principles of design, including what surroundings mean for it.
+      not_here: "512"
+      not_here_why: Section 512 is about choosing equipment to suit its conditions, not what the design as a whole must allow for.
+      index: Environmental conditions, fundamental principle
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-fc779760
     question: Equipment in surroundings with a risk of fire or explosion must be which of these?
     answers:
@@ -315,9 +447,15 @@ questions:
     hint: Look at Regulation 132.5.2, on fire and explosion risk.
     explanation: Equipment must be **constructed or protected**, with other special precautions as needed, so that no danger arises.
     reference: BS 7671 Reg 132.5.2
+    find:
+      keys: [risk of fire, explosion, Equipment]
+      why: Section 132 covers environmental conditions in design, including hazardous surroundings.
+      not_here: "422"
+      not_here_why: Section 422 gives detailed precautions for particular fire risk locations, not this general design principle.
+      index: Potentially explosive atmospheres, installations in, equipment of
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-1aa8386e
     question: Which of these must be considered when working out a conductor's cross-sectional area?
     answers:
@@ -329,9 +467,15 @@ questions:
     hint: Look at Section 132, Design, in the regulation on conductor sizes.
     explanation: Conductor size depends on several factors, including **thermal insulation** around the cable, as well as harmonics, method of installation and voltage drop. The other options do not decide the size of a conductor.
     reference: BS 7671 Reg 132.6
+    find:
+      keys: [cross-sectional area]
+      why: Section 132 lists, as a design principle, what decides the size of conductors.
+      not_here: "524"
+      not_here_why: Section 524 is about minimum conductor sizes, not the list of factors a designer weighs.
+      index: Cross-sectional area of conductors and cables
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6f2025c9
     question: Which of these must be considered when choosing a wiring system and its method of installation?
     answers:
@@ -343,9 +487,15 @@ questions:
     hint: Look at Section 132, Design, in the regulation on type of wiring.
     explanation: The list for choosing a wiring system and method includes **accessibility to persons and livestock**, along with the nature of the location, voltage and external influences. Circuit length and load matter for sizing, but they are not on this list.
     reference: BS 7671 Reg 132.7
+    find:
+      keys: [wiring system, method of installation]
+      why: Section 132 lists, as a design principle, what to weigh when choosing how to wire.
+      not_here: "522"
+      not_here_why: Section 522 is about suiting wiring to each external influence, not this overall list of considerations.
+      index: External influences
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-78e2e228
     question: Protective equipment must be chosen to protect against the effects of which of these?
     answers:
@@ -357,9 +507,14 @@ questions:
     hint: Look at Section 132, Design, in the regulation on protective equipment.
     explanation: Protective equipment is chosen for overload, fault current, overvoltage and **undervoltage or loss of voltage**. Frequency, balance and power factor are not among these functions.
     reference: BS 7671 Reg 132.8
+    find:
+      keys: [Protective equipment]
+      why: Section 132 states, as a design principle, what protective equipment has to deal with.
+      not_here: "53"
+      not_here_why: Chapter 53 is about choosing and fitting particular devices, not the overall list of effects.
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-061ca61f
     question: In which situation must an interrupting device be easily recognised and rapidly operated?
     answers:
@@ -371,9 +526,15 @@ questions:
     hint: Look at Section 132, Design, in the regulation on emergency control.
     explanation: The need for **immediate interruption in the case of danger** is what calls for a device that is easy to recognise and quick to operate. Isolation for maintenance is a different purpose, covered by disconnecting devices.
     reference: BS 7671 Reg 132.9
+    find:
+      keys: [interrupting device, rapidly operated]
+      why: Section 132 includes the design principle for emergency control.
+      not_here: "465"
+      not_here_why: Section 465 gives the detailed rules for emergency switching, not the basic principle of when it is needed.
+      index: Emergency control, fundamental principle
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6ae3ed09
     question: Disconnecting devices are there so the installation can be switched off or isolated for which of these purposes?
     answers:
@@ -385,9 +546,15 @@ questions:
     hint: Look at Section 132, Design, in the regulation on disconnecting devices.
     explanation: Switching and isolation must be possible for day-to-day use and for work on the installation, which includes **fault detection**. Metering and tariff arrangements are not reasons given.
     reference: BS 7671 Reg 132.10
+    find:
+      keys: [Disconnecting devices, isolated]
+      why: Section 132 includes the design principle for disconnecting devices and what they are needed for.
+      not_here: "462"
+      not_here_why: Section 462 gives the detailed rules on isolation, not the basic list of purposes.
+      index: Isolation, fundamental principle
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-108ff751
     question: What must be taken into account to prevent mutual detrimental influence between electrical and non-electrical installations?
     answers:
@@ -399,9 +566,15 @@ questions:
     hint: Look at Section 132, Design, in the regulation on mutual detrimental influence.
     explanation: The installation is arranged so that electrical and non-electrical installations do not harm one another, and **electromagnetic interference** must be considered. The other options are real design inputs but are not what this regulation names.
     reference: BS 7671 Reg 132.11
+    find:
+      keys: [mutual detrimental influence, non-electrical installations]
+      why: Section 132 includes the design principle of keeping installations from harming one another.
+      not_here: "515"
+      not_here_why: Section 515 is about harmful interaction when choosing and fitting equipment, not the design principle.
+      index: Mutual detrimental influence, electrical and non-electrical equipment, prevention between
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-208e99ad
     question: Electrical equipment must be arranged to give sufficient space for which of these?
     answers:
@@ -413,9 +586,15 @@ questions:
     hint: Look at Section 132, Design, in the regulation on accessibility.
     explanation: Equipment needs space for the initial installation and for **later replacement of individual items**, plus access for operation, inspection, testing and repair. Future building work or spares are not mentioned.
     reference: BS 7671 Reg 132.12
+    find:
+      keys: [sufficient space, Electrical equipment]
+      why: Section 132 includes the design principle on arranging equipment so it can be reached.
+      not_here: "513"
+      not_here_why: Section 513 is about access when equipment is installed, not the design principle on space.
+      index: Accessibility of equipment for
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2d750a42
     question: A device that breaks only one pole must go in which conductor?
     answers:
@@ -427,9 +606,15 @@ questions:
     hint: Look at Section 132, Design, in the regulations on single-pole devices.
     explanation: A single-pole device goes in the **line conductor** only, so that opening it leaves the circuit dead relative to the live supply. Neutral and protective conductors must not carry such a device.
     reference: BS 7671 Reg 132.14.1
+    find:
+      keys: [only one pole, conductor]
+      why: Section 132 includes the design principles on where protective devices and switches may be placed.
+      not_here: "53"
+      not_here_why: Chapter 53 is about the devices themselves in detail, not this basic rule of design.
+      index: Single-pole devices
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ca5968fa
     question: Which of these may be inserted in an earthed neutral conductor?
     answers:
@@ -441,9 +626,15 @@ questions:
     hint: Look at Section 132, Design, in the regulations on single-pole devices.
     explanation: Only a **linked** switch or circuit-breaker is allowed in an earthed neutral, and it must break all the related line conductors. Fuses and single-pole devices are not allowed there.
     reference: BS 7671 Reg 132.14.2
+    find:
+      keys: [earthed neutral conductor]
+      why: Section 132 includes the design principles on switches and fuses in particular conductors.
+      not_here: "537"
+      not_here_why: Section 537 is about devices for isolation and switching, not this basic rule for the neutral.
+      index: Neutral, conductor, switching of
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a103c912
     question: Effective means of cutting off voltage must be suitably placed for which of these?
     answers:
@@ -455,9 +646,15 @@ questions:
     hint: Look at Section 132, Design, in the regulation on cutting off voltage.
     explanation: The means of cutting off voltage from an installation, circuit or equipment must be positioned for **ready operation**, so danger can be prevented or removed.
     reference: BS 7671 Reg 132.15.201
+    find:
+      keys: [cutting off voltage]
+      why: Section 132 includes the design principles on isolation and switching.
+      not_here: "462"
+      not_here_why: Section 462 gives the detailed isolation rules, not this general statement.
+      index: Switching, fundamental principles for
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e939324c
     question: Which requirement applies to every fixed electric motor?
     answers:
@@ -469,9 +666,14 @@ questions:
     hint: Look at Section 132, Design, in the regulations on switching off.
     explanation: Every fixed motor needs an efficient means of switching off that is **readily accessible**, easily operated and placed to prevent danger. RCDs, starters and extra conductors are not part of this requirement.
     reference: BS 7671 Reg 132.15.202
+    find:
+      keys: [fixed electric motor]
+      why: Section 132 includes, with its principles on switching, a requirement just for motors.
+      not_here: "552"
+      not_here_why: Section 552 is about rotating machines and their control equipment, not this basic switching principle.
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-49191ed8
     question: What must be ascertained before an addition is made to an existing installation?
     answers:
@@ -483,9 +685,15 @@ questions:
     hint: Look at Section 132, Design, in the regulation on additions and alterations.
     explanation: Before adding to an installation, check that the **rating and condition of existing equipment**, including the distributor's, are adequate, and that earthing and bonding are adequate where the protective measure needs them.
     reference: BS 7671 Reg 132.16
+    find:
+      keys: [addition, existing installation]
+      why: Section 132 ends its design principles with work on installations that are already there.
+      not_here: "64"
+      not_here_why: Chapter 64 is about verifying the work once done, not what must be established before it starts.
+      index: Additions to installations
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-16044d13
     question: Which standard must equipment comply with in the first place?
     answers:
