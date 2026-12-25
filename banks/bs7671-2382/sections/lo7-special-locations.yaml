@@ -4963,7 +4963,7 @@ questions:
         correct: true
       - They shall be installed
       - They shall not be installed
-      - They shall be used above 120 V DC
+      - They may replace the isolator at the inverter
     hint: Look in the Part 7 section for solar PV, at devices for isolation.
     explanation: Such remotely operated devices **may be installed**; they are not made compulsory.
     reference: BS 7671 Reg 712.537.2.2.105
@@ -5160,7 +5160,7 @@ questions:
       - A bond to the nearest lighting column is required
       - text: No link to the main earthing terminal is required
         correct: true
-      - An earth electrode of its own is required
+      - A link to the main earthing terminal is forbidden
     hint: Look in the Part 7 section on outdoor lighting, at protective equipotential bonding.
     explanation: A nearby metal structure that is not part of the installation **does not have to be joined** to the main earthing terminal.
     reference: BS 7671 Reg 714.411.3.1.2
@@ -5314,7 +5314,7 @@ questions:
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-54da2a67
-    question: Whose approval is needed to use the distributor's cut-out as the means of isolating a highway power supply?
+    question: Whose approval is needed to use the service cut-out as the means of isolating a highway power supply?
     answers:
       - The highway authority
       - The electricity supplier
@@ -5360,7 +5360,7 @@ questions:
         correct: true
       - It is permitted with a 30 mA RCD
       - It is permitted up to 25 V AC
-      - It is permitted with insulated conductors
+      - It is not restricted for this lighting
     hint: Look in the Part 7 section for extra-low voltage lighting, at protection against electric shock.
     explanation: For this kind of lighting **FELV shall not be used**, so an RCD, a lower voltage or insulation does not make it acceptable.
     reference: BS 7671 Reg 715.411.7.201
