@@ -3045,6 +3045,462 @@ questions:
     difficulty: 2
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c4cff2dc
+    question: Which kind of disturbance must be given special consideration in a medical location?
+    answers:
+      - Harmonic voltage distortion
+      - Transient overvoltage
+      - text: Electromagnetic interference
+        correct: true
+      - Supply voltage unbalance
+    hint: Look in the Part 7 section for medical locations, at the measures against disturbances.
+    explanation: Medical locations call for special thought about **EMI and electromagnetic compatibility**. The other disturbances are not the ones named for these locations.
+    reference: BS 7671 Reg 710.444
+    find:
+      keys: [disturbance, medical location]
+      why: Section 710 covers medical locations and has a short rule on measures against disturbances.
+      not_here: "444"
+      not_here_why: Section 444 gives the general measures against interference, not what is singled out for medical locations.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-01f01162
+    question: Where must a distribution board for a Group 2 medical location be installed, in relation to the locations it supplies?
+    answers:
+      - Same building, by the intake or, if permitted, in a riser
+      - text: Same floor, adjacent to them or, if permitted, inside
+        correct: true
+      - Any floor, within the same fire compartment as them
+      - Floor below, outside the medical area they are part of
+    hint: Look in the Part 7 section for medical locations, at the rules on distribution boards.
+    explanation: A Group 2 board goes on the **same floor level**, right beside the locations it feeds or, where permitted, in them. It must also be clearly labelled.
+    reference: BS 7671 Reg 710.511.1
+    find:
+      keys: [distribution board, Group 2 medical location]
+      why: Section 710 covers medical locations and says where its distribution boards go.
+      not_here: "513"
+      not_here_why: Section 513 covers access to equipment in general, not where boards for medical locations are placed.
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-584d37a6
+    question: What range of rated output is allowed for each transformer used to form a medical IT system?
+    answers:
+      - text: 0.5 kVA to 10 kVA
+        correct: true
+      - 0.5 kVA to 16 kVA
+      - 3.15 kVA to 10 kVA
+      - 1 kVA to 8 kVA
+    hint: Look in the Part 7 section for medical locations, at the requirements for transformers.
+    explanation: Each transformer must be rated at **not less than 0.5 kVA and not more than 10 kVA**. Where one room needs several, they are not paralleled.
+    reference: BS 7671 Reg 710.512.1.1
+    find:
+      keys: [transformer, medical IT system]
+      why: Section 710 covers medical locations and has its own requirements for the transformers of its IT system.
+      not_here: "555"
+      not_here_why: Section 555 covers transformers in general, not the ratings set for a medical IT system.
+      index: Transformers, medical locations
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-99cc1aa2
+    question: After a fault or a failure of supply, what must be prevented in a Group 2 medical location?
+    answers:
+      - A loss of any final circuit
+      - A changeover of supply source
+      - text: A total loss of power
+        correct: true
+      - A trip of any protective device
+    hint: Look in the Part 7 section for medical locations, at the rules on the power supply.
+    explanation: The aim is that a fault or supply failure never leaves a Group 2 location with **no power at all**. Losing a single circuit is a different matter.
+    reference: BS 7671 Reg 710.512.1.2
+    find:
+      keys: [failure of supply, Group 2 medical location]
+      why: Section 710 covers medical locations and sets out what its power supply must achieve.
+      not_here: "560"
+      not_here_why: Section 560 gives general rules for safety service supplies, not this aim for Group 2 locations.
+      index: Medical locations, supplies
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a7c05354
+    question: What is the minimum distance, centre to centre, between an oxygen outlet and a socket-outlet installed below it in a medical location?
+    answers:
+      - 0.1 m
+      - text: 0.2 m
+        correct: true
+      - 0.5 m
+      - 1.5 m
+    hint: Look in the Part 7 section for medical locations, at the rules on explosion risk.
+    explanation: Devices such as sockets and switches below an outlet for an oxidising or flammable gas must be at least **0.2 m** away, to reduce the risk of ignition.
+    reference: BS 7671 Reg 710.512.2.1
+    find:
+      keys: [oxygen outlet, socket-outlet, medical location]
+      why: Section 710 covers medical locations and deals with the risk from medical gas outlets.
+      not_here: "422"
+      not_here_why: Section 422 is about locations with fire risks in general, not spacing from medical gas outlets.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-15e3bc0e
+    question: The record of supplementary bonding for a medical location lists each connected item and the conductor size. What else must it give?
+    answers:
+      - The insulation resistance
+      - The conductor route length
+      - The date of connection
+      - text: The resistance measurement
+        correct: true
+    hint: Look in the Part 7 section for medical locations, at the information that must be provided.
+    explanation: The schedule for the supplementary bonding holds the connected item, the conductor size and **the measured resistance**.
+    reference: BS 7671 Reg 710.514.9.1
+    find:
+      keys: [record, supplementary bonding, medical location]
+      why: Section 710 covers medical locations and lists the plans and records that must be provided for it.
+      not_here: "514"
+      not_here_why: Section 514 covers diagrams and notices in general, not the extra records for medical locations.
+      index: Diagrams, provision of, medical locations
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e03c8607
+    question: A medical IT system transformer has a primary and a secondary circuit. Which of these is not permitted in either one?
+    answers:
+      - Short-circuit protection
+      - text: Overload protection
+        correct: true
+      - Insulation monitoring
+      - Temperature monitoring
+    hint: Look in the Part 7 section for medical locations, at the rules on overcurrent protective devices.
+    explanation: "**Overload protection** is not allowed on either side of the transformer. Devices may be fitted in the primary for short-circuit protection alone."
+    reference: BS 7671 Reg 710.531.2
+    find:
+      keys: [primary and a secondary circuit, medical IT system transformer]
+      why: Section 710 covers medical locations and says how the wiring of its Group 2 locations is protected.
+      not_here: "43"
+      not_here_why: Chapter 43 gives the general overcurrent rules, not the restriction for these transformers.
+      index: Medical locations, transformers
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2a637d56
+    question: Where an RCD is required in a Group 1 or Group 2 medical location, which type must not be used?
+    answers:
+      - Type A
+      - Type B
+      - text: Type AC
+        correct: true
+      - Type F
+    hint: Look in the Part 7 section for medical locations, at the types of RCD.
+    explanation: "**Type AC** is ruled out. Type A, B or F is chosen according to the fault current that could occur."
+    reference: BS 7671 Reg 710.531.3
+    find:
+      keys: [RCD, medical location]
+      why: Section 710 covers medical locations and says which RCD types may be selected there.
+      not_here: "531"
+      not_here_why: Section 531 covers RCD types in general, while medical locations have their own limit on the choice.
+      index: Medical locations, RCDs
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4005e9d7
+    question: Which standard must automatic changeover devices in a medical location comply with?
+    answers:
+      - text: BS EN 60947-6-1
+        correct: true
+      - BS EN 60947-2
+      - BS EN 60947-3
+      - BS EN 61439-3
+    hint: Look in the Part 7 section for medical locations, at the rules on isolation and switching.
+    explanation: Automatic changeover devices must meet **BS EN 60947-6-1** and keep the supply lines safely separated.
+    reference: BS 7671 Reg 710.537.1
+    find:
+      keys: [automatic changeover devices, medical location]
+      why: Section 710 covers medical locations and has its own rule for switching between supplies.
+      not_here: "537"
+      not_here_why: Section 537 deals with isolating and switching devices generally, not this rule for medical locations.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0b83d9d8
+    question: In the medical IT system of a Group 2 location, how must a socket-outlet for medical electrical equipment at a bedhead be provided?
+    answers:
+      - Switched and coloured blue
+      - Unswitched and coloured red
+      - text: Unswitched and coloured blue
+        correct: true
+      - Switched and coloured red
+    hint: Look in the Part 7 section for medical locations, at the rules on socket-outlet circuits.
+    explanation: These sockets must be **unswitched and identified in blue**, and clearly marked for medical equipment alone.
+    reference: BS 7671 Reg 710.553.1
+    find:
+      keys: [socket-outlet, medical IT system, bedhead]
+      why: Section 710 covers medical locations and sets out the sockets needed where patients are treated.
+      not_here: "553"
+      not_here_why: Section 553 covers plugs and socket-outlets in general, not those for medical equipment.
+      index: Medical locations, socket outlets
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-69562f8c
+    question: What is the minimum lighting circuit arrangement in a Group 1 or Group 2 medical location?
+    answers:
+      - Two circuits from one source, both on the normal supply
+      - Three circuits from separate sources, two for safety services
+      - One circuit with two sources, fed through a changeover switch
+      - text: Two circuits from separate sources, one for safety services
+        correct: true
+    hint: Look in the Part 7 section for medical locations, at the rules on lighting installations.
+    explanation: At least **two lighting circuits from separate sources** are needed, and at least one of them is fed from the safety services system.
+    reference: BS 7671 Reg 710.559
+    find:
+      keys: [lighting circuit, medical location]
+      why: Section 710 covers medical locations and has its own rules for luminaires and lighting circuits.
+      not_here: "559"
+      not_here_why: Section 559 covers lighting in general, not the sources of supply needed in medical locations.
+      index: Lighting installations, medical locations, supplies for
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f84ea483
+    question: A safety service in a hospital serves locations with different classifications. Which classification should it meet?
+    answers:
+      - The one giving the longest changeover period
+      - text: The one giving the highest security of supply
+        correct: true
+      - The one for the location with the largest load
+      - The one for the location nearest the source
+    hint: Look in the Part 7 section for medical locations, at the classification of safety services.
+    explanation: A shared safety service should meet the classification that gives **the most secure supply**.
+    reference: BS 7671 Reg 710.560.4
+    find:
+      keys: [safety service, different classifications]
+      why: Section 710 covers medical locations and adds a note on classifying its safety services.
+      not_here: "560"
+      not_here_why: Section 560 lists the classes of safety service, but not how to treat mixed medical locations.
+      index: Medical locations, safety services
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-890590d9
+    question: Which of these is not allowed as a safety power source for a Group 1 or Group 2 medical location?
+    answers:
+      - Storage batteries
+      - A generating set
+      - text: Primary cells
+        correct: true
+      - A battery inverter unit
+    hint: Look in the Part 7 section for medical locations, at the general requirements for safety power sources.
+    explanation: "**Primary cells** may not be used as safety power sources. Whatever source is used, its readiness must be monitored and shown."
+    reference: BS 7671 Reg 710.560.5.5
+    find:
+      keys: [safety power source, medical location]
+      why: Section 710 covers medical locations and limits which sources its safety supply may use.
+      not_here: "560"
+      not_here_why: Section 560 lists sources for safety services in general, and medical locations are stricter.
+      index: Medical locations, safety services
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f88338a1
+    question: When the general supply to a medical location fails, how must the safety services supply feed the required equipment?
+    answers:
+      - text: For a set period, within a set changeover time
+        correct: true
+      - For a set period, after a manual changeover
+      - Until supply returns, with no break at all
+      - Until load is shed, after a set time delay
+    hint: Look in the Part 7 section for medical locations, at the safety services supply.
+    explanation: The safety supply has to run the listed equipment **for a defined period**, taking over within a changeover period fixed beforehand.
+    reference: BS 7671 Reg 710.560.5.6
+    find:
+      keys: [general supply, safety services supply, medical location]
+      why: Section 710 covers medical locations and says what its safety supply must do when the general supply fails.
+      not_here: "560"
+      not_here_why: Section 560 gives general rules for safety supplies, not this one for medical equipment.
+      index: Medical locations, safety services
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2a8104af
+    question: Socket-outlets fed from a safety power source in a medical location must be readily identifiable according to what?
+    answers:
+      - Their medical location group number
+      - Their protective device current rating
+      - text: Their safety services classification
+        correct: true
+      - Their distribution system earthing type
+    hint: Look in the Part 7 section for medical locations, at the safety power supply requirements.
+    explanation: A person must be able to see which **safety services classification** each of these sockets belongs to.
+    reference: BS 7671 Reg 710.560.5.7
+    find:
+      keys: [Socket-outlets, safety power source, medical location]
+      why: Section 710 covers medical locations and has a rule on identifying these socket-outlets.
+      not_here: "514"
+      not_here_why: Section 514 covers identification in general, not sockets on a medical safety supply.
+      index: Medical locations, socket outlets
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-aac6c4cb
+    question: For how long must a safety source with a changeover period of up to 0.5 s be able to supply operating theatre table luminaires?
+    answers:
+      - 1 h
+      - text: 3 h
+        correct: true
+      - 8 h
+      - 24 h
+    hint: Look in the Part 7 section for medical locations, at the sources with the shortest changeover.
+    explanation: The luminaires of operating theatre tables need **3 h**. The cut to 1 h applies to other listed equipment, not to these.
+    reference: BS 7671 Reg 710.560.6.1.1
+    find:
+      keys: [changeover period, operating theatre table luminaires]
+      why: Section 710 covers medical locations and gives the duration for each kind of safety source.
+      not_here: "560"
+      not_here_why: Section 560 gives the general classes of changeover, not the durations for theatre equipment.
+      index: Medical locations, safety services
+    difficulty: 3
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-af5ab463
+    question: In a medical location, what is the minimum period a safety source that takes over within 15 s must be able to maintain its equipment?
+    answers:
+      - 1 h
+      - 3 h
+      - 8 h
+      - text: 24 h
+        correct: true
+    hint: Look in the Part 7 section for medical locations, at the sources with a changeover of up to 15 s.
+    explanation: A source connected within 15 s must be able to keep its equipment running for at least **24 h**.
+    reference: BS 7671 Reg 710.560.6.1.2
+    find:
+      keys: [medical location, 15 s]
+      why: Section 710 covers medical locations and sets the duration for each changeover class of source.
+      not_here: "560"
+      not_here_why: Section 560 classifies changeover times in general, not how long medical safety sources must last.
+      index: Medical locations, safety services
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7f8ff70a
+    question: Which of these is an example of medical location equipment that may have a safety supply with a changeover period over 15 s?
+    answers:
+      - text: Sterilisation equipment
+        correct: true
+      - Operating table luminaires
+      - Life-supporting equipment
+      - Fire detection and alarms
+    hint: Look in the Part 7 section for medical locations, at the sources with the longest changeover.
+    explanation: "**Sterilisation equipment** is needed to keep the healthcare installation going, but can be connected automatically or by hand after more than 15 s."
+    reference: BS 7671 Reg 710.560.6.1.3
+    find:
+      keys: [medical location equipment, changeover period, 15 s]
+      why: Section 710 covers medical locations and gives examples of equipment for each changeover time.
+      not_here: "560"
+      not_here_why: Section 560 gives changeover classes in general, without these medical examples.
+      index: Medical locations, safety services
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0a56d357
+    question: Which of these circuits must be considered a safety circuit in a medical location?
+    answers:
+      - General supply to the main distribution board
+      - Main distribution board to catering equipment
+      - text: Safety source to the main distribution board
+        correct: true
+      - Main distribution board to sterilising equipment
+    hint: Look in the Part 7 section for medical locations, at the circuits of safety services.
+    explanation: The link from **the safety services source to the main board** counts as a safety circuit, as do the circuits for certain essential loads.
+    reference: BS 7671 Reg 710.560.7
+    find:
+      keys: [safety circuit, medical location]
+      why: Section 710 covers medical locations and says which of its circuits are treated as safety circuits.
+      not_here: "560"
+      not_here_why: Section 560 covers safety circuits in general, not which medical circuits count as such.
+      index: Medical locations, safety services
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-247bd42c
+    question: On mains failure, what is the minimum share of the lighting in a Group 2 medical room to be fed from the safety services source?
+    answers:
+      - 50 %
+      - 75 %
+      - text: 90 %
+        correct: true
+      - 100 %
+    hint: Look in the Part 7 section for medical locations, at the safety lighting rules.
+    explanation: In Group 2 rooms at least **90 %** of the lighting comes from the safety source. Group 1 rooms need at least one luminaire on it.
+    reference: BS 7671 Reg 710.560.9.1
+    find:
+      keys: [lighting, Group 2 medical room]
+      why: Section 710 covers medical locations and has its own rules for safety lighting.
+      not_here: "559"
+      not_here_why: Section 559 covers lighting in general, not how much must stay on in a medical room.
+      index: Lighting installations, safety, medical locations
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-aa166f0f
+    question: Which of these other services in a medical location may need a safety supply with a changeover period of no more than 15 s?
+    answers:
+      - Catering equipment
+      - text: Firefighters lifts
+        correct: true
+      - Cooling equipment
+      - Battery chargers
+    hint: Look in the Part 7 section for medical locations, at the other services needing safety supplies.
+    explanation: "**Firefighters lifts** are among the services that may need the supply within 15 s. The others are examples for a longer changeover."
+    reference: BS 7671 Reg 710.560.11
+    find:
+      keys: [medical location, changeover period, 15 s]
+      why: Section 710 covers medical locations and lists further services that may need this changeover.
+      not_here: "560"
+      not_here_why: Section 560 gives general rules for safety supplies, not this list for medical locations.
+      index: Medical locations, safety services
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1ab8a65e
+    question: Besides before commissioning, when must the additional tests for a medical location be carried out?
+    answers:
+      - Within a year of any alteration or repair being done
+      - text: After alteration or repair, before re-commissioning
+        correct: true
+      - At the first periodic inspection after any repair work
+      - After repair work, when the client asks for them again
+    hint: Look in the Part 7 section for medical locations, at initial verification.
+    explanation: The extra tests are repeated **after an alteration or repair and before re-commissioning**, and each verification is recorded with its date.
+    reference: BS 7671 Reg 710.641
+    find:
+      keys: [commissioning, additional tests, medical location]
+      why: Section 710 covers medical locations and adds tests to the usual verification.
+      not_here: "64"
+      not_here_why: Chapter 64 gives the general checks on new work, not when the extra medical tests are repeated.
+      index: Medical locations, inspection and testing
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6730619e
+    question: How often is it recommended to measure the leakage current of medical IT transformers in service?
+    answers:
+      - Every 6 months
+      - Every year
+      - text: Every 3 years
+        correct: true
+      - Every 5 years
+    hint: Look in the Part 7 section for medical locations, at periodic inspection and testing.
+    explanation: Leakage current is recommended to be measured **every 3 years**. The monitoring device tests and bonding resistance checks are yearly.
+    reference: BS 7671 Reg 710.651
+    find:
+      keys: [leakage current, medical IT transformers]
+      why: Section 710 covers medical locations and recommends intervals for its extra periodic tests.
+      not_here: "65"
+      not_here_why: Chapter 65 gives the general rules for periodic inspection, not these medical intervals.
+      index: Leakage current, medical locations
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-840e262f
     question: Which of these falls outside the special requirements for exhibitions, shows and stands?
     answers:
