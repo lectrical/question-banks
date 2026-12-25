@@ -5220,3 +5220,383 @@ questions:
     difficulty: 2
     tags: [surge-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7c2b95ee
+    question: An SPD in a TT system could be earthed by either of two connections shown for it. Which one should be used?
+    answers:
+      - text: Whichever gives the shorter route
+        correct: true
+      - Whichever has the larger conductor
+      - Whichever ends at the main earthing terminal
+      - Both, connected in parallel
+    hint: Look in Appendix 16, at the key to the figures showing how SPDs are connected.
+    explanation: The figures show two possible earthing connections and call for **the shorter route** of the two. Where the connection ends does not decide it.
+    reference: BS 7671 Appendix 16 (TN and TT connection figures)
+    find:
+      keys: [SPD, TT system, earthed]
+      why: Appendix 16 has the connection figures for SPDs in each type of system, with a key to the numbered parts.
+      not_here: "534"
+      not_here_why: Section 534 gives the rules for installing SPDs, but the choice between these two numbered connections is explained in the key to the figures.
+      index: Surge protection, overvoltage
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-80a0b376
+    question: Coordinated Type 1, 2 and 3 SPDs have only a short length of cable between them. What is employed to help them coordinate?
+    answers:
+      - A decoupling element providing capacitance
+      - text: A decoupling element providing inductance
+        correct: true
+      - A series element providing resistance
+      - A bonding link providing a parallel path
+    hint: Look in Appendix 16, at the example with all three types in one installation.
+    explanation: Where the cable between SPD types is short, a decoupling element is used to **provide inductance**, which the cable would otherwise supply.
+    reference: BS 7671 Appendix 16 (Types 1, 2 and 3 in one installation)
+    find:
+      keys: [Coordinated, SPDs, short length of cable]
+      why: Appendix 16 includes an installation example with the three types of SPD coordinated, and a key explaining it.
+      not_here: "534"
+      not_here_why: Section 534 covers selecting and installing SPDs, while the worked example with its key to coordination is in the appendix.
+      index: Surge protection, overvoltage
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f0804349
+    question: Which of these risks has to be present before Type 1 SPDs are used?
+    answers:
+      - Induced surge current
+      - Switching overvoltage
+      - text: Direct lightning current
+        correct: true
+      - Temporary overvoltage
+    hint: Look in Appendix 16, at where each type of SPD is typically used.
+    explanation: Type 1 SPDs are reserved for places at risk of **direct lightning current**. Induced surges are what Type 2 and Type 3 devices are tested against.
+    reference: BS 7671 Appendix 16 (which type goes where)
+    find:
+      keys: [Type 1 SPDs, risks]
+      why: Appendix 16 describes the types of SPD and the places in an installation where each is typically used.
+      not_here: "443"
+      not_here_why: Section 443 decides whether surge protection is needed at all, not which type of device suits which exposure.
+      index: Surge protection, overvoltage
+    difficulty: 1
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3d4b911e
+    question: A Type 3 SPD is tested with a combination wave generator. Which waveform does its open-circuit voltage have?
+    answers:
+      - 8/20 µs
+      - 10/350 µs
+      - 10/1000 µs
+      - text: 1.2/50 µs
+        correct: true
+    hint: Look in Appendix 16, at the notes on the test for each classification of SPD.
+    explanation: The combination wave has an open-circuit voltage of **1.2/50 µs** and a short-circuit current of 8/20 µs. 10/350 µs is the partial lightning current used for Type 1.
+    reference: BS 7671 Appendix 16 (test waveforms)
+    find:
+      keys: [Type 3 SPD, combination wave, open-circuit voltage]
+      why: Appendix 16 sets out how SPDs are classified and the test that goes with each classification.
+      not_here: "534"
+      not_here_why: Section 534 is about selecting and installing SPDs, not the waveforms used to test them.
+      index: Surge protection, overvoltage
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8d0877fc
+    question: Much of the guidance on energy efficiency will not apply to dwellings. Which measure is nevertheless recommended for them?
+    answers:
+      - text: The use of LED lighting
+        correct: true
+      - The sub-metering of final circuits
+      - The correction of power factor
+      - The automatic shedding of loads
+    hint: Look in Appendix 17, at its scope.
+    explanation: For dwellings and similar installations the scope picks out **LED lighting** as the recommendation.
+    reference: BS 7671 Appendix 17 (17.1 scope)
+    find:
+      keys: [energy efficiency, dwellings]
+      why: Appendix 17 deals with energy efficiency, and its opening scope says how far it applies to different installations.
+      not_here: "559"
+      not_here_why: Section 559 covers selecting and erecting luminaires, not which lamps save energy in a dwelling.
+      index: Energy efficiency, scope of recommendations for
+    difficulty: 1
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-558e0dfe
+    question: With an energy efficiency management system, who has the last word on whether a service runs at its nominal value?
+    answers:
+      - The designer of the installation
+      - The installer of the system
+      - The supplier of the electricity
+      - text: The user of the installation
+        correct: true
+    hint: Look in Appendix 17, at availability of energy and the decisions that go with it.
+    explanation: "Automatic energy saving must not override the person using the building: **the user** decides whether a service runs at nominal value, at an optimised value or not at all."
+    reference: BS 7671 Appendix 17 (17.2 user decisions)
+    find:
+      keys: [energy efficiency management system, last word]
+      why: Appendix 17 deals with energy efficiency, including who stays in control of the services being managed.
+      not_here: "82"
+      not_here_why: Chapter 82 deals with prosumer installations, not who has the last word on energy saving.
+      index: Energy efficiency, detailed recommendations
+    difficulty: 1
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-074f15bd
+    question: What should be made so that the achievement of electrical energy efficiency measures can be benchmarked?
+    answers:
+      - A periodic inspection and test report
+      - An assessment of demand and diversity
+      - text: An overall energy efficiency assessment
+        correct: true
+      - A comparison of supplier tariff structures
+    hint: Look in Appendix 17, at the design requirements.
+    explanation: Benchmarking calls for **an overall energy efficiency assessment**. The tariff structure is one thing the designer considers, not the benchmark itself.
+    reference: BS 7671 Appendix 17 (17.3 design requirements)
+    find:
+      keys: [benchmarked, energy efficiency measures]
+      why: Appendix 17 deals with energy efficiency, including what the designer takes into account and how results are judged.
+      not_here: "31"
+      not_here_why: Chapter 31 covers maximum demand and supply characteristics, not how energy saving is benchmarked.
+      index: Energy efficiency, detailed recommendations
+    difficulty: 1
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5fc56fb1
+    question: Larger conductors would reduce energy losses. How should the designer decide whether to increase their cross-sectional area for this?
+    answers:
+      - By taking the next standard size above the minimum
+      - text: By weighing savings over time against added cost
+        correct: true
+      - By doubling the size needed for design current
+      - By matching the size used at the origin
+    hint: Look in Appendix 17, at the design recommendations on reducing losses.
+    explanation: A larger conductor wastes less energy but costs more to install, so the **savings within a time scale** are weighed against the extra cost. No fixed step up in size is given.
+    reference: BS 7671 Appendix 17 (17.4 design recommendations)
+    find:
+      keys: [energy losses, cross-sectional area]
+      why: Appendix 17 deals with energy efficiency and discusses when bigger conductors are worth their cost.
+      not_here: "523"
+      not_here_why: Section 523 gives the current a conductor can carry safely, not whether a larger one pays for itself.
+      index: Energy efficiency, detailed recommendations
+    difficulty: 1
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-289114d8
+    question: For energy efficiency, what is the name for one or more circuits supplying a group of equipment for one or more zones?
+    answers:
+      - text: A mesh
+        correct: true
+      - A zone
+      - A usage
+      - A load profile
+    hint: Look in Appendix 17, at how an installation is divided up for analysis.
+    explanation: A **mesh** is made of circuits serving one or more zones. A zone is the floor area or location where the electricity is used.
+    reference: BS 7671 Appendix 17 (17.5 zones and meshes)
+    find:
+      keys: [energy efficiency, circuits, zones]
+      why: Appendix 17 deals with energy efficiency and explains how an installation is divided up for analysis.
+      not_here: "314"
+      not_here_why: Section 314 covers dividing an installation into circuits for safety and convenience, not for energy analysis.
+      index: Energy efficiency, detailed recommendations
+    difficulty: 2
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f1f474c6
+    question: In analysing energy efficiency, which of these is an example of a usage rather than of a zone?
+    answers:
+      - A hotel kitchen
+      - An industrial workshop
+      - A floor in a building
+      - text: Hot water production
+        correct: true
+    hint: Look in Appendix 17, at the examples given for zones and for usages.
+    explanation: "**Hot water production** is what the electricity is used for. The other three are places, which are examples of zones."
+    reference: BS 7671 Appendix 17 (17.6 usages)
+    find:
+      keys: [energy efficiency, usage, zone]
+      why: Appendix 17 deals with energy efficiency and gives examples of both zones and usages.
+      not_here: "82"
+      not_here_why: Chapter 82 deals with prosumer installations and does not sort energy use into usages and zones.
+      index: Energy efficiency, detailed recommendations
+    difficulty: 2
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e8dfce87
+    question: What is the first input to take into consideration for an energy efficiency and load management system?
+    answers:
+      - The tariffs of the supplier
+      - text: The requirements of the user
+        correct: true
+      - The forecasts of the weather
+      - The readings of the sensors
+    hint: Look in Appendix 17, at the load management system.
+    explanation: The **user requirements** come first and are the key input to the design. Tariffs, forecasts and sensor readings are further inputs.
+    reference: BS 7671 Appendix 17 (17.7 load management)
+    find:
+      keys: [load management system, first input]
+      why: Appendix 17 deals with energy efficiency and sets out what feeds into a load management system.
+      not_here: "82"
+      not_here_why: Chapter 82 covers prosumer installations, not the order of inputs to a load management system.
+      index: Energy efficiency, detailed recommendations
+    difficulty: 1
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-13d247fa
+    question: At a final circuit directly powering loads, what level of energy measurement can be enough?
+    answers:
+      - Accuracy suitable for billing
+      - Accuracy suitable for sub-billing
+      - text: Information for following trends
+        correct: true
+      - Precise conversion of current to power
+    hint: Look in Appendix 17, at the accuracy of measurement at each level of an installation.
+    explanation: At the lowest level it can be enough to **follow trends**. Billing accuracy belongs at the origin, and sub-billing accuracy at a level in between.
+    reference: BS 7671 Appendix 17 (17.8 inputs from loads and sensors)
+    find:
+      keys: [final circuit, energy measurement]
+      why: Appendix 17 deals with energy efficiency, including how accurate metering needs to be at different levels.
+      not_here: "643"
+      not_here_why: Section 643 deals with testing for verification, not with metering energy use.
+      index: Energy efficiency, detailed recommendations
+    difficulty: 2
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-031d8196
+    question: Which of these loads is not suitable for load shedding?
+    answers:
+      - A refrigerator
+      - text: A computer
+        correct: true
+      - A heater
+      - An electric vehicle
+    hint: Look in Appendix 17, at how loads are classified.
+    explanation: IT equipment such as **computers** is not suitable for shedding. The others can be shed for a time without affecting their service.
+    reference: BS 7671 Appendix 17 (17.9 loads)
+    find:
+      keys: [load shedding, loads]
+      why: Appendix 17 deals with energy efficiency and classifies loads by whether they can be shed.
+      not_here: "82"
+      not_here_why: Chapter 82 covers prosumer installations and does not list which equipment tolerates being switched off.
+      index: Load shedding
+    difficulty: 1
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fe759a3e
+    question: Where energy comes from a local source, on what should the user base its price?
+    answers:
+      - Running costs alone, without fixed costs
+      - Purchase and installation cost alone
+      - The current unit price of the public supply
+      - text: Total cost of ownership, fixed and variable
+        correct: true
+    hint: Look in Appendix 17, at the inputs from the supplies.
+    explanation: The price of energy from a local source rests on the **total cost of ownership**, so both fixed and variable costs count.
+    reference: BS 7671 Appendix 17 (17.10 inputs from supplies)
+    find:
+      keys: [local source, price]
+      why: Appendix 17 deals with energy efficiency, including information about the availability and price of energy.
+      not_here: "551"
+      not_here_why: Section 551 covers the safety of generating sets, not how to price the energy they produce.
+      index: Energy efficiency, detailed recommendations
+    difficulty: 1
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c984fbe9
+    question: For energy efficiency, what should distribution switchboards enable?
+    answers:
+      - Segregation of the circuits for each voltage band
+      - Balancing of the loads across the three phases
+      - text: Segregation of the circuits for each zone or mesh
+        correct: true
+      - Separate isolation of each source of supply
+    hint: Look in Appendix 17, at the impacts on the design of an installation.
+    explanation: Keeping the circuits of **each zone or mesh** separate at the switchboard lets their energy use be measured and managed.
+    reference: BS 7671 Appendix 17 (17.11 impact on design)
+    find:
+      keys: [energy efficiency, distribution switchboards]
+      why: Appendix 17 deals with energy efficiency, including how it affects the way an installation is laid out.
+      not_here: "528"
+      not_here_why: Section 528 covers proximity of wiring to other services, including voltage bands, not grouping circuits for energy analysis.
+      index: Energy efficiency, detailed recommendations
+    difficulty: 2
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8e21fda2
+    question: For how long, at least, should hourly energy consumption data be stored and accessible to the user?
+    answers:
+      - text: One year
+        correct: true
+      - One month
+      - Three months
+      - Six months
+    hint: Look in Appendix 17, at the information to be given to the user.
+    explanation: Consumption and cost data should be kept for at least **one year**. Several years of data can help with spotting trends.
+    reference: BS 7671 Appendix 17 (17.12 information for the user)
+    find:
+      keys: [energy consumption data, stored]
+      why: Appendix 17 deals with energy efficiency, including what is monitored and recorded for the user.
+      not_here: "514"
+      not_here_why: Section 514 covers notices, diagrams and other identification, not records of energy use.
+      index: Energy efficiency, detailed recommendations
+    difficulty: 1
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a07f7ac1
+    question: A motor rated between 0.75 kW and 375 kW meets the IE2 efficiency level but not IE3. What must it be equipped with?
+    answers:
+      - A soft starter
+      - text: A variable speed drive
+        correct: true
+      - A star-delta starter
+      - A power factor correction capacitor
+    hint: Look in Appendix 17, at the efficiency measures for motors.
+    explanation: Motors in this range must reach IE3, or reach IE2 and have **a variable speed drive**. A starter alone does not meet that.
+    reference: BS 7671 Appendix 17 (17.13 efficiency of equipment)
+    find:
+      keys: [motor, IE2 efficiency level]
+      why: Appendix 17 deals with energy efficiency and has measures for motors, lighting and HVAC.
+      not_here: "552"
+      not_here_why: Section 552 covers the safe installation of rotating machines, not their efficiency classes.
+      index: Energy efficiency, detailed recommendations
+    difficulty: 2
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d963e74a
+    question: Over what minimum period should energy use be measured to give a reasonable estimate of the load profile?
+    answers:
+      - text: 24 hours
+        correct: true
+      - 1 hour
+      - 12 hours
+      - 7 days
+    hint: Look in Appendix 17, at the load profile under the distribution system.
+    explanation: At least **24 hours** of measurement is needed. Readings within that period are typically taken every 10 minutes to 1 hour.
+    reference: BS 7671 Appendix 17 (17.14 distribution system)
+    find:
+      keys: [minimum period, load profile]
+      why: Appendix 17 deals with energy efficiency, including how a load profile is measured.
+      not_here: "311"
+      not_here_why: Section 311 covers maximum demand and diversity, not how long to record energy use.
+      index: Energy efficiency, detailed recommendations
+    difficulty: 1
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e5e5f8e4
+    question: A periodic assessment finds that an installation is less efficient than required. What is typically needed?
+    answers:
+      - A new design to replace the existing installation
+      - An electrical installation condition report
+      - A new specification agreed with the supplier
+      - text: An action plan to reach the required efficiency
+        correct: true
+    hint: Look in Appendix 17, at periodic assessment.
+    explanation: A shortfall typically calls for **an action plan** to reach the required or desired efficiency class, rather than starting again.
+    reference: BS 7671 Appendix 17 (17.15 periodic assessment)
+    find:
+      keys: [periodic assessment, less efficient]
+      why: Appendix 17 deals with energy efficiency and ends with checking that the measures still perform.
+      not_here: "65"
+      not_here_why: Chapter 65 deals with periodic inspection and testing for safety, not energy efficiency performance.
+      index: Energy efficiency, detailed recommendations
+    difficulty: 1
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
