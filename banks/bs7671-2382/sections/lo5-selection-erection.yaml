@@ -8085,3 +8085,400 @@ questions:
     difficulty: 1
     tags: [other-equipment]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5ad88939
+    question: Which of these is outside the scope of the chapter on safety services?
+    answers:
+      - text: Standby electrical supply systems
+        correct: true
+      - Supplies for emergency lighting systems
+      - Supplies for smoke ventilation systems
+      - Supplies for essential medical systems
+    hint: Look at the scope at the start of the chapter on safety services.
+    explanation: "**Standby supply systems** are left out of the scope. Emergency lighting, smoke ventilation and essential medical systems are all given as examples of safety services."
+    reference: BS 7671 Reg 560.1
+    find:
+      keys: [scope, safety services]
+      why: Section 560 opens by saying what the rules for safety service supplies take in and what they leave out.
+      not_here: "35"
+      not_here_why: Chapter 35 deals with assessing whether safety services are needed, not with what the detailed supply rules leave out.
+      index: Safety services, application, scope of
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-504536d4
+    question: To keep working as specified, the essential equipment of a safety service must be compatible with which time?
+    answers:
+      - text: The changeover time of the supply
+        correct: true
+      - The disconnection time of the circuit
+      - The restoration time of the normal supply
+      - The discharge time of the battery
+    hint: Look where safety service supplies are classified in Section 560.
+    explanation: The essential equipment has to cope with the **changeover time** so that it carries on operating as specified. Disconnection time concerns protection against electric shock.
+    reference: BS 7671 Reg 560.4.2
+    find:
+      keys: [essential equipment, safety service]
+      why: Section 560 classifies safety service supplies and says what this means for the equipment they feed.
+      not_here: "411"
+      not_here_why: Section 411 sets disconnection times for shock protection, not what safety equipment must be matched to.
+      index: Safety services, time, changeover
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a77ad10e
+    question: Besides a mains failure, through which conditions may a safety service be required to keep operating?
+    answers:
+      - text: Local supply failure and fire
+        correct: true
+      - Local supply failure and explosion
+      - Voltage surges and flooding
+      - Overload faults and explosion
+    hint: Look at the general requirements for safety services in Section 560.
+    explanation: A safety service may need to work at all relevant times, including when the mains or local supply fails and **during a fire**. Hazardous areas with an explosion risk are outside these rules.
+    reference: BS 7671 Reg 560.5.1
+    find:
+      keys: [mains failure, safety service]
+      why: Section 560 has general requirements saying when safety services may need to work, and so why they need special sources and wiring.
+      not_here: "422"
+      not_here_why: Section 422 is about precautions in locations with a fire risk, not about when a safety service has to keep running.
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-09f265e3
+    question: A safety service has to work in fire conditions. Which of its equipment needs fire-resisting protection of adequate duration?
+    answers:
+      - text: All of the safety service equipment
+        correct: true
+      - The safety source and its switchgear
+      - The equipment along the escape routes
+      - The equipment in high fire risk areas
+    hint: Look at the general requirements for safety services that have to work during a fire.
+    explanation: Where the service must work in a fire, **all** its equipment needs fire-resisting protection lasting long enough, from its construction or the way it is installed. The source must also keep up the supply long enough.
+    reference: BS 7671 Reg 560.5.2
+    find:
+      keys: [safety service, fire conditions]
+      why: Section 560 sets out the conditions for safety services that have to keep working during a fire.
+      not_here: "422"
+      not_here_why: Section 422 deals with choosing equipment for locations with fire risks, not protecting safety equipment so that it survives a fire.
+      index: Safety services, required to operate in fire conditions
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-17374f57
+    question: In an IT system supplying safety services, what must the insulation monitoring device give on a first fault?
+    answers:
+      - text: Audible and visual indication
+        correct: true
+      - Visual indication and disconnection
+      - Audible indication and disconnection
+      - Visual indication and event logging
+    hint: Look at the general requirements for safety services, where shock protection is mentioned.
+    explanation: The monitoring is continuous and must warn of a first fault by **both sound and sight**. Staying connected on the first fault is preferred for safety services, so disconnection is not wanted.
+    reference: BS 7671 Reg 560.5.3
+    find:
+      keys: [safety services, first fault]
+      why: Section 560 says how shock protection and fault warnings should behave where a supply feeds safety services.
+      not_here: "710"
+      not_here_why: Section 710 has IT system monitoring rules for medical locations, while this question is about safety services in general.
+      index: IT system, insulation monitoring devices for
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-46a76af7
+    question: What effect may a failure in the bus system of the normal installation have on the safety services?
+    answers:
+      - text: None that harms how they work
+        correct: true
+      - A start delayed by up to 5 s
+      - A stop until they are reset
+      - A drop to half their output
+    hint: Look at the general requirements for safety services in Section 560.
+    explanation: Trouble with the normal controls or bus **must not adversely affect** what the safety services do. No delay or reduced output is allowed for.
+    reference: BS 7671 Reg 560.5.4
+    find:
+      keys: [bus system, safety services]
+      why: Section 560 includes general requirements for keeping safety services unaffected by the rest of the installation.
+      not_here: "557"
+      not_here_why: Section 557 covers auxiliary circuits in general, not protecting safety services from faults in the normal installation.
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b2b1a503
+    question: Which of these is a recognised electrical source for safety services?
+    answers:
+      - text: A supply from primary cells
+        correct: true
+      - A generator fed by the normal supply
+      - A feeder relying on the normal feeder
+      - A spare way on the normal supply
+    hint: Look at the electrical sources for safety services in Section 560.
+    explanation: "**Primary cells** are on the list, with storage batteries, independent generator sets and an effectively independent separate feeder. The other choices all depend on the normal supply."
+    reference: BS 7671 Reg 560.6.1
+    find:
+      keys: [electrical source, safety services]
+      why: Section 560 lists the kinds of electrical source that may supply safety services.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets in general, not which sources count for safety services.
+      index: Safety services, recognized
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-10f9ec1a
+    question: As what kind of equipment must the safety source for a safety service be installed?
+    answers:
+      - text: Fixed equipment
+        correct: true
+      - Portable equipment
+      - Mobile equipment
+      - Plug-in equipment
+    hint: Look at the electrical sources for safety services in Section 560.
+    explanation: A safety source is installed as **fixed equipment**, arranged so that a failure of the normal source cannot adversely affect it.
+    reference: BS 7671 Reg 560.6.2
+    find:
+      keys: [safety source, installed]
+      why: Section 560 has rules on how sources for safety services are to be installed.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets, including movable ones, but not how safety sources in general must be installed.
+      index: Safety services, as fixed equipment
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d4f49a76
+    question: Who may have access to the location of a safety source?
+    answers:
+      - text: Skilled or instructed persons
+        correct: true
+      - Skilled persons, but not instructed ones
+      - Instructed or ordinary persons
+      - Skilled or ordinary persons
+    hint: Look at the rules on where safety sources are installed.
+    explanation: Access is limited to **skilled (BA5) or instructed (BA4)** persons. Ordinary persons are not included.
+    reference: BS 7671 Reg 560.6.3
+    find:
+      keys: [access, safety source]
+      why: Section 560 has rules on where safety sources are placed and who can get to them.
+      not_here: "729"
+      not_here_why: Section 729 is about gangways for operating and maintaining switchgear, not who may reach a safety source.
+      index: Safety services, accessible to skilled or instructed persons only
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0ed5acd4
+    question: The location of a safety source is ventilated so that its exhaust gases and fumes cannot do what?
+    answers:
+      - text: Penetrate areas where people are
+        correct: true
+      - Collect inside the source enclosure
+      - Reduce the output of the source
+      - Set off the fire detection system
+    hint: Look at the rules on where safety sources are installed.
+    explanation: The ventilation is there to stop gases, smoke or fumes from the source getting into **areas occupied by people**.
+    reference: BS 7671 Reg 560.6.4
+    find:
+      keys: [location, safety source, fumes]
+      why: Section 560 has rules for the place where a safety source is installed, including its ventilation.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets in general, while the ventilation rule for any safety source is with safety services.
+      index: Safety services, ventilation of location
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-79b37c6d
+    question: When may separate independent feeders from a distributor's network be used as sources for safety services?
+    answers:
+      - text: When both are unlikely to fail together
+        correct: true
+      - When each has its own RCD protection
+      - When both share one earthing arrangement
+      - When they enter the building at one point
+    hint: Look at the electrical sources for safety services in Section 560.
+    explanation: Two feeders from a distributor will not do unless there is assurance that they are **unlikely to fail at the same time**. Separate protection or earthing does not give that assurance.
+    reference: BS 7671 Reg 560.6.5
+    find:
+      keys: [independent feeders, safety services]
+      why: Section 560 says which supplies can serve as sources for safety services, including feeders from the network.
+      not_here: "313"
+      not_here_why: Section 313 is about finding out the characteristics of supplies, not whether two feeders are good enough for safety services.
+      index: Safety services, independent
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cd0c0c15
+    question: What must a safety source be capable of supplying?
+    answers:
+      - text: Its related safety service
+        correct: true
+      - The maximum demand of the building
+      - All essential loads in the building
+      - Its safety service and all standby loads
+    hint: Look at the electrical sources for safety services in Section 560.
+    explanation: The source needs enough capability for **the safety service it is there for**. Nothing requires it to carry the whole building or standby loads.
+    reference: BS 7671 Reg 560.6.6
+    find:
+      keys: [safety source, supplying]
+      why: Section 560 has rules on what sources for safety services must be able to do.
+      not_here: "311"
+      not_here_why: Section 311 is about maximum demand and diversity for the installation, not the capability asked of a safety source.
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f9405c48
+    question: May a safety source also feed loads that are not safety services?
+    answers:
+      - text: Yes, if safety availability is not impaired
+        correct: true
+      - Yes, if other loads stay under half its rating
+      - Yes, if other loads are switched by hand
+      - No, it is reserved for safety services
+    hint: Look at the electrical sources for safety services in Section 560.
+    explanation: Other use is allowed so long as the source stays **just as available** for safety services. A fault on a non-safety circuit must also not interrupt any safety circuit.
+    reference: BS 7671 Reg 560.6.7
+    find:
+      keys: [safety source, not safety services]
+      why: Section 560 says what else a source for safety services may be used for, and on what condition.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets in general, not the sharing of a safety source with other loads.
+      index: Safety services, use for other purposes
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c6e32996
+    question: Which is given as a way to stop safety sources that cannot run in parallel from being paralleled?
+    answers:
+      - text: Mechanical interlocking
+        correct: true
+      - A time-delay relay
+      - A warning notice
+      - Overcurrent device selectivity
+    hint: Look at the requirements for safety service sources that are not capable of parallel operation.
+    explanation: Adequate precautions must prevent paralleling, and the note gives **mechanical interlocking** as one way of doing it.
+    reference: BS 7671 Reg 560.6.8.1
+    find:
+      keys: [safety sources, parallel]
+      why: Section 560 has special requirements for safety service sources that cannot operate in parallel.
+      not_here: "537"
+      not_here_why: Section 537 covers isolating and switching devices in general, not keeping two safety sources apart.
+      index: Safety services, not capable of operation in parallel
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ba70d04c
+    question: What protection must each safety source have where the sources cannot operate in parallel?
+    answers:
+      - text: Short-circuit and fault protection
+        correct: true
+      - Overload and surge protection
+      - Undervoltage and surge protection
+      - Overload and arc fault protection
+    hint: Look at the requirements for safety service sources that are not capable of parallel operation.
+    explanation: Each source is given **short-circuit protection and fault protection**. Surge, undervoltage and arc fault protection are not what is called for here.
+    reference: BS 7671 Reg 560.6.8.2
+    find:
+      keys: [safety source, parallel]
+      why: Section 560 has special requirements for safety service sources that cannot operate in parallel.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets in general, not the protection each safety source needs.
+      index: Safety services, not capable of operation in parallel
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7d62ed94
+    question: Two safety sources can run in parallel. When must short-circuit and fault protection be effective?
+    answers:
+      - text: With either source alone or both together
+        correct: true
+      - With both together but not with one alone
+      - With the public supply but not a private one
+      - With the larger source or both together
+    hint: Look at the requirements for safety service sources that are capable of parallel operation.
+    explanation: "The protection has to work **whichever way the installation is fed**: from either source separately or from both in parallel."
+    reference: BS 7671 Reg 560.6.9
+    find:
+      keys: [safety sources, parallel]
+      why: Section 560 has special requirements for safety service sources that are able to operate in parallel.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets running in parallel in general, while the rule for safety service sources is in Section 560.
+      index: Safety services, operation in parallel
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5e55929b
+    question: What minimum design life at 20 °C should the batteries of a central power supply source have?
+    answers:
+      - text: 10 years
+        correct: true
+      - 5 years
+      - 15 years
+      - 3 years
+    hint: Look at the requirements for central power supply sources for safety services.
+    explanation: Batteries for a central power supply source should be designed to last at least **10 years** at 20 °C. The 5 year figure is for low power supply sources.
+    reference: BS 7671 Reg 560.6.10
+    find:
+      keys: [batteries, central power supply]
+      why: Section 560 has separate requirements for each kind of safety source, including central supplies and their batteries.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets, including some with batteries, but not the design life asked of safety service batteries.
+      index: Safety services, central power supply
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f4c46cd6
+    question: What is the limit on the output of a low power supply system for a 3-hour duration?
+    answers:
+      - text: 500 W
+        correct: true
+      - 1500 W
+      - 1000 W
+      - 300 W
+    hint: Look at the requirements for low power supply sources for safety services.
+    explanation: The limit is **500 W** for 3 hours. The 1500 W figure applies to a 1 hour duration.
+    reference: BS 7671 Reg 560.6.11
+    find:
+      keys: [low power supply]
+      why: Section 560 has requirements for low power supply sources used for safety services.
+      not_here: "414"
+      not_here_why: Section 414 is about extra-low voltage as a shock protection measure, not the output limit of a small safety supply.
+      index: Safety services, low power supply
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5f75de30
+    question: Which of these must a UPS used as a safety source be able to do?
+    answers:
+      - text: Operate distribution circuit protective devices
+        correct: true
+      - Run in parallel with the public supply network
+      - Give an indication of a first earth fault
+      - Change over within 0.15 s of a mains failure
+    hint: Look at the requirements for uninterruptible power supply sources for safety services.
+    explanation: The UPS must be able to **operate the protective devices of distribution circuits**, and also start the safety devices while running from its battery.
+    reference: BS 7671 Reg 560.6.12
+    find:
+      keys: [UPS, safety source]
+      why: Section 560 lists what an uninterruptible power supply must do when it serves as a safety source.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets and static convertors in general, not what a UPS for safety services must manage.
+      index: Safety services, uninterruptible power supply (UPS)
+    difficulty: 2
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-25927788
+    question: With which standard must a generating set used as a safety source comply?
+    answers:
+      - text: BS 7698-12
+        correct: true
+      - BS EN 62040-1
+      - BS EN 60896
+      - BS 8519
+    hint: Look at the requirements for generator sets for safety services.
+    explanation: A generating set serving as a safety source complies with **BS 7698-12**. BS EN 62040-1 is for UPS, BS EN 60896 for batteries and BS 8519 for life safety cable systems.
+    reference: BS 7671 Reg 560.6.13
+    find:
+      keys: [generating set, safety source]
+      why: Section 560 has its own short requirement for generator sets that supply safety services.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets generally, while the standard for one serving as a safety source is given with safety services.
+      index: Safety services, generating set
+    difficulty: 1
+    tags: [safety-services]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
