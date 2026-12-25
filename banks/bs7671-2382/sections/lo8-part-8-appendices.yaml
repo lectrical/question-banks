@@ -106,7 +106,7 @@ questions:
       - A schedule of circuit details and a schedule of test instruments
       - A schedule of test instruments and a schedule of circuit routes
     hint: One lists the circuits, the other what was measured on them.
-    explanation: The EIC is accompanied by a **schedule of circuit details and a schedule of test results**.
+    explanation: "The certificate goes with a **schedule of circuit details and a schedule of test results**. The schedule of inspections is not separate: it is part of the certificate form."
     reference: BS 7671 Appendix 6
     find:
       keys: [schedules, Electrical Installation Certificate]
@@ -143,17 +143,18 @@ questions:
         correct: true
       - "3"
       - "0.87"
-    hint: It is a rule of thumb, slightly on the safe side of √3.
-    explanation: As a rule of thumb, the three-phase symmetrical fault current is about **twice** the single-phase line-to-neutral value.
-    reference: IET Guidance Note 3 and On-Site Guide
+    hint: Look in the appendix on prospective fault current.
+    explanation: A fault between all three lines is about **twice** the line-to-neutral reading. Multiplying by √3 (1.73) gives a fault between only two lines.
+    reference: BS 7671 Appendix 14
     find:
       keys: [PFC tester, three-phase installation]
-      why: This rule of thumb comes from the IET's testing guidance, such as Guidance Note 3, rather than from the regulations.
+      why: Appendix 14 explains ways of finding prospective fault current, including from a single-phase reading.
       not_here: "643"
       not_here_why: Section 643 requires prospective fault current to be found but does not give this shortcut.
+      index: Determination of prospective fault current
     difficulty: 2
     tags: [testing]
-    labels: [claude-draft, pfc, testing, paper-q60]
+    labels: [claude-draft, pfc, testing, paper-q60, "source: A2:2022+A3:2024"]
   - id: q-4a40d373
     question: Besides availability in island or stand-alone mode, why is storage capacity suggested for a prosumer's electrical installation (PEI)?
     answers:

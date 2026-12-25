@@ -28,7 +28,7 @@ questions:
         correct: true
       - 690 V
     hint: U is between line conductors; U₀ is line to earth.
-    explanation: "**U** is the nominal voltage between line conductors: **400 V**. U₀, line to earth, is 230 V."
+    explanation: U is the voltage between line conductors. The public supply is 230 V to earth (U₀), so U is 230 × √3, about **400 V**.
     reference: BS 7671 Part 2 (Definitions) and Appendix 2
     find:
       keys: [nominal voltage, public supply]

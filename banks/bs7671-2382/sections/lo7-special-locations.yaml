@@ -68,7 +68,7 @@ questions:
       - text: 2.5 m
         correct: true
       - 3.0 m
-    hint: The 18th Edition reduced this from 3 m.
+    hint: Look in the bathrooms section, at where switches and accessories may go.
     explanation: Apart from shaver supply units and SELV sockets, no socket-outlet may be nearer than **2.5 m** to zone 1, measured along the horizontal.
     reference: BS 7671 Reg 701.512.3
     find:
@@ -109,8 +109,8 @@ questions:
       - Non-conducting location (Regulation 418.1)
       - Earth-free local equipotential bonding (Regulation 418.2)
     hint: The measures for skilled-person-only locations are not allowed.
-    explanation: Obstacles, placing out of reach, non-conducting locations and earth-free bonding are not permitted. **Automatic disconnection (Section 411)** is used.
-    reference: BS 7671 Section 711
+    explanation: "**Automatic disconnection (Section 411)** may be used, with a 30 mA RCD as well on lighting circuits and on circuits up to 32 A for socket-outlets or hand-held equipment. The other three measures are not allowed on a stand."
+    reference: BS 7671 Reg 711.410.3.101
     find:
       keys: [final circuits, exhibition stand]
       why: Section 711 covers exhibitions and show stands, including which protective measures may be used there.

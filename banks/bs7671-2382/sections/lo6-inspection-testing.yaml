@@ -28,7 +28,7 @@ questions:
       - text: 300 ms
         correct: true
       - 1 s
-    hint: 40 ms is the limit at five times the rated current.
+    hint: Look in the testing part of the book, at the note on how fast each type of RCD must trip.
     explanation: At IΔn, a general non-delayed RCD must trip within **300 ms**.
     reference: BS 7671 Reg 643.8
     find:

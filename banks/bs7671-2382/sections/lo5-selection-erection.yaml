@@ -1,7 +1,7 @@
 section: lo5-selection-erection
 questions:
   - id: q-af935fe8
-    question: Equipment to be installed meets a foreign national standard based on an IEC standard. What must happen before it is used?
+    question: Equipment to be installed meets a foreign national standard that follows an IEC one. What must happen before it is used?
     answers:
       - text: The designer must confirm any differences do not give a lower degree of safety
         correct: true
@@ -9,15 +9,16 @@ questions:
       - It must not be used at all
       - The installer only needs to check it has a CE mark
     hint: The person responsible for the design takes this on.
-    explanation: The **designer** (or person responsible) must verify that any differences from the British or Harmonized Standard do **not result in a lesser degree of safety**.
-    reference: BS 7671 Section 133
+    explanation: The designer, or whoever specifies the installation, must check that any differences from the British or Harmonized Standard do **not make it less safe**.
+    reference: BS 7671 Reg 511.1
     find:
       keys: [Equipment, foreign national standard]
-      why: Section 133, among the basic principles, sets the fundamental rules on choosing equipment, including the standards it is judged against.
-      not_here: "134"
-      not_here_why: Section 134 is about erecting the installation and checking it, not about which standards equipment may be made to.
+      why: Section 511 covers the standards equipment must meet, including equipment made to another country's standard.
+      not_here: "133"
+      not_here_why: Section 133 gives only the basic principles for choosing equipment; the detailed rule on foreign standards is in Part 5.
+      index: Foreign Standards
     difficulty: 2
-    tags: [scope-principles]
+    tags: [common-rules-identification]
     labels: [claude-draft, equipment-standards, paper-q28, "source: A2:2022+A3:2024"]
   - id: q-92f270b7
     question: In a two-wire d.c. circuit, what colour identifies the positive (L+) conductor?
@@ -88,7 +89,7 @@ questions:
         correct: true
       - IPX4
     hint: Non-sheathed cables need protection against a wire getting in.
-    explanation: Non-sheathed cables must be enclosed in conduit, ducting or trunking giving at least **IP4X or IPXXD**, or IP2X/IPXXB where the cover needs a tool to remove.
+    explanation: "The trunking must give at least **IP4X or IPXXD**, and nobody should be able to take its cover off by accident: it needs a tool or a deliberate action."
     reference: BS 7671 Reg 521.10.1
     find:
       keys: [Trunking, non-sheathed]
@@ -6329,7 +6330,7 @@ questions:
       - 230/400 V
     hint: Look in Section 543, at the protection of small protective conductors.
     explanation: Such a conductor needs a covering at least equal to that of a single-core non-sheathed cable rated **450/750 V**. Protective conductors in a multicore cable, and metal conduit or similar used as a protective conductor, are excepted.
-    reference: BS 7671 Reg 543.3.2
+    reference: BS 7671 Reg 543.3.201
     find:
       keys: [covering, protective conductor]
       why: Section 543 deals with protective conductors, including the physical protection that keeps the smaller ones sound.

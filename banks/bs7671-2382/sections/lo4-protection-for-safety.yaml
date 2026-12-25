@@ -247,7 +247,7 @@ questions:
         correct: true
       - 9.42 s
     hint: Use t = k²S² ÷ I², with k = 115.
-    explanation: t = k²S² ÷ I² = (115² × 6²) ÷ 290² = 476 100 ÷ 84 100 ≈ **5.66 s**.
+    explanation: t = k²S² ÷ I² = (115² × 6²) ÷ 290² = 476 100 ÷ 84 100 ≈ **5.66 s**. The k values are meant for times up to 5 s, so take this as a rough figure.
     reference: BS 7671 Reg 434.5.2 and Table 43.1
     find:
       keys: [short-circuit current, insulation]
@@ -257,7 +257,7 @@ questions:
       index: Thermal effects of fault current
     difficulty: 3
     tags: [overcurrent-protection]
-    labels: [claude-draft, fault-current, adiabatic, calculation, paper-q25]
+    labels: [claude-draft, fault-current, adiabatic, calculation, paper-q25, "source: A2:2022+A3:2024"]
   - id: q-60782c16
     question: A main earthing busbar is chosen for functional earthing of an ICT installation, with a 250 A per phase supply. Considering electromagnetic interference, what is its smallest copper csa?
     answers:
@@ -288,13 +288,13 @@ questions:
         correct: true
     hint: Stop someone switching it back on by mistake.
     explanation: Where the device is not under the continuous supervision of the person doing the work, it must be capable of being **secured in the open (off) position**, for example by a padlock.
-    reference: BS 7671 Section 537
+    reference: BS 7671 Reg 464.2
     find:
       keys: [isolator, mechanical maintenance]
-      why: Section 537 covers the devices used for isolating and switching, including those that switch off for mechanical maintenance and what they must allow.
-      not_here: "46"
-      not_here_why: Chapter 46 says where and why switching off is needed, not what the device itself must be capable of.
-      index: Mechanical maintenance switching, devices for
+      why: Chapter 46 says when switching off for mechanical maintenance is needed, and that equipment must not be able to start again by mistake.
+      not_here: "537"
+      not_here_why: Section 537 covers choosing the switching devices, not what to do when nobody can watch the switch.
+      index: Mechanical maintenance switching, requirements
     difficulty: 1
     tags: [isolation-switching]
     labels: [claude-draft, isolation, switching, paper-q27, "source: A2:2022+A3:2024"]

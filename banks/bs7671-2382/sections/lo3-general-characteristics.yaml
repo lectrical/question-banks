@@ -21,15 +21,15 @@ questions:
     tags: [earthing-arrangements]
     labels: [claude-draft, earthing-systems, paper-q07, "source: A2:2022+A3:2024"]
   - id: q-a4eccedb
-    question: Which characteristic of a public supply can only be found out by asking the distributor?
+    question: Which characteristic of a public supply is a declared value, found by asking the distributor rather than by measuring or calculating?
     answers:
       - External earth fault loop impedance (Ze)
-      - Prospective fault current at the origin
-      - Maximum demand of the installation
+      - Prospective fault current
+      - Maximum demand
       - text: Nominal voltage
         correct: true
-    hint: The others can be measured or calculated.
-    explanation: Ze and prospective fault current can be **measured**, and maximum demand is **assessed by calculation**. The **nominal voltage** is a declared value, so it is found by enquiry.
+    hint: Look in the supplies section of Part 3, then think which value is the same for the whole public network.
+    explanation: The **nominal voltage** is a declared value, so you ask for it. Ze and prospective fault current can be measured, and maximum demand is worked out.
     reference: BS 7671 Reg 313.1
     find:
       keys: [public supply, distributor]
@@ -109,10 +109,10 @@ questions:
       - Standby lighting
     hint: Safety services protect people in an emergency. Standby supplies are not safety services.
     explanation: "**Smoke and heat extraction** is listed as a safety service, along with emergency lighting and fire alarms. Standby systems are not safety services."
-    reference: BS 7671 Chapter 56
+    reference: BS 7671 Section 351
     find:
       keys: [safety service]
-      why: Chapter 56 covers supplies for safety services and gives examples of what counts as one.
+      why: Chapter 35, on assessing safety services, begins with examples of what counts as one.
       not_here: "313"
       not_here_why: Section 313 says the supplies for safety services must be assessed, but does not give examples of the services.
       index: Safety services
