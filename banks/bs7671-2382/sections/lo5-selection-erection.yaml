@@ -10050,3 +10050,25 @@ questions:
     difficulty: 2
     tags: [voltage-disturbances-emc]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3cb3a1e8
+    question: Apart from the few kinds of joint that are excepted, what must be possible with every joint in a protective conductor?
+    answers:
+      - It can be undone without using a tool
+      - text: It can be reached to inspect and test it
+        correct: true
+      - It can be isolated from the main earthing terminal
+      - It can be seen without opening an enclosure
+    hint: Look in Section 543, at what is said about keeping protective conductors sound.
+    explanation: |
+      Joints in protective conductors must stay **accessible** so they can be inspected, tested and maintained. The exceptions are the same
+      as for other electrical connections.
+    reference: BS 7671 Reg 543.3.2
+    find:
+      keys: [protective conductor, joint]
+      why: Section 543 covers protective conductors, including how they and their connections are kept in good order.
+      not_here: "526"
+      not_here_why: Section 526 deals with electrical connections in general and lists the exceptions, not the rule for protective conductors.
+      index: Protective conductors, accessibility of connections
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
