@@ -4236,3 +4236,423 @@ questions:
     difficulty: 3
     tags: [solar-pv]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8344a4e8
+    question: The expected minimum temperature at a PV installation's site is not known. What must UOC MAX be taken as?
+    answers:
+      - 1.1 × UOC STC
+      - text: 1.2 × UOC STC
+        correct: true
+      - 1.15 × UOC STC
+      - 1.25 × UOC STC
+    hint: Look in the Part 7 section for solar PV, under overload protection on the DC side.
+    explanation: With no information on the site minimum temperature, UOC MAX is taken as **1.2 × UOC STC**. The factor 1.25 applies to the short-circuit current, not the open-circuit voltage.
+    reference: BS 7671 Reg 712.433.101.1
+    find:
+      keys: [PV installation, UOC MAX]
+      why: Section 712 covers solar PV installations and says how to work out the maximum values for the DC side.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets in general, not how to calculate the voltage of a PV array.
+      index: Solar photovoltaic (PV) power supply systems, overload protection on DC side
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-34172097
+    question: A PV array has four sub-arrays in parallel, each with an overcurrent protective device on its cable. Which condition must the rated current In meet?
+    answers:
+      - 1.25 ISC MAX ≤ In ≤ Iz
+      - 1.35 ISC MAX ≤ In ≤ Iz
+      - text: 1.1 ISC MAX ≤ In ≤ Iz
+        correct: true
+      - 1.1 ISC MAX ≤ Iz ≤ In
+    hint: Look in the Part 7 section for solar PV, at the protection of sub-array cables.
+    explanation: The device rating must be **at least 1.1 times** the sub-array ISC MAX and no more than the cable capacity Iz.
+    reference: BS 7671 Reg 712.433.102
+    find:
+      keys: [PV array, sub-arrays, overcurrent protective device]
+      why: Section 712 covers solar PV installations and has its own overcurrent rules for the DC cables of an array.
+      not_here: "433"
+      not_here_why: Section 433 gives the general overload conditions, not those for PV sub-array cables.
+      index: Solar photovoltaic (PV) power supply systems, overcurrent protection
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3b0a51ad
+    question: What is the least continuous current-carrying capacity Iz permitted for a PV array cable?
+    answers:
+      - text: The array ISC MAX
+        correct: true
+      - 1.1 times the array ISC MAX
+      - 1.25 times the array ISC MAX
+      - 1.45 times the array ISC MAX
+    hint: Look in the Part 7 section for solar PV, at the protection of array cables.
+    explanation: The array cable must have an Iz **not less than the array ISC MAX**. No further multiplier is applied to ISC MAX for this cable.
+    reference: BS 7671 Reg 712.433.103
+    find:
+      keys: [current-carrying capacity, PV array cable]
+      why: Section 712 covers solar PV installations and sets the minimum capacity for each kind of DC cable.
+      not_here: "523"
+      not_here_why: Section 523 deals with how much current cables can carry in general, not the current a PV array cable must be rated for.
+      index: Solar photovoltaic (PV) power supply systems, overcurrent protection
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d32f682b
+    question: A PV inverter maker gives no maximum AC current. What design current is used for the overcurrent device on the AC supply cable?
+    answers:
+      - 1.2 × rated AC current
+      - 1.25 × rated AC current
+      - 1.45 × rated AC current
+      - text: 1.1 × rated AC current
+        correct: true
+    hint: Look in the Part 7 section for solar PV, at the protection of the AC supply cable.
+    explanation: Where no maximum AC current is given, the inverter design current is **1.1 times its rated AC current**.
+    reference: BS 7671 Reg 712.433.104
+    find:
+      keys: [PV inverter, AC supply cable]
+      why: Section 712 covers solar PV installations and says how to find the inverter design current.
+      not_here: "433"
+      not_here_why: Section 433 covers overload protection in general, not how to work out the design current of an inverter.
+      index: Solar photovoltaic (PV) power supply systems, overcurrent protection
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b2829da0
+    question: An installation with a PV system needs protection against transient overvoltage. Which part of the PV system must also be given this protection?
+    answers:
+      - The module support frames
+      - text: The DC side
+        correct: true
+      - The monitoring data cables
+      - The functional bonding conductor
+    hint: Look in the Part 7 section for solar PV, at overvoltages of atmospheric origin or due to switching.
+    explanation: Where surge protection is required, it must cover **the DC side** too, not just the AC side.
+    reference: BS 7671 Reg 712.443.101
+    find:
+      keys: [PV system, transient overvoltage]
+      why: Section 712 covers solar PV installations and says how far surge protection reaches in such an installation.
+      not_here: "443"
+      not_here_why: Section 443 decides whether surge protection is needed, not which extra parts of a PV installation must have it.
+      index: Overvoltage, protection against, solar PV
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eece5046
+    question: In a PV installation, what should be kept as small as possible to minimise induced voltages?
+    answers:
+      - The size of the DC conductors
+      - The length of the AC supply cable
+      - text: The area of all wiring loops
+        correct: true
+      - The number of strings per inverter
+    hint: Look in the Part 7 section for solar PV, at electromagnetic disturbances.
+    explanation: Induced voltages are limited by keeping **the area of every wiring loop** as small as possible.
+    reference: BS 7671 Reg 712.444.4.2.14
+    find:
+      keys: [PV installation, induced voltages]
+      why: Section 712 covers solar PV installations and deals with electromagnetic disturbances in their wiring.
+      not_here: "444"
+      not_here_why: Section 444 covers electromagnetic disturbances in general, while the PV section has its own point on wiring.
+      index: Solar photovoltaic (PV) power supply systems, lightning induced voltages, minimization of
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7c4a0c65
+    question: Which standard series is given as an example of one that PV modules must comply with?
+    answers:
+      - text: BS EN 61215
+        correct: true
+      - BS EN 62109
+      - BS EN 61439
+      - BS EN 62852
+    hint: Look in the Part 7 section for solar PV, under compliance with standards.
+    explanation: PV modules are matched to **BS EN 61215**. BS EN 62109 is for inverters and BS EN 62852 for DC connectors.
+    reference: BS 7671 Reg 712.511.101
+    find:
+      keys: [PV modules]
+      why: Section 712 covers solar PV installations and names the product standards for its equipment.
+      not_here: "511"
+      not_here_why: Section 511 asks for equipment to meet standards in general, without naming those for PV equipment.
+      index: Solar photovoltaic (PV) power supply systems, standards compliance
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4c7f4462
+    question: Which standard is given as an example of one that a PV inverter must comply with?
+    answers:
+      - BS EN 61215
+      - BS EN 61557-8
+      - BS EN 61643-31
+      - text: BS EN 62109
+        correct: true
+    hint: Look in the Part 7 section for solar PV, under compliance with standards.
+    explanation: Inverters are matched to **BS EN 62109**, parts 1 and 2. BS EN 61215 is for the modules.
+    reference: BS 7671 Reg 712.511.102
+    find:
+      keys: [PV inverter]
+      why: Section 712 covers solar PV installations and names the product standards for its equipment.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets in general, not the product standard for a PV inverter.
+      index: Solar photovoltaic (PV) power supply systems, standards compliance
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e2bd5b58
+    question: In a PV installation on a house, which standard may enclosures comply with as an alternative to the BS EN 61439 series?
+    answers:
+      - BS EN 60529
+      - text: BS EN 60670-24
+        correct: true
+      - BS EN 62262
+      - BS EN 62852
+    hint: Look in the Part 7 section for solar PV, at assemblies and enclosures.
+    explanation: In residential and similar premises, enclosures may instead meet **BS EN 60670-24**.
+    reference: BS 7671 Reg 712.511.103
+    find:
+      keys: [PV installation, enclosures]
+      why: Section 712 covers solar PV installations and names the standards for its boxes and assemblies.
+      not_here: "511"
+      not_here_why: Section 511 asks for equipment to meet standards in general, without naming those for PV enclosures.
+      index: Solar photovoltaic (PV) power supply systems, standards compliance
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d0fcec8e
+    question: When selecting equipment for a PV array, what is UOC MAX treated as?
+    answers:
+      - The impulse withstand voltage
+      - The voltage protection level
+      - text: The nominal voltage
+        correct: true
+      - The touch voltage limit
+    hint: Look in the Part 7 section for solar PV, under operational conditions.
+    explanation: For choosing equipment, UOC MAX is taken as **the nominal voltage** of the PV array.
+    reference: BS 7671 Reg 712.512.1.1
+    find:
+      keys: [PV array, UOC MAX]
+      why: Section 712 covers solar PV installations and says which values to use when selecting equipment.
+      not_here: "512"
+      not_here_why: Section 512 gives the general operating conditions for equipment, not how the PV array voltage is treated.
+      index: Solar photovoltaic (PV) power supply systems, equipment
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5bff094c
+    question: When selecting equipment for a PV array, what is ISC MAX treated as?
+    answers:
+      - text: The design current
+        correct: true
+      - The leakage current
+      - The tripping current
+      - The inrush current
+    hint: Look in the Part 7 section for solar PV, under operational conditions.
+    explanation: For choosing equipment, ISC MAX is taken as **the design current** of the PV array.
+    reference: BS 7671 Reg 712.512.1.2
+    find:
+      keys: [PV array, ISC MAX]
+      why: Section 712 covers solar PV installations and says which values to use when selecting equipment.
+      not_here: "512"
+      not_here_why: Section 512 gives the general operating conditions for equipment, not how the PV array current is treated.
+      index: Solar photovoltaic (PV) power supply systems, equipment
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9103bf19
+    question: Blocking diodes are fitted in series with PV strings. What is the minimum reverse voltage rating of each diode?
+    answers:
+      - 1.1 × UOC MAX of the string
+      - 1.25 × UOC MAX of the string
+      - 1.5 × UOC MAX of the string
+      - text: 2 × UOC MAX of the string
+        correct: true
+    hint: Look in the Part 7 section for solar PV, at the selection of equipment.
+    explanation: A blocking diode is rated for a reverse voltage of **twice UOC MAX** of the string. The factor 1.1 applies to its current rating.
+    reference: BS 7671 Reg 712.512.101
+    find:
+      keys: [Blocking diodes, PV strings, reverse voltage]
+      why: Section 712 covers solar PV installations and gives the ratings for diodes used on the DC side.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets in general, not the rating of diodes in PV strings.
+      index: Solar photovoltaic (PV) power supply systems, equipment
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-26efda76
+    question: What minimum ratings must an outdoor enclosure for PV electrical equipment have?
+    answers:
+      - text: IP44 and IK07
+        correct: true
+      - IP44 and IK08
+      - IP54 and IK07
+      - IP54 and IK08
+    hint: Look in the Part 7 section for solar PV, under external influences.
+    explanation: Outdoor enclosures need at least **IP44 and IK07**, covering ingress and mechanical impact.
+    reference: BS 7671 Reg 712.512.102
+    find:
+      keys: [outdoor enclosure, PV electrical equipment]
+      why: Section 712 covers solar PV installations and gives the protection ratings for its outdoor enclosures.
+      not_here: "512"
+      not_here_why: Section 512 covers external influences in general, without the ratings for PV enclosures.
+      index: Solar photovoltaic (PV) power supply systems, equipment
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4b1a4a84
+    question: A notice showing that a building has a PV system goes at the origin and at the board fed by the inverter. Where else must it go?
+    answers:
+      - The DC isolator, where away from the inverter
+      - The combiner box, where away from the array
+      - text: The meter position, where away from the origin
+        correct: true
+      - The inverter, where away from the consumer unit
+    hint: Look in the Part 7 section for solar PV, under identification and notices.
+    explanation: The notice is also needed at **the meter position** when that is some distance from the origin.
+    reference: BS 7671 Reg 712.514.101
+    find:
+      keys: [notice, PV system]
+      why: Section 712 covers solar PV installations and lists where its notices must be fixed.
+      not_here: "514"
+      not_here_why: Section 514 covers labels and notices in general, not where a PV presence notice goes.
+      index: Solar photovoltaic (PV) power supply systems, identification and notices
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3327f8ca
+    question: What must the permanent warning notice on a PV combiner box indicate?
+    answers:
+      - DC conductors must not be earthed on site
+      - text: Live parts may stay energised after isolation
+        correct: true
+      - Connectors must not be parted on load
+      - Modules may run hot in bright sunlight
+    hint: Look in the Part 7 section for solar PV, under identification and notices.
+    explanation: Points of access to DC live parts carry a notice that those parts **may remain energised after isolation**.
+    reference: BS 7671 Reg 712.514.102
+    find:
+      keys: [warning notice, PV combiner box]
+      why: Section 712 covers solar PV installations and sets out the warnings needed on the DC side.
+      not_here: "514"
+      not_here_why: Section 514 covers labels and notices in general, not the warning on PV DC equipment.
+      index: Solar photovoltaic (PV) power supply systems, identification and notices
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-87911e29
+    question: According to the warning notice on a PV inverter, what should be isolated before servicing it?
+    answers:
+      - The DC side and the earthing conductor
+      - The AC side and the bonding conductor
+      - The AC side and the data cables
+      - text: The DC side and the AC side
+        correct: true
+    hint: Look in the Part 7 section for solar PV, under identification and notices.
+    explanation: The inverter is isolated on **both the DC and AC sides** before any servicing.
+    reference: BS 7671 Reg 712.514.103
+    find:
+      keys: [warning notice, PV inverter, servicing]
+      why: Section 712 covers solar PV installations and sets out the warning an inverter should carry.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets in general, not the notice on a PV inverter.
+      index: Solar photovoltaic (PV) power supply systems, identification and notices
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-213e963c
+    question: Which of these wiring methods is named for the DC side of a PV system to make earth faults and short-circuits less likely?
+    answers:
+      - Multicore cables with a metallic sheath
+      - text: Single-core cables with a non-metallic sheath
+        correct: true
+      - Single-core cables with a metallic sheath
+      - Non-sheathed conductors sharing one conduit
+    hint: Look in the Part 7 section for solar PV, under wiring systems.
+    explanation: One named method is **single-core cables with a non-metallic sheath**. Insulated conductors in conduit or trunking need it to be individually insulated.
+    reference: BS 7671 Reg 712.521.101
+    find:
+      keys: [DC side, PV system, earth faults]
+      why: Section 712 covers solar PV installations and says which wiring methods suit the DC side.
+      not_here: "521"
+      not_here_why: Section 521 covers types of wiring system in general, not the methods named for PV DC cables.
+      index: Solar photovoltaic (PV) power supply systems, wiring systems
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ffcf5a99
+    question: How should the PV DC cables and an equipotential bonding conductor be run to limit voltages induced by lightning?
+    answers:
+      - On opposite sides of the array
+      - In separate earthed metal conduits
+      - text: Side by side
+        correct: true
+      - Crossing each other at right angles
+    hint: Look in the Part 7 section for solar PV, under wiring systems.
+    explanation: Running them **side by side** keeps the loop area small, which limits induced voltages.
+    reference: BS 7671 Reg 712.521.102
+    find:
+      keys: [PV DC cables, bonding conductor, lightning]
+      why: Section 712 covers solar PV installations and says how to route DC cables with lightning in mind.
+      not_here: "54"
+      not_here_why: Chapter 54 covers bonding conductors and their sizes, not how they are routed beside PV cables.
+      index: Solar photovoltaic (PV) power supply systems, lightning induced voltages, minimization of
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f00268fe
+    question: What ambient temperature, at least, is assumed when sizing cables heated directly by the underside of a PV module?
+    answers:
+      - 50 °C
+      - 60 °C
+      - text: 70 °C
+        correct: true
+      - 90 °C
+    hint: Look in the Part 7 section for solar PV, under current-carrying capacities.
+    explanation: Such cables are sized for an ambient temperature of **at least 70 °C**.
+    reference: BS 7671 Reg 712.523.101
+    find:
+      keys: [ambient temperature, cables, PV module]
+      why: Section 712 covers solar PV installations and gives the temperature to design for behind the modules.
+      not_here: "523"
+      not_here_why: Section 523 covers current-carrying capacity in general, without a temperature for cables behind PV modules.
+      index: Solar photovoltaic (PV) power supply systems, wiring systems
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f3c46a07
+    question: Each pair of connectors in a PV installation must suit the environment. What else must each pair be?
+    answers:
+      - text: Electrically and mechanically compatible
+        correct: true
+      - Colour coded and individually numbered
+      - Lockable and individually labelled
+      - Rated and approved for on-load breaking
+    hint: Look in the Part 7 section for solar PV, under electrical connections.
+    explanation: The two halves of a pair must be **electrically and mechanically compatible**, and checking this with each manufacturer is recommended.
+    reference: BS 7671 Reg 712.526.1
+    find:
+      keys: [pair of connectors, PV installation]
+      why: Section 712 covers solar PV installations and has its own points on connectors.
+      not_here: "526"
+      not_here_why: Section 526 covers connections in general, not the matching of PV plug and socket connectors.
+      index: Solar photovoltaic (PV) power supply systems, wiring systems
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-db4a6bc1
+    question: DC connectors of a PV system are within reach of ordinary persons and not inside an enclosure. What is required of them?
+    answers:
+      - A warning notice is fixed at each of them
+      - They are at least 2.5 m above the floor
+      - They are rated to be parted by hand on load
+      - text: A key or tool is needed to disconnect them
+        correct: true
+    hint: Look in the Part 7 section for solar PV, at connectors for the DC side.
+    explanation: Accessible connectors must either **need a key or tool to disconnect**, or sit in an enclosure that needs one to open.
+    reference: BS 7671 Reg 712.526.101
+    find:
+      keys: [DC connectors, PV system, ordinary persons]
+      why: Section 712 covers solar PV installations and sets conditions for DC connectors that others can reach.
+      not_here: "416"
+      not_here_why: Section 416 covers barriers and enclosures for basic protection in general, not PV connectors.
+      index: Solar photovoltaic (PV) power supply systems, wiring systems
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
