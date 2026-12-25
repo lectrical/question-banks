@@ -2886,6 +2886,486 @@ questions:
     difficulty: 1
     tags: [cable-ratings]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3f1b55b5
+    question: In an external influence code such as AD4, what does the second letter indicate?
+    answers:
+      - The general category of the external influence
+      - text: The nature of the external influence
+        correct: true
+      - The class within the external influence
+      - The degree of protection of the equipment
+    hint: Look in Appendix 5, where external influences are classified.
+    explanation: The first letter gives the general category, the second gives the **nature of the influence**, and the number gives the class within it.
+    reference: BS 7671 Appendix 5 (how the codes work)
+    find:
+      keys: [external influence code, second letter]
+      why: Appendix 5 classifies external influences, and begins by explaining how its codes are built up.
+      not_here: "512"
+      not_here_why: Section 512 requires equipment to suit its surroundings but does not explain how the codes are made up.
+      index: External influences, classification of
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a4ddf71c
+    question: Which external influence code for ambient temperature covers the range from +5 °C to +40 °C?
+    answers:
+      - AA3
+      - AA4
+      - text: AA5
+        correct: true
+      - AA6
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: "**AA5** is +5 °C to +40 °C. AA4 starts lower, at -5 °C, and AA6 goes up to +60 °C."
+    reference: BS 7671 Appendix 5 (AA)
+    find:
+      keys: [external influence, ambient temperature]
+      why: Appendix 5 classifies external influences, and lists the temperature range of each ambient temperature class.
+      not_here: "512"
+      not_here_why: Section 512 covers suiting equipment to its surroundings, not the table of temperature ranges.
+      index: External influences, classification of
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-97acdf98
+    question: Which external influence code for atmospheric humidity describes a location that is protected from the weather and has temperature control?
+    answers:
+      - AB4
+      - text: AB5
+        correct: true
+      - AB7
+      - AB8
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: "**AB5** is a weather protected location with temperature control. AB4 and AB7 have no temperature or humidity control, and AB8 is not weather protected."
+    reference: BS 7671 Appendix 5 (AB)
+    find:
+      keys: [external influence, atmospheric humidity]
+      why: Appendix 5 classifies external influences, and describes the kind of location that goes with each humidity class.
+      not_here: "522"
+      not_here_why: Section 522 deals with wiring and its surroundings, not the descriptions of the humidity classes.
+      index: External influences, classification of
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-274b0c2d
+    question: Above what altitude is a location classed as AC2 rather than AC1 for external influences?
+    answers:
+      - 1 000 m
+      - 1 500 m
+      - text: 2 000 m
+        correct: true
+      - 3 000 m
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: AC1 runs up to and including **2 000 m**. Some equipment may need special arrangements from 1 000 m, but that does not move the class boundary.
+    reference: BS 7671 Appendix 5 (AC)
+    find:
+      keys: [altitude, external influences]
+      why: Appendix 5 classifies external influences, and gives the height that divides the two altitude classes.
+      not_here: "512"
+      not_here_why: Section 512 requires equipment to suit its conditions but does not set the altitude classes.
+      index: External influences, classification of
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ba3a3dfc
+    question: Which external influence code for presence of water applies to a yard or car-washing bay where hose water is used regularly?
+    answers:
+      - AD3
+      - text: AD5
+        correct: true
+      - AD4
+      - AD6
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: Regular hosing means jets of water from any direction, which is **AD5**. AD4 is splashes and AD6 is waves.
+    reference: BS 7671 Appendix 5 (AD)
+    find:
+      keys: [presence of water, car-washing bay]
+      why: Appendix 5 classifies external influences, and gives example locations for each class of water.
+      not_here: "522"
+      not_here_why: Section 522 says how wiring copes with water, not which class a described place falls into.
+      index: External influences, classification of
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-62215238
+    question: What IP code goes with AD4, the external influence class for splashes of water?
+    answers:
+      - IPX3
+      - IPX5
+      - text: IPX4
+        correct: true
+      - IPX6
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: AD4, splashes from any direction, goes with **IPX4**. IPX3 is for sprays, IPX5 for jets and IPX6 for waves.
+    reference: BS 7671 Appendix 5 (AD, IP codes)
+    find:
+      keys: [IP code, splashes of water]
+      why: Appendix 5 classifies external influences, and pairs each water class with an IP code.
+      not_here: "512"
+      not_here_why: Section 512 covers external influences in general, not the IP code for each water class.
+      index: External influences, classification of
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-874eb386
+    question: Objects such as wires, with a smallest dimension of at least 1 mm, may be present. Which external influence code for foreign solid bodies applies?
+    answers:
+      - AE1
+      - text: AE3
+        correct: true
+      - AE2
+      - AE4
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: "**AE3** covers very small objects of 1 mm or more, with wires as the example. AE2 is for objects of at least 2.5 mm and AE4 is light dust."
+    reference: BS 7671 Appendix 5 (AE)
+    find:
+      keys: [wires, foreign solid bodies]
+      why: Appendix 5 classifies external influences, and sets out the classes for foreign solid bodies by size and by dust.
+      not_here: "416"
+      not_here_why: Section 416 gives basic protection by barriers and enclosures, not the classes of foreign solid bodies.
+      index: External influences, classification of
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-75657714
+    question: What IP code goes with AE4, the external influence class for light dust that would not harm the working of the equipment?
+    answers:
+      - IP3X
+      - IP4X
+      - text: IP5X
+        correct: true
+      - IP6X
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: AE4 goes with **IP5X**. IP6X is for moderate or heavy dust, AE5 and AE6.
+    reference: BS 7671 Appendix 5 (AE, IP codes)
+    find:
+      keys: [IP code, light dust]
+      why: Appendix 5 classifies external influences, and pairs each class of foreign solid body with an IP code.
+      not_here: "416"
+      not_here_why: Section 416 sets IP levels for basic protection against touching live parts, not for dust.
+      index: External influences, classification of
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3e6f6a4a
+    question: A factory laboratory handles small amounts of chemicals that could reach electrical equipment only by accident. Which external influence code for corrosive substances applies?
+    answers:
+      - AF1
+      - AF2
+      - text: AF3
+        correct: true
+      - AF4
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: Intermittent or accidental exposure is **AF3**. AF4 is continuous exposure to substantial quantities, and AF2 is pollution from the atmosphere.
+    reference: BS 7671 Appendix 5 (AF)
+    find:
+      keys: [factory laboratory, corrosive substances]
+      why: Appendix 5 classifies external influences, and gives example places for each class of corrosive or polluting substances.
+      not_here: "522"
+      not_here_why: Section 522 says how to protect wiring against corrosion, not how the classes are defined.
+      index: External influences, classification of
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-300ebf2b
+    question: What is called for where the external influence of mechanical impact is of high severity (AG3)?
+    answers:
+      - High immunity equipment
+      - text: Reinforced protection
+        correct: true
+      - Standard industrial equipment
+      - Household-type equipment
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: High severity impact, AG3, calls for **reinforced protection**. Household and similar equipment is normal only for low severity, AG1.
+    reference: BS 7671 Appendix 5 (AG)
+    find:
+      keys: [mechanical impact, external influence]
+      why: Appendix 5 classifies external influences, and says what equipment needs at each severity of impact.
+      not_here: "522"
+      not_here_why: Section 522 gives protective measures for wiring against impact, not what each severity class calls for from equipment.
+      index: External influences, classification of
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-235dfdfb
+    question: Which of these settings goes with medium severity vibration (AH2) in the classification of external influences?
+    answers:
+      - Residential premises and similar conditions
+      - text: Usual industrial conditions
+        correct: true
+      - Severe industrial conditions
+      - Agricultural and horticultural conditions
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: AH2 matches **usual industrial conditions**. Residential premises are AH1, and industrial installations subject to severe conditions are AH3.
+    reference: BS 7671 Appendix 5 (AH)
+    find:
+      keys: [vibration, external influences]
+      why: Appendix 5 classifies external influences, and gives a typical setting for each severity of vibration.
+      not_here: "522"
+      not_here_why: Section 522 says how wiring is to cope with vibration, not which setting belongs to each class.
+      index: External influences, classification of
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8c6d3ef7
+    question: Which external influence code covers a harmful hazard from insects, birds or small animals?
+    answers:
+      - AK1
+      - AK2
+      - text: AL2
+        correct: true
+      - AL1
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: Fauna is AL, and a harmful hazard is **AL2**. AK is used for flora and mould growth.
+    reference: BS 7671 Appendix 5 (AK and AL)
+    find:
+      keys: [insects, small animals]
+      why: Appendix 5 classifies external influences, and has separate codes for plant or mould growth and for animals.
+      not_here: "522"
+      not_here_why: Section 522 says how wiring is protected from fauna, not which code applies.
+      index: External influences, classification of
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fc497692
+    question: For a high level of harmonics, external influence AM-1-3, which example of a special design measure is given?
+    answers:
+      - Fitting screens
+      - text: Fitting filters
+        correct: true
+      - Fitting blocking circuits
+      - Fitting a UPS
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: For AM-1-3 the example is **filters**. Screening is given for high radiated magnetic fields, and blocking circuits and a UPS for controlled levels of other phenomena.
+    reference: BS 7671 Appendix 5 (AM)
+    find:
+      keys: [harmonics, AM-1-3]
+      why: Appendix 5 classifies external influences, and lists electromagnetic influences with the measures that go with them.
+      not_here: "444"
+      not_here_why: Section 444 deals with measures against electromagnetic interference, not the codes and their examples.
+      index: External influences, classification of
+    difficulty: 3
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-96aa9815
+    question: What is the highest intensity of solar radiation that is still classed as AN1, low, for external influences?
+    answers:
+      - 250 W/m²
+      - 700 W/m²
+      - text: 500 W/m²
+        correct: true
+      - 1120 W/m²
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: AN1 is up to **500 W/m²**. AN2 runs from there to 700 W/m², and AN3 goes on to 1120 W/m².
+    reference: BS 7671 Appendix 5 (AN)
+    find:
+      keys: [solar radiation, external influences]
+      why: Appendix 5 classifies external influences, and gives the intensity limits of the solar radiation classes.
+      not_here: "512"
+      not_here_why: Section 512 requires equipment to suit its conditions but gives no solar radiation limits.
+      index: External influences, classification of
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-335b75b9
+    question: For external influences, up to what ground acceleration are seismic effects classed as negligible (AP1)?
+    answers:
+      - 10 Gal
+      - text: 30 Gal
+        correct: true
+      - 300 Gal
+      - 600 Gal
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: AP1 covers accelerations up to **30 Gal**. AP2 goes from there to 300 Gal and AP3 to 600 Gal.
+    reference: BS 7671 Appendix 5 (AP)
+    find:
+      keys: [seismic effects, acceleration]
+      why: Appendix 5 classifies external influences, and gives the acceleration limits of the seismic classes.
+      not_here: "522"
+      not_here_why: Section 522 gives wiring measures against surroundings, not the limits of each seismic class.
+      index: External influences, classification of
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8ee38718
+    question: Which requirements apply where an installation has indirect exposure to lightning, external influence AQ2?
+    answers:
+      - The rules on protection against undervoltage
+      - The rules on protection against overcurrent
+      - text: The rules on protection against transient overvoltages
+        correct: true
+      - The lightning protection standard BS EN 62305-1
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: Indirect exposure, AQ2, follows the rules on **transient overvoltages**. BS EN 62305-1 is referred to for direct exposure, AQ3.
+    reference: BS 7671 Appendix 5 (AQ)
+    find:
+      keys: [indirect exposure, lightning]
+      why: Appendix 5 classifies external influences, and says where to turn for each level of lightning exposure.
+      not_here: "534"
+      not_here_why: Section 534 chooses and fits surge protective devices but does not link them to the lightning classes.
+      index: External influences, classification of
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-643c5c23
+    question: Which external influence code applies to a wind speed of 25 m/s?
+    answers:
+      - AR3
+      - text: AS2
+        correct: true
+      - AS1
+      - AS3
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: Wind is coded AS, and above 20 m/s up to 30 m/s is **AS2**. AR is movement of air, which stops at 10 m/s.
+    reference: BS 7671 Appendix 5 (AR and AS)
+    find:
+      keys: [wind speed, external influence code]
+      why: Appendix 5 classifies external influences, and gives the speed bands for movement of air and for wind.
+      not_here: "522"
+      not_here_why: Section 522 says how wiring is to withstand wind, not the speed bands of each code.
+      index: External influences, classification of
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b6acdfd7
+    question: What is the lowest degree of protection equipment should have in a location classed BA2, for children, under external influences?
+    answers:
+      - IP1X
+      - IP2X
+      - text: IP2XC
+        correct: true
+      - IP4X
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: BA2 locations, such as nurseries, call for at least **IP2XC**. IP2X lacks the additional letter.
+    reference: BS 7671 Appendix 5 (BA1 to BA3)
+    find:
+      keys: [BA2, children]
+      why: Appendix 5 classifies external influences, and says what equipment needs for each capability of persons.
+      not_here: "416"
+      not_here_why: Section 416 gives the general degree of protection for barriers and enclosures, not the figure for places meant for children.
+      index: External influences, classification of
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7b879f9c
+    question: Operating staff are advised or supervised well enough by skilled persons to avoid electrical dangers. Which external influence code describes their capability?
+    answers:
+      - BA1
+      - text: BA4
+        correct: true
+      - BA3
+      - BA5
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: People advised or supervised by skilled persons are instructed, **BA4**. BA5 is for skilled persons with their own technical knowledge or experience.
+    reference: BS 7671 Appendix 5 (BA4 and BA5)
+    find:
+      keys: [Operating staff, capability]
+      why: Appendix 5 classifies external influences, and classes the capability of persons, from ordinary to skilled.
+      not_here: "417"
+      not_here_why: Section 417 covers obstacles and placing out of reach, not the codes for who the people are.
+      index: External influences, classification of
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-903d57d3
+    question: People are immersed in water or in lasting contact with metal surroundings, with little chance of breaking it. Which external influence code for contact with Earth potential applies?
+    answers:
+      - BC1
+      - BC2
+      - text: BC4
+        correct: true
+      - BC3
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: Long-lasting contact that is hard to interrupt is continuous contact, **BC4**. BC3 is frequent contact.
+    reference: BS 7671 Appendix 5 (BC)
+    find:
+      keys: [immersed in water, contact with Earth potential]
+      why: Appendix 5 classifies external influences, and classes how often people are in contact with Earth potential.
+      not_here: "706"
+      not_here_why: Section 706 sets rules for cramped conducting locations but does not give the contact classes.
+      index: External influences, classification of
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bae09a99
+    question: Which external influence code for conditions of evacuation applies to a high-rise hotel open to the public?
+    answers:
+      - BD1
+      - text: BD4
+        correct: true
+      - BD2
+      - BD3
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: A high-rise building open to the public has high density occupation and difficult evacuation, **BD4**. BD2 is difficult evacuation with low density.
+    reference: BS 7671 Appendix 5 (BD)
+    find:
+      keys: [evacuation, high-rise hotel]
+      why: Appendix 5 classifies external influences, and classes buildings by how crowded they are and how easy they are to leave.
+      not_here: "422"
+      not_here_why: Section 422 gives the fire precautions for such conditions, not the descriptions of the classes.
+      index: External influences, classification of
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-643aa942
+    question: Unprotected foodstuffs could be contaminated by electrical equipment (external influence BE4). Which of these is an appropriate arrangement?
+    answers:
+      - Equipment of material that retards flame spread
+      - text: A guard against debris from broken lamps
+        correct: true
+      - Apparatus made for explosive atmospheres
+      - Fire barriers that limit the spread of fire
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: For contamination risks, BE4, one arrangement is to **guard against debris** falling from lamps and other breakable items. The others deal with fire or explosion risks.
+    reference: BS 7671 Appendix 5 (BE)
+    find:
+      keys: [foodstuffs, BE4]
+      why: Appendix 5 classifies external influences, and lists the risks from processed or stored materials and the arrangements for each.
+      not_here: "422"
+      not_here_why: Section 422 covers locations with fire risks, not contamination of food.
+      index: External influences, classification of
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f1250fa2
+    question: Which external influence code applies to a building made mainly of wood, because of its construction materials?
+    answers:
+      - CA1
+      - text: CA2
+        correct: true
+      - CB1
+      - CB2
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: Wood is combustible, so the code is **CA2**. CA1 is for non-combustible materials, and the CB codes are about the building's design, not what it is made of.
+    reference: BS 7671 Appendix 5 (CA)
+    find:
+      keys: [construction materials, wood]
+      why: Appendix 5 classifies external influences, including what a building is made of.
+      not_here: "422"
+      not_here_why: Section 422 gives the extra fire precautions for combustible buildings, not the table of classes.
+      index: External influences, classification of
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b7f31097
+    question: Which external influence code for building design applies to a tent or an air-supported structure?
+    answers:
+      - CB1
+      - text: CB4
+        correct: true
+      - CB2
+      - CB3
+    hint: Look at the list of external influences in Appendix 5.
+    explanation: Weak structures, or ones subject to movement such as oscillation, are **CB4**. CB3 is structural movement, such as in very long buildings or on unstable ground.
+    reference: BS 7671 Appendix 5 (CB)
+    find:
+      keys: [building design, tent]
+      why: Appendix 5 classifies external influences, and classes buildings by how their design affects the installation.
+      not_here: "711"
+      not_here_why: Section 711 covers exhibitions, shows and stands, not the codes for building design.
+      index: External influences, classification of
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-517ec52e
     question: What is dealt with in Section D of the model Electrical Installation Condition Report?
     answers:
