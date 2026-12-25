@@ -8676,3 +8676,461 @@ questions:
     difficulty: 2
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9c8017be
+    question: For which charging mode may a Type 2 socket-outlet to BS EN 62196-2 be used at an AC charging point?
+    answers:
+      - text: Mode 3
+        correct: true
+      - Mode 1
+      - Mode 2
+      - Mode 4
+    hint: Look in Part 7, under the equipment rules for electric vehicle charging.
+    explanation: A Type 2 socket-outlet or vehicle connector to BS EN 62196-2 is for use with **mode 3 charging** only.
+    reference: BS 7671 Reg 722.55.101.0.201.1
+    find:
+      keys: [Type 2 socket-outlet, AC charging point]
+      why: Section 722 deals with electric vehicle charging, including what each AC charging point is fitted with.
+      not_here: "82"
+      not_here_why: Chapter 82 is about prosumer installations, not the connectors fitted at a charging point.
+      index: Electric vehicle charging installations, socket-outlets for
+    difficulty: 2
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6fac1810
+    question: Which of these must not be used at an electric vehicle charging point?
+    answers:
+      - text: A portable socket-outlet
+        correct: true
+      - A tethered vehicle connector
+      - A flush socket-outlet box
+      - A surface mounted socket-outlet box
+    hint: Look in Part 7, under the equipment rules for electric vehicle charging.
+    explanation: Charging point socket-outlets are mounted in a fixed position, so **portable socket-outlets** are not used. Tethered vehicle connectors are permitted.
+    reference: BS 7671 Reg 722.55.101.0.201.2
+    find:
+      keys: [electric vehicle charging point]
+      why: Section 722 deals with electric vehicle charging, including how its socket-outlets are mounted.
+      not_here: "411"
+      not_here_why: Section 411 covers automatic disconnection, not how charging point socket-outlets are mounted.
+      index: Socket-outlets, electric vehicle charging
+    difficulty: 1
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ddfe63e2
+    question: In which EV charging modes must a system prevent the plug being inserted or withdrawn while the outlet is still switched on?
+    answers:
+      - text: Modes 3 and 4
+        correct: true
+      - Modes 1 and 2
+      - Modes 2 and 3
+      - Modes 1 and 4
+    hint: Look in Part 7, under the equipment rules for electric vehicle charging.
+    explanation: In **modes 3 and 4** the plug cannot be inserted or withdrawn while the outlet or connector is live, and this may be achieved electrically or mechanically.
+    reference: BS 7671 Reg 722.55.101.4
+    find:
+      keys: [EV charging modes, plug]
+      why: Section 722 deals with electric vehicle charging, including its socket-outlets and connectors.
+      not_here: "411"
+      not_here_why: Section 411 covers automatic disconnection under fault conditions, not the plugging and unplugging of charging connectors.
+      index: Electric vehicle charging installations, connectors
+    difficulty: 1
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-06b24e99
+    question: What does BS 7671 say about specific precautions where an EV supplies the fixed installation?
+    answers:
+      - text: They are still under consideration
+        correct: true
+      - They are the same as for a standby generator
+      - They are set by the electricity distributor
+      - They are left to the vehicle manufacturer
+    hint: Look in Part 7, under the equipment rules for electric vehicle charging.
+    explanation: A note records that requirements for these precautions are **under consideration**, so none are set out under this heading yet.
+    reference: BS 7671 Reg 722.55.101.6
+    find:
+      keys: [EV supplies, fixed installation]
+      why: Section 722 deals with electric vehicle charging and has a heading for a vehicle supplying the installation.
+      not_here: "82"
+      not_here_why: Chapter 82 covers prosumer installations in general, not this heading about a vehicle supplying the installation.
+      index: Socket-outlets, for supply of the fixed installation by the EV
+    difficulty: 2
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a608e181
+    question: Where interchangeability is required, up to what rated current must shore socket-outlets for inland vessels comply with BS EN 60309-2?
+    answers:
+      - text: 125 A
+        correct: true
+      - 63 A
+      - 32 A
+      - 16 A
+    hint: Look in Part 7, under the equipment rules for shore connections for inland navigation vessels.
+    explanation: Socket-outlets rated at **125 A** or less comply with BS EN 60309-2, unless interchangeability is not required.
+    reference: BS 7671 Reg 730.55.1.1
+    find:
+      keys: [shore socket-outlets, inland vessels]
+      why: Section 730 deals with shore connections for inland navigation vessels, including the standards for its socket-outlets.
+      not_here: "709"
+      not_here_why: Section 709 is about marinas and similar places, not shore connections for inland navigation vessels.
+      index: Onshore supplies for inland navigation vessels, socket-outlets
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-300f628d
+    question: Where should a shore socket-outlet supplying an inland navigation vessel be located?
+    answers:
+      - text: As close as practicable to the berth it supplies
+        correct: true
+      - As close as practicable to the main distribution board
+      - As far as practicable from the edge of the water
+      - As far as practicable from the berth it supplies
+    hint: Look in Part 7, under the equipment rules for shore connections for inland navigation vessels.
+    explanation: The socket-outlet goes **as close as practicable to the berth** that it is to supply.
+    reference: BS 7671 Reg 730.55.1.2
+    find:
+      keys: [shore socket-outlet, inland navigation vessel]
+      why: Section 730 deals with shore connections for inland navigation vessels, including where its socket-outlets go.
+      not_here: "709"
+      not_here_why: Section 709 covers marinas for pleasure craft, not supplies to inland navigation vessels.
+      index: Onshore supplies for inland navigation vessels, socket-outlets, types, grouping, placing of
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fbd90020
+    question: What is the largest number of shore socket-outlets for inland vessels that may be grouped in one enclosure?
+    answers:
+      - text: Four
+        correct: true
+      - Two
+      - Six
+      - Eight
+    hint: Look in Part 7, under the equipment rules for shore connections for inland navigation vessels.
+    explanation: No more than **four** socket-outlets are grouped together in any one enclosure.
+    reference: BS 7671 Reg 730.55.1.3
+    find:
+      keys: [shore socket-outlets, inland vessels, enclosure]
+      why: Section 730 deals with shore connections for inland navigation vessels, including how its socket-outlets are grouped.
+      not_here: "709"
+      not_here_why: Section 709 is for marinas and similar places, not shore connections for inland navigation vessels.
+      index: Socket-outlets, types, grouping, placing of
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6a52fbf2
+    question: Shore socket-outlets for inland navigation vessels are placed in an enclosure complying with which standard?
+    answers:
+      - text: BS EN 15869-2
+        correct: true
+      - BS EN 15869-3
+      - BS EN 60309-2
+      - BS EN 60309-4
+    hint: Look in Part 7, under the equipment rules for shore connections for inland navigation vessels.
+    explanation: The standard for the socket-outlet enclosure is **BS EN 15869-2**. BS EN 15869-3 is noted for the onboard installation, and the BS EN 60309 parts are for socket-outlets.
+    reference: BS 7671 Reg 730.55.1.6
+    find:
+      keys: [Shore socket-outlets, inland navigation vessels, enclosure]
+      why: Section 730 deals with shore connections for inland navigation vessels, including the enclosures for its socket-outlets.
+      not_here: "709"
+      not_here_why: Section 709 is about marinas, not enclosures for supplies to inland navigation vessels.
+      index: Onshore supplies for inland navigation vessels, socket-outlets, types, grouping, placing of
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d8261ef1
+    question: At a fairground, which switchgear need not be in a cabinet that requires a key or tool to open?
+    answers:
+      - text: Parts meant to be operated by ordinary persons
+        correct: true
+      - Parts meant to be operated by instructed persons
+      - Parts mounted less than 2.5 m above floor level
+      - Parts supplying circuits rated 16 A or less
+    hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
+    explanation: Switchgear and controlgear go in cabinets opened by key or tool, except parts designed and intended for **ordinary persons** (BA1) to operate.
+    reference: BS 7671 Reg 740.51
+    find:
+      keys: [fairground, switchgear, cabinet]
+      why: Section 740 deals with fairgrounds, amusement parks and circuses, including its common rules for equipment.
+      not_here: "711"
+      not_here_why: Section 711 is about exhibitions, shows and stands, not fairground switchgear.
+      index: Switchgear and controlgear, access only by key or tool
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1581790c
+    question: At a fairground, below what mounting height must luminaires be firmly fixed and sited or guarded against injury and ignition?
+    answers:
+      - text: 2.5 m
+        correct: true
+      - 2.0 m
+      - 2.25 m
+      - 3.0 m
+    hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
+    explanation: Luminaires and lighting chains lower than **2.5 m** (arm's reach), or otherwise open to accidental contact, are firmly fixed and sited or guarded.
+    reference: BS 7671 Reg 740.55.1.1
+    find:
+      keys: [fairground, luminaires, mounting height]
+      why: Section 740 deals with fairgrounds, amusement parks and circuses, including its lighting installations.
+      not_here: "711"
+      not_here_why: Section 711 is about exhibitions, shows and stands, not luminaires on fairground structures.
+      index: Luminaires, fairgrounds
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-28d603cb
+    question: On what condition may insulation-piercing lampholders be used on a fairground lighting chain?
+    answers:
+      - text: They are compatible with the cable and non-removable once fitted
+        correct: true
+      - They are compatible with the cable and removable without a tool
+      - They are mounted out of arm's reach and removable for testing
+      - They are supplied at extra-low voltage and fixed to the structure
+    hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
+    explanation: Cables and lampholders must be compatible, and the lampholders **non-removable once fitted** to the cable.
+    reference: BS 7671 Reg 740.55.1.2
+    find:
+      keys: [insulation-piercing lampholders, fairground]
+      why: Section 740 deals with fairgrounds, amusement parks and circuses, including its lampholders.
+      not_here: "711"
+      not_here_why: Section 711 is about exhibitions, shows and stands, not fairground lighting chains.
+      index: Lampholders, insulation piercing, only non-removable allowed
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1b3c703c
+    question: What is required for the lamps in a shooting gallery at a fairground?
+    answers:
+      - text: Suitable protection against accidental damage
+        correct: true
+      - Supply through a safety isolating transformer
+      - Control by their own emergency switching device
+      - Connection with insulation-piercing lampholders
+    hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
+    explanation: Where projectiles are used, all lamps are **suitably protected against accidental damage**.
+    reference: BS 7671 Reg 740.55.1.3
+    find:
+      keys: [lamps, shooting gallery]
+      why: Section 740 deals with fairgrounds, amusement parks and circuses, including lighting in sideshows.
+      not_here: "711"
+      not_here_why: Section 711 is about exhibitions, shows and stands, not fairground shooting galleries.
+      index: Shooting galleries, lamps to be protected
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c64a2377
+    question: How must a transportable floodlight at a fairground be mounted?
+    answers:
+      - text: So that the luminaire is inaccessible
+        correct: true
+      - So that the luminaire can be reached without a ladder
+      - So that its supply cable carries the weight
+      - So that the lamp can be changed without a tool
+    hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
+    explanation: Transportable floodlights are mounted so that **the luminaire is inaccessible**, with flexible supply cables protected against mechanical damage.
+    reference: BS 7671 Reg 740.55.1.4
+    find:
+      keys: [transportable floodlight, fairground]
+      why: Section 740 deals with fairgrounds, amusement parks and circuses, including its floodlights.
+      not_here: "711"
+      not_here_why: Section 711 is about exhibitions, shows and stands, not fairground floodlights.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-35ee8dd9
+    question: The way fairground luminaires and floodlights are fixed and protected must prevent which cause of ignition?
+    answers:
+      - text: Focusing or concentration of heat
+        correct: true
+      - Build-up of static electricity
+      - Arcing at a loose connection
+      - Overheating from harmonic currents
+    hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
+    explanation: The danger is heat being **focused or concentrated** enough to set material alight, so fixing and protection must guard against it.
+    reference: BS 7671 Reg 740.55.1.5
+    find:
+      keys: [fairground luminaires, floodlights, ignition]
+      why: Section 740 deals with fairgrounds, amusement parks and circuses, including fire risks from its lighting.
+      not_here: "422"
+      not_here_why: Section 422 deals with locations with particular fire risks, while fairground lighting has its own rule.
+      index: Luminaires, fairgrounds
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ed2a241e
+    question: Above what operating voltage do the special rules for luminous tubes and signs on a fairground stand apply?
+    answers:
+      - text: 230/400 V AC
+        correct: true
+      - 50 V AC
+      - 400/690 V AC
+      - 1000 V AC
+    hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
+    explanation: Luminous tubes, signs and lamps working above **230/400 V AC** must meet the extra rules on location and emergency switching.
+    reference: BS 7671 Reg 740.55.3
+    find:
+      keys: [luminous tubes, signs, fairground stand]
+      why: Section 740 deals with fairgrounds, amusement parks and circuses, including its electric discharge lamp installations.
+      not_here: "711"
+      not_here_why: Section 711 is about exhibitions, shows and stands, not signs on fairground stands.
+      index: Luminous tubes and signs
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7d54536e
+    question: A luminous sign on a fairground booth, working above normal mains voltage, is within arm's reach. What is required?
+    answers:
+      - text: Adequate protection to reduce the risk of injury
+        correct: true
+      - A 30 mA RCD instead of any physical protection
+      - A warning notice instead of any physical protection
+      - Supply from the booth's general lighting circuit
+    hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
+    explanation: Such a sign is placed beyond reach, **or else protected well enough**, so that people are less likely to be hurt.
+    reference: BS 7671 Reg 740.55.3.1
+    find:
+      keys: [luminous sign, arm's reach]
+      why: Section 740 deals with fairgrounds, amusement parks and circuses, including where luminous signs may go.
+      not_here: "711"
+      not_here_why: Section 711 is about exhibitions, shows and stands, not luminous signs on fairground booths.
+      index: Luminous tubes and signs
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-87d58560
+    question: The emergency switch for fairground luminous signs must be marked to whose requirements?
+    answers:
+      - text: The local authority
+        correct: true
+      - The electricity distributor
+      - The sign manufacturer
+      - The event organiser
+    hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
+    explanation: The switch is easily visible, accessible and marked as **the local authority** requires.
+    reference: BS 7671 Reg 740.55.3.2
+    find:
+      keys: [emergency switch, luminous signs]
+      why: Section 740 deals with fairgrounds, amusement parks and circuses, including switching for its luminous signs.
+      not_here: "537"
+      not_here_why: Section 537 is about isolating and switching devices generally, not the marking rule for these fairground signs.
+      index: Luminous tubes and signs
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2d28700c
+    question: What kind of protective device must protect the secondary circuit of a transformer or electronic convertor at a fairground?
+    answers:
+      - text: A manually reset device
+        correct: true
+      - An automatically resetting device
+      - A remotely reset device
+      - A non-resettable thermal link
+    hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
+    explanation: The secondary circuit of each transformer or convertor is protected by a **manually reset** protective device.
+    reference: BS 7671 Reg 740.55.5
+    find:
+      keys: [secondary circuit, transformer, fairground]
+      why: Section 740 deals with fairgrounds, amusement parks and circuses, including its safety isolating transformers and convertors.
+      not_here: "555"
+      not_here_why: Section 555 covers transformers in general, not the extra fairground rule.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1b9bdda0
+    question: At a fairground, what is the highest rated current for an outdoor National Standard socket-outlet with suitable mechanical protection?
+    answers:
+      - text: 16 A
+        correct: true
+      - 13 A
+      - 32 A
+      - 63 A
+    hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
+    explanation: Such socket-outlets may be used outdoors if the mechanical protection is equivalent to BS EN 60309-1 and the rating is **not more than 16 A**.
+    reference: BS 7671 Reg 740.55.7
+    find:
+      keys: [outdoor, socket-outlet, fairground]
+      why: Section 740 deals with fairgrounds, amusement parks and circuses, including its plugs and socket-outlets.
+      not_here: "553"
+      not_here_why: Section 553 covers plugs and socket-outlets in general, not the outdoor rule for fairgrounds.
+      index: Socket-outlets, fairgrounds, etc
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-99d7ad99
+    question: Which three characteristics must be marked at the connection point of an amusement device?
+    answers:
+      - text: Rated voltage, current and frequency
+        correct: true
+      - Rated voltage, current and power
+      - Rated voltage, frequency and fault current
+      - Rated current, frequency and IP code
+    hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
+    explanation: The readily accessible connection point is permanently marked with **rated voltage, current and frequency**.
+    reference: BS 7671 Reg 740.55.8
+    find:
+      keys: [connection point, amusement device]
+      why: Section 740 deals with fairgrounds, amusement parks and circuses, including the electrical supply to each amusement device.
+      not_here: "514"
+      not_here_why: Section 514 covers identification and notices generally, not what an amusement device's connection point shows.
+      index: Supplies, fairgrounds, etc
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d946be79
+    question: What are the highest voltages at which electric dodgems may be operated?
+    answers:
+      - text: 50 V AC or 120 V DC
+        correct: true
+      - 25 V AC or 60 V DC
+      - 50 V AC or 75 V DC
+      - 120 V AC or 50 V DC
+    hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
+    explanation: Dodgems run at no more than **50 V AC or 120 V DC**, on a circuit electrically separated from the mains.
+    reference: BS 7671 Reg 740.55.9
+    find:
+      keys: [electric dodgems]
+      why: Section 740 deals with fairgrounds, amusement parks and circuses, including its rules for dodgems.
+      not_here: "414"
+      not_here_why: Section 414 covers SELV and PELV generally, not the operating limits for dodgems.
+      index: Electric dodgems
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-285a0a11
+    question: How often must a fairground installation be inspected and tested between its origin and the electrical equipment?
+    answers:
+      - text: After each assembly on site
+        correct: true
+      - Once at the start of each season
+      - At intervals of twelve months
+      - Before first use and after repairs
+    hint: Look in Part 7, under the equipment rules for fairgrounds, amusement parks and circuses.
+    explanation: The installation between the origin and the equipment is inspected and tested to Part 6 **after each assembly** on site.
+    reference: BS 7671 Reg 740.6
+    find:
+      keys: [fairground installation, inspected and tested]
+      why: Section 740 deals with fairgrounds, amusement parks and circuses, including inspection and testing of these temporary installations.
+      not_here: "65"
+      not_here_why: Chapter 65 covers periodic inspection in general, while fairgrounds have their own rule for each time they are assembled.
+      index: Inspection and testing after each assembly
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-12e5a2a6
+    question: In the zone where floor heating units are installed in a building, to what maximum temperature must measures limit them?
+    answers:
+      - text: 80 °C
+        correct: true
+      - 60 °C
+      - 70 °C
+      - 90 °C
+    hint: Look in Part 7, under protection against overheating for embedded heating systems.
+    explanation: Design, installation or protective devices are used to limit the temperature in that zone to **80 °C** at most.
+    reference: BS 7671 Reg 753.424.201
+    find:
+      keys: [floor heating units, temperature]
+      why: Section 753 deals with heating cables and embedded heating systems, including protection against overheating.
+      not_here: "554"
+      not_here_why: Section 554 covers water heaters and heating cables as equipment, not temperature limits for embedded floor heating.
+      index: Temperature, floor and ceiling heating systems
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
