@@ -4656,3 +4656,240 @@ questions:
     difficulty: 2
     tags: [solar-pv]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-56e81ed1
+    question: Which of these falls outside the special requirements for mobile or transportable units?
+    answers:
+      - A towed health screening vehicle
+      - A transportable catering cabin
+      - text: The traction equipment of an electric vehicle
+        correct: true
+      - A self-propelled firefighting vehicle
+    hint: Look at the scope at the start of the Part 7 section for these units.
+    explanation: The **traction equipment** of electric vehicles is listed as excluded. Screening, catering and firefighting units are given as examples of units that are covered.
+    reference: BS 7671 Reg 717.1
+    find:
+      keys: [mobile or transportable units]
+      why: Section 717 opens with its scope, listing what counts as a unit and what is left out.
+      not_here: "721"
+      not_here_why: Section 721 deals with the installations inside caravans and motor caravans, not the scope for other units.
+      index: Mobile units, installations of, application, scope of
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7e9a6875
+    question: Which of these protective measures against electric shock must not be used in a mobile unit?
+    answers:
+      - Double or reinforced insulation
+      - text: Placing out of reach
+        correct: true
+      - Electrical separation
+      - Extra-low voltage (SELV or PELV)
+    hint: Look at the general requirements for shock protection in the Part 7 section for mobile units.
+    explanation: Obstacles and **placing out of reach** are both ruled out for these units.
+    reference: BS 7671 Reg 717.410.3.5
+    find:
+      keys: [protective measures, mobile unit]
+      why: Section 717 says which of the general shock protection measures are not allowed in these units.
+      not_here: "721"
+      not_here_why: Section 721 sets the rules for caravans and motor caravans, not for other mobile units.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-165ef109
+    question: How is earth-free local equipotential bonding treated as a protective measure in a mobile unit?
+    answers:
+      - text: It is not recommended
+        correct: true
+      - It is not permitted
+      - It is required for metal units
+      - It is preferred for outdoor use
+    hint: Look at the general requirements for shock protection in the Part 7 section for mobile units.
+    explanation: Earth-free local equipotential bonding is **not recommended**. It is the non-conducting location that must not be used at all.
+    reference: BS 7671 Reg 717.410.3.6
+    find:
+      keys: [earth-free local equipotential bonding, mobile unit]
+      why: Section 717 states how the special shock protection measures are treated in these units.
+      not_here: "721"
+      not_here_why: Section 721 covers caravans and motor caravans, so it does not settle this for other mobile units.
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3cbfc3a7
+    question: What type of conductor must be used for main protective bonding to the structural metalwork of a mobile unit?
+    answers:
+      - Solid single-core
+      - Rigid stranded
+      - Flat copper strip
+      - text: Finely stranded
+        correct: true
+    hint: Look at protective bonding in the Part 7 section for mobile units.
+    explanation: The main protective bonding conductors in a unit have to be **finely stranded**.
+    reference: BS 7671 Reg 717.411.3.1.2
+    find:
+      keys: [main protective bonding, mobile unit]
+      why: Section 717 adds its own rule on bonding the structural metal parts of a unit.
+      not_here: "721"
+      not_here_why: Section 721 has the bonding rules for caravans and motor caravans, not for other units.
+      index: Mobile units, installations of, bonding, protective equipotential
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a1da0973
+    question: In which case may a PME earthing facility be used for a mobile unit without continuous supervision by a skilled or instructed person?
+    answers:
+      - The unit has its own additional earth electrode
+      - text: The unit is on the roof of the building supplying it
+        correct: true
+      - The supply to the unit has 30 mA RCD protection
+      - The unit displays a notice beside its supply inlet
+    hint: Look at what the Part 7 section for mobile units says about TN systems.
+    explanation: Apart from the supervised case, PME may be used where the unit is **within, or on the roof or an upper storey of**, the building whose installation supplies it.
+    reference: BS 7671 Reg 717.411.4
+    find:
+      keys: [PME earthing facility, mobile unit]
+      why: Section 717 limits the use of PME for these units and lists the exceptions under TN systems.
+      not_here: "721"
+      not_here_why: Section 721 is for caravans and motor caravans, not the exceptions that apply to other mobile units.
+      index: Mobile units, installations of, PME earthing, limitations on use of
+    difficulty: 3
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b89f3d35
+    question: A mobile unit has an IT system fed by an isolating transformer with insulation monitoring. What must automatically disconnect a second fault?
+    answers:
+      - The insulation monitoring device
+      - The insulation fault location system
+      - text: Overcurrent protective devices
+        correct: true
+      - A manually operated main switch
+    hint: Look at how an IT system can be provided in a mobile unit.
+    explanation: With this arrangement there is no automatic disconnection on the first fault, and **overcurrent protective devices** must disconnect the second.
+    reference: BS 7671 Reg 717.411.6.2
+    find:
+      keys: [mobile unit, IT system, second fault]
+      why: Section 717 sets out the ways of providing an IT system in a unit and what each needs.
+      not_here: "721"
+      not_here_why: Section 721 deals with caravans and motor caravans and not with IT systems in other mobile units.
+      index: Mobile units, installations of, IT system, provision of
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fb1dcc76
+    question: A mobile unit uses electrical separation with an insulation monitoring device. What must happen on a first fault from a live part to the unit's structure?
+    answers:
+      - text: The supply is disconnected automatically
+        correct: true
+      - An alarm sounds while the supply continues
+      - A warning lamp stays lit until repairs
+      - The supply continues until a second fault
+    hint: Look at electrical separation in the Part 7 section for mobile units.
+    explanation: Here the monitoring device has to give **automatic disconnection on the first fault**, not just a warning.
+    reference: BS 7671 Reg 717.413
+    find:
+      keys: [mobile unit, electrical separation, insulation monitoring device]
+      why: Section 717 gives the conditions under which electrical separation may be used in these units.
+      not_here: "721"
+      not_here_why: Section 721 covers caravans and motor caravans, not the conditions for separation in other units.
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9f5884c7
+    question: Which socket-outlet for equipment used outside a mobile unit is excused from additional protection by an RCD?
+    answers:
+      - One rated at more than 32 A
+      - One supervised by a skilled person
+      - One with IP55 protection
+      - text: One supplied from a PELV circuit
+        correct: true
+    hint: Look at additional protection in the Part 7 section for mobile units.
+    explanation: The exceptions are circuits protected by SELV, **PELV**, or electrical separation with insulation monitoring.
+    reference: BS 7671 Reg 717.415.1
+    find:
+      keys: [socket-outlet, outside, mobile unit]
+      why: Section 717 has its own rule on additional protection for socket-outlets feeding equipment outside a unit.
+      not_here: "721"
+      not_here_why: Section 721 is about caravans and motor caravans rather than socket-outlets serving equipment outside other units.
+      index: Mobile units, installations of, socket-outlets, additional protection by RCD
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-100362f4
+    question: Which of these should be stated on the permanent supply notice fixed to a mobile unit?
+    answers:
+      - The date of the next inspection
+      - The loop impedance at the inlet
+      - text: The on-board earthing arrangement
+        correct: true
+      - The rating of each outgoing circuit
+    hint: Look at identification and notices for mobile units.
+    explanation: The notice covers supply types, voltage, number of supplies and phases, **the on-board earthing arrangement** and maximum power.
+    reference: BS 7671 Reg 717.514
+    find:
+      keys: [notice, mobile unit]
+      why: Section 717 lists what the notice on a unit should tell people connecting it.
+      not_here: "721"
+      not_here_why: Section 721 has the notice for caravans and motor caravans, which is a different one.
+      index: Notices, mobile or transportable units
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5478b4fc
+    question: Cables have to run through the gas cylinder storage compartment of a mobile unit. How must they be protected?
+    answers:
+      - By a metal tray with covers above the cylinders
+      - text: By conduit or ducting able to resist an AG3 impact
+        correct: true
+      - By armoured cable clipped directly to the walls
+      - By sheathed flexible cable with a 30 mA RCD
+    hint: Look at proximity to non-electrical services in the Part 7 section for mobile units.
+    explanation: The cables go in a conduit or ducting system that can take an **AG3** impact without visible damage.
+    reference: BS 7671 Reg 717.528.3.4
+    find:
+      keys: [gas cylinder storage compartment, mobile unit]
+      why: Section 717 has a rule on wiring near non-electrical services, including gas cylinder compartments.
+      not_here: "721"
+      not_here_why: Section 721 deals with caravans and motor caravans, not gas compartments in other mobile units.
+      index: Gas cylinder compartment, restrictions
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c5c0d680
+    question: A generating set in a mobile unit is a switched alternative to the normal supply. Which standard series applies to ordinary plugs and socket-outlets?
+    answers:
+      - text: BS EN 60309
+        correct: true
+      - BS 1363
+      - BS 546
+      - BS EN 60320
+    hint: Look at the extra generator requirements in the Part 7 section for mobile units.
+    explanation: Plugs and socket-outlets follow the **BS EN 60309** series, apart from those for special equipment such as broadcasting equipment.
+    reference: BS 7671 Reg 717.551.6
+    find:
+      keys: [generating set, mobile unit, switched alternative]
+      why: Section 717 adds requirements for generating sets used as a switched alternative, including the plugs and socket-outlets.
+      not_here: "551"
+      not_here_why: Section 551 gives the general generator rules, not the extra ones for plugs in a mobile unit.
+      index: Mobile units, installations of, generators, additional requirements for
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2f31aac1
+    question: A generating set in a mobile unit runs in parallel with another source. Where must it be connected?
+    answers:
+      - On the load side of the final circuit protective devices
+      - At a socket-outlet on one of the final circuits
+      - text: On the supply side of all final circuit protective devices
+        correct: true
+      - At the far end of a dedicated final circuit
+    hint: Look at the extra generator requirements in the Part 7 section for mobile units.
+    explanation: An additional source in parallel connects on the **supply side** of every protective device for the final circuits.
+    reference: BS 7671 Reg 717.551.7.2
+    find:
+      keys: [generating set, mobile unit, in parallel]
+      why: Section 717 adds requirements for generating sets that may run in parallel with other sources.
+      not_here: "551"
+      not_here_why: Section 551 gives the general generator rules, while this is the requirement stated for mobile units.
+      index: Mobile units, installations of, generators, additional requirements for
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
