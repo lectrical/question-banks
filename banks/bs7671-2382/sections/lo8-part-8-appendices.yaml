@@ -1851,3 +1851,41 @@ questions:
     difficulty: 2
     tags: [other-appendix-tables]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-062c66da
+    question: Which of these is not considered to form part of a prosumer's electrical installation (PEI)?
+    answers:
+      - A battery storage system
+      - A load shedding device
+      - text: An uninterruptible power supply
+        correct: true
+      - A wind turbine generator
+    hint: Look in Chapter 82, at the concept of this kind of installation.
+    explanation: A UPS **only supplies critical loads downstream** and cannot feed back upstream, so it is not counted. Storage, generation and energy management are all functions of a PEI.
+    reference: BS 7671 Section 823
+    find:
+      keys: [prosumer's electrical installation]
+      why: Section 823 sets out what a prosumer installation is made up of.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets, not what counts as part of a prosumer installation.
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-89da7ea8
+    question: A measured earth fault loop impedance is compared with a limit that includes a factor of 0.8. What does this factor allow for?
+    answers:
+      - The variation in the nominal voltage of the supply
+      - text: The rise in conductor resistance with temperature
+        correct: true
+      - The measuring error of the loop impedance tester
+      - The tolerance in the protective device's operating current
+    hint: Look in Appendix 3, at what is said about measurements made at ambient temperature.
+    explanation: Conductors are measured cooler than when carrying load, so 0.8 allows for their **resistance increasing with temperature**. Voltage variation is covered separately by Cmin.
+    reference: BS 7671 Appendix 3 (measured earth fault loop impedance)
+    find:
+      keys: [measured earth fault loop impedance, factor of 0.8]
+      why: Appendix 3 explains how to correct a measured loop impedance before comparing it with the limit.
+      not_here: "643"
+      not_here_why: Section 643 requires the loop impedance to be verified, but the correction method is set out in the appendix.
+    difficulty: 2
+    tags: [automatic-disconnection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]

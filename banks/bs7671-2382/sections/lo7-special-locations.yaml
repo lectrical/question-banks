@@ -7799,3 +7799,23 @@ questions:
     difficulty: 1
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f15be03c
+    question: In a closed restricted access area with operating gangways, equipment doors can be fixed open and circuit-breakers are fully withdrawn for maintenance. What minimum distance is needed from the door or breaker edge to the opposite side of the gangway?
+    answers:
+      - text: 500 mm
+        correct: true
+      - 600 mm
+      - 700 mm
+      - 800 mm
+    hint: Look in Part 7, at the annex on evacuation from closed restricted access areas.
+    explanation: In this case at least **500 mm** is kept for passing. 700 mm is the usual minimum gangway width.
+    reference: BS 7671 Section 729, Annex A729
+    find:
+      keys: [closed restricted access area, gangways, fully withdrawn]
+      why: Section 729 and its annex deal with gangways, including the room left for evacuation.
+      not_here: "513"
+      not_here_why: Section 513 asks in general for equipment to be accessible, without giving evacuation widths.
+      index: Operating and maintenance gangways, closed restricted access areas
+    difficulty: 3
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]

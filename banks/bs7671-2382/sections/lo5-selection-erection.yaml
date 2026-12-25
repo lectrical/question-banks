@@ -9829,3 +9829,223 @@ questions:
     difficulty: 1
     tags: [safety-services]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-adf97ca3
+    question: A prefabricated wiring system with BS EN 61535 installation couplers is to be permanently connected in a fixed installation. Which standard must the system comply with?
+    answers:
+      - BS 5733
+      - text: BS 8488
+        correct: true
+      - BS 6972
+      - BS EN 61534
+    hint: Look in Section 521, at the kinds of wiring system.
+    explanation: Such a prefabricated wiring system has to comply with **BS 8488**. BS EN 61535 is the standard for the couplers themselves.
+    reference: BS 7671 Reg 521.201
+    find:
+      keys: [prefabricated wiring system, installation couplers]
+      why: Section 521 deals with the types of wiring system, including factory-made ones joined by couplers.
+      not_here: "553"
+      not_here_why: Section 553 covers plugs, socket-outlets and cable couplers as accessories, not complete prefabricated wiring systems.
+      index: Prefabricated wiring system, in fixed installation
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b73c532a
+    question: Ordinary persons are able to operate a particular RCD. How may it be possible to alter its rated residual operating current setting?
+    answers:
+      - By hand, leaving a visible sign of the setting
+      - text: With a key or tool, leaving a visible sign of the setting
+        correct: true
+      - With a key or tool, leaving the setting out of sight
+      - By hand, once a warning notice has been read
+    hint: Look in Section 531, where RCDs that ordinary persons can operate are dealt with.
+    explanation: Altering the setting has to take a deliberate act **using a key or tool**, and the result must be visibly indicated.
+    reference: BS 7671 Reg 531.3.4.201
+    find:
+      keys: [RCD, Ordinary persons, setting]
+      why: Section 531 covers choosing RCDs, including precautions where ordinary persons can operate them.
+      not_here: "415"
+      not_here_why: Section 415 is about RCDs as additional protection, not how their settings are guarded.
+      index: Residual current devices (RCDs), precautions to be taken, where ordinary person may operate device
+    difficulty: 2
+    tags: [rcd-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-324af62a
+    question: Which of these determines the method to be used to connect the main earthing terminal with Earth?
+    answers:
+      - The maximum demand of the installation being supplied
+      - The prospective fault current at the installation origin
+      - text: The type of system the installation is to form part of
+        correct: true
+      - The type of protective device at the installation origin
+    hint: Look in Section 542, at the start of the earthing arrangements.
+    explanation: The method is the one appropriate to the **type of system**, such as TN or TT, that the installation is to be part of.
+    reference: BS 7671 Reg 542.1.201
+    find:
+      keys: [main earthing terminal, Earth]
+      why: Section 542 deals with earthing arrangements, including how the main earthing terminal is connected with Earth.
+      not_here: "312"
+      not_here_why: Section 312 has you identify the earthing arrangement in the assessment, but not how the main earthing terminal is connected.
+      index: Main earthing terminal, connection with earth
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b9276834
+    question: The sheath of a cable is removed next to a joint, exposing an uninsulated 2.5 mm² protective conductor. The sleeving fitted to it must comply with which standard series?
+    answers:
+      - BS EN 60670
+      - BS EN 60998
+      - text: BS EN 60684
+        correct: true
+      - BS EN 61386
+    hint: Look in Section 543, at the protection of small protective conductors.
+    explanation: Where the sheath is removed at joints and terminations, a protective conductor of up to 6 mm² is covered with insulating sleeving to **BS EN 60684**.
+    reference: BS 7671 Reg 543.3.201
+    find:
+      keys: [sheath, protective conductor, sleeving]
+      why: Section 543 deals with protective conductors, including how the smaller ones are covered and protected.
+      not_here: "526"
+      not_here_why: Section 526 deals with connections and their enclosures, not the sleeving of a bare protective conductor.
+      index: Protective conductors, insulation of
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-36f161ee
+    question: Which feature is required of a socket-outlet for use in a household?
+    answers:
+      - A neon indicator
+      - text: Shutters
+        correct: true
+      - An integral fuse
+      - An integral switch
+    hint: Look in Section 553, at the requirements for socket-outlets.
+    explanation: Household and similar socket-outlets have to be of the **shuttered** type. For AC, BS 1363 is the preferred standard.
+    reference: BS 7671 Reg 553.1.201
+    find:
+      keys: [socket-outlet, household]
+      why: Section 553 covers accessories, including what kind of socket-outlet is used in homes.
+      not_here: "411"
+      not_here_why: Section 411 says which socket-outlets need additional protection, not how they are constructed.
+      index: Socket-outlets, household installations, selection
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eb1483cc
+    question: A control circuit must be designed and protected to limit dangers, such as inadvertent operation of the controlled equipment, resulting from which fault?
+    answers:
+      - From one line to another within the controlled equipment
+      - From the neutral to earth at the origin of the supply
+      - text: From the control wiring to other conductive parts
+        correct: true
+      - From one winding to another in a motor being controlled
+    hint: Look in Section 557, at the requirements for control circuits.
+    explanation: The concern is a fault **from the control circuit to other conductive parts** that could make the controlled equipment malfunction.
+    reference: BS 7671 Reg 557.3.201
+    find:
+      keys: [control circuit, inadvertent operation, fault]
+      why: Section 557 covers auxiliary circuits, with requirements of their own for control circuits.
+      not_here: "537"
+      not_here_why: Section 537 covers isolating and switching devices, not faults affecting control wiring.
+      index: Control circuits, design, arrangement and protection of
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0ce4eb98
+    question: What colour identifies the line conductor of a single-phase AC power circuit?
+    answers:
+      - Black
+      - text: Brown
+        correct: true
+      - Grey
+      - Red
+    hint: Look at the table of conductor identification in Section 514.
+    explanation: The line of a single-phase AC power circuit is **brown**. Black and grey are used for lines 2 and 3 of a three-phase circuit, and red for some DC conductors.
+    reference: BS 7671 Section 514, Table 51 (single-phase)
+    find:
+      keys: [line conductor, single-phase AC power circuit]
+      why: Section 514 deals with identification, and has the table of colours and markings for conductors.
+      not_here: "312"
+      not_here_why: Section 312 covers arrangements of live conductors, not their colours.
+      index: Colour, identification of cables and conductors
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b7448df2
+    question: Which colour identifies line 3 (L3) of a three-phase AC power circuit?
+    answers:
+      - Black
+      - Brown
+      - text: Grey
+        correct: true
+      - White
+    hint: Look at the table of conductor identification in Section 514.
+    explanation: L3 is **grey**. Brown is L1, black is L2, and white is used in DC circuits and some control circuits.
+    reference: BS 7671 Section 514, Table 51 (three-phase)
+    find:
+      keys: [line 3, three-phase AC power circuit]
+      why: Section 514 deals with identification, and has the table of colours and markings for conductors.
+      not_here: "312"
+      not_here_why: Section 312 covers arrangements of live conductors, not their colours.
+      index: Colour, identification of cables and conductors
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1da26f2c
+    question: Which colour identifies a functional earthing conductor?
+    answers:
+      - Green-and-yellow
+      - text: Pink
+        correct: true
+      - Violet
+      - Turquoise
+    hint: Look at the table of conductor identification in Section 514.
+    explanation: A functional earthing conductor is **pink**. Green-and-yellow is for protective conductors, including protective bonding conductors.
+    reference: BS 7671 Section 514, Table 51 (functional earthing)
+    find:
+      keys: [functional earthing conductor]
+      why: Section 514 deals with identification, and has the table of colours and markings for conductors.
+      not_here: "543"
+      not_here_why: Section 543 covers the sizes and types of protective conductor, not the colour used for functional earthing.
+      index: Colour, identification of cables and conductors
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f7e38e05
+    question: Which of these colours is not one listed for the line conductor of a control circuit?
+    answers:
+      - Orange
+      - Violet
+      - text: Blue
+        correct: true
+      - Turquoise
+    hint: Look at the control circuit rows of the conductor identification table in Section 514.
+    explanation: A control circuit line may be any of a long list of colours, but **blue** is kept for the neutral or mid-wire.
+    reference: BS 7671 Section 514, Table 51 (control circuits)
+    find:
+      keys: [line conductor, control circuit]
+      why: Section 514 has the table of conductor colours, with separate rows for control circuits and other applications.
+      not_here: "557"
+      not_here_why: Section 557 covers the design and protection of control circuits, not the colours of their conductors.
+      index: Colour, identification of cables and conductors
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8bae8431
+    question: A direct operating undervoltage release is being selected. Which of these is one of the characteristics to be chosen?
+    answers:
+      - The rated residual operating current of the relay
+      - text: The lower value of the relay operating voltage
+        correct: true
+      - The rated impulse withstand voltage of the relay
+      - The rated short-circuit breaking capacity of the relay
+    hint: Look in Chapter 53, at the devices for protection against undervoltage.
+    explanation: The selection covers the **lower and higher values of the relay operating voltage**, and a time delay if one is required.
+    reference: BS 7671 Section 535
+    find:
+      keys: [undervoltage release]
+      why: Section 535 deals with choosing devices that protect against undervoltage.
+      not_here: "445"
+      not_here_why: Section 445 says when undervoltage protection is needed, not what is chosen for each kind of release.
+      index: Undervoltage, protection against
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]

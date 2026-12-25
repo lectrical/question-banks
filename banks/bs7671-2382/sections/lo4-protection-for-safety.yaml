@@ -4917,3 +4917,23 @@ questions:
     difficulty: 2
     tags: [isolation-switching]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ee2faec2
+    question: A consumer unit in a house does not have an enclosure made of non-combustible material. Which arrangement is acceptable instead?
+    answers:
+      - Mount it on a backboard of non-combustible material
+      - Line its interior with sheets of non-combustible material
+      - text: Enclose it in a cabinet of non-combustible material
+        correct: true
+      - Fit a shelf of non-combustible material beneath it
+    hint: Look in Chapter 42, at what is asked of consumer units in homes.
+    explanation: The alternative to a non-combustible enclosure is to put the unit **inside a non-combustible cabinet or enclosure**. A backing, lining or shelf does not enclose it.
+    reference: BS 7671 Reg 421.1.201
+    find:
+      keys: [consumer unit, house, non-combustible]
+      why: Section 421 deals with fire caused by electrical equipment, including what is asked of switchgear assemblies in homes.
+      not_here: "532"
+      not_here_why: Section 532 covers devices that protect against fire, not the enclosures of consumer units.
+      index: Consumer unit, for domestic premises, enclosure requirement
+    difficulty: 1
+    tags: [fire-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
