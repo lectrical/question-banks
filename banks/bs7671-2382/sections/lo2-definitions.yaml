@@ -11,8 +11,14 @@ questions:
     hint: The fault path is to an exposed-conductive-part, so it returns via earth.
     explanation: Part 2 defines **earth fault current** as the current resulting from a fault of negligible impedance between a line conductor and an exposed-conductive-part or a protective conductor.
     reference: BS 7671 Part 2 (Definitions)
+    find:
+      keys: [negligible impedance, exposed-conductive-part]
+      why: Part 2 defines the different kinds of current by what causes them and the path they take.
+      not_here: "41"
+      not_here_why: Chapter 41 sets out protection against shock rather than naming each kind of current.
+    difficulty: 1
     tags: [definitions]
-    labels: [definitions, paper-q05]
+    labels: [claude-draft, definitions, paper-q05, "source: A2:2022+A3:2024"]
   - id: q-4babf100
     question: For a three-phase and neutral installation fed from a low-voltage public supply, what is the nominal voltage U?
     answers:
@@ -24,8 +30,14 @@ questions:
     hint: U is between line conductors; U₀ is line to earth.
     explanation: "**U** is the nominal voltage between line conductors: **400 V**. U₀, line to earth, is 230 V."
     reference: BS 7671 Part 2 (Definitions) and Appendix 2
+    find:
+      keys: [nominal voltage, public supply]
+      why: Part 2 defines nominal voltage and lists the symbols used for voltages to earth and between lines.
+      not_here: "313"
+      not_here_why: Section 313 requires the supply to be assessed but does not say what its voltage is.
+    difficulty: 1
     tags: [other-appendix-tables]
-    labels: [definitions, voltage, paper-q06]
+    labels: [claude-draft, definitions, voltage, paper-q06, "source: A2:2022+A3:2024"]
   - id: q-972d6baf
     question: A device linked with the wiring of an installation, but which is not itself current-using equipment, is known as what?
     answers:
