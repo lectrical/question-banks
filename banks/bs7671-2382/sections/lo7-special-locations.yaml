@@ -4915,6 +4915,286 @@ questions:
     difficulty: 1
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-424609f5
+    question: What is the highest rated voltage of the source for an installation to count as extra-low voltage lighting?
+    answers:
+      - text: 50 V AC or 120 V DC
+        correct: true
+      - 25 V AC or 60 V DC
+      - 50 V AC or 75 V DC
+      - 120 V AC or 50 V DC
+    hint: Look in the Part 7 section for extra-low voltage lighting, at its scope.
+    explanation: The special rules apply where the supply source is rated at no more than **50 V AC or 120 V DC**. 25 V AC or 60 V DC is a lower limit that matters for bare conductors.
+    reference: BS 7671 Reg 715.1
+    find:
+      keys: [source, extra-low voltage lighting]
+      why: Section 715 covers extra-low voltage lighting installations, and its scope sets out which installations it applies to.
+      not_here: "414"
+      not_here_why: Section 414 covers SELV and PELV as a protective measure, not which lighting installations have special rules.
+      index: Extra-low voltage lighting
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-aa01b659
+    question: What applies to the use of functional extra-low voltage (FELV) for extra-low voltage lighting?
+    answers:
+      - text: It is not permitted
+        correct: true
+      - It is permitted with a 30 mA RCD
+      - It is permitted up to 25 V AC
+      - It is permitted with insulated conductors
+    hint: Look in the Part 7 section for extra-low voltage lighting, at protection against electric shock.
+    explanation: For this kind of lighting **FELV shall not be used**, so an RCD, a lower voltage or insulation does not make it acceptable.
+    reference: BS 7671 Reg 715.411.7.201
+    find:
+      keys: [FELV, extra-low voltage lighting]
+      why: Section 715 covers extra-low voltage lighting installations and says which shock protection arrangements may be used for them.
+      not_here: "414"
+      not_here_why: Section 414 sets the general rules for SELV and PELV, not whether FELV suits this lighting.
+      index: Extra-low voltage, FELV prohibited
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-23430747
+    question: An extra-low voltage luminaire has no means of connecting a protective conductor. As part of which system may it be installed?
+    answers:
+      - text: SELV
+        correct: true
+      - PELV
+      - FELV
+      - TN-S
+    hint: Look in the Part 7 section for extra-low voltage lighting, at the protective measure using extra-low voltage.
+    explanation: A luminaire with no provision for a protective conductor may be installed **only in a SELV system**.
+    reference: BS 7671 Reg 715.414
+    find:
+      keys: [extra-low voltage luminaire, protective conductor]
+      why: Section 715 covers extra-low voltage lighting installations and adds its own conditions for the luminaires used in them.
+      not_here: "414"
+      not_here_why: Section 414 covers SELV and PELV generally, not the extra condition for these luminaires.
+      index: Luminaires, extra-low voltage
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1ffea0a4
+    question: A transformer for extra-low voltage lighting has no fire-risk protective device on its primary side. What must the transformer be?
+    answers:
+      - text: Short-circuit proof
+        correct: true
+      - Rated at 200 VA or less
+      - Fitted with a self-resetting device
+      - Protected by a fuse on its secondary side
+    hint: Look in the Part 7 section for extra-low voltage lighting, at the fire risk from transformers.
+    explanation: "There are two choices: a suitable protective device on the primary side, or a transformer that is **short-circuit proof**, whether inherently or not."
+    reference: BS 7671 Reg 715.422.106
+    find:
+      keys: [transformer, extra-low voltage lighting, fire-risk]
+      why: Section 715 covers extra-low voltage lighting installations and deals with the fire risk from their transformers.
+      not_here: "559"
+      not_here_why: Section 559 covers luminaires and lighting generally, not the transformers of this kind of lighting.
+      index: Extra-low voltage, fire risk, precautions
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f24d2f0d
+    question: Both live conductors of an extra-low voltage lighting circuit are bare. With no fire protective device or BS EN 60598-2-23 system, what is the largest transformer allowed?
+    answers:
+      - text: 200 VA
+        correct: true
+      - 50 VA
+      - 100 VA
+      - 300 VA
+    hint: Look in the Part 7 section for extra-low voltage lighting, at the fire risk from short-circuits.
+    explanation: Without the other two options, the transformer or convertor supplying uninsulated conductors must not exceed **200 VA**. 50 VA is the limit that concerns self-resetting devices.
+    reference: BS 7671 Reg 715.422.107.1
+    find:
+      keys: [live conductors, extra-low voltage lighting, transformer]
+      why: Section 715 covers extra-low voltage lighting installations and deals with the fire risk where their conductors are uninsulated.
+      not_here: "559"
+      not_here_why: Section 559 covers lighting installations generally, not the fire risk from bare extra-low voltage conductors.
+      index: Extra-low voltage, fire risk, precautions
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-81f6d7d6
+    question: A fire protective device for extra-low voltage lighting sees a fault raise the power by more than 60 W. Within what time must it disconnect?
+    answers:
+      - text: 0.3 s
+        correct: true
+      - 0.2 s
+      - 0.4 s
+      - 5 s
+    hint: Look in the Part 7 section for extra-low voltage lighting, at the requirements for a device guarding against fire.
+    explanation: The device must disconnect the supply automatically within **0.3 s**. 0.4 s and 5 s are disconnection times used for shock protection.
+    reference: BS 7671 Reg 715.422.107.2
+    find:
+      keys: [fire protective device, extra-low voltage lighting]
+      why: Section 715 covers extra-low voltage lighting installations and lists what a device protecting them against fire must do.
+      not_here: "532"
+      not_here_why: Section 532 covers devices for protection against fire generally, not the power monitoring device for this lighting.
+      index: Extra-low voltage, fire risk, precautions
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2e4c86a7
+    question: In extra-low voltage lighting, what is the largest transformer with which a self-resetting overcurrent device may be used?
+    answers:
+      - text: 50 VA
+        correct: true
+      - 25 VA
+      - 100 VA
+      - 200 VA
+    hint: Look in the Part 7 section for extra-low voltage lighting, at protection against overcurrent.
+    explanation: Self-resetting overcurrent devices are permitted only for transformers of **up to 50 VA**.
+    reference: BS 7671 Reg 715.430.104
+    find:
+      keys: [extra-low voltage lighting, self-resetting overcurrent device]
+      why: Section 715 covers extra-low voltage lighting installations and adds its own rule on overcurrent protection.
+      not_here: "559"
+      not_here_why: Section 559 covers lighting installations generally, not the overcurrent devices used with these transformers.
+      index: Extra-low voltage lighting
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d8bf3325
+    question: A track system forms the wiring of an extra-low voltage lighting installation. Which standard must it meet?
+    answers:
+      - text: BS EN 60570
+        correct: true
+      - BS EN 60598-2-23
+      - BS EN 50085
+      - BS EN 61534
+    hint: Look in the Part 7 section for extra-low voltage lighting, at the permitted wiring systems.
+    explanation: Track systems used here are to **BS EN 60570**. BS EN 60598-2-23 covers extra-low voltage lighting systems and BS EN 50085 covers trunking and ducting.
+    reference: BS 7671 Reg 715.521.1
+    find:
+      keys: [track system, extra-low voltage lighting]
+      why: Section 715 covers extra-low voltage lighting installations and lists the wiring systems allowed for them with their standards.
+      not_here: "559"
+      not_here_why: Section 559 covers lighting installations generally, not the wiring systems permitted for extra-low voltage lighting.
+      index: Extra-low voltage, wiring systems
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b6553b3b
+    question: What is the highest nominal voltage at which bare conductors may be used in an extra-low voltage lighting installation?
+    answers:
+      - text: 25 V AC or 60 V DC
+        correct: true
+      - 50 V AC or 120 V DC
+      - 12 V AC or 30 V DC
+      - 25 V AC or 120 V DC
+    hint: Look in the Part 7 section for extra-low voltage lighting, at bare conductors.
+    explanation: Bare conductors are allowed up to **25 V AC or 60 V DC**, and only if further conditions on short-circuits, size and combustible material are met.
+    reference: BS 7671 Reg 715.521.106
+    find:
+      keys: [bare conductors, extra-low voltage lighting]
+      why: Section 715 covers extra-low voltage lighting installations and sets the conditions for using bare conductors in them.
+      not_here: "414"
+      not_here_why: Section 414 covers SELV and PELV generally, not all the conditions for bare conductors in this lighting.
+      index: Extra-low voltage, bare conductors, requirements
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8fe7d65b
+    question: Extra-low voltage luminaires with a total mass of 0.6 kg hang from a suspended system. What mass must the suspension devices be able to carry?
+    answers:
+      - text: 5 kg
+        correct: true
+      - 3 kg
+      - 0.6 kg
+      - 6 kg
+    hint: Look in the Part 7 section for extra-low voltage lighting, at suspended systems.
+    explanation: Suspension devices must carry five times the mass of the luminaires, but **not less than 5 kg**. Five times 0.6 kg is only 3 kg, so the minimum applies.
+    reference: BS 7671 Reg 715.521.107
+    find:
+      keys: [Extra-low voltage luminaires, suspended system, suspension devices]
+      why: Section 715 covers extra-low voltage lighting installations and has requirements for the strength of suspended systems.
+      not_here: "559"
+      not_here_why: Section 559 covers luminaires generally, not the supports of suspended extra-low voltage systems.
+      index: Extra-low voltage, suspended systems
+    difficulty: 3
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fb16f79c
+    question: Luminaires are suspended from the extra-low voltage conductors. What is the minimum size of conductor connected to the transformer output terminals?
+    answers:
+      - text: 4 mm²
+        correct: true
+      - 1.5 mm²
+      - 2.5 mm²
+      - 6 mm²
+    hint: Look in the Part 7 section for extra-low voltage lighting, at conductor cross-sectional area.
+    explanation: Where the luminaires hang from the conductors, at least **4 mm²** is needed for mechanical strength.
+    reference: BS 7671 Reg 715.524.201
+    find:
+      keys: [suspended, extra-low voltage conductors, transformer]
+      why: Section 715 covers extra-low voltage lighting installations and sets minimum sizes for their conductors.
+      not_here: "524"
+      not_here_why: Section 524 gives minimum conductor sizes in general, not the size for suspended extra-low voltage lighting.
+      index: Extra-low voltage, conductor cross-sectional area, minimum
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ba0bf2f2
+    question: In extra-low voltage lighting, what voltage drop from transformer to furthest luminaire, as a share of nominal voltage, is deemed to comply?
+    answers:
+      - text: Up to 5 %
+        correct: true
+      - Up to 3 %
+      - Up to 4 %
+      - Up to 6 %
+    hint: Look in the Part 7 section for extra-low voltage lighting, at voltage drop.
+    explanation: A drop of no more than **5 %** of the installation nominal voltage, measured to the furthest luminaire, is taken to comply.
+    reference: BS 7671 Reg 715.525
+    find:
+      keys: [extra-low voltage lighting, voltage drop, furthest luminaire]
+      why: Section 715 covers extra-low voltage lighting installations and gives its own measure for acceptable voltage drop.
+      not_here: "525"
+      not_here_why: Section 525 deals with voltage drop in general, not the figure for extra-low voltage lighting.
+      index: Extra-low voltage, voltage drop, limited to 5%
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b4225676
+    question: Protective devices for extra-low voltage lighting are fitted above an easily accessible false ceiling. What does this require?
+    answers:
+      - text: Information on their presence and location
+        correct: true
+      - A test button that is reachable from below
+      - A separate isolator mounted below the ceiling
+      - An indicator lamp showing that they work
+    hint: Look in the Part 7 section for extra-low voltage lighting, at devices placed above false ceilings.
+    explanation: Devices may go above a removable or easily accessible false ceiling if **information is given about their presence and location**.
+    reference: BS 7671 Reg 715.530.3.104
+    find:
+      keys: [Protective devices, extra-low voltage lighting, false ceiling]
+      why: Section 715 covers extra-low voltage lighting installations and says where their protective devices and sources may be put.
+      not_here: "559"
+      not_here_why: Section 559 covers lighting installations generally, not where the devices for this lighting may be hidden.
+      index: Extra-low voltage, protective devices, location of
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-96d85f72
+    question: Transformers supplying extra-low voltage lighting are operated in parallel. What isolation arrangement is required?
+    answers:
+      - text: Primary circuits permanently connected to a common isolator
+        correct: true
+      - Secondary circuits permanently connected to a common isolator
+      - Each primary circuit connected to its own separate isolator
+      - Each secondary circuit connected to its own separate isolator
+    hint: Look in the Part 7 section for extra-low voltage lighting, at isolation and switching.
+    explanation: Paralleled transformers need their primary circuits permanently connected to **a common isolating device**.
+    reference: BS 7671 Reg 715.537.1.1
+    find:
+      keys: [Transformers, extra-low voltage lighting, parallel]
+      why: Section 715 covers extra-low voltage lighting installations and has its own isolation rule for transformers working together.
+      not_here: "537"
+      not_here_why: Section 537 covers isolating devices generally, not the rule for paralleled lighting transformers.
+      index: Extra-low voltage lighting
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-56e81ed1
     question: Which of these falls outside the special requirements for mobile or transportable units?
     answers:
