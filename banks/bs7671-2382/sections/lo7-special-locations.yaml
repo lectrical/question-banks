@@ -4656,6 +4656,424 @@ questions:
     difficulty: 2
     tags: [solar-pv]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-636fe27d
+    question: An RCD protects the AC supply circuit of a PV installation. Whose statement that a Type B is not required allows another type to be used?
+    answers:
+      - text: The inverter manufacturer
+        correct: true
+      - The PV module manufacturer
+      - The electricity distributor
+      - The installation designer
+    hint: Look in the Part 7 section for solar PV, at residual current devices.
+    explanation: A Type B RCD is not needed if **the inverter manufacturer** states that the inverter does not require it. The other exceptions rest on at least simple separation between the AC and DC sides.
+    reference: BS 7671 Reg 712.531.3.5.1
+    find:
+      keys: [RCD, AC supply circuit, PV installation]
+      why: Section 712 covers solar PV installations and says which type of RCD suits their AC supply circuit.
+      not_here: "531"
+      not_here_why: Section 531 deals with devices for automatic disconnection in general, not the exceptions that apply to PV inverters.
+      index: Residual current devices (RCDs), solar photovoltaic (PV) supply systems
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-706d6aae
+    question: The rated breaking capacity of an overcurrent protective device on the DC side of a PV installation must be at least equal to which current?
+    answers:
+      - text: ISC MAX of the PV array
+        correct: true
+      - ISC MAX of one PV string
+      - ISC STC of the PV array
+      - ISC STC of one PV module
+    hint: Look in the Part 7 section for solar PV, at overcurrent protective devices for the DC side.
+    explanation: The breaking capacity has to be at least **ISC MAX of the PV array**. A figure for one string or module, or at standard test conditions, can be too low.
+    reference: BS 7671 Reg 712.533.101
+    find:
+      keys: [breaking capacity, DC side, PV installation]
+      why: Section 712 covers solar PV installations and sets extra requirements for protective devices on the DC side.
+      not_here: "533"
+      not_here_why: Section 533 covers overcurrent devices in general, not the ratings needed on the DC side of a PV array.
+      index: Solar photovoltaic (PV) power supply systems, overcurrent protection
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-68435084
+    question: Shielded lines are used on a PV array. How is it also recommended to run the two DC conductors so that less electromagnetic interference reaches the array?
+    answers:
+      - text: Close together and parallel
+        correct: true
+      - Well apart and parallel
+      - Well apart and crossing at right angles
+      - Along opposite edges of the array
+    hint: Look in the Part 7 section for solar PV, at the general rules for overvoltage protective devices.
+    explanation: Running the two DC conductors **close together and parallel** is recommended, so that less electromagnetic interference is injected into the array.
+    reference: BS 7671 Reg 712.534.101
+    find:
+      keys: [PV array, DC conductors, electromagnetic interference]
+      why: Section 712 covers solar PV installations, including how their wiring limits the effects of lightning.
+      not_here: "444"
+      not_here_why: Section 444 deals with electromagnetic disturbances in general, not the DC wiring of a PV array.
+      index: Solar photovoltaic (PV) power supply systems, lightning induced voltages, minimization of
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3f58785c
+    question: Protection against direct lightning strokes is specified for a PV installation and the separation distance is not kept. Which type of SPD must be used on the DC side?
+    answers:
+      - text: Type 1
+        correct: true
+      - Type 2
+      - Type 3
+      - Type 2 with Type 3
+    hint: Look in the Part 7 section for solar PV, at the choice of SPD types.
+    explanation: SPDs are generally Type 2, but **Type 1** is required in this case, generally together with Type 2.
+    reference: BS 7671 Reg 712.534.102.1
+    find:
+      keys: [direct lightning strokes, separation distance, SPD]
+      why: Section 712 covers solar PV installations and says which SPD types their DC side needs.
+      not_here: "534"
+      not_here_why: Section 534 covers surge protective devices in general, not the choice for the DC side of a PV installation.
+      index: Solar photovoltaic (PV) power supply systems, overvoltage protection
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0e95d528
+    question: A PV array has UOC MAX of 800 V and no manufacturer's data. What rated impulse withstand voltage is taken for the PV generator when choosing SPDs?
+    answers:
+      - text: 5 000 V
+        correct: true
+      - 4 000 V
+      - 6 000 V
+      - 8 000 V
+    hint: Look in the Part 7 section for solar PV, at the table of impulse withstand voltages used when choosing SPDs.
+    explanation: At 800 V the PV generator figure is **5 000 V**. The inverter column gives 4 000 V for the same row.
+    reference: BS 7671 Reg 712.534.102.2
+    find:
+      keys: [PV array, impulse withstand voltage, SPDs]
+      why: Section 712 has a table of withstand voltages for PV equipment, for use where the maker gives none.
+      not_here: "443"
+      not_here_why: Section 443 gives impulse withstand voltages for general installation equipment, not for the DC side of a PV array.
+      index: Solar photovoltaic (PV) power supply systems, overvoltage protection
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cf4f1a7c
+    question: The maximum continuous operating voltage Ucpv of an SPD on the DC side of a PV installation must be at least equal to which voltage?
+    answers:
+      - text: UOC MAX of the PV array
+        correct: true
+      - UOC STC of the PV array
+      - UOC MAX of one PV module
+      - The PV array voltage at maximum power
+    hint: Look in the Part 7 section for solar PV, at the voltage rating of SPDs on the DC side.
+    explanation: Ucpv is chosen from the highest no-load voltage of the array, so it must not be less than **UOC MAX of the PV array**.
+    reference: BS 7671 Reg 712.534.102.3
+    find:
+      keys: [maximum continuous operating voltage, SPD, PV installation]
+      why: Section 712 covers solar PV installations and says how to rate SPDs on their DC side.
+      not_here: "534"
+      not_here_why: Section 534 covers surge protective devices in general, not ratings based on the voltage of a PV array.
+      index: Solar photovoltaic (PV) power supply systems, overvoltage protection
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-742b1163
+    question: What is the minimum nominal discharge current of a Type 2 SPD on the DC side of a PV installation?
+    answers:
+      - text: 5 kA
+        correct: true
+      - 2.5 kA
+      - 10 kA
+      - 12.5 kA
+    hint: Look in the Part 7 section for solar PV, at the discharge current of SPDs.
+    explanation: The nominal discharge current must be at least **5 kA**. A higher value gives the SPD a longer life. 12.5 kA is the impulse current figure for Type 1.
+    reference: BS 7671 Reg 712.534.102.4
+    find:
+      keys: [nominal discharge current, Type 2 SPD, PV installation]
+      why: Section 712 covers solar PV installations and sets the ratings of SPDs on their DC side.
+      not_here: "534"
+      not_here_why: Section 534 gives discharge currents for SPDs in general installations, not for the DC side of a PV installation.
+      index: Solar photovoltaic (PV) power supply systems, overvoltage protection
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cd09201b
+    question: An SPD proposed for the DC side of a PV installation has no stated short-circuit current rating ISCPV. What applies?
+    answers:
+      - text: It must not be used on that side
+        correct: true
+      - It may be used with an external disconnector
+      - It may be used with a fuse in each string
+      - It may be used if the inverter maker agrees
+    hint: Look in the Part 7 section for solar PV, at the short-circuit rating of SPDs.
+    explanation: An SPD with no stated ISCPV **must not be used**. The rating has to be at least ISC MAX of the PV array.
+    reference: BS 7671 Reg 712.534.102.5
+    find:
+      keys: [SPD, DC side, short-circuit current rating]
+      why: Section 712 covers solar PV installations and deals with the short-circuit rating of SPDs on the DC side.
+      not_here: "534"
+      not_here_why: Section 534 covers surge protective devices in general, not the PV short-circuit current rating.
+      index: Solar photovoltaic (PV) power supply systems, overvoltage protection
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-08cdc983
+    question: The impulse current of a Type 1 SPD for a PV installation cannot be calculated. What is the lowest value it may have?
+    answers:
+      - text: 12.5 kA
+        correct: true
+      - 5 kA
+      - 10 kA
+      - 25 kA
+    hint: Look in the Part 7 section for solar PV, at the impulse current of Type 1 SPDs.
+    explanation: Where it cannot be calculated, the impulse current must be at least **12.5 kA**, a value that relates to lightning protection level III. 5 kA is the discharge current figure for Type 2.
+    reference: BS 7671 Reg 712.534.102.6
+    find:
+      keys: [impulse current, Type 1 SPD, PV installation]
+      why: Section 712 covers solar PV installations and gives a fallback rating for their Type 1 SPDs.
+      not_here: "534"
+      not_here_why: Section 534 covers surge protective devices in general, not the figure given for PV installations.
+      index: Solar photovoltaic (PV) power supply systems, overvoltage protection
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dbcaff35
+    question: Where should the SPDs on the DC side of a PV installation be located?
+    answers:
+      - text: As close as possible to the inverter
+        correct: true
+      - As close as possible to the PV array
+      - As close as possible to the cable entry to the building
+      - As close as possible to the generator junction box
+    hint: Look in the Part 7 section for solar PV, at the erection of SPDs.
+    explanation: DC side SPDs go **as close as possible to the inverter**. Further SPDs may be needed away from it, for example where the cable run indoors is long.
+    reference: BS 7671 Reg 712.534.104
+    find:
+      keys: [SPDs, DC side, PV installation]
+      why: Section 712 covers solar PV installations and says where their DC side SPDs are fitted.
+      not_here: "534"
+      not_here_why: Section 534 deals with fitting surge protective devices in general, not their position on a PV DC side.
+      index: Solar photovoltaic (PV) power supply systems, overvoltage protection
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-232b91bd
+    question: In a PV installation, what is the minimum copper cross-sectional area of the conductor connecting a Type 1 SPD to the main earthing terminal?
+    answers:
+      - text: 16 mm²
+        correct: true
+      - 4 mm²
+      - 6 mm²
+      - 10 mm²
+    hint: Look in the Part 7 section for solar PV, at the connection of SPDs.
+    explanation: A Type 1 SPD needs at least **16 mm²** copper. 6 mm² is the minimum for Type 2.
+    reference: BS 7671 Reg 712.534.105
+    find:
+      keys: [PV installation, Type 1 SPD, main earthing terminal]
+      why: Section 712 covers solar PV installations and sizes the earth connections of their SPDs.
+      not_here: "534"
+      not_here_why: Section 534 sizes SPD connections in general installations, not those given for PV systems.
+      index: Solar photovoltaic (PV) power supply systems, overvoltage protection
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f4ca3ee1
+    question: To allow a PV inverter to be maintained or replaced, from which side or sides must it be possible to isolate it?
+    answers:
+      - text: Both the DC side and the AC side
+        correct: true
+      - The DC side, as the AC side shuts down itself
+      - The AC side, as the DC side shuts down itself
+      - Either the DC side or the AC side
+    hint: Look in the Part 7 section for solar PV, at isolation.
+    explanation: Means of isolating the inverter from **both the DC side and the AC side** must be provided.
+    reference: BS 7671 Reg 712.537.2
+    find:
+      keys: [PV inverter, maintained, isolate]
+      why: Section 712 covers solar PV installations and what is needed to work safely on their inverters.
+      not_here: "462"
+      not_here_why: Section 462 sets the general rules for isolating, not those for a PV inverter fed from two sides.
+      index: Solar photovoltaic (PV) power supply systems, isolation
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2926b582
+    question: Which of these must be provided for isolation on the DC side of a PV inverter?
+    answers:
+      - text: An isolating switch-disconnector or circuit-breaker
+        correct: true
+      - An isolating plug and socket or fuse carrier
+      - An isolating contactor or semiconductor device
+      - An isolating link or blocking diode
+    hint: Look in the Part 7 section for solar PV, at devices for isolation.
+    explanation: On its DC side the inverter needs a **switch-disconnector or circuit-breaker** that can be used to isolate.
+    reference: BS 7671 Reg 712.537.2.2.101
+    find:
+      keys: [isolation, DC side, PV inverter]
+      why: Section 712 covers solar PV installations and names the isolating device needed beside the inverter.
+      not_here: "537"
+      not_here_why: Section 537 lists isolating devices for installations in general, not what a PV inverter must have.
+      index: Solar photovoltaic (PV) power supply systems, isolation
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b1681c75
+    question: A PV array rated at 80 kW peak has a functional bonding conductor. What is the maximum rated current of the automatic disconnecting device in that conductor?
+    answers:
+      - text: 3 A
+        correct: true
+      - 2 A
+      - 4 A
+      - 5 A
+    hint: Look in the Part 7 section for solar PV, at disconnection of the functional bonding conductor.
+    explanation: For an array above 50 kW and up to 100 kW the device is rated at no more than **3 A**.
+    reference: BS 7671 Reg 712.537.2.2.103
+    find:
+      keys: [PV array, functional bonding conductor, automatic disconnecting device]
+      why: Section 712 has a table that rates this device according to the size of the PV array.
+      not_here: "54"
+      not_here_why: Chapter 54 covers earthing and protective conductors in general, not the device in a PV functional bonding conductor.
+      index: Solar photovoltaic (PV) power supply systems, earthing of DC live conductor
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7606819c
+    question: In a PV installation, a fuse carrier with no breaking capacity is able to open a DC circuit. What is required to prevent arcing?
+    answers:
+      - text: It is secured against inadvertent or unauthorised operation
+        correct: true
+      - It is interlocked with the isolator on the AC side
+      - It is installed within reach of the inverter
+      - It is linked so that both poles open together
+    hint: Look in the Part 7 section for solar PV, at measures against interrupting DC on load.
+    explanation: Such a device must be **secured against inadvertent or unauthorised operation**, for example by padlocking or a lockable enclosure.
+    reference: BS 7671 Reg 712.537.2.2.104
+    find:
+      keys: [fuse carrier, DC circuit, PV installation]
+      why: Section 712 covers solar PV installations and the danger of opening their DC circuits on load.
+      not_here: "537"
+      not_here_why: Section 537 covers isolating and switching devices in general, not the risk of arcing on PV DC circuits.
+      index: Solar photovoltaic (PV) power supply systems, isolation
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-99b05424
+    question: What applies to remotely operated devices in a PV combiner box that give isolation under specific fault conditions?
+    answers:
+      - text: They may be installed
+        correct: true
+      - They shall be installed
+      - They shall not be installed
+      - They shall be used above 120 V DC
+    hint: Look in the Part 7 section for solar PV, at devices for isolation.
+    explanation: Such remotely operated devices **may be installed**; they are not made compulsory.
+    reference: BS 7671 Reg 712.537.2.2.105
+    find:
+      keys: [remotely operated devices, PV combiner box, isolation]
+      why: Section 712 covers solar PV installations, including devices fitted in their combiner boxes.
+      not_here: "537"
+      not_here_why: Section 537 deals with isolating and switching devices in general, not those in a PV combiner box.
+      index: Solar photovoltaic (PV) power supply systems, isolation
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-134d4757
+    question: An insulation monitoring device (IMD), separate from the inverter, is used in a PV installation. To which standard must it be selected?
+    answers:
+      - text: BS EN 61557-8
+        correct: true
+      - BS EN 62109-1
+      - BS EN 61643-31
+      - BS EN 62020
+    hint: Look in the Part 7 section for solar PV, at monitoring devices.
+    explanation: The IMD is selected to **BS EN 61557-8**. Where the function is built into the inverter, BS EN 62109-2 is also accepted.
+    reference: BS 7671 Reg 712.538.101
+    find:
+      keys: [insulation monitoring device, PV installation]
+      why: Section 712 covers solar PV installations and the monitoring devices used with them.
+      not_here: "538"
+      not_here_why: Section 538 covers monitoring devices in general, not the choice stated for PV installations.
+      index: Insulation, monitoring, in PV systems
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bf55cc9e
+    question: What is the minimum cross-sectional area, copper equivalent, of the functional bonding conductor in a PV installation?
+    answers:
+      - text: 4 mm²
+        correct: true
+      - 2.5 mm²
+      - 6 mm²
+      - 10 mm²
+    hint: Look in the Part 7 section for solar PV, at earthing arrangements.
+    explanation: The conductor, insulated or bare, must be at least **4 mm²** copper equivalent.
+    reference: BS 7671 Reg 712.542.3.101
+    find:
+      keys: [copper equivalent, functional bonding conductor, PV installation]
+      why: Section 712 covers solar PV installations and sizes their functional bonding conductor.
+      not_here: "543"
+      not_here_why: Section 543 sizes protective conductors in general, not the functional bonding conductor of a PV installation.
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d2328df0
+    question: Aluminium structures supporting PV modules are bonded. Appropriate terminations are needed to prevent what?
+    answers:
+      - text: Electrolytic corrosion
+        correct: true
+      - Electrostatic discharge
+      - Induced overvoltage
+      - Thermal expansion
+    hint: Look in the Part 7 section for solar PV, at bonding of the metal structures.
+    explanation: Where the structures are aluminium, suitable terminations are needed to prevent **electrolytic corrosion**.
+    reference: BS 7671 Reg 712.542.101
+    find:
+      keys: [Aluminium structures, PV modules, bonded]
+      why: Section 712 covers solar PV installations, including bonding the frames that carry the modules.
+      not_here: "544"
+      not_here_why: Section 544 covers protective bonding conductors in general, not the metal structures of a PV array.
+      index: Solar photovoltaic (PV) power supply systems, protective bonding conductors
+    difficulty: 1
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eb334204
+    question: A live conductor on the DC side of a PV inverter is functionally bonded. Where must the bonding be located?
+    answers:
+      - text: Between the isolating device and the inverter's DC terminals
+        correct: true
+      - Between the isolating device and the PV array junction box
+      - Between the PV array junction box and the first PV module
+      - Between the inverter's AC terminals and the transformer
+    hint: Look in the Part 7 section for solar PV, at functional bonding on the DC side.
+    explanation: The single bonding point sits on the **inverter side of the disconnection device**, ahead of the inverter's DC terminals.
+    reference: BS 7671 Reg 712.542.102
+    find:
+      keys: [live conductor, PV inverter, functionally bonded]
+      why: Section 712 covers solar PV installations and sets conditions for bonding a DC live conductor.
+      not_here: "54"
+      not_here_why: Chapter 54 covers earthing arrangements in general, not the bonding of a PV live conductor.
+      index: Solar photovoltaic (PV) power supply systems, earthing of DC live conductor
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c7a116b1
+    question: To what is the PV supply cable connected on the AC side, relative to the overcurrent device that disconnects the circuits feeding current-using equipment?
+    answers:
+      - text: Its supply side
+        correct: true
+      - Its load side
+      - A final circuit that it protects
+      - The load side of a final circuit RCD
+    hint: Look in the Part 7 section for solar PV, at parallel operation with other sources.
+    explanation: The PV supply cable is connected to the **supply side** of that overcurrent protective device, not into the circuits it protects.
+    reference: BS 7671 Reg 712.551.7.2
+    find:
+      keys: [PV supply cable, AC side, current-using equipment]
+      why: Section 712 covers solar PV installations and says where their AC supply cable joins the installation.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets in general, while the PV requirement is stated with the solar rules.
+    difficulty: 2
+    tags: [solar-pv]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-426c22d7
     question: Which of these is outside the scope of the particular requirements for outdoor lighting installations?
     answers:
