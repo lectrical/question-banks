@@ -4624,7 +4624,7 @@ questions:
       - text: A luminaire track system
         correct: true
       - A powertrack system
-      - A luminaire supporting coupler system
+      - A cable trunking system
     hint: Look up the term socket-outlet in Part 2.
     explanation: The term expressly leaves out **a luminaire track system**.
     reference: "BS 7671 Part 2 (Definitions): Socket-outlet"
@@ -4632,7 +4632,7 @@ questions:
       keys: [socket-outlet system]
       why: Part 2 defines a socket-outlet and says what falls outside the term.
       not_here: "553"
-      not_here_why: Section 553 covers choosing and fitting socket-outlets, not what the term leaves out.
+      not_here_why: Section 553 covers choosing and fitting socket-outlets, while this statement about the whole term is in the definitions.
     difficulty: 2
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
@@ -5240,7 +5240,7 @@ questions:
       keys: [protective device, set of terminals]
       why: Part 2 defines protective devices by where a supply may be connected.
       not_here: "530"
-      not_here_why: Section 530 gives general rules for devices rather than naming this kind.
+      not_here_why: Section 530 requires account to be taken of which kind is used, but what each name means is in the definitions.
     difficulty: 1
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
