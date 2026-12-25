@@ -11,8 +11,15 @@ questions:
     hint: SELV and PELV are tested at 250 V d.c.
     explanation: Table 64 gives a test voltage of 250 V d.c. and a minimum of **0.5 MΩ** for SELV and PELV circuits.
     reference: BS 7671 Table 64
+    find:
+      keys: [insulation resistance, SELV circuit]
+      why: Section 643 covers the tests at first verification, including the test voltages and minimum values for insulation resistance.
+      not_here: "414"
+      not_here_why: Section 414 sets the requirements for SELV but not the minimum value found on test.
+      index: Insulation, resistance, testing
+    difficulty: 1
     tags: [inspection-certification]
-    labels: [insulation-resistance, paper-q42]
+    labels: [claude-draft, insulation-resistance, paper-q42, "source: A2:2022+A3:2024"]
   - id: q-33b0f28c
     question: A general (non-delayed) RCD to BS EN 61008 gives additional protection in a TN system. Tested at its rated residual current, what is the longest it may take to trip?
     answers:
@@ -24,8 +31,15 @@ questions:
     hint: 40 ms is the limit at five times the rated current.
     explanation: At IΔn, a general non-delayed RCD must trip within **300 ms**.
     reference: BS 7671 Reg 643.8
+    find:
+      keys: [RCD, additional protection, Tested]
+      why: Section 643 covers testing at first verification, including how an RCD used for additional protection is proved effective.
+      not_here: "531"
+      not_here_why: Section 531 is about choosing RCDs, not the time they must meet when tested on site.
+      index: Residual current devices (RCDs), testing
+    difficulty: 2
     tags: [rcd-protection]
-    labels: [rcd, testing, paper-q43]
+    labels: [claude-draft, rcd, testing, paper-q43, "source: A2:2022+A3:2024"]
   - id: q-0ffe0695
     question: How should a periodic inspection be carried out?
     answers:
@@ -37,8 +51,15 @@ questions:
     hint: Inspection shouldn't cause more risk than it finds.
     explanation: Periodic inspection is done **without dismantling, or with partial dismantling as needed**, together with testing.
     reference: BS 7671 Chapter 65
+    find:
+      keys: [periodic inspection]
+      why: Chapter 65 covers inspecting and testing installations in service, including how the work is to be done.
+      not_here: "64"
+      not_here_why: Chapter 64 is about checking new work before it is put into service.
+      index: Inspection, periodic
+    difficulty: 1
     tags: [inspection-certification]
-    labels: [periodic-inspection, paper-q44]
+    labels: [claude-draft, periodic-inspection, paper-q44, "source: A2:2022+A3:2024"]
   - id: q-6944dece
     question: Why does BS 7671 set an order for the tests in Regulations 643.2 to 643.6?
     answers:
@@ -50,8 +71,15 @@ questions:
     hint: Imagine testing earth loop impedance with a broken protective conductor.
     explanation: The tests are done in order because a **fault not found by an earlier test could affect the results of later ones**, or make them dangerous.
     reference: BS 7671 Reg 643.1
+    find:
+      keys: [order, tests]
+      why: Section 643 opens with general rules for the tests at first verification, including their sequence.
+      not_here: "65"
+      not_here_why: Chapter 65 deals with installations already in service, not the sequence of tests on new work.
+      index: Verification, initial
+    difficulty: 1
     tags: [testing]
-    labels: [test-sequence, paper-q45]
+    labels: [claude-draft, test-sequence, paper-q45, "source: A2:2022+A3:2024"]
   - id: q-a1b092cd
     question: At which stages must a new installation be inspected and tested?
     answers:
