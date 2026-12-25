@@ -65,7 +65,7 @@ questions:
     tags: [automatic-disconnection]
     labels: [claude-draft, ads, disconnection-times, "source: A2:2022+A3:2024"]
   - id: q-bfa27409
-    question: Additional protection by an RCD is required for socket-outlets with a rated current not exceeding what value?
+    question: Up to what current rating must socket-outlets have additional protection by an RCD?
     answers:
       - 13 A
       - 20 A
@@ -73,7 +73,7 @@ questions:
         correct: true
       - 63 A
     hint: Look in Section 411 for the additional requirements for socket-outlets.
-    explanation: Socket-outlets rated up to **32 A** need additional protection by an RCD with a rated residual operating current not exceeding 30 mA. A documented risk assessment can allow an exception in some places.
+    explanation: Socket-outlets rated up to **32 A** need additional protection by a 30 mA RCD. A documented risk assessment can allow an exception in some places.
     reference: BS 7671 Reg 411.3.3
     find:
       keys: [RCD, socket-outlets]
