@@ -2869,3 +2869,478 @@ questions:
     difficulty: 1
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d3903cad
+    question: By which other name does Part 2 say an isolator is known?
+    answers:
+      - A contactor
+      - text: A disconnector
+        correct: true
+      - A circuit-breaker
+      - A switch-disconnector
+    hint: Look up the term in Part 2 and read to the end of its entry.
+    explanation: An isolator is also known as a **disconnector**. A switch-disconnector is a separate term, for a switch that also meets the isolating requirements.
+    reference: "BS 7671 Part 2 (Definitions): Isolator"
+    find:
+      keys: [isolator]
+      why: Part 2 gives the meaning of each device name, including any other name it goes by.
+      not_here: "537"
+      not_here_why: Section 537 deals with choosing and fitting isolating devices, not with what they are also called.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bdd08b75
+    question: Under which conditions does a leakage current flow in an unwanted conductive path?
+    answers:
+      - text: Normal operating conditions
+        correct: true
+      - Single fault conditions
+      - Overload conditions
+      - Short-circuit conditions
+    hint: Look up the kinds of current in Part 2.
+    explanation: Leakage current is current that strays along a path not meant to carry it during **normal operation**, so no fault or overload is needed.
+    reference: "BS 7671 Part 2 (Definitions): Leakage current"
+    find:
+      keys: [leakage current]
+      why: Part 2 defines each kind of current by where it flows and when.
+      not_here: "531"
+      not_here_why: Section 531 deals with devices for automatic disconnection, not with the meaning of this current.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-99a896f1
+    question: Which of these describes a leisure accommodation vehicle?
+    answers:
+      - Accommodation for living in all year round as a permanent home
+      - text: Accommodation for living in temporarily or seasonally
+        correct: true
+      - Accommodation for site staff to work in while a building goes up
+      - Accommodation for living in that stands on permanent foundations
+    hint: Look up the vehicle and caravan terms in Part 2.
+    explanation: This vehicle is somewhere to live for **a season or other limited time**, not permanently. It may also meet the requirements for road vehicles.
+    reference: "BS 7671 Part 2 (Definitions): Leisure accommodation vehicle"
+    find:
+      keys: [leisure accommodation vehicle]
+      why: Part 2 defines this general term as well as the particular kinds of vehicle.
+      not_here: "721"
+      not_here_why: Section 721 gives rules for the installation inside caravans and motor caravans, not the meaning of the general term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ffd552f7
+    question: What is defined within a lightning protection zone (LPZ)?
+    answers:
+      - The rated impulse withstand voltage of the equipment
+      - The calculated risk level for transient overvoltages
+      - text: The lightning electromagnetic environment
+        correct: true
+      - The maximum length of the surge protective device leads
+    hint: Look up the lightning terms in Part 2.
+    explanation: An LPZ is a zone in which the **lightning electromagnetic environment** is defined.
+    reference: "BS 7671 Part 2 (Definitions): Lightning protection zone (LPZ)"
+    find:
+      keys: [lightning protection zone]
+      why: Part 2 says what this kind of zone is.
+      not_here: "443"
+      not_here_why: Section 443 decides when surge protection is needed rather than giving the meaning of the zone.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-128bddeb
+    question: Unless BS 7671 says otherwise, which other conductor does the term line conductor also cover?
+    answers:
+      - The neutral conductor of an AC system
+      - text: The equivalent conductor of a DC system
+        correct: true
+      - The mid-wire of a three-wire DC circuit
+      - The PEN conductor of a TN-C system
+    hint: Look up the conductor terms in Part 2.
+    explanation: The term is defined for AC systems and carries across to the **matching DC conductor**. The mid-wire of a three-wire DC circuit comes under neutral conductor instead.
+    reference: "BS 7671 Part 2 (Definitions): Line conductor"
+    find:
+      keys: [line conductor]
+      why: Part 2 defines the conductor terms and says how far each one stretches.
+      not_here: "431"
+      not_here_why: Section 431 sets out overcurrent protection of line and neutral conductors, not what the terms cover.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-223236d0
+    question: Which of these conductors is, by convention, not counted as a live part?
+    answers:
+      - A line conductor
+      - A neutral conductor
+      - A mid-point conductor
+      - text: A PEN conductor
+        correct: true
+    hint: Look up the term live part in Part 2.
+    explanation: Neutral conductors count as live parts, but the convention **leaves out the PEN conductor**.
+    reference: "BS 7671 Part 2 (Definitions): Live part"
+    find:
+      keys: [live part]
+      why: Part 2 says which conductors and conductive parts count under this term.
+      not_here: "416"
+      not_here_why: Section 416 is about protecting against touching such parts, not about which conductors count as one.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-79cf449e
+    question: What happens to electrical loads under the approach known as load shedding?
+    answers:
+      - They are moved to a standby supply for variable periods
+      - They are shared out equally between the line conductors
+      - text: They are switched off for variable periods to optimise demand
+        correct: true
+      - They are started one after another to limit inrush current
+    hint: Look up the term in Part 2.
+    explanation: Load shedding means **switching loads off** for variable periods of time to optimise demand. Nothing is moved to another supply.
+    reference: "BS 7671 Part 2 (Definitions): Load shedding"
+    find:
+      keys: [load shedding]
+      why: Part 2 defines this way of managing demand.
+      not_here: "311"
+      not_here_why: Section 311 is about assessing maximum demand and diversity, not about what this term means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-165947d5
+    question: Besides switching devices and their associated equipment, what forms part of a low voltage switchgear and controlgear assembly?
+    answers:
+      - text: Its internal connections and structural parts
+        correct: true
+      - The final circuits that are supplied from it
+      - The current-using equipment that it controls
+      - The external supply cable and its containment
+    hint: Look up this kind of assembly in Part 2.
+    explanation: The assembly takes in its **internal connections and structure**, both electrical and mechanical. The circuits and equipment outside it are not named as part of it.
+    reference: "BS 7671 Part 2 (Definitions): Low voltage switchgear and controlgear assembly"
+    find:
+      keys: [switchgear and controlgear assembly]
+      why: Part 2 lists what this kind of assembly is made up of.
+      not_here: "537"
+      not_here_why: Section 537 covers devices for isolation and switching, not what makes up an assembly.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-27a31114
+    question: Which of these is not counted as part of a luminaire?
+    answers:
+      - The parts needed to support the lamps
+      - The parts needed to protect the lamps
+      - The means of connecting it to the supply
+      - text: The lamps that give out the light
+        correct: true
+    hint: Look up the lighting terms in Part 2.
+    explanation: A luminaire includes what is needed to support, fix, protect and connect, but **not the lamps themselves**.
+    reference: "BS 7671 Part 2 (Definitions): Luminaire"
+    find:
+      keys: [luminaire]
+      why: Part 2 sets out what this item of lighting equipment includes and leaves out.
+      not_here: "559"
+      not_here_why: Section 559 gives rules for choosing and installing luminaires, not what the word takes in.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-30d1a5c5
+    question: An outlet and connector give a luminaire both its mechanical support and a disconnectable connection to the fixed wiring. What is this called?
+    answers:
+      - A device for connecting a luminaire (DCL)
+      - text: A luminaire supporting coupler (LSC)
+        correct: true
+      - An installation coupler
+      - A plug and socket-outlet
+    hint: Compare the luminaire connection terms in Part 2.
+    explanation: An LSC provides the electrical connection and also **supports the luminaire**. A DCL gives the connection but no mechanical support.
+    reference: "BS 7671 Part 2 (Definitions): Luminaire supporting coupler (LSC)"
+    find:
+      keys: [luminaire, mechanical support]
+      why: Part 2 defines the different means of connecting a luminaire and how they differ.
+      not_here: "559"
+      not_here_why: Section 559 is about installing luminaires and their accessories, not about naming this one.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cdbfb9bc
+    question: Besides protective conductors, which conductors, if there are any, does the main earthing terminal connect to the means of earthing?
+    answers:
+      - Neutral conductors of final circuits
+      - Mid-point conductors of DC circuits
+      - text: Conductors for functional earthing
+        correct: true
+      - Bonding conductors of separated circuits
+    hint: Look up the earthing terms in Part 2.
+    explanation: The main earthing terminal takes protective conductors, including protective bonding conductors, and any **conductors for functional earthing**.
+    reference: "BS 7671 Part 2 (Definitions): Main earthing terminal"
+    find:
+      keys: [main earthing terminal, means of earthing]
+      why: Part 2 says what this terminal or bar is provided to connect.
+      not_here: "542"
+      not_here_why: Section 542 gives rules for installing earthing arrangements, while the meaning of the term is in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-99672b7a
+    question: What are the actions that make up maintenance intended to do for an item?
+    answers:
+      - Upgrade it so that it meets the current standard
+      - text: Keep it, or return it, to a state where it can do its job
+        correct: true
+      - Show by testing that it complied when first installed
+      - Extend it so that it can carry out further functions
+    hint: Look up the term in Part 2.
+    explanation: Maintenance is meant to **retain or restore** an item in a state in which it can perform its required function. Upgrading or extending it goes beyond that.
+    reference: "BS 7671 Part 2 (Definitions): Maintenance"
+    find:
+      keys: [maintenance]
+      why: Part 2 defines maintenance by what its actions are meant to achieve.
+      not_here: "34"
+      not_here_why: Chapter 34 asks the designer to assess how maintainable the installation is, not what the word means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1a34412e
+    question: What is the smallest number of pleasure craft a marina's wharves, jetties or pontoons must be able to berth?
+    answers:
+      - text: One
+        correct: true
+      - Two
+      - Five
+      - Ten
+    hint: Look up the term in Part 2.
+    explanation: Room for **a single pleasure craft** is enough for such a facility to count as a marina.
+    reference: "BS 7671 Part 2 (Definitions): Marina"
+    find:
+      keys: [marina]
+      why: Part 2 says what a facility needs in order to count as a marina.
+      not_here: "709"
+      not_here_why: Section 709 gives the installation rules for marinas, not the definition.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-914f6451
+    question: Which of these jobs falls within the meaning of mechanical maintenance?
+    answers:
+      - Replacing a faulty RCD in a consumer unit
+      - Tightening the terminals in a distribution board
+      - text: Cleaning lamps and non-electrical parts of machinery
+        correct: true
+      - Testing the insulation resistance of a motor winding
+    hint: Look up the term in Part 2.
+    explanation: This term covers replacing, refurbishing or cleaning **lamps and parts that are not electrical**. The other jobs involve the electrical parts.
+    reference: "BS 7671 Part 2 (Definitions): Mechanical maintenance"
+    find:
+      keys: [mechanical maintenance]
+      why: Part 2 says which kinds of work and which parts this term covers.
+      not_here: "464"
+      not_here_why: Section 464 is about switching off for this kind of work, not about which jobs count.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-49114e3b
+    question: Which of these describes a Group 0 medical location?
+    answers:
+      - Applied parts are used externally, and losing the supply is no threat to safety
+      - Applied parts are used, and losing the supply can put life in danger
+      - No applied parts are used, and losing the supply can put life in danger
+      - text: No applied parts are used, and losing the supply cannot put life in danger
+        correct: true
+    hint: Look under the medical location entry in Part 2, where the groups are set out.
+    explanation: "Group 0 needs both: **no applied parts** intended to be used, and no danger to life from a failure of the supply. Where applied parts are used, the location falls in Group 1 or 2."
+    reference: "BS 7671 Part 2 (Definitions): Medical location"
+    find:
+      keys: [Group 0, medical location]
+      why: Part 2 describes each group under its entry for medical locations.
+      not_here: "710"
+      not_here_why: Section 710 gives the requirements for these locations, while the groups are described in the definitions.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a200a6ef
+    question: Equipment frames, racks and cabinets are bonded to each other and at many points to the common bonding network. What is this arrangement called?
+    answers:
+      - A common bonding network (CBN)
+      - text: A meshed bonding network (MESH-BN)
+        correct: true
+      - A bonding ring conductor (BRC)
+      - A protective equipotential bonding system
+    hint: Look up the bonding network terms in Part 2.
+    explanation: This is a **MESH-BN**, which may take the form of a mesh and improves the performance of the common bonding network it is bonded to.
+    reference: "BS 7671 Part 2 (Definitions): Meshed bonding network (MESH-BN)"
+    find:
+      keys: [frames, racks, bonded]
+      why: Part 2 defines the named bonding networks and how each is put together.
+      not_here: "444"
+      not_here_why: Section 444 covers measures against electromagnetic disturbances, not the name that fits this description.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-baa469af
+    question: Metering is the application of a device that measures what?
+    answers:
+      - Insulation resistance to Earth
+      - Residual current in a circuit
+      - text: Energy or other consumption
+        correct: true
+      - Earth fault loop impedance
+    hint: Look up the term in Part 2.
+    explanation: Metering means using a device that measures **energy or other consumption**. The other quantities are checked by monitoring or test instruments.
+    reference: "BS 7671 Part 2 (Definitions): Metering"
+    find:
+      keys: [Metering, measures]
+      why: Part 2 gives a short definition of this term.
+      not_here: "825"
+      not_here_why: Section 825 is about energy management systems, not the meaning of this word.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8bce56c0
+    question: At what point is the minimum illuminance of emergency lighting taken?
+    answers:
+      - At the moment the normal supply fails
+      - Halfway through the rated operating time
+      - text: As the rated operating time runs out
+        correct: true
+      - When the lamps have first reached full output
+    hint: Look up the lighting terms in Part 2.
+    explanation: It is the emergency lighting level reached **as the rated duration runs out**.
+    reference: "BS 7671 Part 2 (Definitions): Minimum illuminance"
+    find:
+      keys: [minimum illuminance]
+      why: Part 2 says exactly what this lighting term refers to.
+      not_here: "560"
+      not_here_why: Section 560 gives rules for safety service supplies rather than the meaning of this term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d2b9006e
+    question: Which of these jobs counts as minor works?
+    answers:
+      - Installing a new circuit for an electric shower
+      - text: Adding a lighting point to an existing circuit
+        correct: true
+      - Installing a new circuit for a vehicle charging point
+      - Adding a new socket-outlet circuit to a garage
+    hint: Look up the term in Part 2, including its note.
+    explanation: Minor works are additions and alterations that **do not provide a new circuit**. Each of the other jobs adds one.
+    reference: "BS 7671 Part 2 (Definitions): Minor works"
+    find:
+      keys: [minor works]
+      why: Part 2 says where the line is drawn for this kind of work and gives examples.
+      not_here: "644"
+      not_here_why: Section 644 is about certification of the work, not about which jobs count.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d163821a
+    question: Mobile and offshore installations are those used to explore for or develop which resources?
+    answers:
+      - Offshore wind and tidal energy
+      - Minerals and aggregates on the seabed
+      - text: Liquid or gaseous hydrocarbons
+        correct: true
+      - Geothermal heat and hot water
+    hint: Look up the term in Part 2.
+    explanation: The term is tied to exploring for or developing **liquid or gaseous hydrocarbon** resources.
+    reference: "BS 7671 Part 2 (Definitions): Mobile and offshore installations"
+    find:
+      keys: [Mobile and offshore installations]
+      why: Part 2 says what these installations are used for.
+      not_here: "717"
+      not_here_why: Section 717 is about mobile and transportable units, which is a different subject.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-43ceaa5b
+    question: Electrical equipment can readily be carried to a new spot while it remains connected to the supply. What kind of equipment is it?
+    answers:
+      - Fixed equipment
+      - Stationary equipment
+      - text: Mobile equipment
+        correct: true
+      - Built-in equipment
+    hint: Look up the equipment terms in Part 2.
+    explanation: Equipment moved during operation, or **easy to move while still connected**, is mobile equipment. The older name, portable equipment, is deprecated.
+    reference: "BS 7671 Part 2 (Definitions): Mobile equipment (portable equipment (deprecated))"
+    find:
+      keys: [carried, connected to the supply]
+      why: Part 2 defines the kinds of equipment by how they are held in place or moved.
+      not_here: "553"
+      not_here_why: Section 553 is about plugs, socket-outlets and other connections, not the names for kinds of equipment.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8997e54a
+    question: Which of these is true of a mobile home?
+    answers:
+      - It has its own engine and is used for touring
+      - It is a trailer built to be towed on the road for touring
+      - text: It can be moved but does not meet road vehicle requirements
+        correct: true
+      - It has no means of being moved once it has been sited
+    hint: Compare the leisure vehicle terms in Part 2.
+    explanation: A mobile home can be transported, but it is **not up to road vehicle requirements**. A touring trailer that does is a caravan.
+    reference: "BS 7671 Part 2 (Definitions): Mobile home"
+    find:
+      keys: [mobile home]
+      why: Part 2 separates the kinds of leisure accommodation vehicle from one another.
+      not_here: "708"
+      not_here_why: Section 708 gives rules for caravan and camping parks, not what sets this vehicle apart.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-70172b08
+    question: A self-propelled unit of leisure accommodation is used for touring and meets the requirements for road vehicles. What is it?
+    answers:
+      - A caravan
+      - text: A motor caravan
+        correct: true
+      - A mobile home
+      - A mobile or transportable unit
+    hint: Compare the leisure vehicle terms in Part 2.
+    explanation: A motor caravan is **self-propelled**. A caravan is a trailer, and a mobile home does not meet the road vehicle requirements.
+    reference: "BS 7671 Part 2 (Definitions): Motor caravan"
+    find:
+      keys: [self-propelled, touring]
+      why: Part 2 names each kind of leisure accommodation vehicle and what sets it apart.
+      not_here: "721"
+      not_here_why: Section 721 covers the installation inside these vehicles rather than what each one is called.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-49e8ef8b
+    question: Which of these DC conductors is identified by the term neutral conductor?
+    answers:
+      - The unearthed conductor of a two-wire earthed circuit
+      - The positive conductor of a two-wire unearthed circuit
+      - text: The mid-wire of a three-wire circuit
+        correct: true
+      - The protective conductor of a three-wire circuit
+    hint: Look up the conductor terms in Part 2 and read the whole entry.
+    explanation: In DC circuits the term identifies the **mid-wire of a three-wire circuit** and, where a two-wire circuit is earthed, its earthed conductor.
+    reference: "BS 7671 Part 2 (Definitions): Neutral conductor"
+    find:
+      keys: [neutral conductor, DC]
+      why: Part 2 defines this conductor and says what the term stands for in other kinds of system.
+      not_here: "431"
+      not_here_why: Section 431 sets out overcurrent protection of line and neutral conductors, not what the term identifies.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f8dd26c2
+    question: Which current waveform is used to define the nominal discharge current of an SPD?
+    answers:
+      - 1.2/50
+      - text: 8/20
+        correct: true
+      - 10/350
+      - 10/1000
+    hint: Look up the surge protective device terms in Part 2.
+    explanation: The nominal discharge current is the crest value of a current with an **8/20** waveform through the SPD.
+    reference: "BS 7671 Part 2 (Definitions): Nominal discharge current (Inspd)"
+    find:
+      keys: [nominal discharge current, SPD]
+      why: Part 2 defines the currents used to classify and describe SPDs.
+      not_here: "534"
+      not_here_why: Section 534 is about selecting and installing SPDs rather than defining their test currents.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
