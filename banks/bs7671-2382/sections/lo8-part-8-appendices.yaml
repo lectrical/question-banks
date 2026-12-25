@@ -4362,3 +4362,482 @@ questions:
     difficulty: 2
     tags: [testing]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0aa46b54
+    question: A manufacturer declares the current-carrying capacity of a powertrack system from tests to which series of standards?
+    answers:
+      - BS EN 61439
+      - text: BS EN 61534
+        correct: true
+      - BS EN 60570
+      - BS EN 61386
+    hint: Look in Appendix 8, at the basis of the ratings.
+    explanation: A powertrack rating is declared from tests to the **BS EN 61534** series. BS EN 61439-6 is the one used for busbar trunking.
+    reference: BS 7671 Appendix 8 (1 basis of ratings)
+    find:
+      keys: [current-carrying capacity, powertrack system]
+      why: Appendix 8 deals with the current ratings of busbar trunking and powertrack, starting with what they are based on.
+      not_here: "523"
+      not_here_why: Section 523 covers how much current cables can carry, not how a powertrack rating is declared.
+      index: Powertrack systems, current-carrying capacity
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d38cbf51
+    question: For a busbar trunking system, at what ambient temperature is the temperature rating factor equal to 1?
+    answers:
+      - 20 °C
+      - 25 °C
+      - 30 °C
+      - text: 35 °C
+        correct: true
+    hint: Look in Appendix 8, at the rating factors.
+    explanation: The temperature factor for busbar trunking is 1 at **35 °C**, and above that the manufacturer gives the factor. 30 °C is the figure learners carry over from cable tables.
+    reference: BS 7671 Appendix 8 (2 rating factors)
+    find:
+      keys: [busbar trunking system, ambient temperature]
+      why: Appendix 8 explains the factors applied to busbar trunking ratings for surroundings and mounting.
+      not_here: "523"
+      not_here_why: Section 523 deals with cable capacities, whose reference temperature is different.
+      index: Temperature, busbar trunking systems
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-03273792
+    question: The effective current-carrying capacity of a powertrack system, under its installation conditions, is to be not less than which current?
+    answers:
+      - The current causing operation of the protective device
+      - The prospective fault current at its supply end
+      - text: The design current of the circuit
+        correct: true
+      - The rated current of its largest tap-off unit
+    hint: Look in Appendix 8, at effective current-carrying capacity.
+    explanation: The effective capacity Iz has to be at least **the design current Ib**. Fault current and the operating current of the device are checked separately.
+    reference: BS 7671 Appendix 8 (3 effective capacity)
+    find:
+      keys: [effective current-carrying capacity, powertrack system]
+      why: Appendix 8 sets out how to check the effective capacity of busbar trunking and powertrack.
+      not_here: "433"
+      not_here_why: Section 433 gives the overload rules for conductors in general, not the capacity check for powertrack.
+      index: Powertrack systems, current-carrying capacity
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-14f22854
+    question: To protect a busbar trunking system against overload, what multiple of Iz should the device's lowest operating current not exceed?
+    answers:
+      - "1.25"
+      - text: "1.45"
+        correct: true
+      - "1.6"
+      - "2"
+    hint: Look in Appendix 8, at protection against overload current.
+    explanation: The device's lowest operating current should be no more than **1.45 times Iz**. For the usual fuses and circuit-breakers this is met by choosing Iz not less than In.
+    reference: BS 7671 Appendix 8 (4 overload protection)
+    find:
+      keys: [busbar trunking system, overload]
+      why: Appendix 8 has its own short part on protecting busbar trunking and powertrack against overload.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing protective devices, not the limit set for busbar trunking.
+      index: Busbar trunking systems, current-carrying capacity
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cdb6694b
+    question: A powertrack run of 50 m has an evenly distributed load, Ib of 100 A and a tabulated Vd of 0.4 mV/A/m. What voltage drop can be expected at the last tap-off?
+    answers:
+      - 0.5 V
+      - 2.0 V
+      - text: 1.0 V
+        correct: true
+      - 4.0 V
+    hint: Look in Appendix 8, at voltage drop, and note how the load is spread.
+    explanation: "With an evenly spread load, half of Vd may be used: 0.2 × 100 × 50 / 1000 = **1.0 V**. Using the full Vd gives 2.0 V, which applies to one load at the far end."
+    reference: BS 7671 Appendix 8 (5 voltage drop)
+    find:
+      keys: [powertrack, evenly distributed load, voltage drop]
+      why: Appendix 8 shows how to work out voltage drop along busbar trunking and powertrack for different load patterns.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop requirements, not the method for a tapped-off powertrack run.
+      index: Powertrack systems, voltage drop
+    difficulty: 3
+    tags: [voltage-drop]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f95cfc5c
+    question: In a TN multiple source system, where is the single connection between the interconnected neutral points of the sources and the PE to be made?
+    answers:
+      - Beside the star point of each source
+      - At each distribution board in the installation
+      - text: Inside the main switchgear assembly
+        correct: true
+      - At the current-using equipment
+    hint: Look in Appendix 9, at the notes to the multiple source figures.
+    explanation: Only one such connection is made, and it goes **inside the main switchgear assembly**. A direct connection from a transformer neutral or generator star point to Earth is not allowed.
+    reference: BS 7671 Appendix 9 (Figure 9 and 9A, TN-C-S multiple source)
+    find:
+      keys: [TN multiple source system, neutral points]
+      why: Appendix 9 has diagrams and notes for multiple source systems.
+      not_here: "312"
+      not_here_why: Section 312 classifies conductor arrangements and earthing systems, without these connection notes.
+      index: System, types of
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c2c514d9
+    question: What applies to the conductor that interconnects the neutral points of the sources in a TN multiple source system?
+    answers:
+      - text: It is to be insulated along its length
+        correct: true
+      - It is to be earthed at each source
+      - It is to be connected to current-using equipment
+      - It is to be left bare where enclosed
+    hint: Look in Appendix 9, at the notes to the multiple source figures.
+    explanation: The interconnection conductor **has to be insulated**. It acts much like a PEN conductor, but current-using equipment is not connected to it.
+    reference: BS 7671 Appendix 9 (Figure 9B, TN multiple source)
+    find:
+      keys: [neutral points, TN multiple source system]
+      why: Appendix 9 has diagrams and notes for multiple source systems.
+      not_here: "543"
+      not_here_why: Section 543 covers protective and PEN conductors generally, not this link between sources.
+      index: System, types of
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-daab9e55
+    question: What is noted about the neutral conductor in the Appendix 9 diagram of an IT system?
+    answers:
+      - It is to be distributed with the line conductors
+      - It is to be combined with the protective conductor
+      - It is to be earthed at each exposed-conductive-part
+      - text: It may or may not be distributed
+        correct: true
+    hint: Look in Appendix 9, at the notes to the IT system diagram.
+    explanation: "The note leaves it open: **the neutral may or may not be distributed** in an IT system."
+    reference: BS 7671 Appendix 9 (Figure 9C, IT)
+    find:
+      keys: [neutral conductor, IT system]
+      why: Appendix 9 shows the IT arrangement with notes on its source earthing and neutral.
+      not_here: "431"
+      not_here_why: Section 431 deals with protecting line and neutral conductors, not how this diagram is noted.
+      index: IT system, explanatory notes on AC and DC arrangements
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-603e1504
+    question: Which arrangement makes a d.c. system with an earthed midpoint conductor M a TN-S system?
+    answers:
+      - M is combined with the protective conductor throughout
+      - text: M is kept separate from the protective conductor throughout
+        correct: true
+      - M is combined with the protective conductor in one part
+      - M is earthed apart from the exposed-conductive-parts
+    hint: Look in Appendix 9, at the d.c. system figures.
+    explanation: In TN-S, **M stays separate from the protective conductor** all through the installation. Combining them throughout gives TN-C, and in part gives TN-C-S.
+    reference: BS 7671 Appendix 9 (Figures 9D and 9E, TN-S DC)
+    find:
+      keys: [d.c. system, midpoint conductor, TN-S system]
+      why: Appendix 9 has diagrams of each d.c. earthing arrangement.
+      not_here: "312"
+      not_here_why: Section 312 lists the kinds of system, but the appendix draws the d.c. versions.
+      index: DC systems, types
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-52ef49b8
+    question: In a TN-C d.c. system with an earthed midpoint conductor, what is the combined protective and midpoint conductor called?
+    answers:
+      - PEL
+      - PEN
+      - text: PEM
+        correct: true
+      - PE
+    hint: Look in Appendix 9, at the d.c. system figures.
+    explanation: Protective and midpoint functions together make a **PEM** conductor. PEL joins protective and line functions, and PEN joins protective and neutral.
+    reference: BS 7671 Appendix 9 (Figures 9F and 9G, TN-C DC)
+    find:
+      keys: [TN-C d.c. system, midpoint conductor]
+      why: Appendix 9 has diagrams of each d.c. earthing arrangement, with their conductors labelled.
+      not_here: "543"
+      not_here_why: Section 543 deals with sizes and types of protective conductors, not the labels on these d.c. diagrams.
+      index: DC systems, types
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f9c0f9e1
+    question: What does the note on the ESQCR say about combining neutral and protective functions in one conductor in a consumer's installation?
+    answers:
+      - It is allowed where the supply is PME
+      - It is allowed where an RCD protects the circuit
+      - It is allowed for conductors of 10 mm² or more
+      - text: The consumer is not to combine them
+        correct: true
+    hint: Look in Appendix 9, at the notes under the TN-C-S d.c. figures.
+    explanation: The note says that under the ESQCR **a consumer is not to combine the two** in one conductor in their installation.
+    reference: BS 7671 Appendix 9 (Figures 9H and 9I, TN-C-S DC)
+    find:
+      keys: [ESQCR, consumer's installation]
+      why: Appendix 9 adds this note to its TN-C-S d.c. diagrams, where a combined conductor is drawn.
+      not_here: "543"
+      not_here_why: Section 543 gives the rules for combined conductors, but this note sits with the diagrams.
+      index: DC systems, types
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ae62bfd5
+    question: In a TT d.c. system, how are the exposed-conductive-parts of the installation earthed?
+    answers:
+      - text: Separately from the earthing of the system
+        correct: true
+      - Through a PEL conductor back to the source
+      - Through a PEM conductor to the midpoint
+      - Through the earthed line conductor of the source
+    hint: Look in Appendix 9, at the TT d.c. figures.
+    explanation: A TT system has **its own earthing for exposed-conductive-parts**, apart from the earthing of the system at the source.
+    reference: BS 7671 Appendix 9 (Figures 9J and 9K, TT DC)
+    find:
+      keys: [TT d.c. system, exposed-conductive-parts]
+      why: Appendix 9 draws the TT d.c. arrangements and shows where each part is earthed.
+      not_here: "411"
+      not_here_why: Section 411 sets the protection rules for TT systems, not the d.c. layout diagrams.
+      index: DC systems, types
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-726572ac
+    question: In the IT d.c. system figures, how may the system be connected to Earth?
+    answers:
+      - Directly through a conductor of negligible impedance
+      - text: Through a sufficiently high impedance
+        correct: true
+      - Through a PEL conductor with no impedance
+      - Through the exposed-conductive-parts of equipment
+    hint: Look in Appendix 9, at the notes under the IT d.c. figures.
+    explanation: An IT system may be connected to Earth **through a sufficiently high impedance**.
+    reference: BS 7671 Appendix 9 (Figures 9L and 9M, IT DC)
+    find:
+      keys: [IT d.c. system, Earth]
+      why: Appendix 9 draws the IT d.c. arrangements and notes how the source may be earthed.
+      not_here: "411"
+      not_here_why: Section 411 covers fault protection in IT systems, not the d.c. layout diagrams.
+      index: IT system, explanatory notes on AC and DC arrangements
+    difficulty: 1
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-36802659
+    question: For complex arrangements of conductors in parallel, which two matters need detailed consideration for overcurrent protection?
+    answers:
+      - Harmonic currents and unequal voltage drop
+      - Grouping factors and thermal insulation
+      - text: Unequal current sharing and multiple fault current paths
+        correct: true
+      - Mechanical stress and unequal terminal temperatures
+    hint: Look in Appendix 10, at its introduction.
+    explanation: The concerns are **unequal current sharing and multiple fault current paths**. Two matching conductors with near-equal currents are straightforward.
+    reference: BS 7671 Appendix 10 (1 introduction)
+    find:
+      keys: [conductors in parallel, overcurrent protection]
+      why: Appendix 10 gives guidance on protecting conductors in parallel.
+      not_here: "433"
+      not_here_why: Section 433 states the overload rules, while the appendix explains the considerations behind them.
+      index: Conductors, parallel
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8f9bba4e
+    question: Parallel cables of 70 mm² and 120 mm², of equal length, carry a total design current of 285 A. Using the method for sizes up to 120 mm², what is the design current of the 120 mm² cable?
+    answers:
+      - 105 A
+      - 143 A
+      - 166 A
+      - text: 180 A
+        correct: true
+    hint: Look in Appendix 10, at overload protection of conductors in parallel.
+    explanation: "Up to 120 mm², current divides in proportion to size: 285 × 120 / 190 = **180 A**. 105 A is the share of the 70 mm² cable, and 143 A assumes equal halves."
+    reference: BS 7671 Appendix 10 (2 equal current sharing)
+    find:
+      keys: [Parallel cables, design current]
+      why: Appendix 10 gives the formulae for how parallel conductors share the design current.
+      not_here: "523"
+      not_here_why: Section 523 covers current-carrying capacity, not how design current divides between parallel cables.
+      index: Cables, parallel
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2d4f3565
+    question: Each of several conductors in parallel has its own overload protective device. Which condition applies to conductor k?
+    answers:
+      - Ibk ≤ Izk ≤ Ink
+      - text: Ibk ≤ Ink ≤ Izk
+        correct: true
+      - Ink ≤ Ibk ≤ Izk
+      - Ib ≤ Ink ≤ ΣIzk
+    hint: Look in Appendix 10, at overload protection of conductors in parallel.
+    explanation: "Each conductor is treated on its own: **Ibk ≤ Ink ≤ Izk**. The sum of capacities is used where one device protects them all."
+    reference: BS 7671 Appendix 10 (2 one device for each conductor)
+    find:
+      keys: [conductors in parallel, overload protective device]
+      why: Appendix 10 sets out the overload condition for each way of protecting parallel conductors.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing devices, not the condition written for each parallel conductor.
+      index: Current-carrying capacity, parallel conductors
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b8c4629a
+    question: Three equal cables in parallel share current equally, and each has a capacity of 135 A after all factors. One device protects them. What is the largest of these ratings it may have?
+    answers:
+      - 125 A
+      - 250 A
+      - text: 400 A
+        correct: true
+      - 500 A
+    hint: Look in Appendix 10, at the case of a single overload device.
+    explanation: "With one device, the capacities are added: 3 × 135 = 405 A, so **400 A** is the largest rating that does not exceed it."
+    reference: BS 7671 Appendix 10 (2 one device for all conductors)
+    find:
+      keys: [cables in parallel, One device]
+      why: Appendix 10 sets out what counts as Iz when a single device protects parallel conductors.
+      not_here: "523"
+      not_here_why: Section 523 covers the capacity of cables, not how it is totalled for one protective device.
+      index: Current-carrying capacity, parallel conductors
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-68667d05
+    question: Two conductors are connected in parallel, and a single protective device may not operate effectively for a short-circuit within them. What should be provided?
+    answers:
+      - text: Individual protection for each conductor
+        correct: true
+      - A second device in series at the supply end
+      - A single device moved to the load end
+      - An RCD covering both conductors together
+    hint: Look in Appendix 10, at short-circuit protection.
+    explanation: Where one device may not be effective, **each conductor should be protected individually**.
+    reference: BS 7671 Appendix 10 (3 short-circuit protection)
+    find:
+      keys: [parallel, short-circuit]
+      why: Appendix 10 discusses faults within the parallel part of a circuit and where devices are needed.
+      not_here: "434"
+      not_here_why: Section 434 gives the fault current requirements, while the appendix explains the parallel case.
+      index: Conductors, parallel
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dbb8cbed
+    question: What is the alternative to fitting protective devices at both ends of conductors in parallel?
+    answers:
+      - Linked protective devices at the load end
+      - Separate isolators at the supply end
+      - text: Linked protective devices at the supply end
+        correct: true
+      - Residual current devices at the load end
+    hint: Look in Appendix 10, at the figures for faults on parallel conductors.
+    explanation: "**Linked devices at the supply end** can be used instead, which stops the circuit carrying on in a faulty state."
+    reference: BS 7671 Appendix 10 (Figures 10C to 10E)
+    find:
+      keys: [protective devices, conductors in parallel]
+      why: Appendix 10 compares ways of clearing a fault where conductors share a circuit in parallel.
+      not_here: "434"
+      not_here_why: Section 434 sets where fault current protection goes, without this comparison of arrangements.
+      index: Conductors, parallel
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a5ea890c
+    question: With which standard should the sizes of text and graphical symbols on labels comply?
+    answers:
+      - BS EN ISO 7010
+      - text: BS EN IEC/IEEE 82079-1
+        correct: true
+      - IEC 60417
+      - BS ISO 7001
+    hint: Look in Appendix 11, at text and graphical symbols.
+    explanation: Sizes follow **BS EN IEC/IEEE 82079-1**. The other three are among the standards for the graphical symbols themselves.
+    reference: BS 7671 Appendix 11 (2 text and symbols)
+    find:
+      keys: [text, graphical symbols, labels]
+      why: Appendix 11 gives guidance on how the lettering and symbols on labels should look.
+      not_here: "514"
+      not_here_why: Section 514 calls for notices but leaves this detail on lettering to the appendix.
+      index: Notices, warning notice types and details
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7d46be14
+    question: Safety warnings are shown on an electronic display for an installation. With which of these standards is it recommended they also comply, as relevant?
+    answers:
+      - BS EN 61534
+      - BS EN 62305
+      - text: BS EN 60073
+        correct: true
+      - BS EN 62606
+    hint: Look in Appendix 11, at signs and warnings on electronic displays.
+    explanation: "**BS EN 60073** is named for this, along with BS EN ISO 9241-300 and BS EN 60447."
+    reference: BS 7671 Appendix 11 (3 electronic displays)
+    find:
+      keys: [Safety warnings, electronic display]
+      why: Appendix 11 has a short part on warnings and instructions shown on screens.
+      not_here: "514"
+      not_here_why: Section 514 deals with identification and notices generally, not the standards for screens.
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-87ecec7b
+    question: What font size is shown for the periodic inspection notice when it is used on a surface of less than 10 cm²?
+    answers:
+      - 5 pt
+      - text: 7 pt
+        correct: true
+      - 9 pt
+      - 14 pt
+    hint: Look in Appendix 11, at the examples of the periodic inspection notice.
+    explanation: The small version uses **7 pt** lettering. 14 pt is the size for general use.
+    reference: BS 7671 Appendix 11 (Figure 11A, periodic inspection notice)
+    find:
+      keys: [periodic inspection notice, surface]
+      why: Appendix 11 shows example notices with their colours and lettering sizes.
+      not_here: "514"
+      not_here_why: Section 514 requires the notice and gives its wording, not the size for a small surface.
+      index: Notices, warning notice types and details
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9a8ecb15
+    question: Which colours does the example Safety Electrical Connection warning notice use?
+    answers:
+      - Black text on a white background
+      - White text on a red background
+      - White text on a green background
+      - text: Black text on a yellow background
+        correct: true
+    hint: Look in Appendix 11, at the example warning notices.
+    explanation: The example is **black on yellow**. The RCD test instruction notice may have a white or yellow background.
+    reference: BS 7671 Appendix 11 (Figures 11B and 11C, RCD notices)
+    find:
+      keys: [Safety Electrical Connection]
+      why: Appendix 11 shows example notices with a key to their colours.
+      not_here: "514"
+      not_here_why: Section 514 says where this notice goes, not the colours of the example.
+      index: Notices, warning notice types and details
+    difficulty: 1
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6be3d54f
+    question: What does the example earth-free bonding warning notice say about equipment whose exposed-conductive-parts are connected to earth?
+    answers:
+      - text: It must not be brought into the location
+        correct: true
+      - It must be bonded to the local bonding conductors
+      - It must be supplied through a 30 mA RCD
+      - It must be kept beyond arm's reach of other equipment
+    hint: Look in Appendix 11, at the example warning notices.
+    explanation: The notice says such equipment **must not be brought into the location**, as it would introduce an earth.
+    reference: BS 7671 Appendix 11 (Figures 11D and 11E, warning notices)
+    find:
+      keys: [earth-free, warning notice, exposed-conductive-parts]
+      why: Appendix 11 reproduces example notices, including their full wording.
+      not_here: "418"
+      not_here_why: Section 418 sets the rules for the earth-free measure, not the wording of the example notice.
+      index: Notices, warning notice types and details
+    difficulty: 2
+    tags: [common-rules-identification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
