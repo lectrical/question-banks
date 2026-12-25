@@ -6203,11 +6203,11 @@ questions:
   - id: q-259ea059
     question: Which of these may be the protective conductor of its own circuit, if its continuity and cross-sectional area are adequate?
     answers:
-      - A flexible conduit
+      - A flexible or pliable metal conduit
       - text: The sheath of a mineral insulated cable
         correct: true
-      - A gas pipe
-      - A support wire
+      - A metal pipe that carries gas
+      - A wire that supports a cable run
     hint: Look in Section 543, at metal coverings and enclosures used as protective conductors.
     explanation: The metal covering of a cable, notably a **mineral insulated cable** sheath, metal trunking, ducting and conduit may be used if the continuity and cross-section requirements of Reg 543.2.2 are met. Flexible conduit, gas pipes and support wires are not allowed.
     reference: BS 7671 Reg 543.2.5
@@ -6287,7 +6287,7 @@ questions:
       - A conductor of a multicore cable
       - text: A separate metal enclosure for cable
         correct: true
-      - A bare fixed conductor
+      - The outer conductor of a concentric cable
     hint: Look in Section 543, near the end of the list of protective conductor types.
     explanation: A separate **metal enclosure**, such as conduit or trunking, must not serve as a PEN conductor.
     reference: BS 7671 Reg 543.2.10
@@ -6321,7 +6321,7 @@ questions:
     tags: [earthing-arrangements]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-77867f38
-    question: What voltage rating must the covering of a protective conductor of up to 6 mm² have, if it is not part of a multicore cable?
+    question: A protective conductor of up to 6 mm² is not part of a multicore cable. Its covering must match the insulation of a cable of what minimum voltage rating?
     answers:
       - 300/500 V
       - 600/1000 V
@@ -6344,8 +6344,8 @@ questions:
     question: Which of these may be inserted in a protective conductor?
     answers:
       - A single-pole switching device
-      - A fuse link
-      - A single-pole circuit-breaker
+      - A fuse link held in a fuse carrier
+      - A single-pole miniature circuit-breaker
       - text: A test joint that opens only with a tool
         correct: true
     hint: Look in Section 543, at switching devices in protective conductors.
@@ -6481,7 +6481,7 @@ questions:
     tags: [earthing-arrangements]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0c93aeed
-    question: A multicore cable serves several points of one final circuit. What must the outer conductor's conductance at least match?
+    question: A multicore concentric cable serves several points of one final circuit. What must the outer conductor's conductance at least match?
     answers:
       - The largest single internal conductor
       - Half of the internal conductors in parallel
@@ -6675,7 +6675,7 @@ questions:
       keys: [information, high protective conductor current]
       why: Section 543 deals with circuits having high protective conductor currents, including what must be recorded about them.
       not_here: "514"
-      not_here_why: Section 514 covers general labels and notices, but this one sits with the circuits it concerns.
+      not_here_why: Section 514 has a notice entry for these currents, but it only points back to Section 543 for what is needed.
       index: High protective conductor currents, information to be provided
     difficulty: 1
     tags: [earthing-arrangements]
@@ -6905,11 +6905,11 @@ questions:
     answers:
       - text: Supply to temporary installations
         correct: true
-      - Supply to the public distribution network
+      - Supply to a railway traction system
       - Supply to a distributor's substation
       - Supply to a transmission network
     hint: Look at the list of purposes near the start of Section 551.
-    explanation: The uses listed are supplies to **permanent and temporary installations** and to mobile equipment or mobile units. Feeding a distributor's or transmission network is not one of them.
+    explanation: The uses listed are supplies to **permanent and temporary installations** and to mobile equipment or mobile units. Feeding a railway traction system, a distributor's substation or a transmission network is not one of them.
     reference: BS 7671 Reg 551.1.3
     find:
       keys: [uses, generating sets]
@@ -6943,7 +6943,7 @@ questions:
   - id: q-0135409d
     question: What must the designer assess for every independent source, or group of sources working together?
     answers:
-      - Voltage drop at the furthest point
+      - Voltage drop at the furthest point of each circuit
       - text: Prospective short-circuit and earth fault currents
         correct: true
       - Maximum demand of the largest circuit
@@ -7023,7 +7023,7 @@ questions:
   - id: q-acf8ac29
     question: An extra-low voltage system must keep its supply after the loss of a source. What must each independently operating source be able to supply?
     answers:
-      - text: The load the extra-low voltage system is meant to carry
+      - text: The load that system is intended to carry
         correct: true
       - The full load of the low voltage installation
       - The load of the largest final circuit
@@ -7161,18 +7161,18 @@ questions:
     tags: [other-equipment]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-098e5e13
-    question: To which generating sets do the extra requirements for automatic disconnection apply?
+    question: For which generating sets does Section 551 require an RCD for additional protection on every final circuit?
     answers:
       - Sets fixed in a plant room
       - text: Portable sets moved to temporary locations
         correct: true
       - Standby sets feeding a fixed installation
       - Sets running in parallel with the public supply
-    hint: Look at the heading and scope of the regulation on installations that are not permanently fixed.
-    explanation: They apply to **portable sets**, and sets moved to unspecified locations for temporary use. They do not apply to permanent fixed installations.
+    hint: Look at the requirements under automatic disconnection in Section 551, and at which sets each group covers.
+    explanation: The requirement covers **portable sets**, and sets taken to places not fixed in advance, for brief or temporary use. It does not apply to permanent fixed installations.
     reference: BS 7671 Reg 551.4.4
     find:
-      keys: [generating sets, automatic disconnection]
+      keys: [generating sets, final circuit]
       why: Section 551 covers generating sets, and its fault protection rules say which kinds of set carry further requirements.
       not_here: "411"
       not_here_why: Section 411 gives the general disconnection rules and does not sort generating sets into kinds.
@@ -7209,7 +7209,7 @@ questions:
       - An arc fault detection device
       - An insulation monitoring device
     hint: Look at the requirements for installations that are not permanently fixed.
-    explanation: Whether the system is TN, TT or IT, each final circuit needs additional protection from an **RCD**. The note adds that in an IT system the device may not trip unless the fault is upstream of it.
+    explanation: Whether the system is TN, TT or IT, each final circuit needs additional protection from an **RCD**. The note adds that in an IT system the device may not trip if neither earth fault lies on its supply side.
     reference: BS 7671 Reg 551.4.4.2
     find:
       keys: [generating set, not permanently fixed]
