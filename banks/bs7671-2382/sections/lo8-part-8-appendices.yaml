@@ -1110,3 +1110,22 @@ questions:
     difficulty: 2
     tags: [other-appendix-tables]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-509b6001
+    question: What typical current waveform is associated with the partial lightning current that a Type 1 surge protective device (SPD) has to withstand?
+    answers:
+      - 1.2/50 µs
+      - 8/20 µs
+      - 10/1000 µs
+      - text: 10/350 µs
+        correct: true
+    hint: Look in Appendix 16, at the information on how SPDs are classified.
+    explanation: A Type 1 SPD is tested with Iimp because it has to withstand partial lightning current, typically a **10/350 µs** waveform. 8/20 µs goes with induced surge currents, and 1.2/50 µs is the open-circuit voltage of the combination wave test.
+    reference: BS 7671 Table 16A
+    find:
+      keys: [partial lightning current, Type 1, surge protective device]
+      why: Appendix 16 deals with surge protective devices, including how their types relate to the tests they undergo.
+      not_here: "534"
+      not_here_why: Section 534 is about selecting and installing SPDs, not the table that matches their types to test waveforms.
+    difficulty: 2
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
