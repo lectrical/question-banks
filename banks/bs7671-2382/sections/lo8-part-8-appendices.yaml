@@ -1452,6 +1452,367 @@ questions:
     difficulty: 1
     tags: [cable-ratings]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e549db90
+    question: What is the voltage drop, in mV/A/m, for a 4 mm² three-core mineral insulated cable on a three-phase circuit, with a 70 °C sheath operating temperature?
+    answers:
+      - "10"
+      - text: "9.1"
+        correct: true
+      - "7"
+      - "14"
+    hint: Look in Appendix 4, at the voltage drop tables for mineral insulated cables.
+    explanation: A 4 mm² multicore cable on three-phase has **9.1 mV/A/m**. 10 is the single-phase figure, while 7 and 14 belong to the sizes either side on single-phase and three-phase.
+    reference: BS 7671 Table 4G1B
+    find:
+      keys: [voltage drop, mineral insulated, three-phase]
+      why: Appendix 4 pairs its current rating tables with voltage drop values for each cable type and size.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop requirements, not the tabulated value for each cable and size.
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0daccac0
+    question: What is the current-carrying capacity of a 10 mm² two-core 750 V bare mineral insulated cable, clipped direct and neither exposed to touch nor touching combustible materials?
+    answers:
+      - 81 A
+      - 91 A
+      - text: 96 A
+        correct: true
+      - 104 A
+    hint: Look in Appendix 4, at the current rating tables for mineral insulated cables.
+    explanation: Clipped direct, a 10 mm² heavy duty two-core cable is rated at **96 A**. 81 A and 91 A are three-phase figures, and 104 A is for the cable in free air.
+    reference: BS 7671 Table 4G2A
+    find:
+      keys: [bare mineral insulated, current-carrying capacity, clipped direct]
+      why: Appendix 4 tabulates current ratings by cable type, conductor size and method of installation.
+      not_here: "523"
+      not_here_why: Section 523 sets the rules for current-carrying capacity, but the figure for each cable size is in the Appendix 4 tables.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8ff0e909
+    question: What voltage drop, in mV/A/m, applies to a 2.5 mm² two-core bare mineral insulated cable on a single-phase circuit, with a sheath operating temperature of 105 °C?
+    answers:
+      - "16"
+      - "17"
+      - text: "19"
+        correct: true
+      - "31"
+    hint: Look in Appendix 4, at the voltage drop tables for mineral insulated cables, choosing the right sheath temperature.
+    explanation: At a 105 °C sheath temperature the value is **19 mV/A/m**. 17 is the figure for a 70 °C sheath, 16 is for three-phase and 31 is for 1.5 mm².
+    reference: BS 7671 Table 4G2B
+    find:
+      keys: [voltage drop, bare mineral insulated, 105 °C]
+      why: Appendix 4 pairs its current rating tables with voltage drop values for each cable type and size.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop requirements, not the tabulated value for each cable and size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8af82d47
+    question: What is the current-carrying capacity of 95 mm² single-core 70 °C thermoplastic cables with aluminium conductors, on a three-phase circuit in trunking on a wall?
+    answers:
+      - 129 A
+      - text: 161 A
+        correct: true
+      - 170 A
+      - 181 A
+    hint: Look in Appendix 4, at the current rating tables for aluminium cables.
+    explanation: Trunking on a wall is Reference Method B, which gives **161 A** for three-phase. 181 A is the single-phase figure, 170 A is clipped direct and 129 A is Method A.
+    reference: BS 7671 Table 4H1A
+    find:
+      keys: [current-carrying capacity, aluminium conductors, trunking]
+      why: Appendix 4 tabulates current ratings by cable type, conductor size and method of installation.
+      not_here: "523"
+      not_here_why: Section 523 sets the rules for current-carrying capacity, but the figure for each cable size is in the Appendix 4 tables.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f47319f5
+    question: What is the z voltage drop, in mV/A/m, for 185 mm² single-core 70 °C aluminium cables on a three-phase circuit, clipped direct in touching trefoil?
+    answers:
+      - text: "0.37"
+        correct: true
+      - "0.41"
+      - "0.44"
+      - "0.46"
+    hint: Look in Appendix 4, at the voltage drop tables for single-core aluminium cables.
+    explanation: Touching trefoil gives a z value of **0.37 mV/A/m**. 0.41 is for flat touching cables, 0.46 for spaced cables and 0.44 for conduit or trunking.
+    reference: BS 7671 Table 4H1B
+    find:
+      keys: [voltage drop, aluminium cables, trefoil]
+      why: Appendix 4 pairs its current rating tables with voltage drop values for each cable type and size.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop requirements, not the tabulated value for each cable and size.
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7e576978
+    question: What is the current-carrying capacity of a 50 mm² four-core 70 °C thermoplastic non-armoured cable with aluminium conductors, clipped direct on a three-phase circuit?
+    answers:
+      - 92 A
+      - text: 110 A
+        correct: true
+      - 117 A
+      - 125 A
+    hint: Look in Appendix 4, at the current rating tables for multicore aluminium cables.
+    explanation: Clipped direct is Reference Method C, giving **110 A** for a three-phase multicore cable. 125 A is the two-core figure, 92 A is Method B and 117 A is Method E.
+    reference: BS 7671 Table 4H2A
+    find:
+      keys: [current-carrying capacity, aluminium conductors, clipped direct]
+      why: Appendix 4 tabulates current ratings by cable type, conductor size and method of installation.
+      not_here: "523"
+      not_here_why: Section 523 sets the rules for current-carrying capacity, but the figure for each cable size is in the Appendix 4 tables.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f46943a2
+    question: What is the z voltage drop, in mV/A/m, for a 70 mm² three-core 70 °C non-armoured cable with aluminium conductors on a three-phase circuit?
+    answers:
+      - "0.68"
+      - "0.90"
+      - text: "0.92"
+        correct: true
+      - "1.05"
+    hint: Look in Appendix 4, at the voltage drop tables for multicore aluminium cables.
+    explanation: The z value for three-phase at 70 mm² is **0.92 mV/A/m**. 0.90 is only the resistive part, 1.05 is single-phase and 0.68 is for 95 mm².
+    reference: BS 7671 Table 4H2B
+    find:
+      keys: [voltage drop, aluminium conductors, three-phase]
+      why: Appendix 4 pairs its current rating tables with voltage drop values for each cable type and size.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop requirements, not the tabulated value for each cable and size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-265a07cb
+    question: What is the current-carrying capacity of 120 mm² single-core armoured 70 °C aluminium cables on a three-phase circuit, on a perforated tray in touching trefoil?
+    answers:
+      - 233 A
+      - text: 238 A
+        correct: true
+      - 246 A
+      - 270 A
+    hint: Look in Appendix 4, at the current rating tables for single-core armoured aluminium cables.
+    explanation: On a perforated tray (Reference Method F) in trefoil the rating is **238 A**. 246 A is for flat touching cables, 233 A is clipped direct and 270 A is for two cables.
+    reference: BS 7671 Table 4H3A
+    find:
+      keys: [single-core armoured, perforated tray, trefoil]
+      why: Appendix 4 tabulates current ratings by cable type, conductor size and method of installation.
+      not_here: "523"
+      not_here_why: Section 523 sets the rules for current-carrying capacity, but the figure for each cable size is in the Appendix 4 tables.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-99ce74bf
+    question: What is the z voltage drop, in mV/A/m, for 300 mm² single-core armoured 70 °C aluminium cables on a three-phase circuit, installed in touching trefoil?
+    answers:
+      - text: "0.27"
+        correct: true
+      - "0.32"
+      - "0.34"
+      - "0.40"
+    hint: Look in Appendix 4, at the voltage drop tables for single-core armoured aluminium cables.
+    explanation: Trefoil and touching gives **0.27 mV/A/m**. 0.34 is for flat touching cables, 0.40 for flat spaced cables and 0.32 for two cables on single-phase.
+    reference: BS 7671 Table 4H3B
+    find:
+      keys: [voltage drop, single-core armoured, trefoil]
+      why: Appendix 4 pairs its current rating tables with voltage drop values for each cable type and size.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop requirements, not the tabulated value for each cable and size.
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-43581572
+    question: What ground ambient temperature are the buried current ratings for multicore armoured 70 °C thermoplastic cables with aluminium conductors based on?
+    answers:
+      - 10 °C
+      - 15 °C
+      - text: 20 °C
+        correct: true
+      - 30 °C
+    hint: Look in Appendix 4, at the current rating tables for multicore armoured aluminium cables, including the conditions above the figures.
+    explanation: Ratings in the ground assume **20 °C**. 30 °C is the figure assumed for cables in air.
+    reference: BS 7671 Table 4H4A
+    find:
+      keys: [ground ambient temperature, multicore armoured, aluminium conductors]
+      why: Appendix 4 states the temperatures each current rating table is based on, above its figures.
+      not_here: "522"
+      not_here_why: Section 522 deals with ambient temperature as an external influence, not the basis of each rating table.
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-032df5b1
+    question: What is the z voltage drop, in mV/A/m, for a 240 mm² three-core armoured 70 °C cable with aluminium conductors on a three-phase circuit?
+    answers:
+      - "0.25"
+      - "0.26"
+      - text: "0.30"
+        correct: true
+      - "0.37"
+    hint: Look in Appendix 4, at the voltage drop tables for multicore armoured aluminium cables.
+    explanation: At 240 mm² the z value is **0.30 mV/A/m**. 0.26 is only the resistive part, 0.37 is for 185 mm² and 0.25 is for 300 mm².
+    reference: BS 7671 Table 4H4B
+    find:
+      keys: [voltage drop, armoured, aluminium conductors]
+      why: Appendix 4 pairs its current rating tables with voltage drop values for each cable type and size.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop requirements, not the tabulated value for each cable and size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-628826d4
+    question: What is the current-carrying capacity of 70 mm² single-core 90 °C thermosetting cables with aluminium conductors, non-armoured, clipped direct on a single-phase circuit?
+    answers:
+      - 158 A
+      - 174 A
+      - text: 198 A
+        correct: true
+      - 237 A
+    hint: Look in Appendix 4, at the current rating tables for 90 °C aluminium cables.
+    explanation: Clipped direct (Reference Method C), two cables are rated at **198 A**. 174 A is the three-phase figure, 158 A is Method A and 237 A is Method F.
+    reference: BS 7671 Table 4J1A
+    find:
+      keys: [current-carrying capacity, thermosetting, clipped direct]
+      why: Appendix 4 tabulates current ratings by cable type, conductor size and method of installation.
+      not_here: "523"
+      not_here_why: Section 523 sets the rules for current-carrying capacity, but the figure for each cable size is in the Appendix 4 tables.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-226b1120
+    question: What is the z voltage drop, in mV/A/m, for two 120 mm² single-core 90 °C aluminium cables in conduit on a wall on a single-phase circuit?
+    answers:
+      - "0.64"
+      - "0.67"
+      - "0.70"
+      - text: "0.74"
+        correct: true
+    hint: Look in Appendix 4, at the voltage drop tables for single-core 90 °C aluminium cables.
+    explanation: In conduit or trunking the single-phase z value is **0.74 mV/A/m**. 0.67 and 0.70 are for cables clipped or in free air, and 0.64 is for three-phase.
+    reference: BS 7671 Table 4J1B
+    find:
+      keys: [voltage drop, aluminium cables, conduit]
+      why: Appendix 4 pairs its current rating tables with voltage drop values for each cable type and size.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop requirements, not the tabulated value for each cable and size.
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1c236582
+    question: What is the current-carrying capacity of a 120 mm² four-core 90 °C thermosetting non-armoured cable with aluminium conductors, on a perforated tray on a three-phase circuit?
+    answers:
+      - 180 A
+      - 216 A
+      - 245 A
+      - text: 263 A
+        correct: true
+    hint: Look in Appendix 4, at the current rating tables for multicore 90 °C aluminium cables.
+    explanation: A perforated tray is Reference Method E, giving **263 A**. 245 A is clipped direct, 216 A is Method B and 180 A is Method A.
+    reference: BS 7671 Table 4J2A
+    find:
+      keys: [current-carrying capacity, thermosetting, perforated tray]
+      why: Appendix 4 tabulates current ratings by cable type, conductor size and method of installation.
+      not_here: "523"
+      not_here_why: Section 523 sets the rules for current-carrying capacity, but the figure for each cable size is in the Appendix 4 tables.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f32aedb4
+    question: What is the z voltage drop, in mV/A/m, for a 95 mm² four-core 90 °C non-armoured cable with aluminium conductors on a three-phase circuit?
+    answers:
+      - "0.68"
+      - "0.71"
+      - text: "0.72"
+        correct: true
+      - "0.84"
+    hint: Look in Appendix 4, at the voltage drop tables for multicore 90 °C aluminium cables.
+    explanation: The three-phase z value at 95 mm² is **0.72 mV/A/m**. 0.71 is only the resistive part, 0.84 is single-phase and 0.68 is for the matching 70 °C thermoplastic cable.
+    reference: BS 7671 Table 4J2B
+    find:
+      keys: [voltage drop, aluminium conductors, 90 °C]
+      why: Appendix 4 pairs its current rating tables with voltage drop values for each cable type and size.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop requirements, not the tabulated value for each cable and size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-23a85a5f
+    question: What is the current-carrying capacity of 185 mm² single-core armoured 90 °C aluminium cables on a three-phase circuit, on a perforated tray in touching trefoil?
+    answers:
+      - 378 A
+      - text: 391 A
+        correct: true
+      - 400 A
+      - 444 A
+    hint: Look in Appendix 4, at the current rating tables for single-core armoured 90 °C aluminium cables.
+    explanation: Touching trefoil on a perforated tray is rated at **391 A**. 400 A is for flat touching cables, 378 A is clipped direct and 444 A is for two cables.
+    reference: BS 7671 Table 4J3A
+    find:
+      keys: [single-core armoured, perforated tray, trefoil]
+      why: Appendix 4 tabulates current ratings by cable type, conductor size and method of installation.
+      not_here: "523"
+      not_here_why: Section 523 sets the rules for current-carrying capacity, but the figure for each cable size is in the Appendix 4 tables.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-10924361
+    question: What is the z voltage drop, in mV/A/m, for 150 mm² single-core armoured 90 °C aluminium cables on a three-phase circuit, installed flat and spaced?
+    answers:
+      - "0.49"
+      - "0.54"
+      - text: "0.60"
+        correct: true
+      - "0.62"
+    hint: Look in Appendix 4, at the voltage drop tables for single-core armoured 90 °C aluminium cables.
+    explanation: Flat spaced cables on three-phase have **0.60 mV/A/m**. 0.54 is for flat touching, 0.49 for trefoil and 0.62 for spaced cables on single-phase.
+    reference: BS 7671 Table 4J3B
+    find:
+      keys: [voltage drop, single-core armoured, flat and spaced]
+      why: Appendix 4 pairs its current rating tables with voltage drop values for each cable type and size.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop requirements, not the tabulated value for each cable and size.
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b2407690
+    question: What is the current-carrying capacity of a 50 mm² four-core armoured 90 °C thermosetting cable with aluminium conductors, buried direct in the ground on a three-phase circuit?
+    answers:
+      - text: 106 A
+        correct: true
+      - 128 A
+      - 137 A
+      - 145 A
+    hint: Look in Appendix 4, at the current rating tables for multicore armoured 90 °C aluminium cables.
+    explanation: Buried in the ground (Reference Method D), the three-phase rating is **106 A**. 128 A is for a two-core cable, 137 A is clipped direct and 145 A is in free air.
+    reference: BS 7671 Table 4J4A
+    find:
+      keys: [current-carrying capacity, armoured, buried direct]
+      why: Appendix 4 tabulates current ratings by cable type, conductor size and method of installation.
+      not_here: "523"
+      not_here_why: Section 523 sets the rules for current-carrying capacity, but the figure for each cable size is in the Appendix 4 tables.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-383cdf96
+    question: What is the z voltage drop, in mV/A/m, for a 240 mm² four-core armoured 90 °C cable with aluminium conductors on a three-phase circuit?
+    answers:
+      - "0.26"
+      - "0.28"
+      - text: "0.31"
+        correct: true
+      - "0.39"
+    hint: Look in Appendix 4, at the voltage drop tables for multicore armoured 90 °C aluminium cables.
+    explanation: At 240 mm² the z value is **0.31 mV/A/m**. 0.28 is only the resistive part, 0.39 is for 185 mm² and 0.26 is for 300 mm².
+    reference: BS 7671 Table 4J4B
+    find:
+      keys: [voltage drop, armoured, 90 °C]
+      why: Appendix 4 pairs its current rating tables with voltage drop values for each cable type and size.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop requirements, not the tabulated value for each cable and size.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-be2172cc
     question: What minimum text size is recommended for a general label on an electrical installation that is lettered in white on a red background?
     answers:
