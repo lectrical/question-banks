@@ -52,3 +52,355 @@ questions:
     reference: BS 7671 Reg 643.1
     tags: [testing]
     labels: [test-sequence, paper-q45]
+  - id: q-a1b092cd
+    question: At which stages must a new installation be inspected and tested?
+    answers:
+      - On completion, within a month of entering service
+      - text: During erection and on completion, before service
+        correct: true
+      - After entering service, at the first periodic visit
+      - Before erection starts and after entering service
+    hint: Look at the start of the chapter on initial verification.
+    explanation: Verification happens **while the work is being erected and again once complete**, before it is put into service. Leaving it until the installation is in use is too late.
+    reference: BS 7671 Reg 641.1
+    find:
+      keys: [new installation, inspected and tested]
+      why: Chapter 64 covers the first verification of new work, and opens by saying when it takes place.
+      not_here: "65"
+      not_here_why: Chapter 65 deals with installations already in service, not with the first checks on new work.
+      index: Inspection, initial, requirement for
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-27b5fdc6
+    question: Which information must be made available to those inspecting and testing a new installation, along with the design assessments?
+    answers:
+      - Type-test reports for each protective device
+      - A copy of the contract price for the design
+      - text: Diagrams or charts giving details of each circuit
+        correct: true
+      - The expected date of the first periodic inspection
+    hint: Look at the general requirements for initial verification and the labelling rule they point to.
+    explanation: The inspector needs the **diagrams, charts or tables** describing the installation, as well as the results of the assessments made for the design.
+    reference: BS 7671 Reg 641.2
+    find:
+      keys: [inspecting and testing, design assessments]
+      why: Section 641 sets out what the people carrying out initial verification must be given before they can do it.
+      not_here: "132"
+      not_here_why: Section 132 lists what the designer needs to know, not what is passed on to whoever inspects and tests.
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f9daff46
+    question: What must be done with the results from verifying a new installation, to confirm that it meets BS 7671?
+    answers:
+      - text: Compare them with the relevant criteria
+        correct: true
+      - Compare them with those of a similar installation
+      - Average them across circuits of the same kind
+      - Send them to the distributor for approval
+    hint: Look at the general requirements for initial verification.
+    explanation: Results only show compliance when they are **compared with the criteria that apply**. Another installation's readings are not a criterion.
+    reference: BS 7671 Reg 641.3
+    find:
+      keys: [results, verifying a new installation]
+      why: Section 641 gives the general rules for initial verification, including what is done with the results.
+      not_here: "134"
+      not_here_why: Section 134 is the basic principle that work is verified, without saying how the results are judged.
+      index: Criteria, relevant
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-57b84081
+    question: During inspection and testing, precautions must avoid danger to persons and to what else?
+    answers:
+      - Crops
+      - Wildlife
+      - Vegetation
+      - text: Livestock
+        correct: true
+    hint: Look at the general requirements for initial verification.
+    explanation: Precautions are needed against **danger to persons and livestock**, and against damage to property and installed equipment.
+    reference: BS 7671 Reg 641.4
+    find:
+      keys: [inspection and testing, danger to persons]
+      why: Section 641 gives the general rules for initial verification, including the care needed while it is done.
+      not_here: "705"
+      not_here_why: Section 705 is about farm installations, while this precaution applies to the testing of any installation.
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1efbe8d7
+    question: An addition is made to an existing installation. Besides showing that the addition complies with BS 7671, what must verification show?
+    answers:
+      - The older installation is brought fully up to the current edition
+      - text: The older installation is left no less safe by it
+        correct: true
+      - The older installation takes on no extra load because of it
+      - The older installation can be isolated separately from it
+    hint: Look at the general requirements for initial verification, at the part on alterations and additions.
+    explanation: The new work must comply and must **not make the existing installation less safe**. Bringing all the old work up to the current edition is not what is asked.
+    reference: BS 7671 Reg 641.5
+    find:
+      keys: [addition, existing installation]
+      why: Section 641 covers initial verification, including work that adds to or alters an installation already there.
+      not_here: "65"
+      not_here_why: Chapter 65 is about periodic inspection of installations in service, not about checking newly added work.
+      index: Testing, additions and alterations to installations
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9eaf95d6
+    question: Who must carry out the verification of a new installation?
+    answers:
+      - An instructed person familiar with such work
+      - An ordinary person supervising such work
+      - text: A skilled person competent in such work
+        correct: true
+      - A distributor's engineer approving such work
+    hint: Look at the general requirements for initial verification.
+    explanation: Verification is for **one or more skilled persons** who are competent in it. Being instructed or familiar with the work is not enough.
+    reference: BS 7671 Reg 641.6
+    find:
+      keys: [verification, new installation]
+      why: Section 641 gives the general rules for initial verification, including who may carry it out.
+      not_here: "2"
+      not_here_why: Part 2 explains what the kinds of person mean, but not which of them must verify new work.
+      index: Testing, competency
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1c2172c0
+    question: What must be prepared when the initial verification of a new installation is completed?
+    answers:
+      - text: A certificate
+        correct: true
+      - A condition report
+      - A design specification
+      - A maintenance schedule
+    hint: Look at the general requirements for initial verification.
+    explanation: A **certificate** is prepared once the verification is complete. A condition report belongs to periodic inspection of an installation in service.
+    reference: BS 7671 Reg 641.7
+    find:
+      keys: [initial verification, prepared]
+      why: Section 641 gives the general rules for initial verification, including the paperwork that ends it.
+      not_here: "653"
+      not_here_why: Section 653 covers reporting on installations already in service, not the paperwork for new work.
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8d7cfb43
+    question: How is inspection of a new installation normally carried out?
+    answers:
+      - Before testing, with that part connected to the supply
+      - After testing, with that part disconnected from the supply
+      - After testing, with that part connected to the supply
+      - text: Before testing, with that part disconnected from the supply
+        correct: true
+    hint: Look at the start of the section on inspection in initial verification.
+    explanation: Inspection **comes before testing**, and the part being looked at is normally **disconnected from the supply**.
+    reference: BS 7671 Reg 642.1
+    find:
+      keys: [inspection, new installation]
+      why: Section 642 covers inspection during initial verification, starting with when and in what state it is done.
+      not_here: "643"
+      not_here_why: Section 643 deals with the tests themselves, while the place of inspection among them is set in the section before.
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2efdacb9
+    question: During inspection, how may it be ascertained that equipment complies with the applicable product standards?
+    answers:
+      - By a type test, or sampling carried out on site
+      - text: By a mark, or certification from installer or maker
+        correct: true
+      - By a design drawing, or schedule from the client
+      - By a warranty, or receipt from the wholesaler
+    hint: Look at what inspection has to verify about installed equipment.
+    explanation: Compliance can be shown by a **mark on the equipment**, or by certification from the installer or the manufacturer.
+    reference: BS 7671 Reg 642.2
+    find:
+      keys: [inspection, equipment complies]
+      why: Section 642 says what inspection must verify about installed equipment and how some of it can be shown.
+      not_here: "511"
+      not_here_why: Section 511 sets the standards equipment must meet, while the way inspection confirms this is in the inspection rules.
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4106f169
+    question: The inspection of a new installation checks that single-pole switching and protective devices are connected in which conductors?
+    answers:
+      - Neutral conductors
+      - Protective conductors
+      - text: Line conductors
+        correct: true
+      - PEN conductors
+    hint: Look through the checklist for inspection during initial verification.
+    explanation: The checklist has the inspector confirm that single-pole devices are **in line conductors only**, not in the neutral or a protective conductor.
+    reference: BS 7671 Reg 642.3
+    find:
+      keys: [inspection, single-pole]
+      why: Section 642 has the list of items to be checked by inspection, including how devices are connected.
+      not_here: "53"
+      not_here_why: Chapter 53 is about selecting the devices, while the check made on them at inspection is listed in Chapter 64.
+      index: Inspection, initial, checklist
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-80bfca8e
+    question: For which final circuits must the continuity of the live conductors be verified by measuring resistance?
+    answers:
+      - text: Ring final circuits
+        correct: true
+      - Radial final circuits
+      - Lighting final circuits
+      - SELV final circuits
+    hint: Look at the continuity test among the tests for initial verification.
+    explanation: Protective conductors are measured in any case. Live conductors are also measured **in ring final circuits**.
+    reference: BS 7671 Reg 643.2.1
+    find:
+      keys: [final circuits, continuity]
+      why: Section 643 sets out the tests for initial verification, starting with continuity of conductors.
+      not_here: "433"
+      not_here_why: Section 433 deals with overload protection of ring circuits, not with testing that they are continuous.
+      index: Continuity of ring final circuit conductors
+    difficulty: 1
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fdb4acaa
+    question: When insulation resistance is measured between the live conductors and the earthed protective conductor, which conductors may be joined together?
+    answers:
+      - Neutral and protective
+      - Line and protective
+      - Neutral and earthing
+      - text: Line and neutral
+        correct: true
+    hint: Look at the insulation resistance test among the tests for initial verification.
+    explanation: For the measurement to the protective conductor, **line and neutral** may be connected together, as both are live conductors.
+    reference: BS 7671 Reg 643.3.1
+    find:
+      keys: [insulation resistance, protective conductor]
+      why: Section 643 describes the tests for initial verification, including what insulation resistance is measured between.
+      not_here: "642"
+      not_here_why: Section 642 covers inspection, which is done without measuring insulation resistance.
+      index: Insulation, resistance, testing
+    difficulty: 1
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-37e26af2
+    question: When the insulation resistance of a distribution circuit is judged against the minimum value, what is connected?
+    answers:
+      - Current-using equipment, but not its final circuits
+      - text: Its final circuits, but not current-using equipment
+        correct: true
+      - Both its final circuits and current-using equipment
+      - Neither its final circuits nor current-using equipment
+    hint: Look at the insulation resistance test and its table of minimum values.
+    explanation: The **final circuits stay connected** for the test, while anything that **uses current is unplugged or disconnected**.
+    reference: BS 7671 Reg 643.3.2
+    find:
+      keys: [insulation resistance, distribution circuit]
+      why: Section 643 covers the insulation resistance test and the conditions under which the reading counts.
+      not_here: "314"
+      not_here_why: Section 314 is about dividing an installation into circuits, not about how they are tested.
+      index: Insulation, resistance, testing
+    difficulty: 2
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e3274bf3
+    question: Equipment likely to affect an insulation resistance test has now been connected. Which test applies between the live conductors and the earthed protective conductor?
+    answers:
+      - 250 V DC, giving at least 0.5 MΩ
+      - 500 V DC, giving at least 1 MΩ
+      - text: 250 V DC, giving at least 1 MΩ
+        correct: true
+      - 500 V DC, giving at least 0.5 MΩ
+    hint: Look at what follows the table of minimum insulation resistance values.
+    explanation: After the equipment is connected, the test is at **250 V DC** and the reading must be **at least 1 MΩ**. The 0.5 MΩ figure is the table minimum for SELV and PELV.
+    reference: BS 7671 Reg 643.3.3
+    find:
+      keys: [insulation resistance, connected]
+      why: Section 643 covers the insulation resistance test, including what is done once sensitive equipment is in place.
+      not_here: "534"
+      not_here_why: Section 534 is about choosing and fitting surge protective devices, not the voltage for testing with equipment connected.
+      index: Voltage, for insulation resistance testing
+    difficulty: 2
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9d8ceb62
+    question: Separation of circuits is tested for SELV, PELV or electrical separation. The resistance must be at least that required for which circuit?
+    answers:
+      - text: The one with the highest voltage present
+        correct: true
+      - The one with the lowest voltage present
+      - The one with the largest design current
+      - The one with the longest cable run
+    hint: Look at the tests that verify separation of circuits.
+    explanation: The readings must reach at least the Table 64 value for the circuit with the **highest voltage present**, not that of the extra-low voltage circuit.
+    reference: BS 7671 Reg 643.4
+    find:
+      keys: [separation of circuits, resistance]
+      why: Section 643 includes the tests that verify separation between circuits and says which limit the readings must reach.
+      not_here: "414"
+      not_here_why: Section 414 gives the requirements for SELV and PELV, not the values the verification readings must reach.
+    difficulty: 2
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-de806a60
+    question: For a SELV circuit, a measurement of insulation resistance confirms that its live parts are separated from what?
+    answers:
+      - Other circuits, but not Earth
+      - Earth, but not other circuits
+      - Each other, but not Earth
+      - text: Other circuits and Earth
+        correct: true
+    hint: Look at the tests that verify separation of circuits.
+    explanation: For SELV the live parts must be separated **both from other circuits and from Earth**.
+    reference: BS 7671 Reg 643.4.1
+    find:
+      keys: [SELV, insulation resistance]
+      why: Section 643 has the tests that verify protection by SELV during initial verification.
+      not_here: "414"
+      not_here_why: Section 414 says how SELV must be arranged, while the test that confirms it is among the tests in Chapter 64.
+    difficulty: 1
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-14ba767d
+    question: What is measured to confirm that the live parts of a PELV circuit are separated from other circuits?
+    answers:
+      - Continuity resistance
+      - Earth fault loop impedance
+      - text: Insulation resistance
+        correct: true
+      - Prospective fault current
+    hint: Look at the tests that verify separation of circuits.
+    explanation: Separation is confirmed by measuring **insulation resistance**. A continuity reading shows that a path exists, not that circuits are kept apart.
+    reference: BS 7671 Reg 643.4.2
+    find:
+      keys: [PELV, separated]
+      why: Section 643 has the tests that verify protection by PELV during initial verification.
+      not_here: "414"
+      not_here_why: Section 414 gives the requirements for PELV circuits, not the test used to verify them.
+    difficulty: 1
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f4d8a249
+    question: Electrical separation supplies several items of equipment. Two coincidental faults must cause disconnection within the times for which system?
+    answers:
+      - TT
+      - text: TN
+        correct: true
+      - IT
+      - FELV
+    hint: Look at the tests that verify separation of circuits, at the one for electrical separation.
+    explanation: It is checked by measurement or calculation that at least one faulty circuit disconnects, within the **TN system** times for automatic disconnection of supply.
+    reference: BS 7671 Reg 643.4.3
+    find:
+      keys: [Electrical separation, coincidental faults]
+      why: Section 643 has the tests for electrical separation, including what is verified where it feeds more than one item.
+      not_here: "413"
+      not_here_why: Section 413 sets out the measure for a single item of equipment, not the verification where several are fed.
+      index: Electrical separation, protection by, testing of
+    difficulty: 3
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
