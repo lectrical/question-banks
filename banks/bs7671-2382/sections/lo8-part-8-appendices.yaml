@@ -154,6 +154,283 @@ questions:
     difficulty: 2
     tags: [testing]
     labels: [claude-draft, pfc, testing, paper-q60]
+  - id: q-4a40d373
+    question: Besides availability in island or stand-alone mode, why is storage capacity suggested for a prosumer's electrical installation (PEI)?
+    answers:
+      - To maximise export to the network in connected mode
+      - To increase fault current in connected mode
+      - text: To maximise self-consumption in connected mode
+        correct: true
+      - To remove the need for load shedding in connected mode
+    hint: Look in Chapter 82, at the objectives for working with a smart grid.
+    explanation: Local generation and load use both come and go, so storage is suggested to **maximise self-consumption** when connected, not to push more out to the network.
+    reference: BS 7671 Reg 822.1
+    find:
+      keys: [storage capacity, prosumer's electrical installation]
+      why: Section 822 sets out how a prosumer installation and a smart grid work together, including the part storage plays.
+      not_here: "712"
+      not_here_why: Section 712 deals with the safety of solar PV systems, not the aims of storage in a prosumer installation.
+      index: Smart grids, interacting with PEI
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8bb6feaa
+    question: The energy supply of a prosumer's electrical installation changes from the network to local sources. What is required of the protective measures?
+    answers:
+      - They stay working or are manually replaced by equivalent ones
+      - text: They stay working or are automatically replaced by equivalent ones
+        correct: true
+      - They stay working or are automatically replaced by simpler ones
+      - They are suspended until the network supply has been restored
+    hint: Look in Chapter 82, where safety of this kind of installation is set out.
+    explanation: Safety must not be reduced by a change of supply, so each protective measure stays working or is **automatically replaced** by one giving equivalent safety.
+    reference: BS 7671 Reg 822.2
+    find:
+      keys: [energy supply, prosumer's electrical installation, protective measures]
+      why: Section 822 gives the overall aims for prosumer installations, including what safety requires when the source changes.
+      not_here: "712"
+      not_here_why: Section 712 covers protection for solar PV systems, not every change of supply in a prosumer installation.
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-97ce9527
+    question: In island mode, a prosumer's electrical installation must meet requirements like those of connected mode on which three things?
+    answers:
+      - Stability, capacity and efficiency
+      - Availability, selectivity and economy
+      - text: Stability, availability and quality
+        correct: true
+      - Capacity, quality and selectivity
+    hint: Look in Chapter 82, under the proper working of this kind of installation.
+    explanation: "Working on its own does not lower the standard: **stability, availability and quality** are all expected in island mode too."
+    reference: BS 7671 Reg 822.3
+    find:
+      keys: [island mode, prosumer's electrical installation]
+      why: Section 822 describes what proper functioning means for a prosumer installation, both connected and on its own.
+      not_here: "712"
+      not_here_why: Section 712 is about solar PV systems, not how a whole prosumer installation performs in island mode.
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-971bef6d
+    question: When a prosumer's electrical installation is designed and commissioned, account is taken of the end user's needs and of what else?
+    answers:
+      - text: The constraints of the DNO or electricity supplier
+        correct: true
+      - The preferences of the generator manufacturer
+      - The tariffs of neighbouring prosumers
+      - The ratings of the largest connected motor
+    hint: Look in Chapter 82, at how this kind of installation is put into practice.
+    explanation: The design has to fit both what the user wants and the **constraints of the DNO or supplier**.
+    reference: BS 7671 Reg 822.4
+    find:
+      keys: [prosumer's electrical installation, end user's needs]
+      why: Section 822 covers putting a prosumer installation into practice, including whose requirements shape the design.
+      not_here: "722"
+      not_here_why: Section 722 is about supplying electric vehicles, not the design basis of a whole prosumer installation.
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ec56e75e
+    question: Which of these lists the types of prosumer's electrical installation (PEI)?
+    answers:
+      - Direct feeding, reverse feeding and island
+      - Connected, island and stand-alone
+      - Domestic, commercial and industrial
+      - text: Individual, collective and shared
+        correct: true
+    hint: Look in Chapter 82, where the kinds of this installation are introduced.
+    explanation: A PEI may be **individual, collective or shared**. Direct feeding, reverse feeding and island are operating modes, which any type can use.
+    reference: BS 7671 Reg 824.1
+    find:
+      keys: [types, prosumer's electrical installation]
+      why: Section 824 sets out the types of prosumer installation and the ways each can operate.
+      not_here: "712"
+      not_here_why: Section 712 is about solar PV systems and does not classify prosumer installations.
+      index: Prosumer’s electrical installation (PEI), types of
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3d3cfd8c
+    question: Before a prosumer's electrical installation switches from one operating mode to another, what must its generators or converters be?
+    answers:
+      - Disconnected from the storage units
+      - text: Synchronised with the network
+        correct: true
+      - Rated for the whole maximum demand
+      - Isolated from the current-using equipment
+    hint: Look in Chapter 82, at the operating modes of this kind of installation.
+    explanation: A change of mode can be made if the generators or converters are **synchronised with the network**, with the generating set requirements met.
+    reference: BS 7671 Reg 824.2
+    find:
+      keys: [operating mode, generators or converters]
+      why: Section 824 describes the operating modes and the conditions for moving between them.
+      not_here: "712"
+      not_here_why: Section 712 deals with solar PV systems, not changes between a prosumer installation's operating modes.
+      index: Prosumer’s electrical installation (PEI), operating modes
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-51df4edc
+    question: An individual prosumer's electrical installation can both consume and produce energy. What else characterises it?
+    answers:
+      - A storage unit for its operation
+      - A second installation sharing its supply
+      - text: A management system for its operation
+        correct: true
+      - A separate producer installation for its sources
+    hint: Look in Chapter 82, under the types of this installation.
+    explanation: An individual PEI is one installation that consumes and produces and has a **management system**. A storage unit is one of the optional items.
+    reference: BS 7671 Reg 824.3
+    find:
+      keys: [individual prosumer's electrical installation]
+      why: Section 824 describes each type of prosumer installation and what marks it out.
+      not_here: "712"
+      not_here_why: Section 712 is about solar PV systems, not what defines the types of prosumer installation.
+      index: Individual PEI
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f677c501
+    question: In a collective PEI where a group of prosumers erects common power supplies, how are the private installations and the common source considered?
+    answers:
+      - text: Installations as consumers, the source as a producer
+        correct: true
+      - Installations as prosumers, the source as a producer
+      - Installations as producers, the source as a consumer
+      - Installations as prosumers, the source as a consumer
+    hint: Look in Chapter 82, under the types of this installation.
+    explanation: In a collective PEI each private installation is a **consumer installation** and the common source a producer installation, kept separate. Treating each as a prosumer belongs to the shared type.
+    reference: BS 7671 Reg 824.4
+    find:
+      keys: [collective PEI, common power supplies]
+      why: Section 824 explains how each type of prosumer installation arranges and classes its members.
+      not_here: "712"
+      not_here_why: Section 712 covers solar PV systems, not how members of a group installation are classed.
+      index: Collective PEI
+    difficulty: 3
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2a5b736b
+    question: A shared PEI has its own distribution system in parallel with the DNO's system. Where is each prosumer's origin taken to be?
+    answers:
+      - At the origin of the shared distribution system
+      - text: At that prosumer's own incoming service
+        correct: true
+      - At the terminals of that prosumer's power supply
+      - At the connection of that prosumer's storage unit
+    hint: Look in Chapter 82, under the types of this installation.
+    explanation: Where both distribution systems are used together, each prosumer's origin is their **own incoming service**.
+    reference: BS 7671 Reg 824.5
+    find:
+      keys: [shared PEI, origin]
+      why: Section 824 describes the arrangements of a shared prosumer installation, including where each origin lies.
+      not_here: "712"
+      not_here_why: Section 712 is about solar PV systems, not the origins within a shared arrangement.
+      index: Shared PEI
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-344d49b7
+    question: Which of these is one of the objectives of an electrical energy management system (EEMS)?
+    answers:
+      - Providing fault protection for the sources
+      - Providing overcurrent protection for the loads
+      - text: Managing energy procurement from the DSO
+        correct: true
+      - Controlling the voltage of the public network
+    hint: Look in Chapter 82, where the energy management system is described.
+    explanation: The EEMS looks after connection to the smart grid, local production and use, and **energy procurement from the DSO**. It is not a protective device.
+    reference: BS 7671 Reg 825.1
+    find:
+      keys: [objectives, electrical energy management system]
+      why: Section 825 sets out what the energy management system is for and what it may do.
+      not_here: "712"
+      not_here_why: Section 712 deals with solar PV systems, not the aims of an energy management system.
+      index: Electrical energy management system (EEMS)
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cd63d88b
+    question: In a collective or shared PEI, what form may the energy management (EEMS) take?
+    answers:
+      - text: A central system, or several that share information
+        correct: true
+      - A central system, or several that work independently
+      - A system run by the DNO, or several run by users
+      - A system in the producer installation, or in the storage unit
+    hint: Look in Chapter 82, at the architecture of the energy management system.
+    explanation: It may be one central system or an association of separate EEMSs that **share all the relevant information**.
+    reference: BS 7671 Reg 825.2
+    find:
+      keys: [collective or shared PEI, EEMS]
+      why: Section 825 covers the energy management system, including how it can be arranged across several installations.
+      not_here: "722"
+      not_here_why: Section 722 is about supplies for electric vehicles, not the layout of energy management.
+      index: Electrical energy management system (EEMS)
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7fd60241
+    question: A prosumer's electrical installation runs in connected mode without galvanic separation. What system earthing must it use?
+    answers:
+      - That chosen for its island mode operation
+      - A TT system with its own earth electrode
+      - An IT system with its own earth electrode
+      - text: That of the public distribution network
+        correct: true
+    hint: Look in Chapter 82, among the technical issues on protection against electric shock.
+    explanation: Still joined to the network without separation, the PEI must have the **same system earthing as the network**. It may differ in island mode.
+    reference: BS 7671 Reg 826.1.1.1
+    find:
+      keys: [connected mode, galvanic separation, system earthing]
+      why: Section 826 deals with technical issues for prosumer installations, including earthing in each operating mode.
+      not_here: "712"
+      not_here_why: Section 712 gives rules for solar PV systems, not the system earthing of a prosumer installation in its modes.
+      index: Prosumer’s electrical installation (PEI), earthing
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-51a887f0
+    question: A prosumer's installation has sources in parallel. Up to what distance apart are two exposed-conductive-parts deemed simultaneously accessible?
+    answers:
+      - 1.25 m
+      - 2.25 m
+      - text: 2.50 m
+        correct: true
+      - 3.00 m
+    hint: Look in Chapter 82, at the earthing arrangement for this kind of installation.
+    explanation: Parts not more than **2.50 m** apart count as simultaneously accessible, so they go to the same earthing arrangement.
+    reference: BS 7671 Reg 826.1.1.2.1
+    find:
+      keys: [prosumer's installation, sources in parallel, simultaneously accessible]
+      why: Section 826 covers earthing for prosumer installations and notes what counts as within reach of each other.
+      not_here: "712"
+      not_here_why: Section 712 is about solar PV systems, not earthing where a prosumer installation has parallel sources.
+      index: Prosumer’s electrical installation (PEI), earthing
+    difficulty: 1
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1849ed86
+    question: In island mode, how must the neutral switching device connect the PEI's neutral to earth, so that RCDs do not operate incorrectly?
+    answers:
+      - With a brief overlap with the switching of the DNO neutral
+      - text: Without overlapping the switching of the DNO neutral
+        correct: true
+      - Before the switching of the DNO neutral has taken place
+      - With the DNO neutral still connected through a resistor
+    hint: Look in Chapter 82, at the neutral conductor under earthing for island mode.
+    explanation: The PEI neutral is joined to its earth **without overlapping** the DNO neutral switching, so the two are not connected at the same time.
+    reference: BS 7671 Reg 826.1.1.2.2
+    find:
+      keys: [island mode, neutral switching device]
+      why: Section 826 deals with the neutral conductor and earthing when the installation runs on its own.
+      not_here: "712"
+      not_here_why: Section 712 covers solar PV systems, not neutral switching for island mode.
+      index: Prosumer’s electrical installation (PEI), switching device for island mode
+    difficulty: 2
+    tags: [prosumer-installations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b0c29100
     question: A four-core cable carries a third harmonic content of 40 % of the line current. Which sizing basis and rating factor does Appendix 4 give?
     answers:
