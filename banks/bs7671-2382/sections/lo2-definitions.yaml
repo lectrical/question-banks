@@ -1259,7 +1259,7 @@ questions:
     answers:
       - When automatic disconnection of supply is intended to prevent the danger
       - When functional switching is intended to prevent the danger
-      - When overload protection is intended to prevent the danger
+      - When overload protection or fault protection is intended to prevent the danger
       - text: When emergency switching or maintenance switching is intended to prevent the danger
         correct: true
     hint: Look up the term in Part 2 and read its second item.
@@ -1287,8 +1287,8 @@ questions:
     find:
       keys: [designer, deliberately, fully comply]
       why: Part 2 defines the word for this decision and the declaration that goes with it.
-      not_here: "120"
-      not_here_why: Section 120 deals with the purpose and effect of the regulations rather than defining the word.
+      not_here: "132"
+      not_here_why: Section 132 is about what goes into a design, not what is declared when a design does not fully comply.
     difficulty: 1
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
@@ -1396,7 +1396,7 @@ questions:
       - When the current being switched is an overload
       - When the current being switched is a short circuit
     hint: Look up the term in Part 2 and read its second note.
-    explanation: A disconnector, or isolator, may operate when the current to be switched is **negligible**, or when the voltage across each pole barely changes. It can carry larger currents without being able to break them.
+    explanation: A disconnector, or isolator, may operate when the current to be switched is **negligible**, or when the voltage across each pole barely changes. It can also carry normal current, and fault current for a specified time.
     reference: "BS 7671 Part 2 (Definitions): Disconnector"
     find:
       keys: [disconnector, open or close]
