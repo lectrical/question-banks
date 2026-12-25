@@ -1934,7 +1934,7 @@ questions:
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-b88074cd
-    question: Which degree of protection guards equipment in a camping park against the entry of very small objects?
+    question: What is the minimum degree of protection against the entry of very small objects for equipment in a camping park?
     answers:
       - IP2X
       - IP3X
