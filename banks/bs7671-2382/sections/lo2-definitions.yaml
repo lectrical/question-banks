@@ -969,3 +969,478 @@ questions:
     difficulty: 2
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ba82f3cb
+    question: What does a common bonding network (CBN) provide?
+    answers:
+      - Protective and supplementary equipotential bonding
+      - text: Protective and functional equipotential bonding
+        correct: true
+      - Functional equipotential bonding and electrical separation
+      - Protective equipotential and lightning protection bonding
+    hint: Look up the term in Part 2 and think about safety as well as proper working.
+    explanation: A common bonding network is a bonding system that serves **both protective and functional** purposes. Supplementary bonding and lightning protection bonding are not what the term combines.
+    reference: "BS 7671 Part 2 (Definitions): Common equipotential bonding system, common bonding network (CBN)"
+    find:
+      keys: [common bonding network]
+      why: Part 2 defines the different bonding systems by the purposes they serve.
+      not_here: "54"
+      not_here_why: Chapter 54 covers bonding conductors and their sizes rather than saying what this term means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3a6bf13f
+    question: Complementary floor heating adds to the heat given off by which system?
+    answers:
+      - text: A thermal storage floor heating system
+        correct: true
+      - A warm water floor heating system
+      - A trace heating floor system
+      - A floor de-icing heating system
+    hint: Look up the term in Part 2.
+    explanation: Complementary floor heating is built into the floor, for example near outer walls, to add to the output of a **thermal storage** floor heating system.
+    reference: "BS 7671 Part 2 (Definitions): Complementary floor heating"
+    find:
+      keys: [Complementary floor heating]
+      why: Part 2 defines the different kinds of electric heating system.
+      not_here: "753"
+      not_here_why: Section 753 gives rules for installing heating cables and surface heating rather than saying what each heating term means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c01291de
+    question: A switching device relies on a named short-circuit protective device. What is the prospective current it can withstand while that device takes its total time to operate?
+    answers:
+      - Prospective fault current
+      - Short-circuit current rating
+      - text: Conditional short-circuit current
+        correct: true
+      - Short-circuit current
+    hint: Look in Part 2 for the current that depends on another device for protection.
+    explanation: This is the **conditional** short-circuit current, because withstanding it depends on the specified protective device. The short-circuit current rating is a term used for surge protective devices.
+    reference: "BS 7671 Part 2 (Definitions): Conditional short-circuit current"
+    find:
+      keys: [switching device, prospective current, withstand]
+      why: Part 2 defines the different currents by the conditions that go with them.
+      not_here: "434"
+      not_here_why: Section 434 sets out protection against fault current rather than naming this withstand value.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5d2b3e5c
+    question: What marks out a conducting location with restricted movement?
+    answers:
+      - Feet are likely to stand in water, with little scope to keep the floor dry
+      - text: Much of the body is likely to touch conductive surroundings, with little scope to prevent it
+        correct: true
+      - Exits are likely to be narrow, with little scope to escape from a fire quickly
+      - Live parts are likely to be within reach, with little scope to fit barriers
+    hint: Look up the term in Part 2.
+    explanation: The location is mainly metallic or conductive, and a person is likely to have **contact over a substantial part of the body** with it, with limited means of preventing that contact.
+    reference: "BS 7671 Part 2 (Definitions): Conducting location with restricted movement"
+    find:
+      keys: [conducting location, restricted movement]
+      why: Part 2 defines the term by what makes such a location hazardous.
+      not_here: "706"
+      not_here_why: Section 706 gives the protective measures for these locations rather than saying what makes a location one.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dcbde5b7
+    question: How can cables be put into a conduit?
+    answers:
+      - Drawn in, or laid in from the side after removing a cover
+      - Laid in from the side, but not drawn in along its length
+      - text: Drawn in or replaced, but not inserted from the side
+        correct: true
+      - Built in by the manufacturer, but not drawn in or replaced
+    hint: Look up the term in Part 2 and compare it with trunking.
+    explanation: Conduit is part of a closed wiring system in which cables are **drawn in or replaced, not inserted laterally**. A removable or hinged side belongs to cable trunking.
+    reference: "BS 7671 Part 2 (Definitions): Conduit"
+    find:
+      keys: [cables, conduit]
+      why: Part 2 defines the various enclosures and supports for cables.
+      not_here: "521"
+      not_here_why: Section 521 deals with types of wiring system and their use rather than defining each enclosure.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7c4ecfac
+    question: A prosumer's installation is in connected mode. Which operating modes does this term cover?
+    answers:
+      - Direct feeding mode and island mode
+      - Reverse feeding mode and island mode
+      - Island mode and no other mode
+      - text: Direct feeding mode and reverse feeding mode
+        correct: true
+    hint: Look up the term in Part 2 and think about which modes need the public network.
+    explanation: Connected mode needs a connection to the public network, so it covers **direct feeding and reverse feeding**. In island mode the installation is disconnected from that network.
+    reference: "BS 7671 Part 2 (Definitions): Connected mode"
+    find:
+      keys: [prosumer's installation, connected mode]
+      why: Part 2 defines the operating modes of a prosumer's installation.
+      not_here: "82"
+      not_here_why: Chapter 82 gives requirements for these installations, while the meaning of this term is listed with the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4fe144a8
+    question: In a cable coupler, what is the part with female contacts, attached to the flexible cable remote from the supply?
+    answers:
+      - The plug
+      - text: The connector
+        correct: true
+      - The socket-outlet
+      - The adaptor
+    hint: Look up the parts of a coupler in Part 2.
+    explanation: The **connector** has the female contacts and goes on the cable remote from the supply. A socket-outlet also has female contacts but is meant for fixed wiring.
+    reference: "BS 7671 Part 2 (Definitions): Connector"
+    find:
+      keys: [cable coupler, female contacts]
+      why: Part 2 defines couplers and the names of their parts.
+      not_here: "553"
+      not_here_why: Section 553 covers choosing and fitting plugs, couplers and socket-outlets rather than naming their parts.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8a438989
+    question: What does Part 2 call a party that takes electricity to serve its own needs?
+    answers:
+      - A producer
+      - A prosumer
+      - text: A consumer
+        correct: true
+      - A distribution system operator
+    hint: Look among the Part 2 terms for the parties that deal in electrical energy.
+    explanation: A **consumer** uses electricity for its own needs. A producer generates it, and a prosumer can be both.
+    reference: "BS 7671 Part 2 (Definitions): Consumer (of electricity)"
+    find:
+      keys: [party, electricity, own needs]
+      why: Part 2 names the parties that generate, distribute and use electricity.
+      not_here: "82"
+      not_here_why: Chapter 82 is about prosumer installations rather than the names of the parties.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f65e1f93
+    question: Which term means how closely an electrical system's operation approaches the ideal of no interruptions of supply?
+    answers:
+      - Selectivity
+      - Back-up protection
+      - Coordination of electrical equipment
+      - text: Continuity of service
+        correct: true
+    hint: Look up the terms in Part 2.
+    explanation: "**Continuity of service** measures how near the system comes to being free of supply interruption. Selectivity is about which protective device operates."
+    reference: "BS 7671 Part 2 (Definitions): Continuity of service"
+    find:
+      keys: [electrical system's operation, interruptions of supply]
+      why: Part 2 defines the terms used to describe how a system performs.
+      not_here: "36"
+      not_here_why: Chapter 36 requires continuity to be assessed but is not where the term is defined.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e8338f9d
+    question: For a surge protective device, what is the continuous operating voltage Uc?
+    answers:
+      - The highest peak voltage it lets through while diverting a surge
+      - text: The highest rms voltage that may be applied continuously to a mode of protection
+        correct: true
+      - The highest rms voltage it can stand during a temporary overvoltage
+      - The highest peak impulse voltage its insulation can stand without breakdown
+    hint: Look up the symbol's term in Part 2.
+    explanation: Uc is the **maximum rms voltage that may be applied continuously** to a mode of protection. The other values describe surges or short-lived overvoltages.
+    reference: "BS 7671 Part 2 (Definitions): Continuous operating voltage (Uc)"
+    find:
+      keys: [surge protective device, continuous operating voltage]
+      why: Part 2 defines the voltage ratings used for surge protective devices.
+      not_here: "534"
+      not_here_why: Section 534 says how to select these devices by this value rather than giving its basic meaning.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-96a1ff2f
+    question: A CPS device combines the functions of a contactor and which other device?
+    answers:
+      - A residual current device
+      - A surge protective device
+      - text: An overcurrent protective device
+        correct: true
+      - An arc fault detection device
+    hint: Look up the term in Part 2.
+    explanation: A control and protective switching device does the job of both a contactor and an **overcurrent protective device**.
+    reference: "BS 7671 Part 2 (Definitions): Control and protective switching device (CPS device)"
+    find:
+      keys: [CPS device, contactor]
+      why: Part 2 defines the term and says which functions such a device brings together.
+      not_here: "537"
+      not_here_why: Section 537 covers devices for isolation and switching rather than saying what this device combines.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9519492a
+    question: Insulation shows no disruptive discharge after a specified number of applications of a test impulse, under set conditions. What is that impulse's peak value called?
+    answers:
+      - Rated impulse withstand voltage level
+      - Voltage protection level
+      - Temporary overvoltage
+      - text: Conventional impulse withstand voltage
+        correct: true
+    hint: Look in Part 2 for the voltage defined by a test with repeated impulses.
+    explanation: The **conventional** impulse withstand voltage comes from a test with a set number of impulses. The rated level is one assigned by the manufacturer.
+    reference: "BS 7671 Part 2 (Definitions): Conventional impulse withstand voltage"
+    find:
+      keys: [disruptive discharge, test impulse, peak value]
+      why: Part 2 defines the voltage values used to describe what insulation can stand.
+      not_here: "443"
+      not_here_why: Section 443 decides when surge protection is needed rather than defining the test values.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b76bf247
+    question: Which term means correctly selecting devices in series for safety and supply, allowing for short-circuit, overload and selectivity?
+    answers:
+      - text: Coordination of electrical equipment
+        correct: true
+      - Combined short-circuit protection
+      - Back-up protection
+      - Diversity of electrical equipment
+    hint: Look up the terms in Part 2 that deal with devices working together.
+    explanation: "**Coordination** of electrical equipment covers the whole choice of devices in series. Combined short-circuit protection deals with short-circuit conditions for two overcurrent devices."
+    reference: "BS 7671 Part 2 (Definitions): Coordination of electrical equipment"
+    find:
+      keys: [devices in series, selectivity]
+      why: Part 2 defines the terms for how protective devices are chosen to work together.
+      not_here: "536"
+      not_here_why: Section 536 gives the requirements for devices working together rather than the meaning of this general term.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-afd69e56
+    question: The current-carrying capacity of a conductor is the maximum current it can carry under specified conditions without exceeding a specified value of what?
+    answers:
+      - Voltage drop
+      - text: Steady-state temperature
+        correct: true
+      - Final fault temperature
+      - Conductor resistance
+    hint: Look up the term in Part 2.
+    explanation: The limit is the **steady-state temperature** of the conductor. Voltage drop is checked separately, and a fault temperature concerns short-lived currents.
+    reference: "BS 7671 Part 2 (Definitions): Current-carrying capacity of a conductor"
+    find:
+      keys: [current-carrying capacity]
+      why: Part 2 defines the term and states the limit that sets it.
+      not_here: "523"
+      not_here_why: Section 523 gives the capacities and factors for cables rather than the basic meaning of the term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4decf586
+    question: Which of these is an item of current-using equipment?
+    answers:
+      - A socket-outlet
+      - A switch-disconnector
+      - text: An electric motor
+        correct: true
+      - A busbar trunking system
+    hint: Look up the term in Part 2 and note what such equipment does with energy.
+    explanation: Current-using equipment **converts electrical energy into another form**, such as motive power. The other items connect, switch or carry it.
+    reference: "BS 7671 Part 2 (Definitions): Current-using equipment"
+    find:
+      keys: [current-using equipment]
+      why: Part 2 says what equipment must do with electrical energy to fall under this term.
+      not_here: "55"
+      not_here_why: Chapter 55 gives rules for particular equipment rather than saying what the general term means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-408d9245
+    question: When does mechanical movement of electrically controlled equipment count as a source of danger, as Part 2 defines it?
+    answers:
+      - When automatic disconnection of supply is intended to prevent the danger
+      - When functional switching is intended to prevent the danger
+      - When overload protection is intended to prevent the danger
+      - text: When emergency switching or maintenance switching is intended to prevent the danger
+        correct: true
+    hint: Look up the term in Part 2 and read its second item.
+    explanation: Such movement is included in so far as the danger is meant to be prevented by **emergency switching or switching for mechanical maintenance**.
+    reference: "BS 7671 Part 2 (Definitions): Danger"
+    find:
+      keys: [mechanical movement, electrically controlled equipment, danger]
+      why: Part 2 sets out which kinds of risk of injury the term takes in.
+      not_here: "46"
+      not_here_why: Chapter 46 sets the rules for switching off but does not say what counts as danger.
+    difficulty: 3
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1fab2c27
+    question: A designer deliberately does not fully comply with BS 7671 in one respect. What must the designer declare?
+    answers:
+      - text: The resulting safety is no less than full compliance would give
+        correct: true
+      - The resulting cost is no more than full compliance would involve
+      - The client has accepted a lower level of safety in writing
+      - The inspector will confirm the level of safety within one year
+    hint: Look up the word for this decision in Part 2.
+    explanation: For a departure, the designer declares that **safety is not less** than full compliance could achieve. Cost or the client's agreement does not replace this.
+    reference: "BS 7671 Part 2 (Definitions): Departure"
+    find:
+      keys: [designer, deliberately, fully comply]
+      why: Part 2 defines the word for this decision and the declaration that goes with it.
+      not_here: "120"
+      not_here_why: Section 120 deals with the purpose and effect of the regulations rather than defining the word.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0539f857
+    question: What is the design current of a circuit?
+    answers:
+      - The most its conductors can carry without overheating
+      - text: The current it is intended to carry in normal service
+        correct: true
+      - The rated current of its overcurrent protective device
+      - The current that makes its protective device operate
+    hint: Look up the term in Part 2.
+    explanation: Design current is the current the circuit is to carry **in normal service**, as an rms value for AC. The other choices describe the cable or the protective device.
+    reference: "BS 7671 Part 2 (Definitions): Design current (of a circuit)"
+    find:
+      keys: [design current]
+      why: Part 2 defines the term, which is the starting point for sizing a circuit.
+      not_here: "433"
+      not_here_why: Section 433 relates this current to device and cable ratings but is not where the term is defined.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f683dd99
+    question: Which outlet-and-connector system connects and disconnects a fixed light fitting but gives it no mechanical support?
+    answers:
+      - Luminaire supporting coupler (LSC)
+      - Cable coupler
+      - text: Device for connecting a luminaire (DCL)
+        correct: true
+      - Appliance coupler
+    hint: Look up the terms in Part 2 and check which one holds the weight.
+    explanation: A **DCL** gives the electrical connection without carrying the fitting. An LSC does both, providing mechanical support as well.
+    reference: "BS 7671 Part 2 (Definitions): Device for connecting a luminaire (DCL)"
+    find:
+      keys: [fixed light fitting, mechanical support]
+      why: Part 2 defines the systems used to connect equipment to the wiring.
+      not_here: "559"
+      not_here_why: Section 559 gives rules for luminaires and their connection rather than saying what each device is.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-63787306
+    question: What happens in direct feeding mode?
+    answers:
+      - The prosumer's installation supplies the public network
+      - The prosumer's installation runs disconnected from the public network
+      - text: The public network supplies the prosumer's installation
+        correct: true
+      - The prosumer's installation shares its sources with a neighbouring one
+    hint: Look up the term in Part 2 and compare it with reverse feeding.
+    explanation: In direct feeding mode **the public network supplies the installation**. Supplying the network is reverse feeding, and running disconnected is island mode.
+    reference: "BS 7671 Part 2 (Definitions): Direct feeding mode"
+    find:
+      keys: [direct feeding mode]
+      why: Part 2 defines the operating modes of a prosumer's installation.
+      not_here: "82"
+      not_here_why: Chapter 82 gives requirements for these installations rather than the meaning of each mode.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-12e97fc7
+    question: What response time is aimed for in a direct heating system?
+    answers:
+      - Matched to the charging period
+      - text: As low as it can possibly be
+        correct: true
+      - Long enough to store heat overnight
+      - Equal to that of the floor mass
+    hint: Look up the term in Part 2.
+    explanation: A direct heating system turns electricity into heat and gives it to the room with a response time **as low as possible**. Charging periods belong to thermal storage.
+    reference: "BS 7671 Part 2 (Definitions): Direct heating system"
+    find:
+      keys: [response time, direct heating system]
+      why: Part 2 defines the kinds of heating system and how they behave.
+      not_here: "753"
+      not_here_why: Section 753 is about installing heating cables and surface heating rather than defining the kinds of system.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-04091782
+    question: Lightning hits a tower that forms part of the supply network. What does Part 2 call this?
+    answers:
+      - An indirect lightning stroke
+      - A switching overvoltage
+      - text: A direct lightning strike
+        correct: true
+      - A temporary overvoltage
+    hint: Look up the lightning terms in Part 2.
+    explanation: A strike on a component of the network itself is a **direct** lightning strike. An indirect stroke misses the network but induces an overvoltage in it.
+    reference: "BS 7671 Part 2 (Definitions): Direct lightning strike"
+    find:
+      keys: [Lightning, supply network]
+      why: Part 2 defines the two kinds of lightning event affecting a network.
+      not_here: "443"
+      not_here_why: Section 443 covers when protection against surges is needed rather than naming each kind of strike.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4fa68b2c
+    question: A disconnector can open or close a circuit under which condition?
+    answers:
+      - text: When the current being switched is negligible
+        correct: true
+      - When the current being switched is the full load
+      - When the current being switched is an overload
+      - When the current being switched is a short circuit
+    hint: Look up the term in Part 2 and read its second note.
+    explanation: A disconnector, or isolator, may operate when the current to be switched is **negligible**, or when the voltage across each pole barely changes. It can carry larger currents without being able to break them.
+    reference: "BS 7671 Part 2 (Definitions): Disconnector"
+    find:
+      keys: [disconnector, open or close]
+      why: Part 2 defines the device and its notes say when it can be operated.
+      not_here: "537"
+      not_here_why: Section 537 says which devices to use for isolation and switching rather than giving this capability.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5836217a
+    question: As well as switching or protective devices, a distribution board has terminals for which conductors?
+    answers:
+      - Line and main protective bonding conductors
+      - Neutral and functional earthing conductors
+      - Earthing and main protective bonding conductors
+      - text: Neutral and circuit protective conductors
+        correct: true
+    hint: Look up the term in Part 2.
+    explanation: A distribution board is an assembly with switching or protective devices and it also needs terminals for **neutral and circuit protective conductors**.
+    reference: "BS 7671 Part 2 (Definitions): Distribution board"
+    find:
+      keys: [distribution board, terminals]
+      why: Part 2 says what an assembly must contain to be called this.
+      not_here: "530"
+      not_here_why: Chapter 53 starts with common rules for devices rather than saying what each assembly contains.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e8277a72
+    question: A circuit runs from the origin of an installation to supply switchgear in an outlying building. What kind of circuit is it?
+    answers:
+      - A final circuit
+      - text: A distribution circuit
+        correct: true
+      - An auxiliary circuit
+      - A ring final circuit
+    hint: Look up the kinds of circuit in Part 2.
+    explanation: A circuit supplying switchgear or a distribution board is a **distribution circuit**, sometimes called a sub-main when it feeds an outlying building. A final circuit feeds equipment or outlets directly.
+    reference: "BS 7671 Part 2 (Definitions): Distribution circuit"
+    find:
+      keys: [circuit, switchgear, outlying building]
+      why: Part 2 defines the kinds of circuit by what they supply.
+      not_here: "314"
+      not_here_why: Section 314 deals with dividing an installation into circuits rather than naming each kind.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
