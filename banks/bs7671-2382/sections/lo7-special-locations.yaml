@@ -4656,6 +4656,265 @@ questions:
     difficulty: 2
     tags: [solar-pv]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-426c22d7
+    question: Which of these is outside the scope of the particular requirements for outdoor lighting installations?
+    answers:
+      - Floodlighting of sporting areas
+      - text: Temporary festoon lighting
+        correct: true
+      - Lighting in bus shelters
+      - Illumination of monuments
+    hint: Look at the scope at the start of the Part 7 section on outdoor lighting.
+    explanation: "**Temporary festoon lighting** is excluded. Floodlighting, monument illumination and bus shelter lighting are all listed as included."
+    reference: BS 7671 Reg 714.1
+    find:
+      keys: [scope, outdoor lighting installations]
+      why: Section 714 covers outdoor lighting and starts by listing what it includes and leaves out.
+      not_here: "559"
+      not_here_why: Section 559 deals with luminaires and lighting in general, not what the outdoor lighting section takes in.
+      index: Lighting installations, outdoor, scope
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7f5eb7a4
+    question: Which of these protective measures must not be used in an outdoor lighting installation?
+    answers:
+      - Double or reinforced insulation
+      - Automatic disconnection of supply
+      - text: Non-conducting location
+        correct: true
+      - Extra-low voltage provided by SELV
+    hint: Look in the Part 7 section on outdoor lighting, at protection against electric shock.
+    explanation: "Two measures are ruled out here: a **non-conducting location** and earth-free local equipotential bonding."
+    reference: BS 7671 Reg 714.410.3.6
+    find:
+      keys: [protective measures, outdoor lighting installation]
+      why: Section 714 covers outdoor lighting and says which shock protection measures may not be used there.
+      not_here: "411"
+      not_here_why: Section 411 describes automatic disconnection, not which measures outdoor lighting rules out.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-42124d73
+    question: What is the maximum disconnection time for a circuit feeding fixed equipment in a highway power supply protected by automatic disconnection?
+    answers:
+      - 0.4 s
+      - 0.2 s
+      - text: 5 s
+        correct: true
+      - 1 s
+    hint: Look in the Part 7 section on outdoor lighting, at automatic disconnection of supply.
+    explanation: These circuits have a maximum disconnection time of **5 s**, in both TN and TT systems. 0.4 s and 0.2 s are times a learner may carry over from the general rules for final circuits.
+    reference: BS 7671 Reg 714.411
+    find:
+      keys: [disconnection time, highway power supply]
+      why: Section 714 covers highway power supplies and sets its own disconnection time for their fixed equipment.
+      not_here: "411"
+      not_here_why: Section 411 gives the general disconnection times, not the one set for highway power supplies.
+      index: Highway power supplies, disconnection time
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-690b2806
+    question: Below what height above ground must a door giving access to electrical equipment in street furniture be locked or need a tool to open?
+    answers:
+      - 2.00 m
+      - 2.80 m
+      - 3.00 m
+      - text: 2.50 m
+        correct: true
+    hint: Look in the Part 7 section on outdoor lighting, at the provisions for basic protection.
+    explanation: The figure for such a door is **2.50 m**. 2.80 m is the height below which a luminaire needs a tool-removable barrier or enclosure to reach the light source.
+    reference: BS 7671 Reg 714.411.2.201
+    find:
+      keys: [door, street furniture]
+      why: Section 714 covers outdoor lighting and street furniture, including how access to live parts is restricted.
+      not_here: "416"
+      not_here_why: Section 416 gives the general rules for barriers and enclosures, not the height for doors in street furniture.
+      index: Street furniture, doors in, barrier or enclosure to be provided
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-253f93d0
+    question: A metal fence stands near an outdoor lighting installation but forms no part of it. What applies to the fence?
+    answers:
+      - A link to the main earthing terminal is required
+      - A bond to the nearest lighting column is required
+      - text: No link to the main earthing terminal is required
+        correct: true
+      - An earth electrode of its own is required
+    hint: Look in the Part 7 section on outdoor lighting, at protective equipotential bonding.
+    explanation: A nearby metal structure that is not part of the installation **does not have to be joined** to the main earthing terminal.
+    reference: BS 7671 Reg 714.411.3.1.2
+    find:
+      keys: [metal fence, outdoor lighting installation]
+      why: Section 714 covers outdoor lighting and says how nearby metalwork is treated for bonding.
+      not_here: "411"
+      not_here_why: Section 411 gives the general bonding rules, not the allowance for metalwork beside outdoor lighting.
+      index: Bonding, outdoor lighting installations, metallic structures need not be bonded
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b891d224
+    question: Which of these outdoor lighting arrangements requires additional protection by an RCD?
+    answers:
+      - Street lighting along a public road
+      - Floodlighting that illuminates a monument
+      - Platform lighting at a bus station
+      - text: Lighting in a public bus shelter
+        correct: true
+    hint: Look in the Part 7 section on outdoor lighting, at additional protection.
+    explanation: Lighting the public can reach needs an RCD, and **bus shelters** are given as an example. Street lighting, monument illumination and station platform lighting are excluded.
+    reference: BS 7671 Reg 714.411.3.4
+    find:
+      keys: [outdoor lighting, additional protection, RCD]
+      why: Section 714 covers outdoor lighting and lists which arrangements need additional protection and which are left out.
+      not_here: "415"
+      not_here_why: Section 415 sets what the RCD must be like, not which outdoor lighting needs one.
+      index: Lighting installations, outdoor, additional protection by RCD
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-01b18339
+    question: What range of ambient temperature, by the recommended external influence classes, applies to equipment in outdoor lighting installations?
+    answers:
+      - "-5 °C to +40 °C"
+      - text: "-40 °C to +40 °C"
+        correct: true
+      - "-25 °C to +55 °C"
+      - "-40 °C to +5 °C"
+    hint: Look in the Part 7 section on outdoor lighting, at external influences.
+    explanation: The recommended classes are AA2 and AA4, which together cover **-40 °C to +40 °C**.
+    reference: BS 7671 Reg 714.512.2.1
+    find:
+      keys: [ambient temperature, outdoor lighting installations]
+      why: Section 714 covers outdoor lighting and recommends external influence classes for it.
+      not_here: "512"
+      not_here_why: Section 512 gives the general rules on external influences, not the classes recommended for outdoor lighting.
+      index: Lighting installations, outdoor, external influences
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dab2acd2
+    question: What is the minimum degree of protection for electrical equipment in an outdoor lighting installation?
+    answers:
+      - IP23
+      - IP44
+      - text: IP33
+        correct: true
+      - IP54
+    hint: Look in the Part 7 section on outdoor lighting, at external influences.
+    explanation: Equipment needs at least **IP33**, whether that comes from how it is made or how it is installed.
+    reference: BS 7671 Reg 714.512.2.105
+    find:
+      keys: [degree of protection, outdoor lighting installation]
+      why: Section 714 covers outdoor lighting and sets a minimum IP rating for its equipment.
+      not_here: "512"
+      not_here_why: Section 512 asks for equipment to suit its surroundings but does not give the figure for outdoor lighting.
+      index: Lighting installations, outdoor, protection of equipment, IP rating
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8e67428f
+    question: When may the periodic inspection and RCD testing notices be left off an outdoor lighting installation?
+    answers:
+      - When it is controlled by a time switch or photocell
+      - When its enclosures are opened with a key or a tool
+      - When all of its equipment is rated at least IP33
+      - text: When it has a programmed inspection and testing procedure
+        correct: true
+    hint: Look in the Part 7 section on outdoor lighting, at identification and notices.
+    explanation: The notices need not be applied where there is a **programmed inspection and testing procedure** for the installation.
+    reference: BS 7671 Reg 714.514.12.201
+    find:
+      keys: [notices, outdoor lighting installation]
+      why: Section 714 covers outdoor lighting and says when the usual notices are not needed.
+      not_here: "514"
+      not_here_why: Section 514 sets out the notices themselves, not the relaxation for outdoor lighting.
+      index: Lighting installations, outdoor, notices, exemption from
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a4a12707
+    question: What must the durable label on the outside of a temporary supply unit for a highway power supply state?
+    answers:
+      - The maximum prospective fault current at the unit
+      - text: The maximum sustained current to be supplied
+        correct: true
+      - The rated residual operating current of its RCD
+      - The maximum earth fault loop impedance allowed
+    hint: Look in the Part 7 section on outdoor lighting, at identification and notices.
+    explanation: The label gives the **maximum sustained current** that the unit is to supply.
+    reference: BS 7671 Reg 714.514.12.202
+    find:
+      keys: [label, temporary supply unit]
+      why: Section 714 covers outdoor lighting and highway power supplies, including labelling of temporary supply units.
+      not_here: "514"
+      not_here_why: Section 514 covers labels in general, not the one for temporary supply units.
+      index: Temporary supply unit, label
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3a0354a7
+    question: Apart from the stated exception, what must each circuit of an outdoor lighting installation be capable of being individually isolated from?
+    answers:
+      - Each line conductor but not the neutral
+      - Each live conductor and the PEN conductor
+      - text: Each of the live supply conductors
+        correct: true
+      - Each live and each protective conductor
+    hint: Look in the Part 7 section on outdoor lighting, at devices for isolation.
+    explanation: Isolation is from **each live supply conductor**, which includes the neutral, apart from the general exception for isolation.
+    reference: BS 7671 Reg 714.537.2.1.1
+    find:
+      keys: [outdoor lighting installation, isolated]
+      why: Section 714 covers outdoor lighting and has its own rules on isolating its circuits.
+      not_here: "537"
+      not_here_why: Section 537 deals with isolating devices in general, not the rule for outdoor lighting circuits.
+      index: Lighting installations, outdoor, isolation and switching
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ba3547b9
+    question: Where only skilled or instructed persons isolate a highway power supply, with suitable precautions, in which system may a fuse carrier switch it on load?
+    answers:
+      - TT
+      - text: TN
+        correct: true
+      - IT
+      - TT or IT
+    hint: Look in the Part 7 section on outdoor lighting, at devices for isolation.
+    explanation: A suitably rated fuse carrier is permitted for isolation and on-load switching in **TN systems**, under these conditions.
+    reference: BS 7671 Reg 714.537.2.1.201
+    find:
+      keys: [highway power supply, fuse carrier]
+      why: Section 714 covers highway power supplies and says when a fuse carrier may isolate and switch them.
+      not_here: "537"
+      not_here_why: Section 537 covers isolating and switching devices in general, not this allowance for highway power supplies.
+      index: Highway power supplies, isolation and switching
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-54da2a67
+    question: Whose approval is needed to use the distributor's cut-out as the means of isolating a highway power supply?
+    answers:
+      - The highway authority
+      - The electricity supplier
+      - The meter operator
+      - text: The distributor
+        correct: true
+    hint: Look in the Part 7 section on outdoor lighting, at devices for isolation.
+    explanation: The cut-out may serve as the means of isolation only with the approval of **the distributor**.
+    reference: BS 7671 Reg 714.537.2.1.202
+    find:
+      keys: [cut-out, highway power supply]
+      why: Section 714 covers highway power supplies, including what may be used to isolate them.
+      not_here: "537"
+      not_here_why: Section 537 deals with isolating devices in general, not the approval needed to use this cut-out.
+      index: Highway power supplies, isolation by distributor’s cut-out, approval needed
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-56e81ed1
     question: Which of these falls outside the special requirements for mobile or transportable units?
     answers:
