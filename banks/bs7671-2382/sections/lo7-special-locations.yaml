@@ -978,3 +978,261 @@ questions:
     difficulty: 1
     tags: [swimming-pools-saunas]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-63a8fa54
+    question: Which of these on a construction site is left to the general requirements rather than the special ones for such sites?
+    answers:
+      - The earthworks area
+      - text: The site canteen
+        correct: true
+      - A building being demolished
+      - An extension being built
+    hint: Look at the scope of the Part 7 section for construction sites.
+    explanation: The special requirements do not apply to **administrative locations** such as offices and canteens, where Parts 1 to 6 apply. Earthworks, demolition and extension work are all covered.
+    reference: BS 7671 Reg 704.1.1
+    find:
+      keys: [construction site, general requirements]
+      why: Section 704 covers construction and demolition sites, and its scope says which areas of a site it leaves out.
+      not_here: "11"
+      not_here_why: Chapter 11 gives the scope of the whole book, not which parts of a building site are treated specially.
+      index: Construction site installations, scope of application
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c32e3c36
+    question: Equipment on a construction site should contain components of one installation only. For which of these circuits is an exception made?
+    answers:
+      - Lighting circuits
+      - text: Control circuits
+        correct: true
+      - Socket-outlet circuits
+      - Heating circuits
+    hint: Look at what the construction site section says about supplies.
+    explanation: Equipment must suit and be identified with its own supply, but **control and signalling circuits** are let off, as are inputs fed from a standby source.
+    reference: BS 7671 Reg 704.313.3
+    find:
+      keys: [construction site, components, one installation]
+      why: Section 704 covers construction and demolition sites, including how equipment relates to the several supplies a site may have.
+      not_here: "313"
+      not_here_why: Section 313 deals with supplies in general, not the mixing of installations within site equipment.
+      index: Construction site installations, supplies
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f70bc5ce
+    question: Which of these protective measures must not be used on a construction site?
+    answers:
+      - Automatic disconnection of supply
+      - text: Placing out of reach
+        correct: true
+      - Double or reinforced insulation
+      - Extra-low voltage provided by SELV
+    hint: Look at the protection against electric shock rules for construction sites.
+    explanation: "**Placing out of reach**, like the use of obstacles, is not allowed on a construction site. The other measures are not ruled out."
+    reference: BS 7671 Reg 704.410.3.5
+    find:
+      keys: [protective measures, construction site]
+      why: Section 704 covers construction and demolition sites and says which protective measures against shock are ruled out there.
+      not_here: "417"
+      not_here_why: Section 417 describes obstacles and placing out of reach, not the sites where they are banned.
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e450cadc
+    question: Which of these protective measures is ruled out for a construction site?
+    answers:
+      - Reduced low voltage
+      - text: Earth-free equipotential bonding
+        correct: true
+      - Extra-low voltage provided by PELV
+      - Electrical separation for one item of equipment
+    hint: Look at the protection against electric shock rules for construction sites.
+    explanation: "**Earth-free equipotential bonding** is not allowed, nor is a non-conducting location. Electrical separation is ruled out only where it supplies more than one item."
+    reference: BS 7671 Reg 704.410.3.6
+    find:
+      keys: [protective measures, construction site]
+      why: Section 704 covers construction and demolition sites and lists the protective measures that are not allowed there.
+      not_here: "418"
+      not_here_why: Section 418 describes these measures for supervised installations, not whether a building site may use them.
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-38c02fba
+    question: Electrical separation is used for 16 A socket-outlets on a construction site. How must the socket-outlets be supplied?
+    answers:
+      - Together from one winding with bonding between them
+      - text: Each from its own transformer or separate winding
+        correct: true
+      - In pairs from one transformer winding with an RCD
+      - Together from one transformer with an RCD at each
+    hint: Look at the rules for socket-outlet circuits in the construction site section.
+    explanation: Each socket-outlet, and each hand-held item, needs **an individual transformer or a separate winding**, so that one winding never serves several of them.
+    reference: BS 7671 Reg 704.410.3.10
+    find:
+      keys: [electrical separation, socket-outlets, construction site]
+      why: Section 704 covers construction and demolition sites and sets out how socket-outlets and hand-held equipment there may be protected.
+      not_here: "413"
+      not_here_why: Section 413 gives the general rules for electrical separation, not the particular arrangement asked for on a site.
+      index: Construction site installations, socket-outlet circuits
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e8d34318
+    question: On what condition may a PME earthing facility be used as the means of earthing on a construction site?
+    answers:
+      - An earth electrode is added at the main earthing terminal
+      - text: All extraneous-conductive-parts are reliably bonded
+        correct: true
+      - Every final circuit has an RCD rated at 30 mA
+      - All exposed-conductive-parts have supplementary bonding
+    hint: Look at the automatic disconnection rules for construction sites.
+    explanation: It is barred unless **all extraneous-conductive-parts** have a dependable connection to the main earthing terminal, something very hard to achieve and keep up on a site.
+    reference: BS 7671 Reg 704.411.3.1
+    find:
+      keys: [PME earthing facility, construction site]
+      why: Section 704 covers construction and demolition sites and limits the use of a PME earthing facility there.
+      not_here: "411"
+      not_here_why: Section 411 covers PME and bonding in general, not the restriction that applies on a building site.
+      index: Protective multiple earthing (PME), construction sites
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ff8228ea
+    question: On a construction site, what is the maximum rated residual operating current of the RCD for a circuit supplying socket-outlets rated above 32 A?
+    answers:
+      - 30 mA
+      - text: 500 mA
+        correct: true
+      - 100 mA
+      - 300 mA
+    hint: Look at the disconnection rules for construction sites.
+    explanation: For socket-outlet circuits rated above 32 A, an RCD of not more than **500 mA** must disconnect a fault within the required time. 30 mA is the familiar figure for additional protection, not this limit.
+    reference: BS 7671 Reg 704.411.3.2.1
+    find:
+      keys: [construction site, socket-outlets, above 32 A]
+      why: Section 704 covers construction and demolition sites and changes the disconnection rules for socket-outlet circuits there.
+      not_here: "411"
+      not_here_why: Section 411 gives the general disconnection rules, not the RCD limit set for larger site socket-outlets.
+      index: Construction site installations, automatic disconnection of supply
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9ca082d5
+    question: What must provide basic protection for SELV and PELV circuits on a construction site, whatever their nominal voltage?
+    answers:
+      - Obstacles, or placing out of reach
+      - text: Insulation, or barriers or enclosures
+        correct: true
+      - An RCD, or an insulation monitoring device
+      - Low voltage limits, or a current-limiting source
+    hint: Look at the extra-low voltage rules for construction sites.
+    explanation: On a site, **basic insulation, or barriers or enclosures**, is needed for SELV and PELV circuits at any nominal voltage, AC or DC.
+    reference: BS 7671 Reg 704.414.4.5
+    find:
+      keys: [SELV, PELV, construction site]
+      why: Section 704 covers construction and demolition sites and adds its own rule for basic protection of extra-low voltage circuits.
+      not_here: "414"
+      not_here_why: Section 414 gives the general SELV and PELV rules, where the need for basic protection depends on the conditions.
+      index: Construction site installations, SELV and PELV circuits
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-960a2b3a
+    question: Which standard must assemblies distributing electricity on construction sites comply with?
+    answers:
+      - BS EN 61439-2
+      - text: BS EN 61439-4
+        correct: true
+      - BS EN 61439-3
+      - BS EN 60309-2
+    hint: Look at compliance with standards in the construction site section.
+    explanation: Assemblies for distribution on construction and demolition sites must meet **BS EN 61439-4**. BS EN 60309-2 is for plugs and socket-outlets.
+    reference: BS 7671 Reg 704.511.1
+    find:
+      keys: [assemblies, construction sites]
+      why: Section 704 covers construction and demolition sites and names the standard for its site distribution assemblies.
+      not_here: "511"
+      not_here_why: Section 511 asks for compliance with standards in general, not which one applies to site assemblies.
+      index: Construction site installations, assembly for construction sites (ACS)
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eaa7882d
+    question: Which of these is named as a risk of damage to consider for electrical equipment on a construction site?
+    answers:
+      - Lightning strikes
+      - text: Severing
+        correct: true
+      - Solar radiation
+      - Mould growth
+    hint: Look at the external influences part of the construction site section.
+    explanation: The risks listed include **severing**, abrasion, impact, flexing, corrosive substances, moving vehicles and the entry of liquids or solids.
+    reference: BS 7671 Reg 704.512.2
+    find:
+      keys: [damage, construction site]
+      why: Section 704 covers construction and demolition sites and lists the site conditions that could damage equipment.
+      not_here: "512"
+      not_here_why: Section 512 covers external influences in general, without the list of hazards particular to a building site.
+      index: Construction site installations, external influences
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0a10d9d8
+    question: Which flexible cable type is called for on a construction site at voltages above reduced low voltage?
+    answers:
+      - H05VV-F
+      - text: H07RN-F
+        correct: true
+      - H07V-K
+      - 3183A thermoplastic
+    hint: Look at the wiring systems rules for construction sites.
+    explanation: Above reduced low voltage the cable must be **H07RN-F** or an equivalent heavy duty flexible cable. The low temperature thermoplastic types such as 3183A are for reduced low voltage systems.
+    reference: BS 7671 Reg 704.522.8.11
+    find:
+      keys: [flexible cable, construction site, reduced low voltage]
+      why: Section 704 covers construction and demolition sites and names the flexible cables to use on a site.
+      not_here: "522"
+      not_here_why: Section 522 deals with mechanical stresses on wiring in general, not the cable types named for building sites.
+      index: Construction site installations, wiring systems
+    difficulty: 2
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8bdb66be
+    question: A cable on a construction site cannot avoid crossing a site road. What must be provided?
+    answers:
+      - A warning notice on each side of the road
+      - text: Protection against damage and contact with plant
+        correct: true
+      - A burial depth of at least 600 mm below the road
+      - A reduced low voltage supply for that circuit
+    hint: Look at the mechanical stress rules for wiring on construction sites.
+    explanation: Cables should be kept off roads and walkways, and where that is unavoidable they need **protection against mechanical damage** and against contact with plant machinery.
+    reference: BS 7671 Reg 704.522.8.101
+    find:
+      keys: [cable, construction site, site road]
+      why: Section 704 covers construction and demolition sites and has its own rules for protecting cables from site activity.
+      not_here: "522"
+      not_here_why: Section 522 covers mechanical stresses on wiring generally, without a rule for cables crossing site roads.
+      index: Construction site installations, cables to be protected against mechanical damage
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-454e206c
+    question: What must the device isolating the incoming supply to an assembly for construction sites (ACS) be suitable for?
+    answers:
+      - Tripping on residual current
+      - text: Securing in the off position
+        correct: true
+      - Breaking the neutral before the lines
+      - Operating from a remote position
+    hint: Look at the isolation devices rules for construction sites.
+    explanation: It must be capable of **being secured in the off position**, for example with a padlock or by putting it in a lockable enclosure.
+    reference: BS 7671 Reg 704.537.2
+    find:
+      keys: [isolating, incoming supply, assembly for construction sites]
+      why: Section 704 covers construction and demolition sites, including the switching and isolation each site assembly needs.
+      not_here: "537"
+      not_here_why: Section 537 gives the general rules for isolation devices, not what a site assembly must have.
+      index: Construction site installations, isolation of incoming supply
+    difficulty: 1
+    tags: [construction-agricultural]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
