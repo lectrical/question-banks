@@ -3406,7 +3406,7 @@ questions:
     answers:
       - General supply to the main distribution board
       - Main distribution board to catering equipment
-      - text: Safety source to the main distribution board
+      - text: Emergency source to the main distribution board
         correct: true
       - Main distribution board to sterilising equipment
     hint: Look in the Part 7 section for medical locations, at the circuits of safety services.
