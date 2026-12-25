@@ -11,8 +11,15 @@ questions:
     hint: The "C" means combined.
     explanation: In a **TN-C-S** system the neutral and protective functions are combined in a PEN conductor in part of the supply (PME).
     reference: BS 7671 Reg 312.2 (system figures)
+    find:
+      keys: [system of earthing, PEN]
+      why: Section 312 sets out the types of system earthing, with a figure for each and the meaning of the letters.
+      not_here: "543"
+      not_here_why: Section 543 deals with protective and PEN conductors themselves, not with how each type of system is arranged.
+      index: Earthing, system, types of
+    difficulty: 1
     tags: [earthing-arrangements]
-    labels: [earthing-systems, paper-q07]
+    labels: [claude-draft, earthing-systems, paper-q07, "source: A2:2022+A3:2024"]
   - id: q-a4eccedb
     question: Which characteristic of a public supply can only be found out by asking the distributor?
     answers:
@@ -24,8 +31,15 @@ questions:
     hint: The others can be measured or calculated.
     explanation: Ze and prospective fault current can be **measured**, and maximum demand is **assessed by calculation**. The **nominal voltage** is a declared value, so it is found by enquiry.
     reference: BS 7671 Reg 313.1
+    find:
+      keys: [public supply, distributor]
+      why: Section 313 lists the characteristics of a supply that have to be found out, and the ways of doing so.
+      not_here: "311"
+      not_here_why: Section 311 deals with the installation's demand and diversity, not with the characteristics of the supply.
+      index: Supply, nature of, assessment
+    difficulty: 2
     tags: [supplies-assessment]
-    labels: [supply-characteristics, paper-q08]
+    labels: [claude-draft, supply-characteristics, paper-q08]
   - id: q-8d9c8d1d
     question: An installation has several final circuits. How must it be divided to meet BS 7671?
     answers:
@@ -37,8 +51,15 @@ questions:
     hint: Think about being able to isolate and protect each circuit on its own.
     explanation: Every final circuit needs **its own way on a distribution board**. The wiring of one circuit must also stay electrically apart from the others, so a circuit that has been isolated cannot become live through another.
     reference: BS 7671 Reg 314.4
+    find:
+      keys: [final circuits, divided]
+      why: Section 314 deals with dividing an installation into circuits and how final circuits are kept apart.
+      not_here: "46"
+      not_here_why: Chapter 46 covers isolation and switching, not how circuits are arranged at a distribution board.
+      index: Final circuits, connection to separate ways
+    difficulty: 1
     tags: [supplies-assessment]
-    labels: [division-of-installation, paper-q09]
+    labels: [claude-draft, division-of-installation, paper-q09, "source: A2:2022+A3:2024"]
   - id: q-37ee4601
     question: Which of these is NOT one of the general categories of external influence in BS 7671?
     answers:
@@ -50,8 +71,14 @@ questions:
     hint: The categories are coded A, B and C.
     explanation: The three categories are **A – Environment**, **B – Utilisation** and **C – Construction of buildings**. Contamination is not a category.
     reference: BS 7671 Appendix 5
+    find:
+      keys: [external influence, general categories]
+      why: Appendix 5 classifies external influences and explains the letters and numbers of their codes.
+      not_here: "512"
+      not_here_why: Section 512 says equipment must suit its surroundings but does not set out the classification itself.
+    difficulty: 1
     tags: [other-appendix-tables]
-    labels: [external-influences, paper-q10]
+    labels: [claude-draft, external-influences, paper-q10, "source: A2:2022+A3:2024"]
   - id: q-2dddd660
     question: When assessing the compatibility of characteristics, what should be considered?
     answers:
@@ -63,8 +90,15 @@ questions:
     hint: Equipment can upset other equipment through interference.
     explanation: Compatibility includes harmful effects between equipment, including **electromagnetic compatibility (EMC)**.
     reference: BS 7671 Chapter 33
+    find:
+      keys: [compatibility of characteristics]
+      why: Chapter 33, in the part of the book on assessing the installation, deals with the compatibility of equipment.
+      not_here: "515"
+      not_here_why: Section 515 is about preventing harmful interaction when equipment is chosen and installed, not about the assessment.
+      index: Compatibility of equipment
+    difficulty: 1
     tags: [supplies-assessment]
-    labels: [compatibility, paper-q11]
+    labels: [claude-draft, compatibility, paper-q11, "source: A2:2022+A3:2024"]
   - id: q-f790f7ca
     question: Which of these is an example of a safety service?
     answers:
@@ -76,8 +110,15 @@ questions:
     hint: Safety services protect people in an emergency. Standby supplies are not safety services.
     explanation: "**Smoke and heat extraction** is listed as a safety service, along with emergency lighting and fire alarms. Standby systems are not safety services."
     reference: BS 7671 Chapter 56
+    find:
+      keys: [safety service]
+      why: Chapter 56 covers supplies for safety services and gives examples of what counts as one.
+      not_here: "313"
+      not_here_why: Section 313 says the supplies for safety services must be assessed, but does not give examples of the services.
+      index: Safety services
+    difficulty: 1
     tags: [safety-services]
-    labels: [safety-services, paper-q12]
+    labels: [claude-draft, safety-services, paper-q12, "source: A2:2022+A3:2024"]
   - id: q-747e248d
     question: Which characteristic of an installation is assessed in line with Chapter 34?
     answers:
@@ -89,9 +130,14 @@ questions:
     hint: Regulation 301.1 lists each characteristic beside the chapter that covers it.
     explanation: Chapter 34 deals with **maintainability**. Compatibility of equipment is Chapter 33, external influences Chapter 32 and continuity of service Chapter 36.
     reference: BS 7671 Reg 301.1
+    find:
+      keys: [characteristic, assessed, Chapter 34]
+      why: Section 301 lists each characteristic to be assessed beside the chapter that covers it.
+      not_here: "33"
+      not_here_why: Chapter 33 deals with one of the other characteristics, so it does not say what Chapter 34 covers.
     difficulty: 2
     tags: [supplies-assessment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e149bbae
     question: Which quantity must be determined so the design stays within thermal limits and admissible voltage drop?
     answers:
@@ -103,9 +149,15 @@ questions:
     hint: Look at the first regulation of Chapter 31, on demand and diversity.
     explanation: The **maximum demand** is determined, and diversity may be allowed for when doing so. The total connected load is tempting, but it ignores diversity and so can overstate the demand.
     reference: BS 7671 Reg 311.1
+    find:
+      keys: [thermal limits, voltage drop]
+      why: Section 311 deals with the demand on an installation and the allowance for diversity when designing it.
+      not_here: "525"
+      not_here_why: Section 525 sets limits for voltage drop, not the quantity to be worked out first for the design.
+      index: Maximum demand, assessment of
     difficulty: 1
     tags: [supplies-assessment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-81620f17
     question: In a three-phase 4-wire AC arrangement, which conductor is by definition not a live conductor but still carries operating current?
     answers:
@@ -117,9 +169,15 @@ questions:
     hint: Look at the figures for current-carrying conductors in AC circuits, and the text below Fig 3.5.
     explanation: A **PEN conductor** combines neutral and protective functions, so by definition it is not counted as live, yet it carries the operating current. A neutral conductor is live. A PE conductor carries no operating current.
     reference: BS 7671 Reg 312.1.1
+    find:
+      keys: [three-phase 4-wire, live conductor]
+      why: Section 312 shows the arrangements of current-carrying conductors and says how each conductor is regarded.
+      not_here: "543"
+      not_here_why: Section 543 deals with sizing and using protective and PEN conductors, not with the arrangements of current-carrying conductors.
+      index: Current-carrying conductors, arrangements of
     difficulty: 2
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-cce90130
     question: How are PEL and PEM conductors in DC circuits regarded?
     answers:
@@ -131,9 +189,15 @@ questions:
     hint: Look at the note beneath the DC arrangements in Regulation 312.1.2.
     explanation: PEL and PEM conductors carry operating current but are **not live conductors**. That is why a DC arrangement is described as 2-wire or 3-wire without counting them as live.
     reference: BS 7671 Reg 312.1.2
+    find:
+      keys: [PEL and PEM, DC circuits]
+      why: Section 312 shows the conductor arrangements for DC circuits and says how each conductor is regarded.
+      not_here: "2"
+      not_here_why: Part 2 explains terms, but the point about these conductors in DC arrangements is made with the arrangements themselves.
+      index: Current-carrying conductors, arrangements of
     difficulty: 3
     tags: [earthing-arrangements]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-11a4065c
     question: What do the Regulations require of standby systems, as opposed to safety services?
     answers:
@@ -145,9 +209,15 @@ questions:
     hint: Look at the notes to Regulation 313.2.
     explanation: The Regulations give **no particular requirements** for standby systems; the supply for them is simply assessed separately. Chapters 35 and 56 apply to safety services.
     reference: BS 7671 Reg 313.2
+    find:
+      keys: [standby systems, safety services]
+      why: Section 313 covers assessing supplies, including those for safety services and standby systems.
+      not_here: "56"
+      not_here_why: Chapter 56 is about supplies for safety services and leaves standby systems out of its scope.
+      index: Supplies, standby, assessment
     difficulty: 2
     tags: [supplies-assessment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-eba49d96
     question: Which of these is a reason for dividing an installation into circuits?
     answers:
@@ -159,9 +229,15 @@ questions:
     hint: Regulation 314.1 gives a list of reasons; read it beside Chapter 43 and Chapter 46.
     explanation: Splitting the installation keeps the standing protective conductor current on each RCD low, so it is less likely to trip when there is no fault. Division of circuits does not remove the need for bonding or alter the fault current at the origin.
     reference: BS 7671 Reg 314.1
+    find:
+      keys: [dividing an installation, circuits]
+      why: Section 314 deals with the division of an installation and the aims that division has to meet.
+      not_here: "531"
+      not_here_why: Section 531 is about choosing devices such as RCDs, not why an installation is split into circuits.
+      index: Division of installation
     difficulty: 2
     tags: [supplies-assessment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5fc3773a
     question: Parts of an installation needing separate control are given separate circuits. What else must be taken into account?
     answers:
@@ -173,9 +249,15 @@ questions:
     hint: Look at the general requirements for dividing an installation, Section 314.
     explanation: The designer must think about what is lost when any **single protective device** operates, so that the other circuits are unaffected by a failure elsewhere.
     reference: BS 7671 Reg 314.2
+    find:
+      keys: [separate control, separate circuits]
+      why: Section 314 deals with dividing an installation, including parts that need their own control.
+      not_here: "46"
+      not_here_why: Chapter 46 says where isolation and switching are needed, not what to weigh when giving parts their own circuits.
+      index: Final circuits, separate control of
     difficulty: 2
     tags: [supplies-assessment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-fac8a8cc
     question: The number of final circuits should help compliance with which chapter on current-carrying capacity of conductors?
     answers:
@@ -187,9 +269,15 @@ questions:
     hint: Regulation 314.3 names the chapters on overcurrent protection, isolation and conductors.
     explanation: Regulation 314.3 ties the number of circuits and points to Chapter 43 (overcurrent), Chapter 46 and Section 537 (isolation and switching) and **Chapter 52** (current-carrying capacity of conductors).
     reference: BS 7671 Reg 314.3
+    find:
+      keys: [number of final circuits, current-carrying capacity]
+      why: Section 314 covers dividing an installation and names the chapters that the number of circuits must help to satisfy.
+      not_here: "523"
+      not_here_why: Section 523 gives rules on how much current cables carry, not what decides the number of final circuits.
+      index: Final circuits, number required
     difficulty: 2
     tags: [supplies-assessment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-3bca4d09
     question: Which of these characteristics of equipment must be assessed for harmful effects on other equipment or the supply?
     answers:
@@ -201,9 +289,15 @@ questions:
     hint: Look at the list under Chapter 33, on compatibility.
     explanation: "**Starting currents** are one of the characteristics listed, along with items such as harmonic currents, unbalanced loads and power factor. The other options are properties of the supply or circuit rather than of the equipment."
     reference: BS 7671 Reg 331.1
+    find:
+      keys: [characteristics of equipment, harmful effects]
+      why: Section 331 deals with the compatibility of characteristics and gives examples of those to be assessed.
+      not_here: "515"
+      not_here_why: Section 515 is about preventing harmful interaction when installing, and does not list the characteristics to assess.
+      index: Compatibility of equipment
     difficulty: 2
     tags: [supplies-assessment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9cbf85f3
     question: Which kind of requirement must all electrical equipment in an installation meet under Section 332?
     answers:
@@ -215,9 +309,15 @@ questions:
     hint: Section 332 follows the one on compatibility of equipment, in Chapter 33.
     explanation: All equipment must meet the relevant **electromagnetic compatibility (EMC)** requirements and comply with the EMC standard that applies to it.
     reference: BS 7671 Reg 332.1
+    find:
+      keys: [all electrical equipment, Section 332]
+      why: Section 332 is the part of the compatibility chapter that all equipment in an installation has to satisfy.
+      not_here: "444"
+      not_here_why: Section 444 gives measures against electromagnetic disturbances, not the general requirement placed on equipment here.
+      index: Electromagnetic compatibility
     difficulty: 1
     tags: [supplies-assessment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-807e7eed
     question: Which chapter gives measures to reduce induced voltage disturbances and electromagnetic interference?
     answers:
@@ -229,9 +329,15 @@ questions:
     hint: Regulation 332.2 sends the designer to a chapter within Part 4.
     explanation: The designer must consider such measures, which are given in **Chapter 44**. Chapter 43 covers overcurrent protection and Chapter 46 isolation and switching.
     reference: BS 7671 Reg 332.2
+    find:
+      keys: [induced voltage disturbances, electromagnetic interference]
+      why: Section 332 covers electromagnetic compatibility and tells the designer where the measures are to be found.
+      not_here: "515"
+      not_here_why: Section 515 deals with harmful interaction between installed equipment, and is not where the designer is sent for these measures.
+      index: Electromagnetic interference, measures to reduce
     difficulty: 2
     tags: [supplies-assessment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-524428f5
     question: Who must be consulted when assessing the frequency and quality of maintenance an installation will receive?
     answers:
@@ -243,9 +349,15 @@ questions:
     hint: Look at the start of Chapter 34.
     explanation: The party **responsible for operating or maintaining** the installation is consulted, because they know the maintenance it will really receive. The distributor is consulted about equipment that affects the supply, which is a different matter.
     reference: BS 7671 Reg 341.1
+    find:
+      keys: [maintenance, consulted]
+      why: Chapter 34 deals with maintainability, including the assessment of the maintenance an installation can expect.
+      not_here: "652"
+      not_here_why: Section 652 is about how often to inspect and test an installation in service, not the assessment made when designing it.
+      index: Maintainability, assessment of
     difficulty: 1
     tags: [supplies-assessment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-509fec9a
     question: Which of these is a recognised source for safety services?
     answers:
@@ -257,9 +369,15 @@ questions:
     hint: Look at Chapter 35, on safety services.
     explanation: Recognised sources are storage batteries, **primary cells**, generator sets independent of the normal supply, and a separate feeder that is effectively independent of the normal one. A source that depends on the normal supply fails with it.
     reference: BS 7671 Reg 351.1
+    find:
+      keys: [recognised source, safety services]
+      why: Chapter 35 introduces safety services and lists the electrical sources recognised for them.
+      not_here: "313"
+      not_here_why: Section 313 asks for these supplies to be assessed but does not list the recognised sources.
+      index: Safety services, recognized
     difficulty: 2
     tags: [safety-services]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-3007296f
     question: Which of these must be considered when assessing the need for continuity of service for a circuit?
     answers:
@@ -271,6 +389,11 @@ questions:
     hint: Look at Chapter 36, which follows safety services.
     explanation: The characteristics to consider include system earthing, selectivity of protective devices, number of circuits, multiple supplies and the **use of monitoring devices**.
     reference: BS 7671 Reg 361.1
+    find:
+      keys: [continuity of service, circuit]
+      why: Chapter 36 deals with continuity of service and lists what to consider for each circuit.
+      not_here: "314"
+      not_here_why: Section 314 covers dividing the installation into circuits, not the assessment of which circuits need an unbroken supply.
     difficulty: 2
     tags: [supplies-assessment]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
