@@ -108,7 +108,7 @@ questions:
         correct: true
       - A connection to the cooker circuit's protective conductor
     hint: Ask whether the pipework can bring in a potential, usually earth potential.
-    explanation: Bonding is only needed for **extraneous-conductive-parts**. Metallic pipes with an insulating section where they enter the building need not be bonded.
+    explanation: Bonding is only needed for **extraneous-conductive-parts**. Metallic pipes inside a building fed by a plastic pipe do not normally need bonding.
     reference: BS 7671 Reg 411.3.1.2
     find:
       keys: [gas, copper pipework, bonding]
@@ -167,8 +167,8 @@ questions:
       - text: "0.9"
         correct: true
       - "1.45"
-    hint: Buried cable ratings assume 20 °C ground. The usual overload rule assumes 30 °C air.
-    explanation: The usual 1.45 overload rule is based on cables in **30 °C air**. Buried cable ratings are based on **20 °C ground**, so an overload could make the cable too hot. Using **0.9 × Iz** allows for this.
+    hint: Buried cables have their own overload rule, different from the one for a semi-enclosed fuse.
+    explanation: Where the cable's rating is based on 20 °C ground, the usual 1.45 overload condition is met if the device's rated current In does not exceed **0.9 × Iz**.
     reference: BS 7671 Section 433
     find:
       keys: [buried cable, overload protection]
@@ -202,11 +202,11 @@ questions:
   - id: q-6752473b
     question: Cables are to be run in a building of national significance. Which method may be used to protect against thermal effects?
     answers:
-      - text: Enclosing the cables in non-combustible solid walls, such as concrete
+      - text: Setting the cables in non-combustible solid walls
         correct: true
-      - Clipping PVC cables to timber joists
-      - Laying PVC cables on open cable tray
-      - Running PVC cables in surface PVC conduit
+      - Clipping PVC cables directly to timber joists
+      - Laying PVC sheathed cables on open cable tray
+      - Running PVC cables in surface-mounted PVC conduit
     hint: The aim is to keep fire away from irreplaceable property.
     explanation: In locations of national significance, measures include mineral insulated or fire-resistant cables, and installing cables **in non-combustible solid walls, ceilings or floors**.
     reference: BS 7671 Reg 422.6
@@ -239,15 +239,15 @@ questions:
     tags: [overcurrent-protection]
     labels: [claude-draft, ring-final, overload, paper-q24, "source: A2:2022+A3:2024"]
   - id: q-bc0a0574
-    question: A circuit wired in 6 mm² copper with 70 °C thermoplastic insulation carries a short-circuit current of 290 A. About how long until the insulation reaches its limiting temperature?
+    question: A circuit wired in 6 mm² copper with 70 °C thermoplastic insulation carries a short-circuit current of 320 A. About how long until the insulation reaches its limiting temperature?
     answers:
-      - 1.95 s
-      - 3.08 s
-      - text: 5.66 s
+      - 2.03 s
+      - 3.52 s
+      - text: 4.65 s
         correct: true
-      - 9.42 s
-    hint: Use t = k²S² ÷ I², with k = 115.
-    explanation: t = k²S² ÷ I² = (115² × 6²) ÷ 290² = 476 100 ÷ 84 100 ≈ **5.66 s**. The k values are meant for times up to 5 s, so take this as a rough figure.
+      - 7.19 s
+    hint: Use t = k²S² ÷ I², with k from Table 43.1.
+    explanation: t = k²S² ÷ I² = (115² × 6²) ÷ 320² = 476 100 ÷ 102 400 ≈ **4.65 s**. This is within the 5 s for which the k values are meant.
     reference: BS 7671 Reg 434.5.2 and Table 43.1
     find:
       keys: [short-circuit current, insulation]
@@ -287,13 +287,13 @@ questions:
       - text: Securing in the OFF (open) position
         correct: true
     hint: Stop someone switching it back on by mistake.
-    explanation: Where the device is not under the continuous supervision of the person doing the work, it must be capable of being **secured in the open (off) position**, for example by a padlock.
+    explanation: Unless the means of switching off stays under the control of the person doing the work, the equipment must be prevented from restarting by mistake, for example by **securing the device in the off position** with a padlock.
     reference: BS 7671 Reg 464.2
     find:
       keys: [isolator, mechanical maintenance]
       why: Chapter 46 says when switching off for mechanical maintenance is needed, and that equipment must not be able to start again by mistake.
-      not_here: "537"
-      not_here_why: Section 537 covers choosing the switching devices, not what to do when nobody can watch the switch.
+      not_here: "465"
+      not_here_why: Section 465 is about emergency switching off to remove an unexpected danger, not keeping equipment off during maintenance.
       index: Mechanical maintenance switching, requirements
     difficulty: 1
     tags: [isolation-switching]
@@ -332,8 +332,8 @@ questions:
     find:
       keys: [enhanced protective provision]
       why: Section 410 gives the general requirements for protective measures, including what a measure is made up of.
-      not_here: "412"
-      not_here_why: Section 412 covers double and reinforced insulation as a measure, not the general make-up of every measure.
+      not_here: "416"
+      not_here_why: Section 416 covers provisions for basic protection only, such as basic insulation, not one provision that does both jobs.
       index: Basic protection and fault protection, enhanced protective provision providing
     difficulty: 2
     tags: [other-shock-protection]
@@ -344,10 +344,10 @@ questions:
       - Obstacles
       - Placing out of reach
       - Non-conducting location
-      - text: Extra-low voltage (SELV and PELV)
+      - text: SELV and PELV
         correct: true
     hint: Compare the general list in Chapter 41 with the measures kept for special cases.
-    explanation: The generally permitted measures are automatic disconnection, double or reinforced insulation, electrical separation for one item of equipment, and **extra-low voltage (SELV and PELV)**. Obstacles, placing out of reach and non-conducting location are restricted measures, usable only where the installation is supervised.
+    explanation: The generally permitted measures are automatic disconnection, double or reinforced insulation, electrical separation for one item of equipment, and **extra-low voltage (SELV and PELV)**. Obstacles, placing out of reach and non-conducting location are restricted measures, only for installations controlled or supervised by skilled or instructed persons.
     reference: BS 7671 Reg 410.3.3
     find:
       keys: [protective measures, any part of an installation]
@@ -472,8 +472,8 @@ questions:
     find:
       keys: [additional protection, RCD]
       why: Section 411 opens by describing the protective measure of automatic disconnection, including where additional protection is called for and what provides it.
-      not_here: "531"
-      not_here_why: Section 531 is about choosing and fitting RCDs and other devices, not about what the protective measure itself requires.
+      not_here: "422"
+      not_here_why: Section 422 deals with places of particular fire risk, where RCDs are used against fire rather than for additional protection.
       index: Automatic disconnection of supply, description of protective measure
     difficulty: 1
     tags: [automatic-disconnection]
@@ -651,8 +651,8 @@ questions:
     find:
       keys: [PEN conductor, fixed installation]
       why: Section 411 covers TN systems, including when one conductor serves as both protective and neutral, and what may not be fitted in it.
-      not_here: "543"
-      not_here_why: Section 543 deals with selecting and installing protective conductors, but the restriction on devices in a PEN conductor is stated in the TN rules.
+      not_here: "542"
+      not_here_why: Section 542 is about earthing arrangements, such as electrodes and earthing conductors, not what may be put in a PEN conductor.
       index: PEN conductors, isolation or switching of, prohibited
     difficulty: 3
     tags: [automatic-disconnection]
@@ -817,7 +817,7 @@ questions:
     tags: [automatic-disconnection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-266f4079
-    question: Which of these may be used as a monitoring or protective device in an IT system?
+    question: Which of these is listed in the IT system rules of Chapter 41 as a monitoring or protective device?
     answers:
       - An arc fault detection device
       - text: A residual current monitoring device
@@ -830,8 +830,8 @@ questions:
     find:
       keys: [IT system, monitoring or protective device]
       why: Section 411 includes a part on IT systems, which lists the kinds of monitoring and protective devices allowed there.
-      not_here: "531"
-      not_here_why: Section 531 is about choosing and installing devices in general, not the list tied to an IT system.
+      not_here: "534"
+      not_here_why: Section 534 is about surge protective devices, not the devices used to watch for or clear faults in an IT system.
       index: IT system, exposed-conductive-parts in
     difficulty: 2
     tags: [automatic-disconnection]
@@ -850,8 +850,8 @@ questions:
     find:
       keys: [first fault, IT system]
       why: Section 411 covers automatic disconnection and has an IT system part that says how a first fault must be signalled when the system is not set up to disconnect.
-      not_here: "531"
-      not_here_why: Section 531 is about picking and fitting disconnecting devices, not how an IT system signals its first fault.
+      not_here: "542"
+      not_here_why: Section 542 is about earthing arrangements, not how an IT system signals its first fault.
       index: IT system, first fault in
     difficulty: 2
     tags: [automatic-disconnection]
@@ -939,19 +939,19 @@ questions:
   - id: q-b0ce9727
     question: Which of these may be the source of an FELV system?
     answers:
-      - text: A transformer with at least simple separation
+      - text: A transformer with simple separation
         correct: true
-      - An autotransformer
-      - A potentiometer
-      - A semiconductor device
+      - An autotransformer with tapped windings
+      - A potentiometer connected across the supply
+      - A semiconductor voltage-reducing device
     hint: Look at the rules on sources for FELV.
-    explanation: The allowed choice is a **transformer giving at least simple separation** of its windings. An autotransformer, potentiometer or semiconductor device gives no such separation, so its output is treated as an extension of the input circuit.
+    explanation: The source must be a **transformer giving at least simple separation** of its windings, or one that meets Regulation 414.3. Where an autotransformer, potentiometer or semiconductor device gives no such separation, its output is treated as an extension of the input circuit.
     reference: BS 7671 Reg 411.7.4
     find:
       keys: [source, FELV system]
       why: Section 411 has a part on FELV, and its sources rule lists what may supply such a system.
       not_here: "414"
-      not_here_why: Section 414 lists the sources allowed for SELV and PELV, which are not the FELV sources.
+      not_here_why: Section 414 is written for SELV and PELV; FELV has its own source rule, which asks for only simple separation in a transformer.
       index: Functional extra-low voltage systems, primary circuit of
     difficulty: 2
     tags: [automatic-disconnection]
