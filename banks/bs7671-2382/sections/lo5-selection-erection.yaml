@@ -4129,8 +4129,8 @@ questions:
       - Protection from each line conductor to neutral
       - text: Protection from every live conductor to PE
         correct: true
-      - Protection from each line conductor to PE
-      - Protection from neutral to PE
+      - Protection from line to neutral, and from neutral to PE
+      - Protection from line to PE, but none from neutral to PE
     hint: Look in Section 534, at the connection types and Figure 534.3.
     explanation: "**CT1** (the 4+0 configuration) gives a mode of protection from every live conductor, line and neutral, to PE. The arrangement with line-to-neutral plus neutral-to-PE is CT2."
     reference: BS 7671 Reg 534.4.3.1
@@ -4149,7 +4149,7 @@ questions:
       - text: Line to neutral, and neutral to PE
         correct: true
       - Each live conductor to PE
-      - Line to PE, and neutral to PE
+      - Line to neutral, and line to PE
       - Line to line, and line to PE
     hint: Look in Section 534, at the connection types and Figure 534.4.
     explanation: "**CT2** (the 3+1 configuration) has protection between each line conductor and neutral, and between neutral and PE. Protection from each live conductor to PE is CT1."
@@ -4224,7 +4224,7 @@ questions:
     tags: [surge-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c8bbf4e5
-    question: A building is protected against direct lightning strike. Which rating selects the SPDs at its origin?
+    question: A building is protected against direct lightning strike. Which discharge current rating are the SPDs at its origin selected by?
     answers:
       - Nominal discharge current, Inspd
       - Short-circuit current rating, Isccr
@@ -4327,8 +4327,8 @@ questions:
     question: If declared, how does the Ifi of an SPD relate to the largest prospective fault current where it connects?
     answers:
       - Not higher than it
-      - Not lower than half of it
-      - Not lower than the voltage protection level
+      - Equal to half of it
+      - Equal to the nominal discharge current
       - text: Not lower than it
         correct: true
     hint: Look in Section 534, at the regulation on follow current interrupt rating, and Figure 534.5.
@@ -4644,12 +4644,12 @@ questions:
     tags: [overcurrent-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-eb1d76ea
-    question: What must the rated conditional short-circuit current of a contactor be higher than?
+    question: What must the rated conditional short-circuit current of a contactor, where it is installed, be higher than?
     answers:
       - The rated operational current of the contactor
       - The breaking capacity of the upstream OCPD
       - The design current of the circuit
-      - text: The prospective short-circuit current at its point of installation
+      - text: The prospective short-circuit current
         correct: true
     hint: Look in Section 536, at back-up protection of contactors.
     explanation: A contactor does not protect itself against short-circuit, so it is chosen with an OCPD declared by the manufacturer. Its rated conditional short-circuit current must exceed the **prospective short-circuit current** where it is installed.
@@ -4748,7 +4748,7 @@ questions:
     answers:
       - The rated current of the upstream OCPD
       - The time taken for the supply to be restored
-      - text: The longest time a short-circuit or earth fault takes to clear
+      - text: The maximum fault clearance time
         correct: true
       - The lower value of the relay's operating voltage
     hint: Look in Section 536, at selectivity between OCPDs with undervoltage relays.
@@ -4803,13 +4803,13 @@ questions:
     tags: [overcurrent-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-38d0a1b9
-    question: Which of these can be higher than the current rating of a circuit within an assembly?
+    question: A device is fitted in an assembly. How may that circuit's current rating compare with the device's own standard rating?
     answers:
-      - text: The rated current of the device fitted in it, to its own standard
+      - text: It may be lower than the device's rating
         correct: true
-      - The design current of the circuit it supplies
-      - The rated current of the whole assembly
-      - The current-carrying capacity of the outgoing cable
+      - It may be higher than the device's rating
+      - It is the rating given in the device's standard
+      - It equals the rated current of the whole assembly
     hint: Look in Section 536, at current ratings of assemblies.
     explanation: Once a device is fitted inside an assembly its usable rating can fall below the rating given in the device's own standard, because of how devices are arranged and used together. The designer therefore follows the **assembly manufacturer's ratings and instructions**, not just the device rating.
     reference: BS 7671 Reg 536.4.202
