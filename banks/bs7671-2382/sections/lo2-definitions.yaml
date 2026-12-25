@@ -1660,7 +1660,7 @@ questions:
       - Protective bonding conductor
       - text: Earthing conductor
         correct: true
-      - PEN conductor
+      - Earthed concentric conductor
     hint: Look up the term in Part 2.
     explanation: The **earthing conductor** links that terminal to an earth electrode or another means of earthing.
     reference: "BS 7671 Part 2 (Definitions): Earthing conductor"
@@ -1732,11 +1732,11 @@ questions:
   - id: q-9a1ef2bb
     question: An electrical circuit for safety services is intended to be part of what?
     answers:
-      - A standby electrical system
-      - text: A safety services supply system
+      - A standby supply system for safety services
+      - text: A supply system for safety services
         correct: true
-      - An energy management system
-      - A functional extra-low voltage system
+      - An energy management system for safety services
+      - An electrical source for safety services
     hint: Look up the term in Part 2.
     explanation: Such a circuit is meant to form part of the **supply system** that serves safety services.
     reference: "BS 7671 Part 2 (Definitions): Electrical circuit for safety services"
@@ -1811,8 +1811,8 @@ questions:
       - Being separate from the public supply network
       - text: Being intended for use in a safety services supply system
         correct: true
-      - Being able to start automatically within a set time
-      - Being able to run for a stated minimum duration
+      - Being able to start safety services automatically within a set time
+      - Being able to run safety services for a stated minimum duration
     hint: Look up the term in Part 2.
     explanation: What counts is the **intended use** of the source within a supply system for safety services, not its start-up time or duration.
     reference: "BS 7671 Part 2 (Definitions): Electrical source for safety services"
@@ -1839,7 +1839,7 @@ questions:
       keys: [supply system, safety services]
       why: Part 2 defines the system, and its note says what the system takes in.
       not_here: "351"
-      not_here_why: Section 351 is about assessing the need for safety services, not where such a system ends.
+      not_here_why: Section 351 names the recognised sources for safety services, not where such a system ends.
     difficulty: 2
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
@@ -1901,7 +1901,7 @@ questions:
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-ac1047a3
-    question: What is emergency switching that is meant to stop an operation called?
+    question: What is emergency switching that is meant to bring an operation to a halt called?
     answers:
       - Emergency switching off
       - text: Emergency stopping
@@ -1912,7 +1912,7 @@ questions:
     explanation: "**Emergency stopping** is emergency switching aimed at halting an operation. Emergency switching off removes electric power to deal with a hazard."
     reference: "BS 7671 Part 2 (Definitions): Emergency stopping"
     find:
-      keys: [emergency switching, stop an operation]
+      keys: [emergency switching, bring an operation to a halt]
       why: Part 2 defines the different kinds of switching by what each is meant to do.
       not_here: "465"
       not_here_why: Section 465 sets requirements for emergency switching rather than naming each form of it.
@@ -1982,8 +1982,8 @@ questions:
       - text: Keep them at substantially the same potential
         correct: true
       - Keep them electrically separated from one another
-      - Keep them disconnected from the means of earthing
-      - Keep them free of any protective conductor current
+      - Keep them at the same potential as the line conductors
+      - Keep them at a potential well below that of Earth
     hint: Look up this kind of bonding among the definitions.
     explanation: It is an electrical connection that holds the various parts at **substantially the same potential**.
     reference: "BS 7671 Part 2 (Definitions): Equipotential bonding"
@@ -2135,7 +2135,7 @@ questions:
       - A current in an unwanted path in normal operation
       - text: A current that results from a fault
         correct: true
-      - A current that operates a device within a set time
+      - A current that leads to a fault if it is allowed to persist
     hint: Compare the meanings of the different currents in the definitions.
     explanation: A fault current is simply **one resulting from a fault**. An overcurrent in a sound circuit is an overload, and unwanted current in normal operation is leakage.
     reference: "BS 7671 Part 2 (Definitions): Fault current"
@@ -2188,7 +2188,7 @@ questions:
   - id: q-21c71613
     question: What makes an item fixed equipment?
     answers:
-      - text: Its design lets it be fixed or held in one particular place
+      - text: It is designed to be fastened or secured in a set place
         correct: true
       - It has a mass above 18 kg and has no carrying handle
       - It can easily be moved while connected to the supply
