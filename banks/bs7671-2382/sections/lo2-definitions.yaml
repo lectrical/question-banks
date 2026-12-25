@@ -1919,3 +1919,478 @@ questions:
     difficulty: 2
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c9e29442
+    question: According to its meaning, what should an emergency switching operation get rid of without delay?
+    answers:
+      - Voltage from parts that are to be worked on
+      - text: Danger that may have arisen unexpectedly
+        correct: true
+      - Overcurrent that a faulty circuit is drawing
+      - Supply from equipment that is not being used
+    hint: Look up this kind of switching among the definitions.
+    explanation: It is there to take away **danger**, which may have come about unexpectedly, as fast as it can.
+    reference: "BS 7671 Part 2 (Definitions): Emergency switching"
+    find:
+      keys: [emergency switching operation]
+      why: Part 2 defines each kind of switching by what it is meant to achieve.
+      not_here: "465"
+      not_here_why: Section 465 says what is required of emergency switching, while the meaning of the term is in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a8983a06
+    question: A switching device is opened to remove electric power from an installation and so avert a hazardous situation. What is this operation called?
+    answers:
+      - Isolation
+      - Functional switching
+      - text: Emergency switching off
+        correct: true
+      - Switching off for mechanical maintenance
+    hint: Look up the kinds of switching among the definitions.
+    explanation: Opening a device to take power away and **avert or lessen a hazard** is emergency switching off. Functional switching is for normal operation.
+    reference: "BS 7671 Part 2 (Definitions): Emergency switching off"
+    find:
+      keys: [switching device, hazardous situation]
+      why: Part 2 defines the different switching operations by their purpose.
+      not_here: "537"
+      not_here_why: Section 537 deals with which devices can do each switching job, not with naming the operations.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a3e5e687
+    question: Which part protects equipment against certain external influences and gives basic protection in any direction?
+    answers:
+      - A barrier
+      - An obstacle
+      - text: An enclosure
+        correct: true
+      - Basic insulation
+    hint: Compare the meanings of these protective parts in the definitions.
+    explanation: An enclosure does both jobs, with basic protection **in any direction**. A barrier gives basic protection from the usual directions of access.
+    reference: "BS 7671 Part 2 (Definitions): Enclosure"
+    find:
+      keys: [external influences, basic protection]
+      why: Part 2 defines the parts that give protection and what sets each apart.
+      not_here: "416"
+      not_here_why: Section 416 sets requirements for barriers and enclosures used for basic protection, not the meaning of each term.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f3f096c1
+    question: What is equipotential bonding intended to do with exposed-conductive-parts and extraneous-conductive-parts?
+    answers:
+      - text: Keep them at substantially the same potential
+        correct: true
+      - Keep them electrically separated from one another
+      - Keep them disconnected from the means of earthing
+      - Keep them free of any protective conductor current
+    hint: Look up this kind of bonding among the definitions.
+    explanation: It is an electrical connection that holds the various parts at **substantially the same potential**.
+    reference: "BS 7671 Part 2 (Definitions): Equipotential bonding"
+    find:
+      keys: [equipotential bonding]
+      why: Part 2 defines the kinds of bonding and what each connection does.
+      not_here: "544"
+      not_here_why: Section 544 gives the sizes and connections of bonding conductors rather than the meaning of the term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ef6cf7a3
+    question: In the definition of an escape route, the path gives access to what in an emergency?
+    answers:
+      - The main switch
+      - text: A safe area
+        correct: true
+      - A firefighting lift
+      - The fire alarm panel
+    hint: Look up this route among the definitions.
+    explanation: An escape route is the path to follow to reach **a safe area** when there is an emergency.
+    reference: "BS 7671 Part 2 (Definitions): Escape route"
+    find:
+      keys: [escape route, emergency]
+      why: Part 2 defines the terms for routes used to get away in an emergency.
+      not_here: "422"
+      not_here_why: Section 422 gives precautions for places with fire risks, not the meaning of the term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ef41d6cb
+    question: An event is held to display or sell products. According to the meaning of an exhibition, where can it take place?
+    answers:
+      - In any temporary structure, but not a permanent building
+      - In any permanent building, but not a temporary structure
+      - In any open outdoor area, but not inside a room or building
+      - text: In any suitable room, building or temporary structure
+        correct: true
+    hint: Look up this event among the definitions.
+    explanation: The event can be held in any suitable location, whether **a room, building or temporary structure**.
+    reference: "BS 7671 Part 2 (Definitions): Exhibition"
+    find:
+      keys: [exhibition]
+      why: Part 2 defines the events and places that have their own special requirements.
+      not_here: "711"
+      not_here_why: Section 711 gives the requirements for exhibition installations rather than defining the event.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1ac386a6
+    question: A conductive part of equipment can be touched and is not normally live, but a fault could make it live. What is it?
+    answers:
+      - text: An exposed-conductive-part
+        correct: true
+      - An extraneous-conductive-part
+      - A live part
+      - A protective conductor
+    hint: Compare the kinds of conductive part in the definitions.
+    explanation: A touchable **part of equipment** that can become live under fault conditions is an exposed-conductive-part. An extraneous-conductive-part is not part of the installation.
+    reference: "BS 7671 Part 2 (Definitions): Exposed-conductive-part"
+    find:
+      keys: [conductive part of equipment, fault]
+      why: Part 2 defines the kinds of conductive part and how they differ.
+      not_here: "411"
+      not_here_why: Section 411 says what must be done with such parts for automatic disconnection, not what they are called.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6f5d1abf
+    question: What must an outside influence affect for it to count as an external influence on an electrical installation?
+    answers:
+      - Its maintenance and periodic testing
+      - Its maximum demand and diversity
+      - text: Its design and safe operation
+        correct: true
+      - Its supply voltage and frequency
+    hint: Look up the term among the definitions.
+    explanation: An external influence comes from outside the installation and affects its **design and safe operation**.
+    reference: "BS 7671 Part 2 (Definitions): External influence"
+    find:
+      keys: [external influence]
+      why: Part 2 defines the general terms used when an installation and its surroundings are assessed.
+      not_here: "512"
+      not_here_why: Section 512 covers choosing equipment to suit its conditions, not the meaning of the term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1380b669
+    question: A conductive part is not part of the electrical installation but is liable to introduce Earth potential. What is it?
+    answers:
+      - An exposed-conductive-part
+      - text: An extraneous-conductive-part
+        correct: true
+      - An earth electrode
+      - A bonding conductor
+    hint: Compare the kinds of conductive part in the definitions.
+    explanation: A part that **does not belong to the installation** yet can bring in a potential is an extraneous-conductive-part.
+    reference: "BS 7671 Part 2 (Definitions): Extraneous-conductive-part"
+    find:
+      keys: [conductive part, Earth potential]
+      why: Part 2 defines the kinds of conductive part and how they differ.
+      not_here: "544"
+      not_here_why: Section 544 deals with the conductors that bond such parts, not with what they are called.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1a7b53a0
+    question: Which term means an area where stands, booths or amusement devices are put up for leisure use?
+    answers:
+      - Exhibition
+      - Show
+      - Stand
+      - text: Fairground
+        correct: true
+    hint: Compare the terms for temporary events and places in the definitions.
+    explanation: A fairground is an area set up **for leisure use**. Shows, exhibitions and stands are about display or sales.
+    reference: "BS 7671 Part 2 (Definitions): Fairground"
+    find:
+      keys: [booths, amusement devices, leisure use]
+      why: Part 2 defines the places and events that have temporary installations.
+      not_here: "740"
+      not_here_why: Section 740 gives requirements for the installations at such places rather than the meaning of each term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b705df79
+    question: By convention, how is the impedance between live conductors at the position of a fault regarded?
+    answers:
+      - As equal to the line conductor impedance
+      - text: As small enough to be left out of account
+        correct: true
+      - As equal to the earth fault loop impedance
+      - As equal to the insulation resistance
+    hint: Look up the circuit condition among the definitions, including its note.
+    explanation: Conventionally the impedance at the fault position is **considered negligible**.
+    reference: "BS 7671 Part 2 (Definitions): Fault"
+    find:
+      keys: [impedance, fault]
+      why: Part 2 defines a fault and notes the assumption usually made about it.
+      not_here: "434"
+      not_here_why: Section 434 is about protection against fault current, not the conventional meaning of a fault.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e5f17860
+    question: Which of these describes a fault current?
+    answers:
+      - A current exceeding the rated value in a sound circuit
+      - A current in an unwanted path in normal operation
+      - text: A current that results from a fault
+        correct: true
+      - A current that operates a device within a set time
+    hint: Compare the meanings of the different currents in the definitions.
+    explanation: A fault current is simply **one resulting from a fault**. An overcurrent in a sound circuit is an overload, and unwanted current in normal operation is leakage.
+    reference: "BS 7671 Part 2 (Definitions): Fault current"
+    find:
+      keys: [fault current]
+      why: Part 2 defines the different currents by their cause.
+      not_here: "434"
+      not_here_why: Section 434 sets out how to protect against fault current rather than defining it.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8cc153c3
+    question: In a low voltage installation, fault protection generally corresponds to protection against which of these?
+    answers:
+      - text: Contact with exposed-conductive-parts made live by a fault
+        correct: true
+      - Contact with live parts while there is no fault
+      - Heating of conductors caused by a fault current
+      - Damage to equipment caused by a fault to Earth
+    hint: Look up this kind of protection among the definitions, including its note.
+    explanation: Fault protection is against shock with a single fault, generally from **exposed-conductive-parts that have become live**. Protection with no fault is basic protection.
+    reference: "BS 7671 Part 2 (Definitions): Fault protection"
+    find:
+      keys: [low voltage installation, fault protection]
+      why: Part 2 defines the two kinds of protection against electric shock.
+      not_here: "411"
+      not_here_why: Section 411 sets out a protective measure that provides it, not the meaning of the term.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f38855ee
+    question: Which of these is a final circuit?
+    answers:
+      - A circuit from a main switch to a distribution board
+      - text: A circuit from a distribution board to socket-outlets
+        correct: true
+      - A circuit from a distribution board to switchgear
+      - A circuit carrying signals to monitor a main circuit
+    hint: Compare the kinds of circuit in the definitions.
+    explanation: A final circuit connects directly to **current-using equipment or outlet points**. One feeding a distribution board or switchgear is a distribution circuit.
+    reference: "BS 7671 Part 2 (Definitions): Final circuit"
+    find:
+      keys: [final circuit]
+      why: Part 2 defines the kinds of circuit by what they supply.
+      not_here: "314"
+      not_here_why: Section 314 is about dividing an installation into circuits, not what each kind is called.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-21c71613
+    question: What makes an item fixed equipment?
+    answers:
+      - text: Its design lets it be fixed or held in one particular place
+        correct: true
+      - It has a mass above 18 kg and has no carrying handle
+      - It can easily be moved while connected to the supply
+      - It converts electrical energy into another form of energy
+    hint: Compare the terms for kinds of equipment in the definitions.
+    explanation: Fixed equipment is made to be **fastened or secured in a particular location**. The 18 kg figure belongs to stationary equipment.
+    reference: "BS 7671 Part 2 (Definitions): Fixed equipment"
+    find:
+      keys: [fixed equipment]
+      why: Part 2 defines the kinds of equipment by how they are held or moved.
+      not_here: "55"
+      not_here_why: Chapter 55 gives rules for particular equipment, not the general meaning of this term.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d3743f73
+    question: What makes a cable a flexible cable?
+    answers:
+      - It is made to be bent once while being installed
+      - It is made with a metal sheath to resist being damaged
+      - text: It is built to cope with flexing while it is in use
+        correct: true
+      - It is made to be moved when it is not energised
+    hint: Look up this cable among the definitions.
+    explanation: The way it is made, and what it is made of, let it **flex during service**.
+    reference: "BS 7671 Part 2 (Definitions): Flexible cable"
+    find:
+      keys: [flexible cable]
+      why: Part 2 defines cables and related items by what they are suited to.
+      not_here: "521"
+      not_here_why: Section 521 covers types of wiring system and their installation, not what makes a cable flexible.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c849d968
+    question: Which of these is a form of flexible sheet heating element?
+    answers:
+      - A heating cable with a shield or metallic sheath
+      - A heating cable with rigidly fixed cold tails
+      - A bare resistance wire embedded in a floor screed
+      - text: A base material with insulated heating wires fixed on it
+        correct: true
+    hint: Look up the terms for heating elements in the definitions.
+    explanation: It is either insulating sheets laminated with resistance material, or **a base material carrying insulated heating wires**.
+    reference: "BS 7671 Part 2 (Definitions): Flexible sheet heating element"
+    find:
+      keys: [flexible sheet heating element]
+      why: Part 2 defines the different parts of electric heating systems.
+      not_here: "753"
+      not_here_why: Section 753 gives requirements for installing heating systems rather than defining their elements.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-61b8d834
+    question: A flexible wiring system is designed to give mechanical flexibility in use without what?
+    answers:
+      - Disconnection of the electrical supply
+      - text: Degradation of the electrical components
+        correct: true
+      - Additional support along its length
+      - Reduction of its current-carrying capacity
+    hint: Look up this wiring system among the definitions.
+    explanation: It is designed to flex in use **without degrading the electrical components**.
+    reference: "BS 7671 Part 2 (Definitions): Flexible wiring system"
+    find:
+      keys: [flexible wiring system, mechanical flexibility]
+      why: Part 2 defines the kinds of wiring system and what they are designed to do.
+      not_here: "521"
+      not_here_why: Section 521 covers installing types of wiring system, not the meaning of this term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-78f3c82e
+    question: What is the follow current interrupt rating, Ifi, of an SPD?
+    answers:
+      - text: The prospective short-circuit current it can interrupt without the OCPD operating
+        correct: true
+      - The prospective short-circuit current it is rated for when used with a specified OCPD
+      - The prospective short-circuit current it passes so that the upstream OCPD operates
+      - The prospective short-circuit current it can withstand after being disconnected
+    hint: Compare the SPD ratings listed in the definitions.
+    explanation: Ifi is what the SPD can break **by itself, without the OCPD operating**. The rating for the SPD together with a specified OCPD is the short-circuit current rating.
+    reference: "BS 7671 Part 2 (Definitions): Follow current interrupt rating, Ifi"
+    find:
+      keys: [follow current interrupt rating, SPD]
+      why: Part 2 defines the ratings used to describe surge protective devices.
+      not_here: "534"
+      not_here_why: Section 534 is about selecting and installing surge protective devices, while this rating is defined with the other terms.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4e1b9c1e
+    question: Which conductor provides equipotential bonding needed for operational reasons rather than for safety?
+    answers:
+      - A protective bonding conductor
+      - A circuit protective conductor
+      - A supplementary bonding conductor
+      - text: A functional bonding conductor
+        correct: true
+    hint: Compare the kinds of bonding and conductor in the definitions.
+    explanation: A **functional bonding conductor** serves functional equipotential bonding. Protective bonding is the kind done for safety.
+    reference: "BS 7671 Part 2 (Definitions): Functional bonding conductor"
+    find:
+      keys: [equipotential bonding, operational reasons]
+      why: Part 2 defines the conductors by the job they do.
+      not_here: "444"
+      not_here_why: Section 444 covers measures against electromagnetic disturbances, not the names of the conductors.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b8b2f090
+    question: A point in equipment is earthed so that the equipment works properly, not for electrical safety. What is this called?
+    answers:
+      - Protective earthing
+      - text: Functional earth
+        correct: true
+      - Protective equipotential bonding
+      - Protective multiple earthing
+    hint: Compare the kinds of earthing in the definitions.
+    explanation: Functional earth is earthing with an aim **other than electrical safety**, for instance to make equipment work properly.
+    reference: "BS 7671 Part 2 (Definitions): Functional earth"
+    find:
+      keys: [earthed, electrical safety]
+      why: Part 2 defines the kinds of earthing by their purpose.
+      not_here: "542"
+      not_here_why: Section 542 covers earthing arrangements and their parts rather than naming this purpose.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8376700f
+    question: Which of these describes a FELV system?
+    answers:
+      - Extra-low voltage separated from Earth and from all other systems
+      - Extra-low voltage connected to Earth but otherwise meeting SELV rules
+      - text: Extra-low voltage without all the measures required for SELV or PELV
+        correct: true
+      - Extra-low voltage from a source with its midpoint connected to Earth
+    hint: Compare the extra-low voltage systems in the definitions.
+    explanation: FELV is an extra-low voltage system where **not all the SELV or PELV protective measures** have been applied.
+    reference: "BS 7671 Part 2 (Definitions): Functional extra-low voltage (FELV)"
+    find:
+      keys: [FELV system]
+      why: Part 2 defines each extra-low voltage system and what sets it apart.
+      not_here: "414"
+      not_here_why: Section 414 sets the requirements for SELV and PELV, not the meaning of this other system.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3103b927
+    question: Which term covers switching a supply on or off, or varying it, for normal operating purposes?
+    answers:
+      - Isolation
+      - Emergency switching
+      - text: Functional switching
+        correct: true
+      - Switching off for mechanical maintenance
+    hint: Compare the kinds of switching in the definitions.
+    explanation: Switching or varying the supply **for normal operating purposes** is functional switching.
+    reference: "BS 7671 Part 2 (Definitions): Functional switching"
+    find:
+      keys: [switching a supply, normal operating purposes]
+      why: Part 2 defines the different switching operations by their purpose.
+      not_here: "463"
+      not_here_why: Section 463 says what is required of switching for control, while the term itself is defined with the others.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3680fd0e
+    question: Which of these does the term fuse take in?
+    answers:
+      - The part that is replaced after it has operated
+      - text: All the parts that make up the complete device
+        correct: true
+      - The movable part that is designed to hold a link
+      - The part that is designed to melt during operation
+    hint: Look up the fuse and its parts in the definitions.
+    explanation: The term covers **all the parts of the complete device**. The other descriptions are of the fuse link, carrier and element.
+    reference: "BS 7671 Part 2 (Definitions): Fuse"
+    find:
+      keys: [term fuse]
+      why: Part 2 defines the fuse and each of its parts.
+      not_here: "533"
+      not_here_why: Section 533 is about selecting overcurrent devices, not what the term includes.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ff891048
+    question: What is the name of the movable part of a fuse that is designed to hold a fuse link?
+    answers:
+      - text: Fuse carrier
+        correct: true
+      - Fuse base
+      - Fuse element
+      - Fused connection unit
+    hint: Look up the parts of a fuse in the definitions.
+    explanation: The **fuse carrier** is the movable part that takes the link. The element is the part that melts.
+    reference: "BS 7671 Part 2 (Definitions): Fuse carrier"
+    find:
+      keys: [movable part, fuse link]
+      why: Part 2 defines each part of a fuse.
+      not_here: "533"
+      not_here_why: Section 533 deals with selecting overcurrent protective devices rather than naming their parts.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
