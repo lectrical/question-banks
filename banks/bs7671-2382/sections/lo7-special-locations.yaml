@@ -5850,3 +5850,341 @@ questions:
     difficulty: 2
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-70b95a1e
+    question: Which of these kinds of electric vehicle charging point is outside the scope of the special requirements for EV charging?
+    answers:
+      - text: One that uses inductive charging
+        correct: true
+      - One that uses mode 3 charging
+      - One installed in a private garage
+      - One supplying an electric car at 16 A
+    hint: Look in the Part 7 section for electric vehicle charging, at its scope.
+    explanation: Points using **inductive charging** are excluded, as are those charging mobility scooters and similar vehicles at 10 A or less.
+    reference: BS 7671 Reg 722.1
+    find:
+      keys: [electric vehicle charging point, scope]
+      why: Section 722 deals with electric vehicle charging and opens by saying which charging points it covers.
+      not_here: "82"
+      not_here_why: Chapter 82 deals with prosumer installations, not which charging points the EV rules cover.
+      index: Electric vehicle charging installations, application, scope of
+    difficulty: 1
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ba2032c7
+    question: Which load curtailment may be taken into account when determining the maximum demand of an electric vehicle charging installation?
+    answers:
+      - text: Either automatic or manual
+        correct: true
+      - Automatic, but not manual
+      - Manual, but not automatic
+      - Neither automatic nor manual
+    hint: Look in the Part 7 section for electric vehicle charging, at maximum demand.
+    explanation: Load reduction or disconnection may be taken into account whether it happens **automatically or manually**.
+    reference: BS 7671 Reg 722.311.201
+    find:
+      keys: [load curtailment, maximum demand, electric vehicle charging]
+      why: Section 722 deals with electric vehicle charging, including how its demand may be assessed.
+      not_here: "82"
+      not_here_why: Chapter 82 deals with prosumer installations and energy management, not the demand rule written for EV charging.
+      index: Electric vehicle charging installations, load curtailment
+    difficulty: 1
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7269ee8a
+    question: Which conductor must a circuit supplying electric vehicle charging equipment not include?
+    answers:
+      - text: A PEN conductor
+        correct: true
+      - A neutral conductor
+      - A circuit protective conductor
+      - A functional earthing conductor
+    hint: Look in the Part 7 section for electric vehicle charging, at TN systems.
+    explanation: The circuit must not include a **PEN conductor**, so neutral and protective functions are not combined in it.
+    reference: BS 7671 Reg 722.312.2.1
+    find:
+      keys: [circuit, electric vehicle charging equipment]
+      why: Section 722 deals with electric vehicle charging, including how its circuits are arranged in TN systems.
+      not_here: "543"
+      not_here_why: Section 543 covers protective and PEN conductors in general, not what an EV charging circuit may contain.
+      index: Electric vehicle charging installations, TN system, PEN conductor prohibited in final circuit
+    difficulty: 1
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6e867277
+    question: Which of these protective measures must not be used in an electric vehicle charging installation?
+    answers:
+      - text: Placing out of reach
+        correct: true
+      - Electrical separation
+      - Double or reinforced insulation
+      - Automatic disconnection of supply
+    hint: Look in the Part 7 section for electric vehicle charging, at the general requirements for electric shock protection.
+    explanation: "**Placing out of reach** is not permitted, and neither are obstacles."
+    reference: BS 7671 Reg 722.410.3.5
+    find:
+      keys: [protective measures, electric vehicle charging]
+      why: Section 722 deals with electric vehicle charging and says which protective measures are ruled out there.
+      not_here: "417"
+      not_here_why: Section 417 describes obstacles and placing out of reach, but not whether EV charging may use them.
+      index: Electric vehicle charging installations, protective measures not permitted
+    difficulty: 1
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-05c61bf1
+    question: For electric vehicle charging, which of these protective measures is not permitted?
+    answers:
+      - text: Earth-free local equipotential bonding
+        correct: true
+      - Protection by electrical separation
+      - Protection by double insulation
+      - Protection by automatic disconnection
+    hint: Look in the Part 7 section for electric vehicle charging, at the protective measures it rules out.
+    explanation: "**Earth-free local equipotential bonding** is not permitted, and neither is a non-conducting location."
+    reference: BS 7671 Reg 722.410.3.6
+    find:
+      keys: [electric vehicle charging, protective measures]
+      why: Section 722 deals with electric vehicle charging and says which protective measures are ruled out there.
+      not_here: "418"
+      not_here_why: Section 418 describes measures for supervised installations, but not whether EV charging may use them.
+      index: Electric vehicle charging installations, protective measures not permitted
+    difficulty: 1
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ccb7fe39
+    question: An outdoor EV charging point uses a PME earthing facility with an added earth electrode. With an open-circuit PEN fault in the supply network, what must the voltage from the main earthing terminal to Earth not exceed?
+    answers:
+      - text: 70 V rms
+        correct: true
+      - 50 V rms
+      - 25 V rms
+      - 100 V rms
+    hint: Look in the Part 7 section for electric vehicle charging, at the TN system requirements for PME supplies.
+    explanation: The electrode resistance has to keep this voltage to no more than **70 V rms**.
+    reference: BS 7671 Reg 722.411.4.1
+    find:
+      keys: [EV charging point, PME earthing facility, earth electrode]
+      why: Section 722 deals with electric vehicle charging, including the conditions for using a PME earthing facility.
+      not_here: "411"
+      not_here_why: Section 411 gives the general rules for TN systems, not the extra conditions for EV charging on a PME supply.
+      index: Protective multiple earthing (PME), electric vehicle charging installations
+    difficulty: 2
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-04b0c0fd
+    question: Electrical separation is used to protect an EV charging supply. How many electric vehicles may one unearthed source supply?
+    answers:
+      - text: One
+        correct: true
+      - Two
+      - Three
+      - Four
+    hint: Look in the Part 7 section for electric vehicle charging, at the protective measure of electrical separation.
+    explanation: The measure is limited to **one vehicle** from one unearthed source, fed through a fixed isolating transformer.
+    reference: BS 7671 Reg 722.413.1.2
+    find:
+      keys: [Electrical separation, EV charging, unearthed source]
+      why: Section 722 deals with electric vehicle charging and limits how electrical separation may be used for it.
+      not_here: "411"
+      not_here_why: Section 411 covers automatic disconnection of supply, not the limits on electrical separation for EV charging.
+      index: Electric vehicle charging installations, electrical separation, limitation on use of
+    difficulty: 1
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8b774a19
+    question: A low voltage switchgear assembly has an EV charging point built into it. Which standard series gives the relevant requirements?
+    answers:
+      - text: BS EN 61439
+        correct: true
+      - BS EN 61851
+      - BS EN 62196
+      - BS EN 60309
+    hint: Look in the Part 7 section for electric vehicle charging, at compliance with standards.
+    explanation: An assembly with a built-in charging point follows the relevant part of the **BS EN 61439** series. BS EN 61851 is for EV charging equipment.
+    reference: BS 7671 Reg 722.511.1
+    find:
+      keys: [EV charging point, low voltage switchgear assembly]
+      why: Section 722 deals with electric vehicle charging and names the standards its equipment must meet.
+      not_here: "511"
+      not_here_why: Section 511 covers compliance with standards in general, not the standard for a charging point built into an assembly.
+    difficulty: 2
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fc9cd143
+    question: Which British Standard series applies, in its relevant parts, to the equipment used for charging electric vehicles?
+    answers:
+      - text: BS EN 61851
+        correct: true
+      - BS EN 61439
+      - BS EN 62196
+      - BS EN 62423
+    hint: Look in the Part 7 section for electric vehicle charging, at compliance with standards.
+    explanation: Charging equipment for electric vehicles follows **BS EN 61851**, using whichever parts apply. BS EN 62196 is the series for socket-outlets and vehicle connectors.
+    reference: BS 7671 Reg 722.511.101
+    find:
+      keys: [British Standard, charging electric vehicles]
+      why: Section 722 deals with electric vehicle charging and names the standards its equipment must meet.
+      not_here: "511"
+      not_here_why: Section 511 covers compliance with standards in general and does not name the one for charging equipment.
+    difficulty: 1
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c543fb92
+    question: What minimum degree of protection against water must EV charging equipment installed outdoors provide?
+    answers:
+      - text: IPX4
+        correct: true
+      - IPX3
+      - IPX5
+      - IPX7
+    hint: Look in the Part 7 section for electric vehicle charging, at external influences.
+    explanation: Outdoor charging equipment needs at least **IPX4** against water.
+    reference: BS 7671 Reg 722.512.2.201
+    find:
+      keys: [water, EV charging equipment, outdoors]
+      why: Section 722 deals with electric vehicle charging, including the external influences its equipment must withstand.
+      not_here: "512"
+      not_here_why: Section 512 covers external influences in general, not the minimum ratings for charging equipment.
+      index: Electric vehicle charging installations, charging point outdoors, IP rating
+    difficulty: 1
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c7964781
+    question: For protection against solid foreign bodies, what is the minimum degree of protection for EV charging equipment installed outdoors?
+    answers:
+      - text: IP4X
+        correct: true
+      - IP2X
+      - IP3X
+      - IP5X
+    hint: Look in the Part 7 section for electric vehicle charging, at external influences.
+    explanation: Outdoor charging equipment needs at least **IP4X** against solid foreign bodies.
+    reference: BS 7671 Reg 722.512.2.202
+    find:
+      keys: [solid foreign bodies, EV charging equipment, outdoors]
+      why: Section 722 deals with electric vehicle charging, including the external influences its equipment must withstand.
+      not_here: "512"
+      not_here_why: Section 512 covers external influences in general, not the minimum ratings for charging equipment.
+      index: Electric vehicle charging installations, charging point outdoors, IP rating
+    difficulty: 1
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b12cd51d
+    question: EV charging equipment in a public car park relies on its own casing against mechanical damage. What is the minimum impact rating it must have?
+    answers:
+      - text: IK08
+        correct: true
+      - IK05
+      - IK07
+      - IK10
+    hint: Look in the Part 7 section for electric vehicle charging, at external influences.
+    explanation: Where the equipment's own construction gives the protection, it needs at least **IK08**.
+    reference: BS 7671 Reg 722.512.2.203
+    find:
+      keys: [public car park, mechanical damage, impact rating]
+      why: Section 722 deals with electric vehicle charging, including protection of equipment against impact in public places.
+      not_here: "512"
+      not_here_why: Section 512 covers external influences in general, not the impact rating for charging equipment.
+      index: Electric vehicle charging installations, external influences
+    difficulty: 2
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-67f0d8a6
+    question: Which conductors must an RCD disconnect in an electric vehicle charging installation?
+    answers:
+      - text: All of the live supply conductors
+        correct: true
+      - The line conductors, leaving the neutral
+      - The neutral conductor, leaving the lines
+      - The live and the protective conductors
+    hint: Look in the Part 7 section for electric vehicle charging, at residual current devices.
+    explanation: RCDs here have to disconnect **all live conductors**, which includes the neutral.
+    reference: BS 7671 Reg 722.531.3.1
+    find:
+      keys: [RCD, electric vehicle charging]
+      why: Section 722 deals with electric vehicle charging, including what its RCDs must do.
+      not_here: "531"
+      not_here_why: Section 531 covers choosing RCDs in general, not the particular rule for EV charging.
+      index: Electric vehicle charging installations, RCDs
+    difficulty: 1
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0e2def9d
+    question: A charging point has a BS EN 62196 socket-outlet, and the charging equipment gives no protection against DC fault currents. Which arrangement is acceptable?
+    answers:
+      - text: A 30 mA Type A RCD with an RDC-DD
+        correct: true
+      - A 30 mA Type A RCD on its own
+      - A 30 mA Type F RCD on its own
+      - A 30 mA Type AC RCD with an RDC-DD
+    hint: Look in the Part 7 section for electric vehicle charging, at residual current devices.
+    explanation: DC fault protection needs a Type B RCD, or a **Type A or Type F RCD with an RDC-DD**.
+    reference: BS 7671 Reg 722.531.3.101
+    find:
+      keys: [charging point, DC fault currents]
+      why: Section 722 deals with electric vehicle charging, including the RCD needed at each charging point.
+      not_here: "531"
+      not_here_why: Section 531 describes the types of RCD, but not which arrangement a charging point needs.
+      index: Electric vehicle charging installations, RDC-DD
+    difficulty: 2
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-49ac9e29
+    question: How must each electric vehicle charging point be supplied?
+    answers:
+      - text: By its own individual final circuit
+        correct: true
+      - By a final circuit shared between two points
+      - By a ring final circuit with socket-outlets
+      - By a radial circuit shared with lighting
+    hint: Look in the Part 7 section for electric vehicle charging, at protection against overcurrent.
+    explanation: Each charging point is supplied **individually by its own final circuit**, with an overcurrent protective device.
+    reference: BS 7671 Reg 722.533.101
+    find:
+      keys: [electric vehicle charging point, supplied]
+      why: Section 722 deals with electric vehicle charging, including the circuit and overcurrent protection for each point.
+      not_here: "411"
+      not_here_why: Section 411 covers automatic disconnection of supply, not how charging points are divided between circuits.
+      index: Electric vehicle charging installations, dedicated final circuit required
+    difficulty: 1
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c484e485
+    question: An electric vehicle supplies power in parallel with another source. With which standard series must the socket-outlet or vehicle connector comply?
+    answers:
+      - text: BS EN 62196
+        correct: true
+      - BS EN 61851
+      - BS EN 61439
+      - BS EN 60309
+    hint: Look in the Part 7 section for electric vehicle charging, at its additions to the rules for generating sets.
+    explanation: In this case the socket-outlet or vehicle connector must be from the **BS EN 62196** series.
+    reference: BS 7671 Reg 722.551.7.2
+    find:
+      keys: [electric vehicle, in parallel, vehicle connector]
+      why: Section 722 deals with electric vehicle charging, including a vehicle acting as a source alongside another supply.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets in general, not the connector needed for an electric vehicle.
+      index: Electric vehicle charging installations, connectors
+    difficulty: 2
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2efa6f53
+    question: A device disconnects an EV on a PEN fault within a prosumer's installation. In island mode, when need it not disconnect the vehicle?
+    answers:
+      - text: When its maker confirms it still protects
+        correct: true
+      - When the earth electrode is below 200 Ω
+      - When the charging point is installed indoors
+      - When an energy management system is fitted
+    hint: Look in the Part 7 section for electric vehicle charging, at its additions for prosumer's installations.
+    explanation: The vehicle is disconnected in island mode unless the **device manufacturer confirms** that protection continues in that mode.
+    reference: BS 7671 Reg 722.826.3.201
+    find:
+      keys: [PEN fault, island mode, prosumer's installation]
+      why: Section 722 deals with electric vehicle charging, including what changes when a prosumer's installation runs as an island.
+      not_here: "82"
+      not_here_why: Chapter 82 covers prosumer installations in general, not the PEN fault devices used for EV charging.
+      index: Electric vehicle charging installations, prosumer’s electrical installation (PEI)
+    difficulty: 3
+    tags: [ev-charging]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
