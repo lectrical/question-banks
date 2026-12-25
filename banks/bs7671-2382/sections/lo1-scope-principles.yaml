@@ -497,9 +497,15 @@ questions:
     hint: Look at Section 133, Selection of electrical equipment, on compliance with standards.
     explanation: Equipment must meet the appropriate **British or Harmonized Standard**. IEC or another country's standard is used only where no such standard exists.
     reference: BS 7671 Reg 133.1.1
+    find:
+      keys: [standard, equipment]
+      why: Section 133 is the part of the basic principles that deals with choosing equipment, starting with the standards it has to meet.
+      not_here: "512"
+      not_here_why: Section 512 is about suiting equipment to operating conditions and surroundings, not which standard comes first.
+      index: Equipment, selection of
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-42c7a007
     question: If no standard covers an item, which two parties must agree on its selection?
     answers:
@@ -511,9 +517,15 @@ questions:
     hint: Look at Section 133, Selection of electrical equipment, on standards.
     explanation: With no applicable standard, the equipment is chosen by **agreement between the specifier of the installation and the installer**.
     reference: BS 7671 Reg 133.1.2
+    find:
+      keys: [no standard, selection]
+      why: Section 133 deals with choosing equipment, including what happens when the usual standards do not help.
+      not_here: "511"
+      not_here_why: Section 511 has the designer confirm the safety of equipment not covered by a standard, not who agrees on choosing it.
+      index: Equipment, selection of
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a3dd093b
     question: Where must the use of equipment outside its standard be recorded?
     answers:
@@ -525,9 +537,15 @@ questions:
     hint: Look at Section 133, Selection of electrical equipment, and think about which Part covers certificates.
     explanation: The designer must confirm the equipment gives at least the same degree of safety, and the use is recorded on the **certification in Part 6**.
     reference: BS 7671 Reg 133.1.3
+    find:
+      keys: [outside its standard, recorded]
+      why: Section 133 deals with choosing equipment, including using it beyond what its standard covers and what must then be written down.
+      not_here: "644"
+      not_here_why: Section 644 is about issuing certificates for new work, not the rule for equipment used outside its standard.
+      index: Equipment, selection of
     difficulty: 3
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-73d7532e
     question: For voltage, which of these must equipment be suitable for?
     answers:
@@ -539,9 +557,15 @@ questions:
     hint: Look at Section 133, under the heading for voltage.
     explanation: Equipment is chosen for the **maximum steady-state voltage** it may see, together with any overvoltages that could occur. The nominal supply voltage alone does not cover these.
     reference: BS 7671 Reg 133.2.1
+    find:
+      keys: [voltage, equipment]
+      why: Section 133 lists the characteristics to consider when choosing equipment, and voltage is one of them.
+      not_here: "443"
+      not_here_why: Section 443 is about protection against surges, not the general voltage suitability of all equipment.
+      index: Equipment, selection of
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e1a0470d
     question: Which of these must be considered when selecting equipment for the current it will carry?
     answers:
@@ -553,9 +577,15 @@ questions:
     hint: Look at Section 133, under the heading for current.
     explanation: The maximum steady current in normal service is considered, and so is the current likely in **abnormal conditions** and the time it may last, such as the operating time of a protective device.
     reference: BS 7671 Reg 133.2.2
+    find:
+      keys: [selecting equipment, current]
+      why: Section 133 lists the characteristics to consider when choosing equipment, and current is one of them.
+      not_here: "43"
+      not_here_why: Chapter 43 is about protecting live conductors against overcurrent, not about choosing equipment in general.
+      index: Equipment, selection of
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-4ae27c89
     question: Which characteristic of the circuit must equipment be suitable for under Regulation 133.2.3?
     answers:
@@ -567,9 +597,15 @@ questions:
     hint: Look at Section 133, under the heading after current.
     explanation: Equipment has to suit whatever **frequencies** the circuit may carry. The other options are real characteristics, but they are not what this regulation names.
     reference: BS 7671 Reg 133.2.3
+    find:
+      keys: [characteristic, equipment]
+      why: Section 133 goes through the characteristics that equipment must suit, each under its own heading.
+      not_here: "313"
+      not_here_why: Section 313 is about finding out the nature of the supply, not what equipment must be suitable for.
+      index: Frequency, suitability of equipment for
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-5a20889c
     question: When equipment is selected on its power characteristics, what must be taken into account?
     answers:
@@ -581,9 +617,15 @@ questions:
     hint: Look at Section 133, under the heading for power.
     explanation: Equipment chosen by power must suit the duty required, allowing for the **load factor** and ordinary working conditions.
     reference: BS 7671 Reg 133.2.4
+    find:
+      keys: [power characteristics, selected]
+      why: Section 133 goes through the characteristics that matter when choosing equipment, including power.
+      not_here: "311"
+      not_here_why: Section 311 is about assessing the installation's maximum demand, not choosing an item by its power.
+      index: Power demand, suitability of equipment for
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-40eabc68
     question: How may equipment that is not designed for the conditions at its location be used?
     answers:
@@ -595,9 +637,15 @@ questions:
     hint: Look at Section 133, under the heading for conditions of installation.
     explanation: Equipment can be used only if the finished installation gives it **extra protection** suited to the location.
     reference: BS 7671 Reg 133.3
+    find:
+      keys: [conditions at its location, equipment]
+      why: Section 133 deals with choosing equipment, including how it has to cope with the place where it is installed.
+      not_here: "522"
+      not_here_why: Section 522 is about wiring systems and their surroundings, not equipment in general.
+      index: Equipment, selection of
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e8425bae
     question: Equipment must be selected so that it does not cause harmful effects on which of these?
     answers:
@@ -609,9 +657,15 @@ questions:
     hint: Look at Section 133, under the heading for prevention of harmful effects; Chapter 33 gives examples.
     explanation: Equipment must not harm **other equipment or impair the supply** in normal service, including during switching operations.
     reference: BS 7671 Reg 133.4
+    find:
+      keys: [harmful effects, Equipment]
+      why: Section 133 deals with choosing equipment, including preventing one item from causing trouble elsewhere.
+      not_here: "33"
+      not_here_why: Chapter 33 asks for harmful characteristics to be assessed, while the rule for selecting equipment is among the basic principles.
+      index: Equipment, selection of
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-91cfea44
     question: Where is the use of a new material that departs from the Regulations required to be recorded?
     answers:
@@ -623,9 +677,15 @@ questions:
     hint: Look at Section 133, under the heading for new materials, and think about Part 6.
     explanation: Where a new material or invention departs from BS 7671, safety must be at least equal and the use is recorded on the **electrical certification** specified in Part 6.
     reference: BS 7671 Reg 133.5
+    find:
+      keys: [new material, recorded]
+      why: Section 133 ends its rules on choosing equipment with new materials and inventions that depart from the Regulations.
+      not_here: "644"
+      not_here_why: Section 644 is about issuing certificates for new work, not what to do when a new material departs from the rules.
+      index: New materials and inventions, use of
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-772f0ab5
     question: Which of these must be taken into account when installing electrical equipment?
     answers:
@@ -637,9 +697,15 @@ questions:
     hint: Look at Section 134, the first regulation on erection.
     explanation: Good workmanship, proper materials and **the manufacturer's instructions** all apply when equipment is installed.
     reference: BS 7671 Reg 134.1.1
+    find:
+      keys: [installing, electrical equipment]
+      why: Section 134 deals with putting up the installation, and opens with the basics of doing the work properly.
+      not_here: "511"
+      not_here_why: Section 511 is about the standards equipment has to meet, not how the work of installing it is done.
+      index: Good workmanship, fundamental principle
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-c65ee0be
     question: The process of erection must not impair what, as determined under Section 133?
     answers:
@@ -651,9 +717,14 @@ questions:
     hint: Look at Section 134, the second regulation on erection.
     explanation: Characteristics chosen under Section 133 must **not be impaired** by the way equipment is erected, for example by damage during installation.
     reference: BS 7671 Reg 134.1.2
+    find:
+      keys: [erection, Section 133]
+      why: Section 134 follows the choosing of equipment with the basic principles for erecting it.
+      not_here: "512"
+      not_here_why: Section 512 is about matching equipment to its conditions of use, not the effect of the erection work on it.
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-95a6c392
     question: Every electrical joint and connection must be of proper construction as regards which of these?
     answers:
@@ -665,9 +736,15 @@ questions:
     hint: Look at Section 134, the regulation on joints and connections.
     explanation: Joints and connections must suit the needs for **conductance, insulation, mechanical strength and protection**. The other lists mix in matters from different regulations.
     reference: BS 7671 Reg 134.1.4
+    find:
+      keys: [joint and connection, proper construction]
+      why: Section 134 holds the basic principles of erection, including a short one for joints and connections.
+      not_here: "526"
+      not_here_why: Section 526 gives the detailed rules for making connections, not this short basic principle with its own list.
+      index: Joints, fundamental principle
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-239c1c7d
     question: Equipment must be installed so that which of these is not exceeded?
     answers:
@@ -679,9 +756,14 @@ questions:
     hint: Look at Section 134, the regulation on temperature.
     explanation: Equipment is installed so the **design temperatures** are not exceeded; this ties the installation method to the assumptions of the design.
     reference: BS 7671 Reg 134.1.5
+    find:
+      keys: [installed, exceeded]
+      why: Section 134 holds the basic principles for how equipment is installed, including what the installation method must respect.
+      not_here: "523"
+      not_here_why: Section 523 is about how much current cables can carry, not the principle for installing all equipment.
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0561e1c5
     question: Equipment likely to cause high temperatures or arcs must be placed or guarded to reduce the risk of what?
     answers:
@@ -693,9 +775,14 @@ questions:
     hint: Look at Section 134, the regulation on high temperatures and arcs.
     explanation: Such equipment is placed or guarded to **minimise the risk of ignition** of flammable materials near it. A guarded exposed hot part also prevents accidental contact that could injure people or livestock.
     reference: BS 7671 Reg 134.1.6
+    find:
+      keys: [high temperatures, arcs, guarded]
+      why: Section 134 holds the basic principles of erection, including where to put equipment that gets very hot or arcs.
+      not_here: "421"
+      not_here_why: Section 421 gives detailed requirements against fire from equipment, while this basic principle sits with the rules on erection.
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-429097d5
     question: Where necessary for safety, what must be provided?
     answers:
@@ -707,9 +794,14 @@ questions:
     hint: Look at Section 134, the regulation near the end of the erection group.
     explanation: Where safety needs it, **warning signs or notices** must be provided, for example to warn of a hazard or an unusual arrangement.
     reference: BS 7671 Reg 134.1.7
+    find:
+      keys: [necessary for safety, provided]
+      why: Section 134 holds the basic principles of erection, including a general one about what safety may call for.
+      not_here: "514"
+      not_here_why: Section 514 sets out particular labels and notices, not the general principle.
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-6c31849d
     question: Who must carry out initial verification of a new installation?
     answers:
@@ -721,9 +813,15 @@ questions:
     hint: Look at Section 134, the regulation on initial verification.
     explanation: Inspection and testing is carried out by **skilled persons** who are competent to check compliance, and certification then follows under Chapter 64.
     reference: BS 7671 Reg 134.2.1
+    find:
+      keys: [initial verification, new installation]
+      why: Section 134 includes the basic principles for checking an installation before it goes into service.
+      not_here: "65"
+      not_here_why: Chapter 65 deals with inspecting installations already in service, not the first check of a new one.
+      index: Inspection, initial, requirement for
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-93a22994
     question: Who must recommend when the first periodic inspection and test is due?
     answers:
@@ -735,9 +833,14 @@ questions:
     hint: Look at Section 134, the second regulation on verification; Chapter 64 is cited.
     explanation: The **designer** makes this recommendation, and should take the maintainability requirements of Chapter 34 into account.
     reference: BS 7671 Reg 134.2.2
+    find:
+      keys: [recommend, first periodic inspection]
+      why: Section 134 covers erection and initial verification, including what has to be settled then about later inspection.
+      not_here: "652"
+      not_here_why: Section 652 is about what decides how often to inspect, not who first recommends the interval.
     difficulty: 2
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e0d3fec1
     question: Which of these is recommended for every electrical installation?
     answers:
@@ -749,6 +852,12 @@ questions:
     hint: Look at Section 135, the first regulation, and Chapter 65.
     explanation: Every installation is recommended to have **periodic inspection and testing**, as set out in Chapter 65. The other options are not recommended by that regulation.
     reference: BS 7671 Reg 135.1
+    find:
+      keys: [recommended, every electrical installation]
+      why: Section 135 is the basic principle on looking after installations through inspection and testing during their life.
+      not_here: "64"
+      not_here_why: Chapter 64 is about checking new work before it goes into service, not what is advised for every installation afterwards.
+      index: Periodic inspection and testing, recommendation for
     difficulty: 1
     tags: [scope-principles]
-    labels: ["source: A2:2022+A3:2024"]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
