@@ -3045,3 +3045,379 @@ questions:
     difficulty: 2
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-840e262f
+    question: Which of these falls outside the special requirements for exhibitions, shows and stands?
+    answers:
+      - The temporary wiring of an exhibitor's stand
+      - A mobile display brought in for the show
+      - text: The fixed wiring of the hall hosting the show
+        correct: true
+      - Portable display equipment on a stand
+    hint: Look in Part 7, under exhibitions, shows and stands, at the scope.
+    explanation: The requirements are for temporary installations; **the building's own fixed installation** is not covered. Mobile and portable displays are included.
+    reference: BS 7671 Reg 711.1
+    find:
+      keys: [exhibitions, shows and stands]
+      why: Section 711 opens by saying which installations at an exhibition or show it applies to and which it leaves out.
+      not_here: "740"
+      not_here_why: Section 740 is for fairgrounds, amusement parks and circuses, not exhibitions in a hall.
+      index: Exhibitions, shows and stands, scope of requirements
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7ef74289
+    question: What is the highest nominal DC supply voltage for a temporary installation on an exhibition stand?
+    answers:
+      - 120 V
+      - text: 500 V
+        correct: true
+      - 750 V
+      - 900 V
+    hint: Look in Part 7, under exhibitions, shows and stands, at the assessment of supplies.
+    explanation: The DC limit for a temporary installation here is **500 V**.
+    reference: BS 7671 Reg 711.3
+    find:
+      keys: [DC supply voltage, exhibition stand]
+      why: Section 711 sets limits on the supply to temporary installations at exhibitions and shows.
+      not_here: "411"
+      not_here_why: Section 411 deals with automatic disconnection, not the supply voltage allowed at an exhibition.
+      index: Exhibitions, shows and stands, supplies
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-020156d4
+    question: A cable is to supply temporary structures at a show. What is the largest rated residual operating current for the RCD at its origin?
+    answers:
+      - 30 mA
+      - 100 mA
+      - text: 300 mA
+        correct: true
+      - 500 mA
+    hint: Look in Part 7, under exhibitions, shows and stands, at protection against electric shock.
+    explanation: The supply cable needs an RCD of **no more than 300 mA** at its origin, because cables are more easily damaged in temporary locations. 30 mA is the figure for certain final circuits.
+    reference: BS 7671 Reg 711.410.3.4
+    find:
+      keys: [temporary structures, RCD at its origin]
+      why: Section 711 gives the protection needed for cables feeding temporary structures.
+      not_here: "411"
+      not_here_why: Section 411 gives the general rules for disconnection, not the extra protection for supply cables at a show.
+      index: Exhibitions, shows and stands, temporary structures, supply cable to, RCD protection required at origin
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f99f12fd
+    question: Which pair of protective measures must not be used in an installation on an exhibition stand?
+    answers:
+      - text: Obstacles and placing out of reach
+        correct: true
+      - Basic insulation and enclosures
+      - Double and reinforced insulation
+      - SELV and PELV
+    hint: Look in Part 7, under exhibitions, shows and stands, at protection against electric shock.
+    explanation: "**Obstacles and placing out of reach** are not permitted at exhibitions, shows and stands."
+    reference: BS 7671 Reg 711.410.3.5
+    find:
+      keys: [protective measures, exhibition stand]
+      why: Section 711 says which protective measures against electric shock are ruled out at exhibitions and shows.
+      not_here: "411"
+      not_here_why: Section 411 covers automatic disconnection, not which measures a show stand may not use.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-43bf3f45
+    question: Which of these protective measures is not permitted on an exhibition stand?
+    answers:
+      - Electrical separation for one item of equipment
+      - Double or reinforced insulation
+      - text: Earth-free local equipotential bonding
+        correct: true
+      - Automatic disconnection of supply
+    hint: Look in Part 7, under exhibitions, shows and stands, at the measures that may not be used.
+    explanation: "**Earth-free local bonding** is ruled out, as are a non-conducting location and separation supplying more than one item."
+    reference: BS 7671 Reg 711.410.3.6
+    find:
+      keys: [protective measures, exhibition stand]
+      why: Section 711 lists protective measures that may not be used at exhibitions, shows and stands.
+      not_here: "411"
+      not_here_why: Section 411 covers automatic disconnection, not which other measures are barred at a show.
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2d4235de
+    question: Socket-outlet final circuits of up to 32 A on a show stand are protected by electrical separation. How must the socket-outlets be supplied?
+    answers:
+      - All from one shared isolating transformer winding
+      - text: Each from its own transformer or separate winding
+        correct: true
+      - In pairs from each isolating transformer winding
+      - Each through its own RCD from a common winding
+    hint: Look in Part 7, under exhibitions, shows and stands, at final circuits.
+    explanation: Every socket-outlet needs **its own isolating transformer or separate winding**; an RCD on a shared winding does not meet this.
+    reference: BS 7671 Reg 711.410.3.101
+    find:
+      keys: [electrical separation, show stand]
+      why: Section 711 sets out the protective measures allowed for final circuits at exhibitions and shows.
+      not_here: "418"
+      not_here_why: Section 418 covers measures for supervised installations, not the separated circuits of a show stand.
+      index: Final circuits, exhibitions, shows and stands
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fe03dc8c
+    question: Accessible structural metalwork inside a unit at an exhibition is bonded. To what must the bonding conductors connect it?
+    answers:
+      - The main earthing terminal of the host building
+      - An earth electrode driven beside the unit
+      - The earthing contact of the nearest socket-outlet
+      - text: The main earthing terminal within the unit
+        correct: true
+    hint: Look in Part 7, under exhibitions, shows and stands, at protective bonding.
+    explanation: Such metalwork is joined by main bonding conductors to the **main earthing terminal inside the unit**.
+    reference: BS 7671 Reg 711.411.3.1.2
+    find:
+      keys: [structural metalwork, exhibition]
+      why: Section 711 has its own bonding requirement for stands, vehicles, caravans and containers at shows.
+      not_here: "544"
+      not_here_why: Section 544 deals with the sizes and connection of bonding conductors generally, not metalwork in show units.
+      index: Exhibitions, shows and stands, accessible structural parts, main bonding of
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eeccf3a0
+    question: Outside any building, when may a PME earthing facility serve a temporary exhibition installation?
+    answers:
+      - text: Skilled or instructed supervision is continuous and the earthing is confirmed before connection
+        correct: true
+      - Skilled or instructed supervision is continuous and the earthing is confirmed after connection
+      - A skilled or instructed person visits daily and the earthing is confirmed before connection
+      - An ordinary person supervises continuously and the earthing is confirmed before connection
+    hint: Look in Part 7, under exhibitions, shows and stands, at the TN system.
+    explanation: "Both conditions apply: **continuous supervision by a skilled or instructed person**, and the means of earthing checked before it is connected."
+    reference: BS 7671 Reg 711.411.4
+    find:
+      keys: [PME earthing facility, exhibition]
+      why: Section 711 limits the use of PME earthing for temporary installations at exhibitions and shows.
+      not_here: "411"
+      not_here_why: Section 411 gives the general TN system rules, not the conditions for PME at a show.
+      index: Protective multiple earthing (PME), exhibitions
+    difficulty: 3
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6ff63405
+    question: SELV is used on an exhibition stand, with barriers or enclosures for basic protection. What minimum degree of protection must they give?
+    answers:
+      - IPXXB or IP2X
+      - IPXXA or IP1X
+      - text: IPXXD or IP4X
+        correct: true
+      - IPXXC or IP3X
+    hint: Look in Part 7, under exhibitions, shows and stands, at SELV and PELV.
+    explanation: At exhibitions such barriers or enclosures must give at least **IPXXD or IP4X**, whatever the SELV or PELV voltage.
+    reference: BS 7671 Reg 711.414.4.5
+    find:
+      keys: [SELV, exhibition stand]
+      why: Section 711 sets the basic protection needed for SELV and PELV circuits at exhibitions and shows.
+      not_here: "414"
+      not_here_why: Section 414 gives the general SELV and PELV rules, which the exhibition requirements tighten.
+      index: Exhibitions, shows and stands, SELV or PELV
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-61dd4255
+    question: A building used for exhibitions has no fire alarm system. Which of these cable systems is acceptable?
+    answers:
+      - Cables that are flame retardant but not low smoke
+      - Cables that are low smoke but not flame retardant
+      - Unarmoured cables in trunking giving IP2X
+      - text: Cables that are flame retardant and low smoke
+        correct: true
+    hint: Look in Part 7, under exhibitions, shows and stands, at types of wiring system.
+    explanation: Without a fire alarm, cables must be **both flame retardant and low smoke**, or be unarmoured cables in conduit or trunking giving fire protection and at least IP4X or IPXXD.
+    reference: BS 7671 Reg 711.521.101
+    find:
+      keys: [no fire alarm system, exhibitions, cable systems]
+      why: Section 711 has a wiring requirement for exhibition buildings that lack fire alarms.
+      not_here: "422"
+      not_here_why: Section 422 covers locations with particular fire risks in general, not exhibition buildings without alarms.
+      index: Fire alarm systems, cables for exhibitions where no system
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-757edaf6
+    question: In a temporary installation at a show, when may a joint be made in a cable?
+    answers:
+      - When it is needed to lengthen a damaged cable
+      - text: When it is needed as a connection into a circuit
+        correct: true
+      - When it is needed to use up a short cable
+      - When it is needed to change the cable size
+    hint: Look in Part 7, under exhibitions, shows and stands, at electrical connections.
+    explanation: Cable joints are avoided unless **needed as a connection into a circuit**, and then use suitable connectors or an enclosure of at least IPXXD or IP4X.
+    reference: BS 7671 Reg 711.526.1
+    find:
+      keys: [joint, temporary installation]
+      why: Section 711 restricts joints in cables at exhibitions, shows and stands.
+      not_here: "526"
+      not_here_why: Section 526 covers electrical connections generally and does not give this limit for shows.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9ba81a90
+    question: Two RCDs are connected in series in an exhibition installation. What must be provided between them?
+    answers:
+      - text: Selectivity
+        correct: true
+      - Electrical separation
+      - An interlock
+      - A linked isolator
+    hint: Look in Part 7, under exhibitions, shows and stands, at coordination of devices.
+    explanation: RCDs in series at an exhibition must have **selectivity** between them.
+    reference: BS 7671 Reg 711.536.4.1.4
+    find:
+      keys: [RCDs, series, exhibition]
+      why: Section 711 has a requirement on how protective devices at exhibitions work together.
+      not_here: "531"
+      not_here_why: Section 531 covers choosing RCDs generally, not the specific requirement for shows.
+      index: Residual current devices (RCDs), exhibitions
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c3e33eec
+    question: At a show, each separate structure for one user needs its own means of isolation. Which circuits also need their own?
+    answers:
+      - Final circuits supplying indoor lighting points
+      - Final circuits supplying each socket-outlet
+      - text: Distribution circuits supplying outdoor installations
+        correct: true
+      - Circuits supplying luminaires within arm's reach
+    hint: Look in Part 7, under exhibitions, shows and stands, at devices for isolation.
+    explanation: Each **distribution circuit to an outdoor installation** needs a readily accessible, identifiable means of isolation of its own.
+    reference: BS 7671 Reg 711.537.2.1.1
+    find:
+      keys: [means of isolation, show]
+      why: Section 711 says what must be separately isolatable at exhibitions, shows and stands.
+      not_here: "462"
+      not_here_why: Section 462 gives the general isolation rules, not which parts of a show need their own.
+      index: Exhibitions, shows and stands, isolation, for each separate structure and distribution circuit
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6f209d8a
+    question: Below what height above the floor must a luminaire on an exhibition stand be firmly fixed and sited or guarded to prevent injury?
+    answers:
+      - 2.0 m
+      - text: 2.5 m
+        correct: true
+      - 2.25 m
+      - 3.0 m
+    hint: Look in Part 7, under exhibitions, shows and stands, at luminaires.
+    explanation: Luminaires lower than **2.5 m**, which is arm's reach, or otherwise open to accidental contact, need this care.
+    reference: BS 7671 Reg 711.559.3.101
+    find:
+      keys: [luminaire, exhibition stand]
+      why: Section 711 has requirements for luminaires at exhibitions, shows and stands.
+      not_here: "559"
+      not_here_why: Section 559 covers luminaires generally and does not set this height for show stands.
+      index: Luminaires, exhibitions
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-465009e5
+    question: When may insulation-piercing lampholders be used on an exhibition stand?
+    answers:
+      - They suit the cable and can be removed with a tool
+      - They are RCD protected and can be removed by hand
+      - text: They suit the cable and cannot be removed once fitted
+        correct: true
+      - They are out of reach and can be moved along the cable
+    hint: Look in Part 7, under exhibitions, shows and stands, at lampholders.
+    explanation: The cables and lampholders must be compatible, and the lampholders **non-removable once fitted**.
+    reference: BS 7671 Reg 711.559.3.102
+    find:
+      keys: [insulation-piercing lampholders, exhibition stand]
+      why: Section 711 says when this kind of lampholder is allowed at exhibitions and shows.
+      not_here: "559"
+      not_here_why: Section 559 covers lighting generally, not the exhibition condition on these lampholders.
+      index: Lampholders, insulation piercing, only non-removable allowed
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-47ccbc49
+    question: Discharge lamp circuits on a stand are derived from a lower voltage installation. Above which operating voltage do the extra exhibition requirements apply?
+    answers:
+      - text: 230/400 V AC
+        correct: true
+      - 50 V AC
+      - 400/690 V AC
+      - 600/1000 V AC
+    hint: Look in Part 7, under exhibitions, shows and stands, at electrical discharge lamp installations.
+    explanation: The extra requirements cover circuits above **230/400 V AC**, apart from internal wiring of exhibits or luminaires covered by a product standard.
+    reference: BS 7671 Reg 711.559.3.103.1
+    find:
+      keys: [Discharge lamp circuits, stand]
+      why: Section 711 has a part on discharge lamp installations at exhibitions and shows.
+      not_here: "559"
+      not_here_why: Section 559 covers lighting installations generally, not discharge lighting on show stands.
+      index: Exhibitions, shows and stands, electrical discharge lamp installations
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ce783a58
+    question: A luminous tube sign fed above 230/400 V AC is to go on an exhibition stand. How should it be positioned?
+    answers:
+      - Within arm's reach, with a warning notice
+      - At any height, if supplied through a 30 mA RCD
+      - Against a metal facia bonded to earth
+      - text: Out of arm's reach, or adequately protected
+        correct: true
+    hint: Look in Part 7, under exhibitions, shows and stands, at discharge lamp installations.
+    explanation: To lessen the risk of injury, the sign must be **out of arm's reach or adequately protected**.
+    reference: BS 7671 Reg 711.559.3.103.2
+    find:
+      keys: [luminous tube sign, exhibition stand]
+      why: Section 711 covers where signs and lamps of this kind go at exhibitions.
+      not_here: "417"
+      not_here_why: Section 417 is about placing out of reach as a general protective measure, not siting signs on stands.
+      index: Exhibitions, shows and stands, electrical discharge lamp installations
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9c4d3099
+    question: What property must the stand fitting material behind a luminous tube sign have?
+    answers:
+      - Self-extinguishing
+      - text: Non-ignitable
+        correct: true
+      - Flame retardant
+      - Non-conducting
+    hint: Look in Part 7, under exhibitions, shows and stands, at discharge lamp installations.
+    explanation: Facia or fitting material behind these signs or lamps has to be **non-ignitable**.
+    reference: BS 7671 Reg 711.559.3.103.3
+    find:
+      keys: [stand fitting material, luminous tube sign]
+      why: Section 711 gives installation requirements for discharge signs and lamps on stands.
+      not_here: "422"
+      not_here_why: Section 422 deals with locations with fire risks in general, not the backing of signs on stands.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-77f6ca24
+    question: Which standard must extra-low voltage systems for filament lamps at an exhibition comply with?
+    answers:
+      - BS EN 60598-2-18
+      - BS EN 61347-1
+      - text: BS EN 60598-2-23
+        correct: true
+      - BS EN 61558-1
+    hint: Look in Part 7, under exhibitions, shows and stands, at ELV lighting.
+    explanation: These filament lamp systems follow **BS EN 60598-2-23**. BS EN 61558 and BS EN 61347 relate to transformers and converters.
+    reference: BS 7671 Reg 711.559.4.2
+    find:
+      keys: [extra-low voltage, filament lamps, exhibition]
+      why: Section 711 names the standard for ELV filament lamp systems at exhibitions.
+      not_here: "715"
+      not_here_why: Section 715 covers extra-low voltage lighting generally, not the exhibition requirement.
+      index: Exhibitions, shows and stands, lighting installations
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
