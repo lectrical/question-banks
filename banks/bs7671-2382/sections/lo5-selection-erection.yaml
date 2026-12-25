@@ -1876,8 +1876,8 @@ questions:
       - text: Adequate means of access for the operation
         correct: true
       - A separate circuit for each cable
-    hint: Look at Regulation 522.8.6, access for drawing in and out.
-    explanation: The system must have **adequate means of access** so that cables can be drawn in or out. Without access the operation cannot be done without damage.
+    hint: Look at Regulation 522.8.6, on drawing cables in and out.
+    explanation: The system must have **adequate means of access** so that cables can be drawn in or out.
     reference: BS 7671 Reg 522.8.6
     find:
       keys: [wiring system, drawing in or out]
@@ -2791,11 +2791,11 @@ questions:
   - id: q-20a826c1
     question: How does the note to the first regulation of Section 527 describe a fire-segregated compartment?
     answers:
-      - A room fitted with automatic fire detection
+      - A room fitted throughout with automatic fire detection and alarm equipment
       - text: A space closed off from its neighbours by building elements of stated fire resistance
         correct: true
-      - A space where only non-combustible cables are installed
-      - An escape route with a protected lighting circuit
+      - A space in which each installed cable and enclosure is non-combustible
+      - An escape route with a protected lighting circuit and fire-resisting doors
     hint: Look at the start of Section 527, under the first regulation and its note.
     explanation: The note describes a fire-segregated compartment as an enclosed space, which may be divided further, separated from the spaces next to it in the building by **construction with a specified fire resistance**. Detection, cable type and lighting do not define it.
     reference: BS 7671 Reg 527.1.1
@@ -4064,11 +4064,11 @@ questions:
     tags: [surge-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-d75168fc
-    question: Which pair of SPD types suits sub-distribution boards, or a position next to the protected equipment?
+    question: Which SPD types suit sub-distribution boards, or a position next to the protected equipment?
     answers:
       - Type 1 or Type 2
       - Type 1 or Type 3
-      - Type 3 and Type 1
+      - Type 1 on its own
       - text: Type 2 or Type 3
         correct: true
     hint: Look in Section 534, at the regulation that refers to Figure 534.2.
@@ -5582,7 +5582,7 @@ questions:
     tags: [common-rules-identification]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-12d1190d
-    question: An RCD is installed upstream of an RCM. To what is the RCM's residual actuating current recommended to be no higher?
+    question: An RCD is installed upstream of an RCM. The RCM's residual actuating current is recommended to be no higher than what?
     answers:
       - The RCD's full rated residual operating current
       - One third of the RCD's rated residual operating current

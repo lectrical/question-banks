@@ -427,7 +427,7 @@ questions:
       - All must be switched by one device
       - Each must have its own earth electrode
     hint: Look at the general requirements for protective measures in Chapter 41.
-    explanation: Measures used side by side must be independent, so that **a failure in one cannot weaken another**. Nothing requires them to share an earthing system, a switching device or an electrode.
+    explanation: Measures used side by side must be independent, so that **a failure in one cannot weaken another**. This rule does not ask them to share an earthing system, a switching device or an electrode.
     reference: BS 7671 Reg 410.3.8
     find:
       keys: [protective measures, one installation]
@@ -1059,9 +1059,9 @@ questions:
   - id: q-e61ec4d8
     question: Which of these may supply a reduced low voltage circuit?
     answers:
-      - An autotransformer
-      - A potentiometer
-      - A semiconductor device
+      - An autotransformer with a tapped winding
+      - A potentiometer used as a voltage divider
+      - A semiconductor device that lowers the voltage
       - text: A double-wound isolating transformer
         correct: true
     hint: Look at the list of sources for reduced low voltage.
@@ -4760,9 +4760,9 @@ questions:
   - id: q-e02b39db
     question: What must be avoided at the end of reverse-current braking of a motor if it could cause danger?
     answers:
-      - Loss of one phase
-      - Overheating of the starter
-      - Automatic restarting
+      - Loss of one phase of the motor supply
+      - Overheating of the starter contacts
+      - Automatic restarting of the stopped motor
       - text: Reversal of the direction of rotation
         correct: true
     hint: Look in Section 463 under the requirements for motors.
@@ -4842,9 +4842,9 @@ questions:
     answers:
       - text: Any part where supply may need to be controlled to remove danger
         correct: true
-      - Only at the origin of the installation
-      - Only on circuits supplying motors
-      - Only on circuits above 100 A
+      - The main intake position, for the whole installation at once
+      - Circuits that supply motors, but no other kind of circuit
+      - Circuits rated above 100 A, but no circuit of a lower rating
     hint: Look in Section 465, emergency switching off.
     explanation: Emergency switching off is needed for **any part of the installation** whose supply might have to be cut quickly because of a sudden hazard.
     reference: BS 7671 Reg 465.1

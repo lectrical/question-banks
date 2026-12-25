@@ -2532,11 +2532,11 @@ questions:
     answers:
       - It must have both a shield and a metallic sheath
       - It must have a shield but no metallic sheath
-      - It must have cold tails fitted at the factory
+      - It needs a metallic sheath wherever it has no shield
       - text: It may or may not have a shield or metallic sheath
         correct: true
     hint: Look up the heating terms in Part 2.
-    explanation: A heating cable is one meant to give off heat, **with or without a shield or metallic sheath**. Cold tails come into the definition of a heating unit.
+    explanation: A heating cable is one meant to give off heat, **with or without a shield or metallic sheath**.
     reference: "BS 7671 Part 2 (Definitions): Heating cable"
     find:
       keys: [heating cable, construction]
