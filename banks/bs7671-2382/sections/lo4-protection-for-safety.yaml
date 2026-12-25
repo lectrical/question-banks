@@ -2017,11 +2017,11 @@ questions:
   - id: q-aaab4497
     question: When may protection by earth-free local equipotential bonding be used?
     answers:
-      - In general use for socket-outlet circuits
+      - For any socket-outlet circuit
       - text: In special circumstances
         correct: true
-      - In general use in dry locations
-      - In general use where a PME supply is available
+      - In any dry location
+      - Wherever the supply is PME
     hint: Look at the opening regulation of the earth-free local equipotential bonding section in Section 418.
     explanation: This measure is kept for **special circumstances**. It is not a general-purpose choice for ordinary circuits or locations.
     reference: BS 7671 Reg 418.2
@@ -2129,7 +2129,7 @@ questions:
       keys: [warning notice, earth-free equipotential location]
       why: Section 418 gives the extra requirements for the earth-free location, and the last of them is about its notice.
       not_here: "514"
-      not_here_why: Section 514 covers the general rules for notices and marking, but this measure's own section says where its notice goes.
+      not_here_why: Section 514 gives the wording this notice must carry, but it does not say where to fix it.
       index: Earth-free local equipotential bonding, protection by
     difficulty: 1
     tags: [other-shock-protection]
@@ -2163,13 +2163,13 @@ questions:
       - Section 414
       - Section 415
     hint: Look at the first numbered regulation under electrical separation for more than one item in Section 418.
-    explanation: Basic protection is covered by **Section 416**. Section 413 is the fault protection measure of electrical separation itself.
+    explanation: Basic protection is covered by **Section 416**. Section 413 sets out electrical separation itself.
     reference: BS 7671 Reg 418.3.1
     find:
       keys: [separated circuit, basic protection]
       why: Section 418 covers electrical separation for a supply to several items, and its first numbered regulation points you on to where equipment's basic protection is set out.
       not_here: "413"
-      not_here_why: Section 413 is the measure of electrical separation itself, not the place that names the basic protection provisions for equipment.
+      not_here_why: Section 413 gives the basic protection choices for electrical separation generally, but several items have their own, narrower rule.
       index: Electrical separation, protection by
     difficulty: 1
     tags: [other-shock-protection]
@@ -2215,7 +2215,7 @@ questions:
     tags: [other-shock-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-03e47027
-    question: How must the exposed-conductive-parts of a separated circuit be connected together?
+    question: How must the exposed-conductive-parts of a separated circuit supplying more than one item be connected together?
     answers:
       - By bonding conductors joined to the main earthing terminal
       - By the protective conductor of the supplying circuit
@@ -2235,9 +2235,9 @@ questions:
     tags: [other-shock-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-2a34c980
-    question: In a separated circuit, to what must the protective conductor contact of each socket-outlet be connected?
+    question: In a separated circuit supplying more than one item, to what must the protective conductor contact of each socket-outlet be connected?
     answers:
-      - text: The equipotential bonding system of the separated circuit
+      - text: The circuit's own bonding system
         correct: true
       - The main earthing terminal
       - The earthed neutral of the source
@@ -2319,7 +2319,7 @@ questions:
     answers:
       - The supply is a PME system
       - The earth electrode resistance is high
-      - text: Electronic equipment whose short-circuit current is restricted is installed
+      - text: Electronics limit the short-circuit current
         correct: true
       - The circuit is a lighting final circuit
     hint: Look at Regulation 419.1, which gives two circumstances.
@@ -2406,7 +2406,7 @@ questions:
       why: Section 421 deals with fire risk from electrical equipment itself, and its opening paragraph sets out what applies alongside the Regulations.
       not_here: "532"
       not_here_why: Section 532 is about protective devices that guard against fire, not the general duties for equipment.
-      index: Fire, protection against, fire hazard to adjacent materials
+      index: Fire, protection against
     difficulty: 1
     tags: [fire-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
@@ -2553,7 +2553,7 @@ questions:
   - id: q-71080812
     question: When are special measures against temperature rise not necessary for equipment?
     answers:
-      - text: Where surface temperatures are unlikely to cause combustion of nearby substances
+      - text: Where surfaces are unlikely to ignite nearby substances
         correct: true
       - Where the equipment is supplied at extra-low voltage
       - Where the equipment is protected by a 30 mA RCD
@@ -2655,7 +2655,7 @@ questions:
     answers:
       - An oil-filled transformer
       - A liquid-filled heater
-      - text: A capacitor in a discharge luminaire
+      - text: A capacitor inside a luminaire
         correct: true
       - A liquid-filled switch unit
     hint: Look at the paragraph after Regulation 422.2.3.
@@ -2666,7 +2666,7 @@ questions:
       why: Section 422 covers locations with a particular fire risk, and its escape-route rules restrict equipment that holds flammable liquid.
       not_here: "421"
       not_here_why: Section 421 gives general precautions for flammable liquid in equipment, not the limits for escape routes.
-      index: Escape route (emergency), switchgear and controlgear located in
+      index: Protected escape routes
     difficulty: 2
     tags: [fire-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
@@ -2875,7 +2875,7 @@ questions:
         correct: true
       - The effect on the weight carried by the wall
     hint: Look at Regulation 422.4.202, just after the one about enclosure temperature rise.
-    explanation: The non-flammable enclosure can trap heat, so the designer must allow for its effect on **heat dissipation** from the equipment.
+    explanation: The non-flammable enclosure can trap heat, so its effect on **heat dissipation** from the equipment must be taken into account.
     reference: BS 7671 Reg 422.4.202
     find:
       keys: [enclosure temperature rise, non-flammable material]
@@ -2919,7 +2919,7 @@ questions:
     reference: BS 7671 Reg 422.4.204
     find:
       keys: [conduit systems, CA2 conditions]
-      why: Section 422 gives separate standards for each kind of wiring enclosure in combustible construction, and conduit has its own item.
+      why: Section 422 names standards for the wiring in combustible construction, and one regulation covers its enclosure systems.
       not_here: "521"
       not_here_why: Section 521 is about the types of wiring system allowed, not the product standards for combustible surroundings.
       index: Building materials, fire hazard from equipment
@@ -2932,7 +2932,7 @@ questions:
       - BS EN 60332-1-2
       - BS EN 61386-1
       - BS EN 60670-1
-      - text: The BS EN 60332-3 series
+      - text: BS EN 60332-3
         correct: true
     hint: Look at Regulation 422.5, in the group on fire precautions.
     explanation: In CB2 locations, where the building shape or ventilation helps fire to spread, a cable at high risk of flame propagation must meet the **BS EN 60332-3 series**. BS EN 60332-1-2 is the cable standard for CA2 locations.
@@ -2942,7 +2942,7 @@ questions:
       why: Section 422 also covers structures that help fire to travel, and sets what cables must withstand there.
       not_here: "527"
       not_here_why: Section 527 is about sealing wiring at fire barriers, not the fire-test standard a cable must meet.
-      index: Building materials, fire hazard from equipment
+      index: Fire propagating structures
     difficulty: 2
     tags: [fire-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
@@ -2962,7 +2962,7 @@ questions:
       why: Section 422 deals with places where fire is a particular risk, including the kinds of structure whose shape helps a fire to travel.
       not_here: "527"
       not_here_why: Section 527 is about sealing and fire barriers in the wiring itself, not which structures need precautions.
-      index: Building materials, fire hazard from equipment
+      index: Fire propagating structures
     difficulty: 3
     tags: [fire-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
