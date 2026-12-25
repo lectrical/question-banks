@@ -9,7 +9,7 @@ questions:
       - Lightning protection systems for buildings
       - Railway traction and signalling equipment
     hint: Most of the others are listed in Regulation 110.2 as excluded.
-    explanation: The scope of BS 7671 includes the **support of fibre-optic cabling systems**. Ships, lightning protection and railway traction equipment are excluded and covered by their own standards.
+    explanation: The scope of BS 7671 includes the **support of fibre-optic cabling systems**. Ships, lightning protection and railway traction equipment are among the exclusions in Regulation 110.2.
     reference: BS 7671 Regs 110.1 and 110.2
     find:
       keys: [scope]
@@ -28,7 +28,7 @@ questions:
       - A construction site
       - text: An offshore installation
         correct: true
-    hint: It is a location at sea with its own standards.
+    hint: Look at the list of exclusions from scope in Chapter 11.
     explanation: "**Offshore installations** are excluded from BS 7671. Marinas, swimming pools and construction sites are special locations covered in Part 7."
     reference: BS 7671 Reg 110.2
     find:
@@ -64,10 +64,10 @@ questions:
     question: When a designer works out the nature of demand for an installation, what should they take into account?
     answers:
       - The client's electricity tariff
-      - The colour and style of the accessories
+      - The external earth fault loop impedance
       - text: The loads expected on the various circuits
         correct: true
-      - The make of the consumer unit
+      - The sizes of the circuit conductors
     hint: Think about what each circuit will actually have to supply.
     explanation: How many circuits are needed, and of what kind, depends on where power is wanted and on **what load each circuit will carry**. Changes in demand through the day and across the year also count.
     reference: BS 7671 Reg 132.3
@@ -204,7 +204,7 @@ questions:
     answers:
       - Corrosion of buried metalwork
       - Vibration from rotating machines
-      - Fumes from cable insulation
+      - Noise from switchgear
       - text: Arcing that causes blinding effects
         correct: true
     hint: Look at the list of risks in Regulation 131.1.
@@ -320,13 +320,13 @@ questions:
     tags: [scope-principles]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-8df2f4c4
-    question: Which conductors must be able to carry a fault current without reaching an excessive temperature?
+    question: Regulation 131.5, on protection against fault current, names which conductors as having to carry it without excessive temperature?
     answers:
       - text: Those that are not live conductors
         correct: true
       - Line conductors
       - Neutral conductors
-      - Live conductors of all circuits
+      - Conductors of final circuits
     hint: Look at Regulation 131.5, on protection against fault current.
     explanation: Conductors that are **not live conductors**, and any other parts meant to carry fault current, must cope with it without overheating.
     reference: BS 7671 Reg 131.5
@@ -390,8 +390,8 @@ questions:
     find:
       keys: [supply characteristic, design]
       why: Section 132 lists the information about the supply that a design starts from.
-      not_here: "313"
-      not_here_why: Section 313 deals with assessing the supply in Part 3, while the basic design list is among the principles.
+      not_here: "311"
+      not_here_why: Section 311 is about assessing maximum demand and diversity, not what must be known about the supply.
       index: Characteristics of sources of supply
     difficulty: 2
     tags: [scope-principles]
@@ -519,7 +519,7 @@ questions:
     question: In which situation must an interrupting device be easily recognised and rapidly operated?
     answers:
       - Where the circuit supplies a fixed motor
-      - text: Where danger could call for immediate interruption of supply
+      - text: Where danger needs the supply cut at once
         correct: true
       - Where the supply voltage is above 230 V
       - Where isolation is needed for maintenance
@@ -604,13 +604,13 @@ questions:
         correct: true
       - Either the line or the neutral conductor
     hint: Look at Section 132, Design, in the regulations on single-pole devices.
-    explanation: A single-pole device goes in the **line conductor** only, so that opening it leaves the circuit dead relative to the live supply. Neutral and protective conductors must not carry such a device.
+    explanation: Whether it is a fuse or a switching device, a single-pole one belongs in the **line conductor** and nowhere else.
     reference: BS 7671 Reg 132.14.1
     find:
       keys: [only one pole, conductor]
       why: Section 132 includes the design principles on where protective devices and switches may be placed.
       not_here: "53"
-      not_here_why: Chapter 53 is about the devices themselves in detail, not this basic rule of design.
+      not_here_why: Chapter 53 bars a switching device from the neutral on its own, but the basic rule for single-pole devices is elsewhere.
       index: Single-pole devices
     difficulty: 1
     tags: [scope-principles]
@@ -618,11 +618,11 @@ questions:
   - id: q-ca5968fa
     question: Which of these may be inserted in an earthed neutral conductor?
     answers:
-      - A single-pole switch
-      - A single-pole circuit-breaker
+      - A single-pole switch placed next to the line switch
+      - A single-pole circuit-breaker with a high breaking capacity
       - text: A linked switch that also breaks all related line conductors
         correct: true
-      - A fuse
+      - A fuse with the same rating as the line conductor fuse
     hint: Look at Section 132, Design, in the regulations on single-pole devices.
     explanation: Only a **linked** switch or circuit-breaker is allowed in an earthed neutral, and it must break all the related line conductors. Fuses and single-pole devices are not allowed there.
     reference: BS 7671 Reg 132.14.2
@@ -639,7 +639,7 @@ questions:
     question: Effective means of cutting off voltage must be suitably placed for which of these?
     answers:
       - Tamper-proof operation
-      - Remote-only operation
+      - Operation from a distance
       - Occasional operation
       - text: Ready operation
         correct: true
@@ -662,9 +662,9 @@ questions:
         correct: true
       - A dedicated residual current device
       - A star-delta starter
-      - A separate protective conductor
+      - A separate earth electrode
     hint: Look at Section 132, Design, in the regulations on switching off.
-    explanation: Every fixed motor needs an efficient means of switching off that is **readily accessible**, easily operated and placed to prevent danger. RCDs, starters and extra conductors are not part of this requirement.
+    explanation: Every fixed motor needs an efficient means of switching off that is **readily accessible**, easily operated and placed to prevent danger. RCDs, starters and earth electrodes are not part of this requirement.
     reference: BS 7671 Reg 132.15.202
     find:
       keys: [fixed electric motor]
@@ -679,9 +679,9 @@ questions:
     answers:
       - text: That the existing equipment's rating and condition are adequate
         correct: true
-      - The age of the existing wiring
-      - The date of the last inspection report
-      - That the existing wiring colours are current
+      - The age of the wiring in each of the existing circuits
+      - The date of the last condition report for the premises
+      - That the existing wiring colours match the current ones
     hint: Look at Section 132, Design, in the regulation on additions and alterations.
     explanation: Before adding to an installation, check that the **rating and condition of existing equipment**, including the distributor's, are adequate, and that earthing and bonding are adequate where the protective measure needs them.
     reference: BS 7671 Reg 132.16
@@ -698,12 +698,12 @@ questions:
     question: Which standard must equipment comply with in the first place?
     answers:
       - An International (IEC) standard
-      - text: A British or Harmonized Standard
+      - text: A British or Harmonised Standard
         correct: true
       - A standard of another country
       - The manufacturer's own specification
     hint: Look at Section 133, Selection of electrical equipment, on compliance with standards.
-    explanation: Equipment must meet the appropriate **British or Harmonized Standard**. IEC or another country's standard is used only where no such standard exists.
+    explanation: Equipment must meet the appropriate **British or Harmonised Standard**. IEC or another country's standard is used only where no such standard exists.
     reference: BS 7671 Reg 133.1.1
     find:
       keys: [standard, equipment]
@@ -720,10 +720,10 @@ questions:
       - The installer and the distributor
       - The designer and the manufacturer
       - The client and the local authority
-      - text: The specifier of the installation and the installer
+      - text: The specifier and the installer
         correct: true
     hint: Look at Section 133, Selection of electrical equipment, on standards.
-    explanation: With no applicable standard, the equipment is chosen by **agreement between the specifier of the installation and the installer**.
+    explanation: With no applicable standard, the equipment is chosen by **special agreement** between the specifier of the installation and the installer.
     reference: BS 7671 Reg 133.1.2
     find:
       keys: [no standard, selection]
@@ -759,9 +759,9 @@ questions:
     answers:
       - text: The highest steady voltage likely to be applied, and overvoltages
         correct: true
-      - The nominal voltage of the supply only
-      - The average voltage over a day
-      - The voltage at the origin during testing
+      - The nominal voltage of the supply, and no value above it
+      - The average voltage over a day, allowing for any voltage drop
+      - The voltage measured at the origin during initial testing
     hint: Look at Section 133, under the heading for voltage.
     explanation: Equipment is chosen for the **maximum steady-state voltage** it may see, together with any overvoltages that could occur. The nominal supply voltage alone does not cover these.
     reference: BS 7671 Reg 133.2.1
@@ -777,9 +777,9 @@ questions:
   - id: q-e1a0470d
     question: Which of these must be considered when selecting equipment for the current it will carry?
     answers:
-      - The starting current of the circuit only
-      - The current at the time of the first test
-      - The average current over a year
+      - The lowest current expected when the circuit is lightly loaded
+      - The current measured at the time of initial verification
+      - The average current the circuit carries over a full year
       - text: The current in abnormal conditions and how long it may flow
         correct: true
     hint: Look at Section 133, under the heading for current.
@@ -855,7 +855,7 @@ questions:
     tags: [scope-principles]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-e8425bae
-    question: Equipment must be selected so that it does not cause harmful effects on which of these?
+    question: In Section 133, the rule on preventing harmful effects says selected equipment must not cause them to which of these?
     answers:
       - The building fabric
       - The manufacturer's warranty
@@ -881,7 +881,7 @@ questions:
         correct: true
       - In the installation's operating manual
       - On a label at the origin
-      - In the designer's calculations only
+      - In the designer's own calculations
     hint: Look at Section 133, under the heading for new materials, and think about Part 6.
     explanation: Where a new material or invention departs from BS 7671, safety must be at least equal and the use is recorded on the **electrical certification** specified in Part 6.
     reference: BS 7671 Reg 133.5
@@ -919,8 +919,8 @@ questions:
     answers:
       - text: The characteristics of the equipment
         correct: true
-      - The colour of the cables
-      - The cost of the installation
+      - The maximum demand of the installation
+      - The external earth fault loop impedance
       - The layout of the drawings
     hint: Look at Section 134, the second regulation on erection.
     explanation: Characteristics chosen under Section 133 must **not be impaired** by the way equipment is erected, for example by damage during installation.
@@ -992,7 +992,7 @@ questions:
     tags: [scope-principles]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-429097d5
-    question: Where necessary for safety, what must be provided?
+    question: Under the basic principles of erection, what must be provided where necessary for safety purposes?
     answers:
       - A second isolating device
       - A copy of the design calculations
@@ -1000,7 +1000,7 @@ questions:
       - text: Suitable warning signs or notices
         correct: true
     hint: Look at Section 134, the regulation near the end of the erection group.
-    explanation: Where safety needs it, **warning signs or notices** must be provided, for example to warn of a hazard or an unusual arrangement.
+    explanation: Where safety needs it, suitable **warning signs or notices** must be provided.
     reference: BS 7671 Reg 134.1.7
     find:
       keys: [necessary for safety, provided]
@@ -1013,7 +1013,7 @@ questions:
   - id: q-6c31849d
     question: Who must carry out initial verification of a new installation?
     answers:
-      - The installation's designer only
+      - Instructed persons working for the designer
       - The person who will use the installation
       - text: Skilled persons competent to check compliance
         correct: true
