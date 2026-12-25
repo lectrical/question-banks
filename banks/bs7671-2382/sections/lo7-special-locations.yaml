@@ -2611,3 +2611,437 @@ questions:
     difficulty: 1
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9900ef45
+    question: To which of these do the particular requirements for medical locations not apply?
+    answers:
+      - Installations in dental practices
+      - Dedicated medical rooms in workplaces
+      - text: Medical electrical equipment
+        correct: true
+      - Locations for medical research on patients
+    hint: Look at the scope at the start of the Part 7 section for medical locations.
+    explanation: The requirements cover the installations of healthcare and research locations, but **not ME equipment** itself, for which BS EN 60601 is pointed to.
+    reference: BS 7671 Reg 710.1
+    find:
+      keys: [medical locations]
+      why: Section 710 covers medical locations and opens by saying what its requirements take in and leave out.
+      not_here: "11"
+      not_here_why: Chapter 11 says what the book as a whole covers, not what the medical location rules leave out.
+      index: Medical locations, scope
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8b915922
+    question: When classifying a medical location, who must indicate which medical procedures will take place there?
+    answers:
+      - The electrical designer
+      - text: The relevant medical staff
+        correct: true
+      - The electrical installer
+      - The equipment manufacturer
+    hint: Look at the assessment of general characteristics in the Part 7 section for medical locations.
+    explanation: The classification and Group number follow from the intended use, so **the relevant medical staff** have to say which procedures will be done there.
+    reference: BS 7671 Reg 710.3
+    find:
+      keys: [medical location, medical procedures]
+      why: Section 710 covers medical locations, including what must be settled before one is given its classification and Group.
+      not_here: "301"
+      not_here_why: Section 301 says what to assess for installations in general, not who describes the procedures in a medical location.
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ba0533f3
+    question: In a medical building, downstream of which point does the ban on PEN conductors begin?
+    answers:
+      - The final distribution board
+      - The medical IT transformer
+      - The Group 2 distribution board
+      - text: The main distribution board
+        correct: true
+    hint: Look at the types of system earthing in the Part 7 section for medical locations.
+    explanation: PEN conductors must not be used anywhere downstream of **the main distribution board** in medical locations and medical buildings.
+    reference: BS 7671 Reg 710.312.2
+    find:
+      keys: [medical building, PEN conductors]
+      why: Section 710 covers medical locations and adds its own limit on combined conductors there.
+      not_here: "312"
+      not_here_why: Section 312 describes the types of system earthing in general, not where PEN conductors must stop in a medical building.
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d2055ef3
+    question: Which changeover must the distribution system in a medical location be designed to allow, from the main network to the electrical safety source?
+    answers:
+      - Manual changeover, with the source feeding essential loads
+      - Automatic changeover, with the source feeding all loads
+      - text: Automatic changeover, with the source feeding essential loads
+        correct: true
+      - Manual changeover, with the source feeding all loads
+    hint: Look at the supplies for medical locations in Part 7.
+    explanation: The system has to allow **automatic changeover** from the main network to the safety source that feeds the essential loads.
+    reference: BS 7671 Reg 710.313.1
+    find:
+      keys: [distribution system, medical location, safety source]
+      why: Section 710 covers medical locations and says what their distribution system must do about the safety source.
+      not_here: "560"
+      not_here_why: Section 560 gives the general rules for safety service supplies, not this requirement for medical distribution systems.
+      index: Medical locations, supplies
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0aed9ffd
+    question: Which of these protective measures must not be used in a medical location?
+    answers:
+      - Double or reinforced insulation
+      - text: Placing out of reach
+        correct: true
+      - Automatic disconnection of supply
+      - Electrical separation for one item
+    hint: Look at the general requirements for shock protection in the Part 7 section for medical locations.
+    explanation: "**Placing out of reach**, like the use of obstacles, is not allowed in medical locations."
+    reference: BS 7671 Reg 710.410.3.5
+    find:
+      keys: [protective measures, medical location]
+      why: Section 710 covers medical locations and lists the shock protection measures that may not be used in them.
+      not_here: "417"
+      not_here_why: Section 417 describes obstacles and placing out of reach, but does not say which locations rule them out.
+      index: Medical locations, protective measures not permitted for use
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-74225a82
+    question: Which of these arrangements for shock protection is not permitted in a medical location?
+    answers:
+      - Supplementary protective equipotential bonding
+      - Electrical separation for one item of equipment
+      - PELV with a protective conductor
+      - text: Earth-free local equipotential bonding
+        correct: true
+    hint: Look at the general requirements for shock protection in the Part 7 section for medical locations.
+    explanation: "**Earth-free local bonding** is ruled out in medical locations, as are a non-conducting location and separation supplying more than one item."
+    reference: BS 7671 Reg 710.410.3.6
+    find:
+      keys: [shock protection, medical location]
+      why: Section 710 covers medical locations and lists the shock protection measures that may not be used in them.
+      not_here: "418"
+      not_here_why: Section 418 describes the measures for supervised installations, but does not say they are barred from medical locations.
+      index: Medical locations, protective measures not permitted for use
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ef20b714
+    question: In a Group 2 medical location, what voltage between simultaneously accessible conductive parts must not be exceeded?
+    answers:
+      - 50 V AC or 120 V DC
+      - 12 V AC or 30 V DC
+      - text: 25 V AC or 60 V DC
+        correct: true
+      - 50 V AC or 60 V DC
+    hint: Look at automatic disconnection in the Part 7 section for medical locations.
+    explanation: In Groups 1 and 2 the voltage between such parts is limited to **25 V AC or 60 V DC**.
+    reference: BS 7671 Reg 710.411.3.2.5
+    find:
+      keys: [Group 2 medical location, simultaneously accessible]
+      why: Section 710 covers medical locations and sets its own voltage limit under automatic disconnection.
+      not_here: "411"
+      not_here_why: Section 411 gives the general rules for automatic disconnection, not the tighter limit for medical locations.
+      index: Medical locations, automatic disconnection, automatic disconnection of fault
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-399ed11d
+    question: A Group 1 medical location is on a TN system. Up to what rated current must final circuits have RCD additional protection?
+    answers:
+      - 16 A
+      - 20 A
+      - 63 A
+      - text: 32 A
+        correct: true
+    hint: Look at the TN system requirements in the Part 7 section for medical locations.
+    explanation: RCDs are required in Group 1 final circuits rated up to **32 A**. Using them above that is permitted but not required.
+    reference: BS 7671 Reg 710.411.4
+    find:
+      keys: [Group 1 medical location, TN system]
+      why: Section 710 covers medical locations and says which final circuits on a TN system need additional protection.
+      not_here: "411"
+      not_here_why: Section 411 covers TN systems and additional protection in general, not the rule for Group 1 final circuits.
+      index: Medical locations, automatic disconnection, TN system
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fe30aa43
+    question: A Group 2 medical location is on a TT system. Apart from on IT system circuits, which protective devices must be used?
+    answers:
+      - Overcurrent protective devices
+      - text: Residual current devices
+        correct: true
+      - Insulation monitoring devices
+      - Arc fault detection devices
+    hint: Look at the TT system requirements in the Part 7 section for medical locations.
+    explanation: With a TT system, Groups 1 and 2 must use **RCDs** as the protective devices, except on circuits of the specified IT system.
+    reference: BS 7671 Reg 710.411.5
+    find:
+      keys: [Group 2 medical location, TT system]
+      why: Section 710 covers medical locations and says what kind of protective device a TT system there needs.
+      not_here: "531"
+      not_here_why: Section 531 is about choosing and fitting disconnection devices, not which kind a medical location on a TT system needs.
+      index: Medical locations, automatic disconnection, TT system
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b74d56e9
+    question: What is the maximum total leakage current, without load, of all circuits on a medical IT system, including its transformer?
+    answers:
+      - 0.5 mA
+      - 5 mA
+      - text: 10 mA
+        correct: true
+      - 30 mA
+    hint: Look at the IT system requirements in the Part 7 section for medical locations.
+    explanation: The total for the circuits and transformer must not exceed **10 mA**. The 0.5 mA figure is the limit for the transformer output winding alone.
+    reference: BS 7671 Reg 710.411.6
+    find:
+      keys: [leakage current, medical IT system]
+      why: Section 710 covers medical locations, including the limits placed on their IT systems.
+      not_here: "538"
+      not_here_why: Section 538 deals with insulation and current monitoring devices, not the leakage limit for a medical IT system.
+      index: Leakage current, medical locations
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6d12d0f3
+    question: The insulation resistance of a medical IT system falls to the minimum set value. Which response must its alarm system give?
+    answers:
+      - A red lamp lights, and it cannot be cancelled
+      - A yellow lamp lights, and staff can cancel it
+      - text: A yellow lamp lights, and it cannot be cancelled
+        correct: true
+      - A green lamp goes out, and staff can relight it
+    hint: Look at the monitoring of IT systems in the Part 7 section for medical locations.
+    explanation: A **yellow signal lamp** lights and cannot be cancelled or disconnected. It goes out once the fault is removed; only the audible alarm may be silenced.
+    reference: BS 7671 Reg 710.411.6.3.1
+    find:
+      keys: [medical IT system, alarm system]
+      why: Section 710 covers medical locations and sets out the signals that monitor a medical IT system.
+      not_here: "538"
+      not_here_why: Section 538 covers monitoring devices generally, not the alarm signals required in a medical location.
+      index: Medical locations, automatic disconnection, IT system
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-44c55b8e
+    question: For which two conditions must the transformer of a medical IT system be monitored?
+    answers:
+      - Overload and overvoltage
+      - Earth leakage and overtemperature
+      - Short circuit and undervoltage
+      - text: Overload and overtemperature
+        correct: true
+    hint: Look at the IT system requirements in the Part 7 section for medical locations.
+    explanation: The IT transformer needs monitoring for **overload and overtemperature**.
+    reference: BS 7671 Reg 710.411.6.3.2
+    find:
+      keys: [transformer, medical IT system]
+      why: Section 710 covers medical locations and says what must be watched on their IT transformers.
+      not_here: "555"
+      not_here_why: Section 555 gives general rules for transformers, not the monitoring of a medical IT transformer.
+      index: Medical locations, transformers
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fd5365d4
+    question: A medical IT system has an insulation monitoring device. In which case must it also have an insulation fault location system?
+    answers:
+      - text: It serves more than one patient place of treatment
+        correct: true
+      - It supplies equipment rated at more than 5 kVA
+      - It has more than one final circuit in a room
+      - It has a final circuit longer than 25 m
+    hint: Look at the IT system requirements in the Part 7 section for medical locations.
+    explanation: A fault location system is needed once a medical IT system covers **several rooms or patient treatment places**.
+    reference: BS 7671 Reg 710.411.6.3.3
+    find:
+      keys: [medical IT system, insulation fault location system]
+      why: Section 710 covers medical locations and says when their IT systems need more than monitoring.
+      not_here: "538"
+      not_here_why: Section 538 covers monitoring devices generally, not when a medical IT system must be able to locate faults.
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a4fdaa1e
+    question: Which of these must not be used as protection against electric shock in a medical location?
+    answers:
+      - PELV with a protective conductor
+      - text: Functional extra-low voltage
+        correct: true
+      - SELV from a safety isolating transformer
+      - SELV from a battery source
+    hint: Look at the extra-low voltage rules in the Part 7 section for medical locations.
+    explanation: "**FELV** is not allowed as a method of shock protection in medical locations."
+    reference: BS 7671 Reg 710.411.7
+    find:
+      keys: [electric shock, medical location]
+      why: Section 710 covers medical locations and rules out one kind of extra-low voltage there.
+      not_here: "411"
+      not_here_why: Section 411 gives the general rules for FELV, not whether a medical location may use it.
+      index: Medical locations, automatic disconnection, FELV not permitted
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d3f00283
+    question: A SELV circuit supplies equipment at 24 V AC in a Group 2 medical location. What basic protection must be provided?
+    answers:
+      - None, as the voltage is low enough for safety
+      - Obstacles, or placing the parts out of reach
+      - text: Basic insulation, or barriers or enclosures
+        correct: true
+      - An RCD with a rating of no more than 30 mA
+    hint: Look at the SELV and PELV rules in the Part 7 section for medical locations.
+    explanation: In Groups 1 and 2, SELV and PELV circuits must still have **basic insulation, or barriers or enclosures**, even at these low voltages.
+    reference: BS 7671 Reg 710.414.1
+    find:
+      keys: [SELV circuit, Group 2 medical location]
+      why: Section 710 covers medical locations and adds to the general rules for SELV and PELV there.
+      not_here: "414"
+      not_here_why: Section 414 gives the general SELV rules, where basic protection can sometimes be left out.
+    difficulty: 3
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-73a06816
+    question: Which of these SELV sources must not be used in a Group 2 medical location?
+    answers:
+      - A safety isolating transformer
+      - A motor-generator with equivalent isolation
+      - A battery independent of higher voltage circuits
+      - text: An electronic device that limits its output voltage
+        correct: true
+    hint: Look at the SELV and PELV rules in the Part 7 section for medical locations, and the sources they refer to.
+    explanation: Of the listed kinds of source, the **electronic device** kind may not be used for SELV or PELV in Group 1 or 2 medical locations.
+    reference: BS 7671 Reg 710.414.3
+    find:
+      keys: [SELV sources, Group 2 medical location]
+      why: Section 710 covers medical locations and bars one kind of SELV and PELV source there.
+      not_here: "414"
+      not_here_why: Section 414 lists the permitted sources in general, not the one barred from medical locations.
+    difficulty: 3
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-18844797
+    question: PELV supplies operating theatre luminaires in a Group 2 medical location. What must be done with their exposed-conductive-parts?
+    answers:
+      - Keep them separate from Earth and protective conductors
+      - text: Connect them to the circuit protective conductor
+        correct: true
+      - Join them together with earth-free bonding conductors
+      - Connect them to a separate earth electrode
+    hint: Look at the SELV and PELV rules in the Part 7 section for medical locations.
+    explanation: Where PELV is used in Group 2, exposed-conductive-parts of equipment such as theatre luminaires go to **the circuit protective conductor**.
+    reference: BS 7671 Reg 710.414.4.1
+    find:
+      keys: [PELV, operating theatre luminaires]
+      why: Section 710 covers medical locations and says how PELV equipment there is to be connected.
+      not_here: "414"
+      not_here_why: Section 414 gives the general rules for PELV and SELV circuits, not this one for operating theatre equipment.
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5b9f75ce
+    question: In which of these medical location circuits is additional protection by an RCD not required?
+    answers:
+      - Group 1 final circuits rated up to 32 A
+      - Group 2 final circuits of a TN system
+      - text: Circuits of a medical IT system
+        correct: true
+      - Group 2 final circuits of a TT system
+    hint: Look at additional protection in the Part 7 section for medical locations.
+    explanation: Where **a medical IT system** is used, RCD additional protection is not required.
+    reference: BS 7671 Reg 710.415.1
+    find:
+      keys: [medical location, additional protection, RCD]
+      why: Section 710 covers medical locations and says where their additional protection by RCD is not needed.
+      not_here: "415"
+      not_here_why: Section 415 covers additional protection in general, not the exception in medical locations.
+      index: Medical locations, RCDs
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-88c54ba0
+    question: In the supplementary bonding of a medical location, which of these must take the shortest route to the earthing conductor?
+    answers:
+      - Screening against electrical interference fields
+      - Connections to conductive floor grids
+      - Extraneous-conductive-parts in the patient environment
+      - text: Metal screens of isolating transformers
+        correct: true
+    hint: Look at supplementary bonding in the Part 7 section for medical locations.
+    explanation: All these are bonded, but it is the **metal screens of isolating transformers** that must go by the shortest route to the earthing conductor.
+    reference: BS 7671 Reg 710.415.2.1
+    find:
+      keys: [supplementary bonding, medical location]
+      why: Section 710 covers medical locations and lists what their supplementary bonding must join.
+      not_here: "544"
+      not_here_why: Section 544 gives sizes and arrangements for bonding conductors generally, not the parts bonded in a medical location.
+      index: Medical locations, supplementary bonding, requirements for
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-478b85f3
+    question: In a Group 2 medical location, what is the maximum measured resistance between a socket-outlet earth terminal and any extraneous-conductive-part?
+    answers:
+      - 0.05 Ω
+      - text: 0.2 Ω
+        correct: true
+      - 0.5 Ω
+      - 1 Ω
+    hint: Look at supplementary bonding in the Part 7 section for medical locations.
+    explanation: In Groups 1 and 2 the measured value must not exceed **0.2 Ω**.
+    reference: BS 7671 Reg 710.415.2.2
+    find:
+      keys: [Group 2 medical location, measured resistance]
+      why: Section 710 covers medical locations and gives the resistance limit that goes with their supplementary bonding.
+      not_here: "415"
+      not_here_why: Section 415 checks supplementary bonding in general by a calculation, not by this fixed limit.
+      index: Medical locations, supplementary bonding, requirements for
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1188c034
+    question: What is the smallest permitted size of the protective conductor joining a medical location's equipotential bonding busbar to the system earthing?
+    answers:
+      - Half that of the largest conductor on the busbar
+      - That of the smallest conductor on the busbar
+      - text: That of the largest conductor on the busbar
+        correct: true
+      - The total of all the conductors on the busbar
+    hint: Look at the busbar requirements under supplementary bonding in the Part 7 section for medical locations.
+    explanation: Its cross-sectional area must be at least **that of the largest conductor** connected to the busbar.
+    reference: BS 7671 Reg 710.415.2.3
+    find:
+      keys: [equipotential bonding busbar, medical location]
+      why: Section 710 covers medical locations, including where their bonding busbar goes and how it is earthed.
+      not_here: "544"
+      not_here_why: Section 544 sizes main and supplementary bonding conductors, not the conductor earthing a medical bonding busbar.
+      index: Medical locations, supplementary bonding, requirements for
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-059e2313
+    question: What applies to arc fault detection devices in a Group 0 medical location?
+    answers:
+      - They are not required to be installed
+      - text: They are used subject to a risk assessment
+        correct: true
+      - They are required on every final circuit
+      - They are required on socket-outlet circuits
+    hint: Look at the fire protection rule in the Part 7 section for medical locations.
+    explanation: In Group 0, AFDDs are used **subject to a risk assessment**. It is in Groups 1 and 2 that they are not required.
+    reference: BS 7671 Reg 710.421.1.7
+    find:
+      keys: [arc fault detection devices, Group 0 medical location]
+      why: Section 710 covers medical locations and says how AFDDs are treated in each Group.
+      not_here: "532"
+      not_here_why: Section 532 covers devices for protection against fire, not whether a medical location needs them.
+      index: Arc fault detection devices (AFDD), risk assessment in medical locations
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
