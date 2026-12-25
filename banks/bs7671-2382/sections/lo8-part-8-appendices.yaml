@@ -2827,7 +2827,7 @@ questions:
     tags: [cable-ratings]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-122be88f
-    question: What clearance from an adjacent surface is enough for a multicore cable to be given free air current ratings?
+    question: What is the least clearance from an adjacent surface quoted as enough for a multicore cable to be given free air current ratings?
     answers:
       - text: 0.3 times its diameter
         correct: true
