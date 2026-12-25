@@ -91,3 +91,281 @@ questions:
     reference: BS 7671 Reg 714.411.203
     tags: [other-special-locations]
     labels: [outdoor-lighting, pme, paper-q52]
+  - id: q-ba013a46
+    question: Which of these locations falls outside the particular requirements for bathrooms and shower rooms?
+    answers:
+      - A bedroom with a fixed shower cubicle
+      - A room containing a fixed birthing pool
+      - text: A laboratory with an emergency shower
+        correct: true
+      - A sports changing room with fixed showers
+    hint: Look at the scope at the start of the Part 7 section on baths and showers.
+    explanation: Emergency facilities, such as emergency showers in laboratories or industrial areas, are outside the scope. A fixed bath (including a birthing pool) or shower brings a location within it.
+    reference: BS 7671 Reg 701.1
+    find:
+      keys: [bathrooms and shower rooms]
+      why: Section 701 begins by saying which locations with a bath or shower it covers.
+      not_here: "702"
+      not_here_why: Section 702 deals with swimming pools and other basins, not rooms with a bath or shower.
+      index: Bathrooms, installations in
+    difficulty: 2
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dd3583fc
+    question: Which of these may be taken into account where it effectively limits the extent of the zones in a bathroom?
+    answers:
+      - A shower curtain
+      - text: A fixed partition
+        correct: true
+      - A folding screen
+      - A freestanding cupboard
+    hint: Look at the general rule that comes before the descriptions of the zones.
+    explanation: Fixed parts of the building, such as partitions, walls, floors and doors, can count if they really do bound the zones. Curtains, screens and furniture are not listed.
+    reference: BS 7671 Reg 701.32.1
+    find:
+      keys: [zones, bathroom]
+      why: Section 701 covers locations with a bath or shower, including how its zones are bounded.
+      not_here: "415"
+      not_here_why: Section 415 deals with additional protection, not the extent of zones.
+      index: Bathrooms, installations in, zones
+    difficulty: 2
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5acd496f
+    question: For a shower without a basin, what is the height of zone 0?
+    answers:
+      - 0.05 m
+      - text: 0.10 m
+        correct: true
+      - 0.60 m
+      - 1.20 m
+    hint: Look at the description of zone 0 in the Part 7 section on showers.
+    explanation: Without a basin, zone 0 is 0.10 m high and spreads as far horizontally as zone 1. The 0.60 m and 1.20 m figures are horizontal dimensions used for other zones.
+    reference: BS 7671 Reg 701.32.2
+    find:
+      keys: [shower without a basin, zone 0]
+      why: Section 701 covers locations with a bath or shower and describes each of its zones.
+      not_here: "702"
+      not_here_why: Section 702 has its own zones for pools and basins, which do not apply to a shower.
+      index: Bathrooms, installations in, zones
+    difficulty: 1
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8e695b6b
+    question: The space under a bath can be reached only by using a tool. How is that space classed?
+    answers:
+      - As part of zone 0
+      - As part of zone 1
+      - As part of zone 2
+      - text: Outside the zones
+        correct: true
+    hint: Look at the description of the zone that normally includes the space under a bath.
+    explanation: The space under a bath is normally treated as zone 1. If getting in needs a tool, it counts as being outside every zone.
+    reference: BS 7671 Reg 701.32.3
+    find:
+      keys: [under a bath, tool]
+      why: Section 701 covers locations with a bath or shower, and its zone descriptions say how the space below a bath is treated.
+      not_here: "415"
+      not_here_why: Section 415 covers additional protection and does not classify spaces around a bath.
+      index: Bathrooms, installations in, zones
+    difficulty: 3
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-df4c5259
+    question: Which zones apply to a shower that has no basin?
+    answers:
+      - Zones 0, 1 and 2
+      - Zones 0 and 2
+      - text: Zones 0 and 1
+        correct: true
+      - Zones 1 and 2
+    hint: Look at the descriptions of the zones for showers.
+    explanation: A shower without a basin has no zone 2. Instead zone 1 is made larger, reaching 1.20 m horizontally from the fixed water outlet, and zone 0 still applies.
+    reference: BS 7671 Reg 701.32.4
+    find:
+      keys: [zones, shower, no basin]
+      why: Section 701 covers locations with a bath or shower and sets out which zones each arrangement has.
+      not_here: "702"
+      not_here_why: Section 702 gives zones for swimming pools and other basins, not for showers.
+      index: Bathrooms, installations in, zones
+    difficulty: 2
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ee32d589
+    question: Which of these protective measures must not be used in a room containing a fixed bath?
+    answers:
+      - Electrical separation
+      - SELV
+      - Double or reinforced insulation
+      - text: Placing out of reach
+        correct: true
+    hint: Look at the shock protection rules for bathrooms in Part 7.
+    explanation: Obstacles and placing out of reach are not permitted in these locations. Electrical separation is allowed within limits, and SELV may be used.
+    reference: BS 7671 Reg 701.410.3.5
+    find:
+      keys: [protective measures, fixed bath]
+      why: Section 701 covers locations with a bath or shower, and says which protective measures are ruled out there.
+      not_here: "411"
+      not_here_why: Section 411 describes automatic disconnection, not which measures a bathroom rules out.
+    difficulty: 1
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1aa188e3
+    question: Which of these protective measures is ruled out for a shower room?
+    answers:
+      - text: Non-conducting location
+        correct: true
+      - Automatic disconnection of supply
+      - Double or reinforced insulation
+      - Protective extra-low voltage (PELV)
+    hint: Look at the shock protection rules for shower rooms in Part 7.
+    explanation: A non-conducting location, like earth-free local equipotential bonding, must not be used in these locations. The other measures are not ruled out.
+    reference: BS 7671 Reg 701.410.3.6
+    find:
+      keys: [protective measures, shower room]
+      why: Section 701 covers locations with a bath or shower, and lists the protective measures that may not be used there.
+      not_here: "411"
+      not_here_why: Section 411 gives the rules for automatic disconnection, not what a shower room forbids.
+    difficulty: 1
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c7925e33
+    question: Besides circuits serving a bathroom, which other low voltage circuits does its RCD additional protection rule cover?
+    answers:
+      - Those crossing the room outside the zones
+      - Those serving the rooms next to the bathroom
+      - text: Those passing through zone 1 or 2
+        correct: true
+      - Those fed from the same consumer unit
+    hint: Look at the RCD rule in the Part 7 section for bathrooms.
+    explanation: RCD additional protection is needed for circuits serving the location and for circuits that pass through zones 1 and/or 2 without serving it.
+    reference: BS 7671 Reg 701.411.3.3
+    find:
+      keys: [bathroom, RCD additional protection]
+      why: Section 701 covers locations with a bath or shower and says which circuits there need RCDs.
+      not_here: "415"
+      not_here_why: Section 415 gives the characteristics of additional protection, not which circuits in a bathroom need it.
+      index: Bathrooms, installations in, additional protection, by RCD for all low voltage circuits
+    difficulty: 2
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-220f4179
+    question: In a bathroom, what may a circuit protected by electrical separation supply?
+    answers:
+      - Two items of current-using equipment
+      - text: One item of current-using equipment
+        correct: true
+      - Two single socket-outlets
+      - One item of equipment and one socket-outlet
+    hint: Look at the electrical separation rule for bathrooms in Part 7.
+    explanation: In a bathroom a separated circuit may feed a single load, either one piece of current-using equipment or one socket-outlet. A pair or a mixture is not allowed.
+    reference: BS 7671 Reg 701.413
+    find:
+      keys: [bathroom, electrical separation]
+      why: Section 701 covers locations with a bath or shower and limits how electrical separation may be used there.
+      not_here: "413"
+      not_here_why: Section 413 gives the general rules for electrical separation, not the tighter limit for a bathroom.
+      index: Bathrooms, installations in, electrical separation
+    difficulty: 1
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e30999f4
+    question: Which source must not be used for SELV or PELV in zones 0, 1 or 2 of a bathroom?
+    answers:
+      - A safety isolating transformer
+      - A motor-generator with equivalent isolation
+      - A battery or other electrochemical source
+      - text: An electronic device meeting its standard
+        correct: true
+    hint: Look at the rule on SELV and PELV sources for bathrooms, then the list of sources it points to.
+    explanation: The bathroom rule excludes the certain electronic devices that the general list of SELV and PELV sources otherwise allows. Transformers, motor-generators and batteries are not excluded.
+    reference: BS 7671 Reg 701.414.3
+    find:
+      keys: [SELV or PELV, zones, bathroom]
+      why: Section 701 covers locations with a bath or shower and narrows the choice of SELV and PELV sources inside its zones.
+      not_here: "414"
+      not_here_why: Section 414 lists the permitted sources in general, but does not say which one a bathroom excludes.
+      index: Bathrooms, installations in, SELV or PELV used in
+    difficulty: 3
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-706793d2
+    question: A 12 V SELV circuit supplies equipment in zone 1 of a bathroom. How must basic protection be provided?
+    answers:
+      - text: By insulation, barriers or enclosures
+        correct: true
+      - By obstacles or placing out of reach
+      - By an RCD rated at no more than 30 mA
+      - It is not needed at this low voltage
+    hint: Look at the SELV and PELV circuit rules for bathrooms in Part 7.
+    explanation: In zones 0, 1 and 2, basic insulation or barriers or enclosures are required whatever the nominal voltage. A low voltage does not remove the need.
+    reference: BS 7671 Reg 701.414.4.5
+    find:
+      keys: [SELV circuit, bathroom, basic protection]
+      why: Section 701 covers locations with a bath or shower and adds its own basic protection rule for SELV and PELV in the zones.
+      not_here: "414"
+      not_here_why: Section 414 has the general SELV rules, where the answer can differ with voltage and conditions.
+      index: Bathrooms, installations in, SELV or PELV used in
+    difficulty: 2
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1a31bb4b
+    question: Which of these is a condition for omitting supplementary bonding in a bathroom?
+    answers:
+      - All its equipment is of Class II construction
+      - All its final circuits use extra-low voltage
+      - text: All its final circuits have RCD additional protection
+        correct: true
+      - All its final circuits are protected by AFDDs
+    hint: Look at the supplementary bonding rule for bathrooms in Part 7.
+    explanation: Omission needs a building with protective equipotential bonding, and all of the location's final circuits meeting disconnection requirements and having RCD additional protection, with its extraneous-conductive-parts effectively connected to that bonding.
+    reference: BS 7671 Reg 701.415.2
+    find:
+      keys: [supplementary bonding, bathroom]
+      why: Section 701 covers locations with a bath or shower and says when its supplementary bonding may be left out.
+      not_here: "415"
+      not_here_why: Section 415 covers supplementary bonding in general, not the conditions for omitting it in a bathroom.
+      index: Bathrooms, installations in, supplementary equipotential bonding
+    difficulty: 2
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c4717903
+    question: What is the minimum degree of protection for equipment in zone 2 of a shower room cleaned with water jets?
+    answers:
+      - IPX2
+      - IPX4
+      - text: IPX5
+        correct: true
+      - IPX7
+    hint: Look at the degrees of protection for bathrooms, including what is said about cleaning.
+    explanation: Equipment exposed to water jets, for example for cleaning, needs at least IPX5. IPX4 is the ordinary minimum for zones 1 and 2.
+    reference: BS 7671 Reg 701.512.2
+    find:
+      keys: [degree of protection, zone 2, water jets]
+      why: Section 701 covers locations with a bath or shower and gives the degrees of protection needed there.
+      not_here: "512"
+      not_here_why: Section 512 gives the general rules on external influences, not the IP ratings for a shower room.
+      index: Bathrooms, installations in, IP requirements
+    difficulty: 2
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-85c2e5df
+    question: A bathroom floor heating cable has a metal sheath. Which protective measure removes the need to connect it to the supply's protective conductor?
+    answers:
+      - PELV
+      - text: SELV
+        correct: true
+      - Electrical separation
+      - Double or reinforced insulation
+    hint: Look at the floor heating rule in the Part 7 section for bathrooms.
+    explanation: The sheath, enclosure or grid must be connected to the protective conductor unless the floor heating system is protected by SELV. Electrical separation must not be used for these systems at all.
+    reference: BS 7671 Reg 701.753
+    find:
+      keys: [bathroom floor heating, protective conductor]
+      why: Section 701 covers locations with a bath or shower and has its own rule for floor heating there.
+      not_here: "753"
+      not_here_why: Section 753 deals with heating cables and surface heating generally, while floor heating in a bathroom has its own rule.
+      index: Bathrooms, installations in, floor heating
+    difficulty: 3
+    tags: [bathrooms]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
