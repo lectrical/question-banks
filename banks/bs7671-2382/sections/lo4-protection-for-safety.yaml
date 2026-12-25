@@ -4937,3 +4937,163 @@ questions:
     difficulty: 1
     tags: [fire-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f406e4e6
+    question: In a TN system, the substation earthing and the low voltage neutral earthing are connected together. What is the power frequency fault voltage, Uf, during a high voltage earth fault?
+    answers:
+      - RE × IE + Uo
+      - Uo
+      - text: RE × IE
+        correct: true
+      - Uo × √3
+    hint: Look at the table of stress and fault voltages in Section 442.
+    explanation: With the two earthing arrangements connected in a TN system, the fault voltage is the **RE × IE** rise on the substation earthing. Uo is the stress voltage in this arrangement, not the fault voltage.
+    reference: BS 7671 Section 442, Table 44.1
+    find:
+      keys: [TN system, power frequency fault voltage, high voltage earth fault]
+      why: Section 442 deals with overvoltages in low voltage systems caused by high voltage earth faults, and tabulates them by earthing arrangement.
+      not_here: "542"
+      not_here_why: Section 542 covers earth electrodes and earthing conductors, not the voltages that appear during a substation fault.
+      index: Overvoltage, protection against, temporary, due to fault in HV or LV system
+    difficulty: 3
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0adda3c4
+    question: Surge protective devices are fitted along overhead supply distribution lines. What spacing between them should never be exceeded?
+    answers:
+      - 0.5 km
+      - text: 1 km
+        correct: true
+      - 1.5 km
+      - 2 km
+    hint: Look at the guidance on overhead lines in the annexes to Section 443.
+    explanation: The guidance puts a device every 0.5 km, but says the spacing should in no case exceed **1 km**. The 0.5 km figure is the usual spacing, not the limit.
+    reference: BS 7671 Section 443, Annex B443
+    find:
+      keys: [Surge protective devices, overhead supply distribution lines, spacing]
+      why: Annex B443 of Section 443 gives guidance on controlling overvoltages with SPDs applied to overhead lines.
+      not_here: "534"
+      not_here_why: Section 534 covers selecting and installing SPDs in the installation, not their spacing along the supply network.
+      index: Overhead lines, overvoltage control
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-344a4abe
+    question: For which of these installations is a simple star network of protective conductors intended?
+    answers:
+      - text: A small dwelling with no signal cables between equipment
+        correct: true
+      - A small office with groups of linked communicating equipment
+      - A data centre with densely packed critical equipment
+      - A large commercial building with many electronic applications
+    hint: Look at the annex on bonding structures in Section 444.
+    explanation: A star network suits small installations such as dwellings, generally where equipment is **not interconnected by signal cables**. Linked or dense equipment calls for a meshed arrangement.
+    reference: BS 7671 Section 444, Annex A444 (star networks)
+    find:
+      keys: [star network, protective conductors]
+      why: Annex A444 in Section 444 describes the basic structures of bonding and earthing networks used against electromagnetic interference.
+      not_here: "544"
+      not_here_why: Section 544 sizes protective bonding conductors, not the layout of a network for electromagnetic compatibility.
+      index: Electromagnetic disturbances, measures against, earthing and equipotential bonding
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5a35ebb8
+    question: A common meshed bonding star network is installed where equipment is susceptible to electromagnetic interference. What should the mesh size not exceed there, if this is a concern?
+    answers:
+      - 0.5 m × 0.5 m
+      - 1 m × 1 m
+      - text: 2 m × 2 m
+        correct: true
+      - 5 m × 5 m
+    hint: Look at the annex on bonding structures in Section 444.
+    explanation: Where there are concerns, the squares of the mesh should not exceed **2 m × 2 m** in areas with susceptible equipment. Parts may be meshed more closely to meet particular needs.
+    reference: BS 7671 Section 444, Annex A444 (meshed and ring bonding)
+    find:
+      keys: [common meshed bonding star network, mesh size]
+      why: Annex A444 in Section 444 describes bonding network structures, including the meshed one for dense communicating equipment.
+      not_here: "544"
+      not_here_why: Section 544 sizes protective bonding conductors, not the spacing of a bonding mesh.
+      index: Electromagnetic disturbances, measures against, earthing and equipotential bonding
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-04f63b7d
+    question: In a building with several floors, each floor has its own equipotential bonding system. How many times, at least, should the systems of different floors be interconnected?
+    answers:
+      - Once
+      - text: Twice
+        correct: true
+      - Three times
+      - Four times
+    hint: Look at the annex on bonding networks in Section 444.
+    explanation: The floor systems should be interconnected **at least twice**, using conductors selected to Chapter 54.
+    reference: BS 7671 Section 444, Annex A444 (several floors)
+    find:
+      keys: [several floors, equipotential bonding system]
+      why: Annex A444 in Section 444 covers equipotential bonding networks for electromagnetic compatibility, including those in multi-storey buildings.
+      not_here: "544"
+      not_here_why: Section 544 sizes bonding conductors, but does not set how floor networks are linked for electromagnetic compatibility.
+      index: Electromagnetic disturbances, measures against, earthing and equipotential bonding
+    difficulty: 1
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6bbee56f
+    question: An installation has a lot of interconnected equipment in a severe electromagnetic environment. Which bonding network is recommended?
+    answers:
+      - A multiple meshed bonding star network
+      - A star network of protective conductors
+      - A single bonding ring conductor
+      - text: A common meshed bonding star network
+        correct: true
+    hint: Look at the annex on bonding structures in Section 444.
+    explanation: For severe electromagnetic environments the recommendation is the **common meshed** bonding star network. The multiple meshed type is for small installations with separate small groups of equipment.
+    reference: BS 7671 Section 444, Annex A444 (a lot of connected equipment)
+    find:
+      keys: [interconnected equipment, severe electromagnetic environment]
+      why: Annex A444 in Section 444 says which bonding structures suit different amounts and kinds of equipment.
+      not_here: "332"
+      not_here_why: Section 332 asks for electromagnetic compatibility to be considered, but does not choose a bonding network.
+      index: Electromagnetic disturbances, measures against, earthing and equipotential bonding
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-aa297fbb
+    question: The specification of an information technology cable is not available, and the power cabling is in perforated open metallic containment. What is the minimum separation between them?
+    answers:
+      - 200 mm
+      - 100 mm
+      - text: 150 mm
+        correct: true
+      - 50 mm
+    hint: Look at the guidance on segregating circuits in the annex to Section 444.
+    explanation: Perforated open metallic containment allows **150 mm**. With no containment, or open metallic containment, it is 200 mm.
+    reference: BS 7671 Section 444, Table A444.1
+    find:
+      keys: [information technology cable, perforated open metallic containment, separation]
+      why: Annex A444 in Section 444 gives separation distances between power and information technology cables according to the containment used.
+      not_here: "528"
+      not_here_why: Section 528 covers proximity to other services in general, not these containment-based separation distances.
+      index: Electromagnetic disturbances, measures against, segregation of circuits
+    difficulty: 2
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4cc621b9
+    question: A long parallel run has a 415 V power cable carrying 300 A alongside a signal cable. Using the table of separations by voltage and current, what is the minimum separation?
+    answers:
+      - 0.58 m
+      - text: 0.85 m
+        correct: true
+      - 0.6 m
+      - 1.43 m
+    hint: Look at the separation tables in the annex to Section 444, and read the note on which value to use.
+    explanation: The voltage gives 0.58 m and the current gives 0.85 m. The worst case is used, so **0.85 m**, and the two are not added.
+    reference: BS 7671 Section 444, Table A444.2
+    find:
+      keys: [power cable, signal cable, separation]
+      why: Annex A444 in Section 444 tabulates separations between power and signal cables by the voltage and current of the power cable.
+      not_here: "528"
+      not_here_why: Section 528 covers proximity to other services in general, not separations worked out from voltage and current.
+      index: Electromagnetic disturbances, measures against, segregation of circuits
+    difficulty: 3
+    tags: [voltage-disturbances-emc]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]

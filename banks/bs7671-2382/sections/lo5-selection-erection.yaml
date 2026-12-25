@@ -10050,6 +10050,339 @@ questions:
     difficulty: 2
     tags: [voltage-disturbances-emc]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0627cf98
+    question: What is the maximum operating temperature, at the conductor, for thermoplastic cable insulation?
+    answers:
+      - text: 70 °C
+        correct: true
+      - 90 °C
+      - 105 °C
+      - 160 °C
+    hint: Look in Section 523, at the table of temperature limits for insulation.
+    explanation: Thermoplastic insulation is limited to **70 °C** at the conductor. 90 °C is the thermosetting limit.
+    reference: BS 7671 Table 52.1 (thermoplastic and thermosetting)
+    find:
+      keys: [maximum operating temperature, thermoplastic cable insulation]
+      why: Chapter 52 covers wiring systems, and Section 523 tabulates the highest operating temperature for each type of cable insulation.
+      not_here: "512"
+      not_here_why: Section 512 is about the conditions equipment must suit, not how hot cable insulation may run under load.
+    difficulty: 1
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-519631c2
+    question: A bare mineral insulated cable is not exposed to touch and is not in contact with combustible material. What is its usual sheath temperature limit?
+    answers:
+      - 70 °C
+      - 90 °C
+      - text: 105 °C
+        correct: true
+      - 160 °C
+    hint: Look in Section 523, at the table of temperature limits for insulation.
+    explanation: Such a cable may run at **105 °C** at the sheath. If exposed to touch or thermoplastic covered, the limit is 70 °C.
+    reference: BS 7671 Table 52.1 (mineral insulated)
+    find:
+      keys: [bare mineral insulated cable, not exposed to touch, sheath temperature limit]
+      why: Chapter 52 covers wiring systems, and Section 523 tabulates the highest operating temperature for each type of cable insulation.
+      not_here: "422"
+      not_here_why: Section 422 deals with locations with particular fire risks, not the general temperature limits of cables.
+    difficulty: 2
+    tags: [wiring-systems]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8480b033
+    question: For which supply system is SPD connection type CT2 not applicable?
+    answers:
+      - IT system with neutral
+      - TT system
+      - TN system
+      - text: IT system without neutral
+        correct: true
+    hint: Look in Section 534, at the table linking connection types to supply systems.
+    explanation: Type CT2 is **not applicable to an IT system without a neutral**. It can be used in TN, TT and IT systems that have one.
+    reference: BS 7671 Table 534.5
+    find:
+      keys: [supply system, SPD connection type CT2]
+      why: Section 534 covers selecting and installing surge protective devices, including how they are connected for each system.
+      not_here: "443"
+      not_here_why: Section 443 decides whether surge protection is needed, not how the devices are connected.
+      index: Overvoltage, protection against, devices (SPDs), connection of
+    difficulty: 2
+    tags: [surge-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-aaf347b0
+    question: Which of these devices gives short-circuit protection but not overload protection?
+    answers:
+      - A type gG fuse
+      - text: A type aM fuse
+        correct: true
+      - A circuit-breaker
+      - An overload relay
+    hint: Look at the table of device functions in the annex to Section 536.
+    explanation: An aM fuse has **partial range breaking capacity**, so it protects against short circuit only. A gG fuse and a circuit-breaker do both, and an overload relay covers overload only.
+    reference: BS 7671 Section 536, Annex A53, Table A53.1
+    find:
+      keys: [short-circuit protection, overload protection]
+      why: Annex A53 in Section 536 is guidance on what devices do and how they are coordinated. It has a table of the functions of each device.
+      not_here: "432"
+      not_here_why: Section 432 describes kinds of protective device by what they protect against, but does not tabulate these products and fuse types.
+    difficulty: 2
+    tags: [isolation-switching]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-207f2724
+    question: Where devices are coordinated, what safety benefit does selectivity between them provide?
+    answers:
+      - A higher breaking capacity for each device
+      - Back-up protection for the downstream device
+      - text: Continuity of service to other circuits
+        correct: true
+      - A lower fault current at the downstream device
+    hint: Look at the basis of coordination in the annex to Section 536.
+    explanation: Selectivity restricts disconnection to the faulty circuit, giving **continuity of service** and avoiding the dangers of losing other supplies. Back-up protection is a different mode of coordination.
+    reference: BS 7671 Section 536, Annex A53 (why devices are coordinated)
+    find:
+      keys: [coordinated, selectivity]
+      why: Annex A53 in Section 536 is guidance on what devices do and how they are coordinated. It begins by saying what coordination is for.
+      not_here: "434"
+      not_here_why: Section 434 covers protection against fault current, not the reasons for coordinating devices.
+      index: Selectivity
+    difficulty: 1
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0ed1b6ff
+    question: Which of these kinds of coordination affects safety due to continuity of service?
+    answers:
+      - text: Selectivity between an upstream and a downstream RCD
+        correct: true
+      - Combined short-circuit protection of two OCPDs
+      - Back-up protection between an OCPD and a contactor
+      - Overload protection between an OCPD and an RCCB
+    hint: Look at the table of device coordination in the annex to Section 536.
+    explanation: "**Selectivity** affects safety due to continuity of service. Combined short-circuit, back-up and overload protection affect the safety of the installation itself."
+    reference: BS 7671 Section 536, Annex A53, Table A53.2
+    find:
+      keys: [coordination, continuity of service]
+      why: Annex A53 in Section 536 is guidance on what devices do and how they are coordinated. Its coordination table shows which kind of safety each mode affects.
+      not_here: "36"
+      not_here_why: Chapter 36 asks for continuity of service to be assessed, but does not sort modes of device coordination.
+      index: Selectivity, between RCDs
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-953e8a76
+    question: Two type gG fuses to BS EN 60269, each rated 16 A or more, are in series. What is the lowest ratio of rated currents that will give total selectivity?
+    answers:
+      - 1.25:1
+      - 1.45:1
+      - text: 1.6:1
+        correct: true
+      - "2:1"
+    hint: Look at the guidance on selectivity between fuses in the annex to Section 536.
+    explanation: Fuses of the same utilisation category, rated 16 A and above, give total selectivity at a ratio of **1.6:1** or more.
+    reference: BS 7671 Section 536, Annex A53 (between fuses)
+    find:
+      keys: [gG fuses, ratio of rated currents, total selectivity]
+      why: Annex A53 in Section 536 is guidance on what devices do and how they are coordinated. It has a clause on selectivity between two fuses.
+      not_here: "533"
+      not_here_why: Section 533 covers choosing overcurrent devices, not the ratio between two fuses in series.
+      index: Selectivity, between overcurrent protective devices in series
+    difficulty: 2
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-239af8ca
+    question: A circuit-breaker is upstream of a fuse. Overload selectivity is checked using published time-current curves. Which curves must be used?
+    answers:
+      - Maximum time for the breaker, minimum for the fuse
+      - text: Minimum time for the breaker, maximum for the fuse
+        correct: true
+      - Maximum time for the breaker, maximum for the fuse
+      - Minimum time for the breaker, minimum for the fuse
+    hint: Look at the guidance on a circuit-breaker upstream of a fuse in the annex to Section 536.
+    explanation: "The worst case is the upstream device acting at its fastest and the downstream one at its slowest: the **minimum curve upstream** and the maximum curve downstream."
+    reference: BS 7671 Section 536, Annex A53 (circuit-breaker and fuse)
+    find:
+      keys: [circuit-breaker, fuse, time-current curves]
+      why: Annex A53 in Section 536 is guidance on what devices do and how they are coordinated. It covers each pairing of circuit-breaker and fuse.
+      not_here: "434"
+      not_here_why: Section 434 covers protection against fault current, not how selectivity between two devices is verified.
+      index: Selectivity, between overcurrent protective devices in series
+    difficulty: 3
+    tags: [overcurrent-protection]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-53c4cf33
+    question: A copper protective conductor with 90 °C thermosetting insulation is not part of a cable or bunched with cables. What is its value of k?
+    answers:
+      - text: "176"
+        correct: true
+      - "143"
+      - "116"
+      - "133"
+    hint: Look at the tables of k for protective conductors in Chapter 54.
+    explanation: For a separate copper conductor with 90 °C thermosetting insulation k is **176**. 143 applies to the same insulation when the conductor is in a cable, and 116 is for aluminium.
+    reference: BS 7671 Table 54.2
+    find:
+      keys: [copper protective conductor, not part of a cable, value of k]
+      why: Chapter 54 covers earthing and protective conductors, including the tables of k used to check their size against fault current.
+      not_here: "434"
+      not_here_why: Section 434 is about fault current protection of circuit conductors, not values of k for protective conductors.
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6d14ff80
+    question: The copper protective conductor in a 70 °C thermoplastic cable is 2.5 mm². What value of k applies to it?
+    answers:
+      - "143"
+      - text: "115"
+        correct: true
+      - "100"
+      - "103"
+    hint: Look at the tables of k for protective conductors in Chapter 54.
+    explanation: For copper in a 70 °C thermoplastic cable k is **115** up to 300 mm². 103 is for larger sizes, 100 for 90 °C thermoplastic and 143 for thermosetting.
+    reference: BS 7671 Table 54.3
+    find:
+      keys: [copper protective conductor, thermoplastic cable, value of k]
+      why: Chapter 54 covers earthing and protective conductors, including the tables of k used to check their size against fault current.
+      not_here: "434"
+      not_here_why: Section 434 is about fault current protection of circuit conductors, not values of k for protective conductors.
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a6d3f842
+    question: Steel trunking is used as the protective conductor for cables with 70 °C thermoplastic insulation. What value of k applies to the trunking?
+    answers:
+      - "44"
+      - "58"
+      - text: "47"
+        correct: true
+      - "52"
+    hint: Look at the tables of k for protective conductors in Chapter 54.
+    explanation: Steel conduit, ducting and trunking with 70 °C thermoplastic insulation has k = **47**. 44 and 58 belong to the 90 °C insulations.
+    reference: BS 7671 Table 54.5
+    find:
+      keys: [Steel trunking, protective conductor, value of k]
+      why: Chapter 54 covers earthing and protective conductors, including the tables of k used to check their size against fault current.
+      not_here: "521"
+      not_here_why: Section 521 covers types of wiring system, not the k values for using them as protective conductors.
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7a15d107
+    question: A bare copper protective conductor is under normal conditions, where its temperature cannot damage neighbouring material. What value of k applies?
+    answers:
+      - "228"
+      - "138"
+      - "105"
+      - text: "159"
+        correct: true
+    hint: Look at the tables of k for protective conductors in Chapter 54.
+    explanation: For bare copper in normal conditions k is **159**. 228 applies where it is visible in a restricted area, 138 where there is a fire risk and 105 to aluminium.
+    reference: BS 7671 Table 54.6
+    find:
+      keys: [bare copper protective conductor, normal conditions, value of k]
+      why: Chapter 54 covers earthing and protective conductors, including the tables of k used to check their size against fault current.
+      not_here: "434"
+      not_here_why: Section 434 is about fault current protection of circuit conductors, not values of k for protective conductors.
+    difficulty: 2
+    tags: [earthing-arrangements]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bdcdcf1a
+    question: A non-fused, 2-pole and earth plug and socket-outlet rated at 15 A is used in a low voltage circuit. To which standard should it conform?
+    answers:
+      - BS 1363
+      - text: BS 546
+        correct: true
+      - BS EN 60309-2
+      - BS 4573
+    hint: Look in Section 553, at the table of standards for plugs and socket-outlets.
+    explanation: "**BS 546** covers fused or non-fused 2-pole and earth types, including the 15 A rating. BS 1363 is the 13 A fused type and BS EN 60309-2 the industrial type."
+    reference: BS 7671 Section 553, Table 55.1
+    find:
+      keys: [plug and socket-outlet, 15 A, low voltage circuit]
+      why: Section 553 covers plugs and socket-outlets, and tabulates the standards, ratings and fuses for low voltage circuits.
+      not_here: "411"
+      not_here_why: Section 411 says when socket-outlets need additional protection, not which standard they follow.
+      index: Plugs and socket-outlets
+    difficulty: 1
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8a934c0b
+    question: A plug to BS 546 is fitted with a fuse. To which standard should the fuse conform?
+    answers:
+      - BS 1362
+      - BS 88-3
+      - text: BS 646
+        correct: true
+      - BS 3036
+    hint: Look in Section 553, at the table of standards for plugs and socket-outlets.
+    explanation: Fuses in BS 546 plugs, where fitted, are to **BS 646**. BS 1362 fuses belong to BS 1363 plugs.
+    reference: BS 7671 Section 553, Table 55.1 (fuse in the plug)
+    find:
+      keys: [plug to BS 546, fuse]
+      why: Section 553 covers plugs and socket-outlets, and tabulates the standards, ratings and fuses for low voltage circuits.
+      not_here: "533"
+      not_here_why: Section 533 covers overcurrent devices protecting circuits, not the fuse that goes in a particular plug.
+      index: Fuses, in plugs
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9a58d4a0
+    question: A multicore copper cable is used for data transfer in an auxiliary circuit. What is the minimum cross-sectional area of its conductors?
+    answers:
+      - text: 0.1 mm²
+        correct: true
+      - 0.5 mm²
+      - 0.75 mm²
+      - 1.0 mm²
+    hint: Look at the table of minimum conductor sizes for auxiliary circuits.
+    explanation: Multicore cable for data transfer may have copper conductors as small as **0.1 mm²**. 0.5 mm² applies to single-core and two-core cables in control circuits.
+    reference: BS 7671 Section 557, Table 55.2
+    find:
+      keys: [multicore copper cable, data transfer, auxiliary circuit]
+      why: Section 557 covers auxiliary circuits, including the smallest conductors allowed for mechanical strength.
+      not_here: "524"
+      not_here_why: Section 524 gives conductor sizes for circuits generally, while auxiliary circuits have their own table.
+      index: Auxiliary circuits, conductor cross-sectional area for
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4b142df6
+    question: A luminaire is marked with the letter D inside an inverted triangle. What does this mean?
+    answers:
+      - It has a thermally protected lamp controlgear
+      - It has an internal lamp starting device
+      - text: It has a limited surface temperature
+        correct: true
+      - It needs an external lamp ignitor
+    hint: Look at the table of luminaire symbols in Section 559.
+    explanation: The D in a triangle marks a luminaire with **limited surface temperature**. Thermally protected controlgear and lamp starting arrangements have their own symbols.
+    reference: BS 7671 Section 559, Table 55.3
+    find:
+      keys: [luminaire, letter D, inverted triangle]
+      why: Section 559 covers luminaires and lighting installations, and has a table explaining the symbols used on luminaires and controlgear.
+      not_here: "422"
+      not_here_why: Section 422 deals with fire-risk locations, but does not explain the markings on luminaires.
+      index: Luminaires, symbols
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-32b5036f
+    question: A luminaire is marked ta followed by a temperature in °C. What does this temperature show?
+    answers:
+      - The maximum temperature of its outer surface
+      - text: The rated maximum ambient temperature
+        correct: true
+      - The temperature rating of its supply cable
+      - The operating temperature of its thermal cut-out
+    hint: Look at the table of luminaire symbols in Section 559.
+    explanation: The ta marking gives the **rated maximum ambient** temperature for the luminaire. Heat-resistant supply cable has a separate symbol marked t.
+    reference: BS 7671 Section 559, Table 55.3 (second symbol)
+    find:
+      keys: [luminaire, ta, temperature]
+      why: Section 559 covers luminaires and lighting installations, and has a table explaining the symbols used on luminaires and controlgear.
+      not_here: "512"
+      not_here_why: Section 512 requires equipment to suit its ambient temperature, but does not explain luminaire markings.
+      index: Luminaires, symbols
+    difficulty: 2
+    tags: [other-equipment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-3cb3a1e8
     question: Apart from the few kinds of joint that are excepted, what must be possible with every joint in a protective conductor?
     answers:
