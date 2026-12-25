@@ -4565,9 +4565,9 @@ questions:
   - id: q-f9c0f9e1
     question: What does the note on the ESQCR say about combining neutral and protective functions in one conductor in a consumer's installation?
     answers:
-      - It is allowed where the supply is PME
-      - It is allowed where an RCD protects the circuit
-      - It is allowed for conductors of 10 mm² or more
+      - The consumer may combine them where the supply is PME
+      - The consumer may combine them where an RCD protects the circuit
+      - The consumer is not to separate them
       - text: The consumer is not to combine them
         correct: true
     hint: Look in Appendix 9, at the notes under the TN-C-S d.c. figures.
@@ -4848,7 +4848,7 @@ questions:
         correct: true
       - From the schedule of inspections for the installation
       - From the circuit charts at each distribution board
-      - From the latest periodic inspection report
+      - From the exit signs posted around the building
     hint: Look in Appendix 13, at the part on cables in escape routes.
     explanation: Not every lobby, corridor or stairway is protected, so consult the **fire safety information**, such as the fire strategy or risk assessment. If that is not enough, get expert fire safety advice.
     reference: BS 7671 Appendix 13 (1 what makes an escape route protected)
@@ -4874,8 +4874,8 @@ questions:
     find:
       keys: [cable, protected escape route]
       why: Appendix 13 gives guidance on fire protection of escape routes and wiring, including this.
-      not_here: "422"
-      not_here_why: Section 422 gives the requirements, while this plain list of usual circuits is in the appendix.
+      not_here: "527"
+      not_here_why: Section 527 is about limiting the spread of fire by wiring systems, not which circuits belong in an escape route.
       index: Protected escape routes, cables in
     difficulty: 1
     tags: [fire-protection]
