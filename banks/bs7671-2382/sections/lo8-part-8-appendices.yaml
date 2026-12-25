@@ -2249,3 +2249,322 @@ questions:
     difficulty: 2
     tags: [overcurrent-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d5af8fe5
+    question: Apart from small sizes, a cable carrying balanced 400 Hz AC may have no more than what share of its 50 Hz current-carrying capacity?
+    answers:
+      - text: 50 %
+        correct: true
+      - 75 %
+      - 90 %
+      - 100 %
+    hint: Look in Appendix 4, at what it says about frequencies other than those of the tables.
+    explanation: Tabulated ratings assume direct current or mains frequency. At 400 Hz the capacity may be **no more than 50 %** of the 50 Hz figure, so ask the manufacturer for ratings.
+    reference: BS 7671 Appendix 4 (5.3 other frequencies)
+    find:
+      keys: [400 Hz, current-carrying capacity]
+      why: Appendix 4 says which frequencies its ratings apply to and what changes at others.
+      not_here: "523"
+      not_here_why: Section 523 sets the general rules on current-carrying capacity, not how frequency changes the tabulated ratings.
+      index: Frequency, effect on current-carrying capacity of conductors
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-35dfe821
+    question: When does a current value tabulated in Appendix 4 represent the cable's effective current-carrying capacity?
+    answers:
+      - When the grouping factor is the sole one
+      - When a semi-enclosed fuse protects it
+      - text: When no rating factor applies
+        correct: true
+      - When the design current is below the value
+    hint: Look in Appendix 4, at what is meant by effective current-carrying capacity.
+    explanation: The tabulated figure stands as it is **only where no rating factor applies**. Otherwise it is multiplied by the factors for conditions such as ambient temperature, grouping or thermal insulation.
+    reference: BS 7671 Appendix 4 (5.4 effective current-carrying capacity)
+    find:
+      keys: [tabulated, effective current-carrying capacity]
+      why: Appendix 4 explains how its tabulated currents relate to the capacity of a cable as installed.
+      not_here: "523"
+      not_here_why: Section 523 sets the general rules on current-carrying capacity, not how to read the figures in the tables.
+      index: Current-carrying capacity, effective
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-98c851cc
+    question: A four-core cable feeding a balanced three-phase load has a third harmonic content of 50 % of line current. Which sizing basis and rating factor apply?
+    answers:
+      - Neutral current, factor 0.86
+      - text: Neutral current, factor 1.0
+        correct: true
+      - Line current, factor 0.86
+      - Line current, factor 1.0
+    hint: Look in Appendix 4, at the table of rating factors for triple harmonic currents.
+    explanation: Above 45 % the cable is sized on the neutral current with a factor of **1.0**, because the line conductors are then not fully loaded. The 0.86 neutral-current row covers above 33 % up to 45 %.
+    reference: BS 7671 Appendix 4 (5.5.1 third harmonic currents)
+    find:
+      keys: [third harmonic, rating factor]
+      why: Appendix 4 has the rating factors that allow for triple harmonics in multicore cables.
+      not_here: "523"
+      not_here_why: Section 523 sets the general rules on current-carrying capacity, not the factor for each level of harmonic content.
+      index: Harmonic currents, effect of, in balanced three-phase systems
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7c21b00f
+    question: A balanced three-phase circuit has a fundamental line current of 50 A with 40 % third harmonic. What current does the third harmonic produce in the neutral?
+    answers:
+      - 20 A
+      - 54 A
+      - text: 60 A
+        correct: true
+      - 150 A
+    hint: Look in Appendix 4, at the worked example on third harmonic currents.
+    explanation: The third harmonics of all three lines add in the neutral, so the current is 3 × 0.40 × 50 = **60 A**. Leaving out the 3 gives 20 A.
+    reference: BS 7671 Appendix 4 (5.5.2 worked example, harmonics)
+    find:
+      keys: [third harmonic, neutral]
+      why: Appendix 4 works through an example that finds the neutral current due to third harmonics.
+      not_here: "523"
+      not_here_why: Section 523 sets the general rules on current-carrying capacity, not the sum for the neutral current.
+      index: Harmonic currents, effect of, in balanced three-phase systems
+    difficulty: 3
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-401eaa81
+    question: Fifth and seventh harmonics may be allowed for by applying the factor Ch to the fundamental design current for cable sizes below what?
+    answers:
+      - 16 mm²
+      - text: 50 mm²
+        correct: true
+      - 25 mm²
+      - 95 mm²
+    hint: Look in Appendix 4, at harmonic currents in line conductors.
+    explanation: The simple factor serves sizes **below 50 mm²**. In larger conductors, skin and proximity effects raise the resistance at higher frequencies, and that has to be allowed for.
+    reference: BS 7671 Appendix 4 (5.6 harmonics in line conductors)
+    find:
+      keys: [harmonics, factor Ch]
+      why: Appendix 4 deals with the heating effect of harmonic currents in line conductors.
+      not_here: "523"
+      not_here_why: Section 523 sets the general rules on current-carrying capacity, not how to allow for these harmonics.
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-92da61a0
+    question: A three-phase circuit 40 m long has a design current of 30 A, a 32 A breaker and a tabulated value of 6.4 mV/A/m. What is the voltage drop?
+    answers:
+      - text: 7.68 V
+        correct: true
+      - 8.19 V
+      - 13.3 V
+      - 15.4 V
+    hint: Look in Appendix 4, at how the tables of voltage drop are used.
+    explanation: "Multiply the tabulated value by the design current and the length: 6.4 × 30 × 40 = **7.68 V** once mV are turned into volts. The breaker rating is not used, and the three-phase value already relates to line voltage."
+    reference: BS 7671 Appendix 4 (6 voltage drop tables)
+    find:
+      keys: [tabulated value, voltage drop]
+      why: Appendix 4 explains how to use its voltage drop figures with current and length.
+      not_here: "525"
+      not_here_why: Section 525 sets what voltage drop is acceptable, not how the tabulated values are used or corrected.
+      index: Cables, voltage drop
+    difficulty: 2
+    tags: [voltage-drop]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fe413021
+    question: A 50 mm² cable's voltage drop is corrected for operating temperature. To which part of the tabulated mV/A/m is the factor Ct applied?
+    answers:
+      - The reactive component
+      - The impedance value
+      - Both resistive and reactive components
+      - text: The resistive component
+        correct: true
+    hint: Look in Appendix 4, at the correction for operating temperature.
+    explanation: Above 16 mm², temperature affects **only the resistive component**. The corrected resistive value is then combined vectorially with the reactive one.
+    reference: BS 7671 Appendix 4 (6.1 operating temperature)
+    find:
+      keys: [operating temperature, factor Ct]
+      why: Appendix 4 gives the correction to voltage drop values for conductor operating temperature.
+      not_here: "525"
+      not_here_why: Section 525 sets what voltage drop is acceptable, not how the tabulated values are used or corrected.
+      index: Voltage, tabulated values, for cables
+    difficulty: 2
+    tags: [voltage-drop]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d23388fd
+    question: For a 10 mm² cable, how is the tabulated mV/A/m approximately corrected for the load power factor, cos Ø?
+    answers:
+      - Divide it by cos Ø
+      - Multiply it by sin Ø
+      - text: Multiply it by cos Ø
+        correct: true
+      - Divide it by sin Ø
+    hint: Look in Appendix 4, at the correction for load power factor.
+    explanation: For conductors of 16 mm² or less, the tabulated value is **multiplied by cos Ø**. Sin Ø comes in with the reactive part of larger cables.
+    reference: BS 7671 Appendix 4 (6.2 power factor)
+    find:
+      keys: [power factor, mV/A/m]
+      why: Appendix 4 shows how to correct voltage drop values for the power factor of the load.
+      not_here: "525"
+      not_here_why: Section 525 sets what voltage drop is acceptable, not how the tabulated values are used or corrected.
+      index: Voltage, tabulated values, for cables
+    difficulty: 1
+    tags: [voltage-drop]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5a42fcb5
+    question: A 35 mm² cable's mV/A/m is to be corrected for load power factor and also for operating temperature. Which expression gives the design value?
+    answers:
+      - Ct [cos Ø (r) + sin Ø (x)]
+      - text: Ct cos Ø (r) + sin Ø (x)
+        correct: true
+      - cos Ø (r) + Ct sin Ø (x)
+      - Ct sin Ø (r) + cos Ø (x)
+    hint: Look in Appendix 4, at the correction for temperature and power factor together.
+    explanation: Here r and x are the tabulated resistive and reactive values. **Ct applies to the resistive term only**, which also takes cos Ø, while the reactive term takes sin Ø.
+    reference: BS 7671 Appendix 4 (6.3 temperature and power factor)
+    find:
+      keys: [operating temperature, power factor]
+      why: Appendix 4 combines the two voltage drop corrections, according to conductor size.
+      not_here: "525"
+      not_here_why: Section 525 sets what voltage drop is acceptable, not how the tabulated values are used or corrected.
+      index: Voltage, tabulated values, for cables
+    difficulty: 3
+    tags: [voltage-drop]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-a681a5e3
+    question: An installation is supplied directly from a public low voltage network. What is the voltage drop limit for its lighting?
+    answers:
+      - text: 3 %
+        correct: true
+      - 5 %
+      - 6 %
+      - 8 %
+    hint: Look in Appendix 4, at the table of voltage drop limits in consumers' installations.
+    explanation: For a public supply the limit is **3 %** for lighting and 5 % for other uses. The 6 % and 8 % figures are for a private supply.
+    reference: BS 7671 Appendix 4 (6.4 voltage drop limits, public supply)
+    find:
+      keys: [public low voltage, voltage drop, lighting]
+      why: Appendix 4 tabulates the voltage drop limits by type of supply and use.
+      not_here: "525"
+      not_here_why: Section 525 gives the general requirement and leaves the percentage figures to the appendix.
+      index: Voltage, limits
+    difficulty: 1
+    tags: [voltage-drop]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6a00e92c
+    question: Where a wiring system is longer than 100 m, what is the most that may be added to the voltage drop limit because of its length?
+    answers:
+      - 0.005 %
+      - 1.0 %
+      - text: 0.5 %
+        correct: true
+      - 1.5 %
+    hint: Look in Appendix 4, beneath the table of voltage drop limits.
+    explanation: The limit may rise by 0.005 % for each metre beyond 100 m, but by **no more than 0.5 %** in total.
+    reference: BS 7671 Appendix 4 (6.4 voltage drop limits, private supply)
+    find:
+      keys: [longer than 100 m, voltage drop]
+      why: Appendix 4 gives the voltage drop limits and the allowance for long wiring systems.
+      not_here: "525"
+      not_here_why: Section 525 gives the general requirement and not the allowance for long runs.
+      index: Voltage, limits
+    difficulty: 2
+    tags: [voltage-drop]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8918dc25
+    question: Which of these installations is an example of Reference Method A?
+    answers:
+      - Conduit mounted on a masonry wall
+      - Cable clipped direct to a wooden wall
+      - Conduit buried in the ground
+      - text: Conduit in a thermally insulated wall
+        correct: true
+    hint: Look in Appendix 4, at the descriptions of the Reference Methods.
+    explanation: Method A is non-sheathed or multicore cable in **conduit in a thermally insulated wall**. Conduit mounted on a wall is Method B, and clipped direct is Method C.
+    reference: BS 7671 Appendix 4 (7.1 methods A and B)
+    find:
+      keys: [Reference Method A]
+      why: Appendix 4 describes each Reference Method used for its current ratings.
+      not_here: "523"
+      not_here_why: Section 523 sets the general rules on current-carrying capacity, not what each Reference Method looks like.
+      index: Reference method for cable sizing
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3161e9c9
+    question: Which duct depth and soil thermal resistivity are assumed for the current ratings of Reference Method D?
+    answers:
+      - 0.7 m and 1.0 K.m/W
+      - text: 0.7 m and 2.5 K.m/W
+        correct: true
+      - 0.5 m and 2.5 K.m/W
+      - 0.8 m and 1.5 K.m/W
+    hint: Look in Appendix 4, at the description of the Reference Method for cables in the ground.
+    explanation: Method D assumes a 100 mm duct in the ground at **0.7 m in soil of 2.5 K.m/W**.
+    reference: BS 7671 Appendix 4 (7.1 methods C and D)
+    find:
+      keys: [soil thermal resistivity, Reference Method D]
+      why: Appendix 4 sets out the conditions behind each Reference Method.
+      not_here: "523"
+      not_here_why: Section 523 sets the general rules on current-carrying capacity, not the conditions assumed for each method.
+      index: Underground cables, soil thermal resistivity
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-122be88f
+    question: What clearance from an adjacent surface is enough for a multicore cable to be given free air current ratings?
+    answers:
+      - text: 0.3 times its diameter
+        correct: true
+      - 0.5 times its diameter
+      - 1.0 times its diameter
+      - 2.0 times its diameter
+    hint: Look in Appendix 4, at the Reference Methods for cables in free air.
+    explanation: A multicore cable needs at least **0.3 times its external diameter**. The figure of 1.0 is for single-core cables.
+    reference: BS 7671 Appendix 4 (7.1 methods E, F and G)
+    find:
+      keys: [multicore cable, free air]
+      why: Appendix 4 describes the free air Reference Methods and the space they need around a cable.
+      not_here: "523"
+      not_here_why: Section 523 sets the general rules on current-carrying capacity, not the clearance that counts as free air.
+      index: Reference method for cable sizing
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5c539354
+    question: A cable is fixed to the underside of a ceiling. Which Reference Method is used for its current rating?
+    answers:
+      - Reference Method A
+      - Reference Method C
+      - text: Reference Method B
+        correct: true
+      - Reference Method E
+    hint: Look in Appendix 4, at the installation methods other than the Reference Methods.
+    explanation: It may look like clipped direct, but natural air movement is reduced under a ceiling, so **Method B** is used. Method C applies to a cable on a floor.
+    reference: BS 7671 Appendix 4 (7.2 other methods)
+    find:
+      keys: [ceiling, Reference Method]
+      why: Appendix 4 says which Reference Method to use for other ways of installing cables.
+      not_here: "523"
+      not_here_why: Section 523 sets the general rules on current-carrying capacity, not which method stands for a cable under a ceiling.
+      index: Reference method for cable sizing
+    difficulty: 2
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b7e5a049
+    question: At least what proportion of its base area must be holes for a cable tray to count as perforated?
+    answers:
+      - 10 %
+      - text: 30 %
+        correct: true
+      - 20 %
+      - 50 %
+    hint: Look in Appendix 4, at what is said about cable tray systems under other installation methods.
+    explanation: A perforated tray has a regular pattern of holes covering **at least 30 %** of its base. With less, it is rated as unperforated.
+    reference: BS 7671 Appendix 4 (7.2 other methods, second fact)
+    find:
+      keys: [cable tray, perforated]
+      why: Appendix 4 describes tray systems when saying which Reference Method they take.
+      not_here: "52"
+      not_here_why: Chapter 52 covers wiring systems generally, not the hole area that decides a tray's rating method.
+      index: Reference method for cable sizing
+    difficulty: 1
+    tags: [cable-ratings]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
