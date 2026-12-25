@@ -11,8 +11,14 @@ questions:
     hint: Part 7 is special locations; Part 6 is inspection and testing.
     explanation: Part 8 covers **functional requirements**, including prosumer's electrical installations (Chapter 82).
     reference: BS 7671 Part 8
+    find:
+      keys: [Part 8]
+      why: Part 8 has its own title and opening chapter, which show what it is about.
+      not_here: "7"
+      not_here_why: Part 7 is about special locations and does not describe what other Parts cover.
+    difficulty: 1
     tags: [prosumer-installations]
-    labels: [part-8, paper-q53]
+    labels: [claude-draft, part-8, paper-q53, "source: A2:2022+A3:2024"]
   - id: q-cde7a514
     question: What is the operating mode called when a prosumer's electrical installation (PEI) runs while disconnected from the public supply?
     answers:
@@ -24,8 +30,15 @@ questions:
     hint: It stands alone, cut off from the network.
     explanation: A PEI working without the public supply is in **island mode**.
     reference: BS 7671 Chapter 82
+    find:
+      keys: [operating mode, prosumer's electrical installation]
+      why: Chapter 82 covers prosumer installations, including the ways they can operate.
+      not_here: "551"
+      not_here_why: Section 551 deals with generating sets, not the names of a prosumer installation's operating modes.
+      index: Prosumer’s electrical installation (PEI), operating modes
+    difficulty: 1
     tags: [prosumer-installations]
-    labels: [pei, paper-q54]
+    labels: [claude-draft, pei, paper-q54, "source: A2:2022+A3:2024"]
   - id: q-3dd90b19
     question: For a prosumer's electrical installation (PEI), what does EEMS stand for?
     answers:
@@ -37,8 +50,15 @@ questions:
     hint: It decides how energy is used, stored and exported.
     explanation: EEMS means **Electrical Energy Management System**.
     reference: BS 7671 Chapter 82
+    find:
+      keys: [prosumer's electrical installation, EEMS]
+      why: Chapter 82 covers prosumer installations and explains the system that manages their energy.
+      not_here: "551"
+      not_here_why: Section 551 deals with generating sets, not the abbreviations used for prosumer installations.
+      index: Electrical energy management system (EEMS)
+    difficulty: 1
     tags: [prosumer-installations]
-    labels: [pei, paper-q55]
+    labels: [claude-draft, pei, paper-q55, "source: A2:2022+A3:2024"]
   - id: q-dee3d72e
     question: Which appendix of BS 7671 lists the British Standards and other documents it refers to?
     answers:
@@ -50,8 +70,14 @@ questions:
     hint: It comes first.
     explanation: "**Appendix 1** lists the British Standards and other documents referred to. Appendix 3 is time/current characteristics, 4 is current-carrying capacity and 6 is model forms."
     reference: BS 7671 Appendix 1
+    find:
+      keys: [British Standards, appendix]
+      why: The appendices at the back include a list of the publications the book refers to; their titles are in the contents.
+      not_here: "511"
+      not_here_why: Section 511 requires equipment to meet standards but does not list them.
+    difficulty: 1
     tags: [other-appendix-tables]
-    labels: [appendices, paper-q56]
+    labels: [claude-draft, appendices, paper-q56, "source: A2:2022+A3:2024"]
   - id: q-570eb9c4
     question: What current makes a 32 A Type D circuit-breaker to BS EN 60898 operate within 0.4 s?
     answers:
@@ -63,8 +89,14 @@ questions:
     hint: Type B is 5 × In, Type C 10 × In.
     explanation: Type D breakers need **20 × In**, so 20 × 32 A = **640 A**.
     reference: BS 7671 Appendix 3
+    find:
+      keys: [Type D circuit-breaker, 0.4 s]
+      why: Appendix 3 gives the time/current characteristics of protective devices, with the currents for set times.
+      not_here: "411"
+      not_here_why: Section 411 sets the disconnection times and impedance limits rather than plotting each device's characteristic.
+    difficulty: 2
     tags: [automatic-disconnection]
-    labels: [appendices, circuit-breakers, paper-q57]
+    labels: [claude-draft, appendices, circuit-breakers, paper-q57, "source: A2:2022+A3:2024"]
   - id: q-283df0c7
     question: Which separate schedules must go with an Electrical Installation Certificate?
     answers:
@@ -76,8 +108,14 @@ questions:
     hint: One lists the circuits, the other what was measured on them.
     explanation: The EIC is accompanied by a **schedule of circuit details and a schedule of test results**.
     reference: BS 7671 Appendix 6
+    find:
+      keys: [schedules, Electrical Installation Certificate]
+      why: Appendix 6 has the model forms for certification, with notes on what goes with each.
+      not_here: "644"
+      not_here_why: Section 644 says when certificates are needed, while the forms and their attachments are shown in the appendix.
+    difficulty: 1
     tags: [other-appendix-tables]
-    labels: [certification, appendices, paper-q58]
+    labels: [claude-draft, certification, appendices, paper-q58, "source: A2:2022+A3:2024"]
   - id: q-cb244729
     question: A 27 m radial circuit is wired in 4.0 mm² 70 °C flat twin and earth, protected by a 32 A Type B breaker, with a design current of 23 A. What is the voltage drop?
     answers:
@@ -89,8 +127,14 @@ questions:
     hint: 4 mm² flat twin and earth is 11 mV/A/m.
     explanation: VD = (mV/A/m × Ib × L) ÷ 1000 = (11 × 23 × 27) ÷ 1000 ≈ **6.83 V**.
     reference: BS 7671 Appendix 4, Table 4D5
+    find:
+      keys: [flat twin and earth, voltage drop]
+      why: Appendix 4 has the voltage drop value for each cable type and size, alongside its current ratings.
+      not_here: "525"
+      not_here_why: Section 525 sets the voltage drop requirements but not the value for each cable.
+    difficulty: 3
     tags: [cable-ratings]
-    labels: [voltage-drop, calculation, appendices, paper-q59]
+    labels: [claude-draft, voltage-drop, calculation, appendices, paper-q59, "source: A2:2022+A3:2024"]
   - id: q-a104c334
     question: A single-phase PFC tester is used at the origin of a three-phase installation. Roughly what do you multiply the reading by to estimate a fault between all three lines?
     answers:
@@ -102,7 +146,14 @@ questions:
     hint: It is a rule of thumb, slightly on the safe side of √3.
     explanation: As a rule of thumb, the three-phase symmetrical fault current is about **twice** the single-phase line-to-neutral value.
     reference: IET Guidance Note 3 and On-Site Guide
-    labels: [pfc, testing, paper-q60]
+    find:
+      keys: [PFC tester, three-phase installation]
+      why: This rule of thumb comes from the IET's testing guidance, such as Guidance Note 3, rather than from the regulations.
+      not_here: "643"
+      not_here_why: Section 643 requires prospective fault current to be found but does not give this shortcut.
+    difficulty: 2
+    tags: [testing]
+    labels: [claude-draft, pfc, testing, paper-q60]
   - id: q-b0c29100
     question: A four-core cable carries a third harmonic content of 40 % of the line current. Which sizing basis and rating factor does Appendix 4 give?
     answers:
