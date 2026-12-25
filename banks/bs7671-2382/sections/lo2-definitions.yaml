@@ -3904,7 +3904,7 @@ questions:
       - text: Several consuming installations sharing one common set of supplies and storage
         correct: true
     hint: Look up the term in Part 2.
-    explanation: In a collective PEI the consuming installations are on the same public network and have **one common set** of supplies and storage. Swapping their individual equipment between themselves describes a shared PEI.
+    explanation: In a collective PEI the consuming installations are on the same public network and have **one common set** of supplies and storage. Sharing their individual equipment between themselves describes a shared PEI.
     reference: "BS 7671 Part 2 (Definitions): PEI collective"
     find:
       keys: [PEI collective]
@@ -3929,7 +3929,7 @@ questions:
       keys: [PEI individual]
       why: Part 2 defines each kind of prosumer installation by how many installations it involves.
       not_here: "82"
-      not_here_why: Chapter 82 covers requirements for these installations, not what each kind is made up of.
+      not_here_why: Chapter 82 shows how each kind is arranged and designed, while the definition of the term is in Part 2.
     difficulty: 1
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
@@ -3972,7 +3972,7 @@ questions:
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9a96fe02
-    question: Which conductor is a protective conductor provided for equipotential bonding for safety?
+    question: Which conductor is provided for equipotential bonding done for safety?
     answers:
       - Bypass bonding conductor
       - text: Protective bonding conductor
@@ -3983,7 +3983,7 @@ questions:
     explanation: A **protective bonding conductor** serves protective equipotential bonding. A circuit protective conductor joins exposed-conductive-parts to the main earthing terminal.
     reference: "BS 7671 Part 2 (Definitions): Protective bonding conductor"
     find:
-      keys: [protective conductor, equipotential bonding]
+      keys: [equipotential bonding, safety]
       why: Part 2 defines each kind of conductor by the job it is provided to do.
       not_here: "544"
       not_here_why: Section 544 gives sizes and arrangements for these conductors rather than defining the names.
@@ -4080,8 +4080,8 @@ questions:
     find:
       keys: [protective multiple earthing, PME]
       why: Part 2 defines this arrangement and says which system it belongs to.
-      not_here: "312"
-      not_here_why: Section 312 deals with system types as part of assessing an installation, while this abbreviation is defined elsewhere.
+      not_here: "411"
+      not_here_why: Section 411 gives the protection requirements for each system type, not the meaning of this abbreviation.
     difficulty: 1
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
@@ -4156,8 +4156,8 @@ questions:
     find:
       keys: [line to Earth voltage, reduced low voltage system]
       why: Part 2 gives the voltage limits that define this system.
-      not_here: "411"
-      not_here_why: Section 411 covers it as a protective measure, but the term and its limits are set out in the definitions.
+      not_here: "414"
+      not_here_why: Section 414 deals with the SELV and PELV extra-low voltage systems, not the reduced low voltage system.
     difficulty: 2
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
@@ -4320,15 +4320,15 @@ questions:
       - Island mode
       - text: Reverse feeding mode
         correct: true
-      - Connected mode
+      - Standby mode
     hint: Look up the operating modes in Part 2.
-    explanation: In **reverse feeding mode** the prosumer's installation supplies the public network. Connected mode is the wider term, which also takes in supply in the other direction.
+    explanation: In **reverse feeding mode** the prosumer's installation supplies the public network. In direct feeding mode the energy flows the other way, from the network to the installation.
     reference: "BS 7671 Part 2 (Definitions): Reverse feeding mode"
     find:
       keys: [prosumer's installation, operating mode]
       why: Part 2 names the operating modes of a prosumer's installation by where the energy flows.
       not_here: "82"
-      not_here_why: Chapter 82 sets requirements for prosumer's installations, but the names of the modes are in the definitions.
+      not_here_why: Chapter 82 lists the mode names, but which way the energy flows in each is set out in the definitions.
     difficulty: 2
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
@@ -4413,7 +4413,7 @@ questions:
     answers:
       - The upstream device operates and the downstream device does not
       - Both devices operate together so that the fault is cleared sooner
-      - The downstream device operates and the upstream device backs it up
+      - The downstream device operates and then the upstream device trips too
       - text: The downstream device operates and the upstream device does not
         correct: true
     hint: Look up selectivity in Part 2, including its partial and total forms.
