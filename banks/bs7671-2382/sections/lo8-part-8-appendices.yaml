@@ -340,7 +340,7 @@ questions:
         correct: true
       - Controlling the voltage of the public network
     hint: Look in Chapter 82, where the energy management system is described.
-    explanation: The EEMS looks after connection to the smart grid, local production and use, and **energy procurement from the DSO**. It is not a protective device.
+    explanation: The EEMS looks after connection to the smart grid, local production and use, and **energy procurement from the DSO**.
     reference: BS 7671 Reg 825.1
     find:
       keys: [objectives, electrical energy management system]
@@ -427,7 +427,7 @@ questions:
       why: Section 826 deals with the neutral conductor and earthing when the installation runs on its own.
       not_here: "712"
       not_here_why: Section 712 covers solar PV systems, not neutral switching for island mode.
-      index: Prosumer’s electrical installation (PEI), switching device for island mode
+      index: Prosumer’s electrical installation (PEI), earthing
     difficulty: 2
     tags: [prosumer-installations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
@@ -554,9 +554,9 @@ questions:
   - id: q-43962c80
     question: Combined short-circuit protection is used in a prosumer's installation. For which arrangements must coordination of the devices be considered?
     answers:
-      - The configuration with the public network connected
-      - The configuration running in island mode
-      - The configuration with the largest local supply
+      - All configurations with the public network connected
+      - All configurations running in island mode
+      - All configurations with a single source connected
       - text: All possible configurations of power supplies
         correct: true
     hint: Look in Chapter 82, at combined short-circuit protection.
@@ -591,7 +591,7 @@ questions:
     tags: [prosumer-installations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-eca628c3
-    question: In a prosumer's installation, switching between sources and load shedding call for surge protection to be considered against which overvoltages?
+    question: In a prosumer's installation, changing between sources and load shedding call for surge protection to be considered against which overvoltages?
     answers:
       - Direct lightning overvoltages
       - text: Switching overvoltages
@@ -602,7 +602,7 @@ questions:
     explanation: Frequent changes of source and load mean **switching overvoltages** may occur more often, and perhaps be greater, than in other installations.
     reference: BS 7671 Reg 826.1.4
     find:
-      keys: [switching between sources, load shedding, surge protection]
+      keys: [changing between sources, load shedding, surge protection]
       why: Section 826 explains why a prosumer installation needs thought about transient overvoltages.
       not_here: "443"
       not_here_why: Section 443 decides on surge protection generally, not the extra switching in a prosumer installation.
