@@ -6688,6 +6688,326 @@ questions:
     difficulty: 1
     tags: [other-special-locations]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9b2a2172
+    question: The special rules for onshore supplies to inland navigation vessels cover berthed vessels used for which purposes?
+    answers:
+      - Leisure and residential
+      - text: Commercial and administrative
+        correct: true
+      - Commercial and leisure
+      - Residential and administrative
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at its scope.
+    explanation: The section is for vessels used for **commercial and administrative** purposes. Pleasure craft and houseboats are pointed to the marina rules instead.
+    reference: BS 7671 Reg 730.1
+    find:
+      keys: [inland navigation vessels, berthed]
+      why: Section 730 opens by saying which vessels and installations it covers.
+      not_here: "709"
+      not_here_why: Section 709 deals with marinas, for pleasure craft and houseboats.
+      index: Onshore supplies for inland navigation vessels, application, scope of
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f2552449
+    question: What are the nominal voltages of the supply to shore connections for inland navigation vessels?
+    answers:
+      - Single-phase 110 V, three-phase 400 V
+      - text: Single-phase 230 V, three-phase 400 V
+        correct: true
+      - Single-phase 230 V, three-phase 690 V
+      - Single-phase 400 V, three-phase 690 V
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at supplies.
+    explanation: The supply is AC, at **230 V for single-phase** connections, with 400 V used for three-phase ones.
+    reference: BS 7671 Reg 730.313.1.101
+    find:
+      keys: [nominal voltages, inland navigation vessels]
+      why: Section 730 has its own rules on the supply feeding these shore connections.
+      not_here: "709"
+      not_here_why: Section 709 covers supplies in marinas, not those for vessels of this kind.
+      index: Onshore supplies for inland navigation vessels, supplies
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-bb0cf13f
+    question: A fixed onshore isolating transformer feeds a vessel socket-outlet. What must the protective conductor of the transformer's own supply not be connected to?
+    answers:
+      - text: The earth terminal of that socket-outlet
+        correct: true
+      - The main earthing terminal ashore
+      - The exposed metalwork of the transformer
+      - The earth electrode of the shore installation
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at galvanic separation.
+    explanation: The protective conductor on the supply side is kept off **the earth terminal of the socket-outlet** feeding the vessel, so that galvanic separation is not bridged.
+    reference: BS 7671 Reg 730.313.1.102
+    find:
+      keys: [isolating transformer, protective conductor, vessel socket-outlet]
+      why: Section 730 deals with galvanic separation between a vessel and the shore.
+      not_here: "413"
+      not_here_why: Section 413 covers electrical separation as a protective measure against shock, not galvanic currents at a berth.
+      index: Onshore supplies for inland navigation vessels, galvanic separation
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-29be47ca
+    question: Which of these protective measures must not be used for onshore supplies to inland navigation vessels?
+    answers:
+      - Automatic disconnection of supply
+      - Double or reinforced insulation
+      - text: Placing out of reach
+        correct: true
+      - Electrical separation
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at protection against electric shock.
+    explanation: Obstacles and **placing out of reach** are both ruled out for these installations.
+    reference: BS 7671 Reg 730.410.3.5
+    find:
+      keys: [protective measures, inland navigation vessels]
+      why: Section 730 says which of the general protective measures are barred at these installations.
+      not_here: "417"
+      not_here_why: Section 417 describes the measure itself, not the locations where it is barred.
+      index: Onshore supplies for inland navigation vessels, protective measures not permitted
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b24090cf
+    question: Which of these fault protection provisions is barred for onshore supplies to inland navigation vessels?
+    answers:
+      - Protective earthing
+      - Supplementary insulation
+      - text: Earth-free local equipotential bonding
+        correct: true
+      - Protective equipotential bonding
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at protection against electric shock.
+    explanation: "**Earth-free local equipotential bonding** is not allowed here, and neither is a non-conducting location."
+    reference: BS 7671 Reg 730.410.3.6
+    find:
+      keys: [fault protection, inland navigation vessels]
+      why: Section 730 says which of the general protective measures are barred at these installations.
+      not_here: "418"
+      not_here_why: Section 418 sets out how these measures work, not the locations where they are barred.
+      index: Onshore supplies for inland navigation vessels, protective measures not permitted
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-33bbf0ef
+    question: At a port supplying inland navigation vessels, which use of a PME earthing facility is not ruled out?
+    answers:
+      - Bonding to the metal hull of a berthed vessel
+      - Bonding to metalwork inside a berthed vessel
+      - text: Earthing a permanent building ashore
+        correct: true
+      - Earthing a vessel through its socket-outlet
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at TN systems.
+    explanation: PME earthing must not be connected to metalwork in a boat, but it can still earth installations such as those of **permanent buildings** ashore.
+    reference: BS 7671 Reg 730.411.4
+    find:
+      keys: [inland navigation vessels, PME earthing]
+      why: Section 730 has a rule on TN systems saying where a PME facility may and may not go.
+      not_here: "411"
+      not_here_why: Section 411 gives the general rules for TN systems, not the restriction at berths.
+      index: Onshore supplies for inland navigation vessels, PME earthing prohibited
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ca1cff2d
+    question: What is the minimum degree of protection for equipment in an onshore supply installation for inland navigation vessels?
+    answers:
+      - IP34
+      - text: IP44
+        correct: true
+      - IP54
+      - IP56
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at degree of protection.
+    explanation: Equipment has to be at least **IP44**.
+    reference: BS 7671 Reg 730.512.2.101
+    find:
+      keys: [degree of protection, inland navigation vessels]
+      why: Section 730 sets its own minimum enclosure rating for equipment at these installations.
+      not_here: "709"
+      not_here_why: Section 709 gives the ratings for marinas, not for these shore installations.
+      index: Onshore supplies for inland navigation vessels, equipment, IP protection
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-846ae03d
+    question: Which of these is listed as suitable for a distribution circuit in a port supplying inland navigation vessels?
+    answers:
+      - Mineral-insulated cable with a bare copper sheath
+      - text: Mineral-insulated cable with a thermoplastic covering
+        correct: true
+      - Thermoplastic-insulated cable with aluminium conductors
+      - Bare conductors carried overhead on insulators
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at wiring for berths and ports.
+    explanation: Mineral-insulated cable is listed when it has a **thermoplastic protective covering**. Overhead conductors must be insulated, and the listed insulated cables have copper conductors.
+    reference: BS 7671 Reg 730.521.101.1
+    find:
+      keys: [distribution circuit, port, inland navigation vessels]
+      why: Section 730 lists the wiring systems suited to berths and ports.
+      not_here: "522"
+      not_here_why: Section 522 is about external influences on wiring in general, not a list of wiring for ports.
+      index: Onshore supplies for inland navigation vessels, wiring systems
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-909c4f65
+    question: Which of these is listed for a distribution circuit on a floating landing stage serving inland navigation vessels?
+    answers:
+      - Overhead cables
+      - Underground cables
+      - text: Armoured cables with an elastomeric covering
+        correct: true
+      - Mineral-insulated cables with a thermoplastic covering
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at wiring for floating landing stages.
+    explanation: Wiring on a floating stage must cope with movement. **Armoured cable** with a thermoplastic or elastomeric covering is listed; mineral-insulated cable appears only for berths and ports.
+    reference: BS 7671 Reg 730.521.101.2
+    find:
+      keys: [floating landing stage, distribution circuit]
+      why: Section 730 gives floating landing stages their own list of wiring systems.
+      not_here: "709"
+      not_here_why: Section 709 covers wiring in marinas, not stages serving inland navigation vessels.
+      index: Onshore supplies for inland navigation vessels, cables, cable management systems
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f8e63849
+    question: What must cable management systems in a port supplying inland navigation vessels allow for?
+    answers:
+      - text: Water and condensate to drain away
+        correct: true
+      - Dry air to be held inside them
+      - A water-excluding gel to be poured in
+      - A heater to stop condensate forming
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at wiring systems.
+    explanation: They must allow **water and condensate to drain**, for example by sloping them or providing drainage holes.
+    reference: BS 7671 Reg 730.521.101.3.1
+    find:
+      keys: [cable management systems, port]
+      why: Section 730 gives general installation rules for cables and their management systems at berths.
+      not_here: "522"
+      not_here_why: Section 522 deals with water on wiring in general, not the rule for these ports.
+      index: Onshore supplies for inland navigation vessels, cables, cable management systems
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ca0b9d33
+    question: A buried distribution circuit in a port for inland navigation vessels has no extra mechanical protection. What depth is generally taken as the minimum?
+    answers:
+      - 0.45 m
+      - text: 0.6 m
+        correct: true
+      - 0.8 m
+      - 1.0 m
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at underground cables.
+    explanation: The cable must be deep enough to escape damage, such as from vehicles, and **0.6 m** is generally taken as the minimum.
+    reference: BS 7671 Reg 730.521.101.3.2
+    find:
+      keys: [buried distribution circuit, port]
+      why: Section 730 covers underground distribution circuits at these installations, with a note on depth.
+      not_here: "522"
+      not_here_why: Section 522 asks for buried cables to be deep enough but is not specific to these ports.
+      index: Onshore supplies for inland navigation vessels, wiring systems
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eb2f1d59
+    question: Overhead cables cross an area of a port for inland navigation vessels where vehicles move. What is their minimum height above ground?
+    answers:
+      - 3.5 m
+      - 5.2 m
+      - 5.8 m
+      - text: 6 m
+        correct: true
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at overhead cables.
+    explanation: Where vehicles move the minimum is **6 m**; 3.5 m applies only to other areas.
+    reference: BS 7671 Reg 730.521.101.3.3
+    find:
+      keys: [Overhead cables, vehicles move]
+      why: Section 730 gives rules for overhead cables at these installations, including their height.
+      not_here: "522"
+      not_here_why: Section 522 covers external influences on wiring in general, not clearances at these ports.
+      index: Onshore supplies for inland navigation vessels, wiring systems
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-957f29d4
+    question: A socket-outlet rated above 63 A supplies an inland navigation vessel from the shore. What is the maximum rating of its individual RCD?
+    answers:
+      - 30 mA
+      - 100 mA
+      - text: 300 mA
+        correct: true
+      - 500 mA
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at residual current devices.
+    explanation: Above 63 A each socket-outlet needs its own RCD of no more than **300 mA**, disconnecting all live conductors. The 30 mA limit is for outlets up to 63 A.
+    reference: BS 7671 Reg 730.531.3
+    find:
+      keys: [socket-outlet, inland navigation vessel, RCD]
+      why: Section 730 sets the RCD ratings for shore socket-outlets according to their rated current.
+      not_here: "415"
+      not_here_why: Section 415 describes additional protection but not the limit for these larger outlets.
+      index: Onshore supplies for inland navigation vessels, socket-outlets, individual protection by RCD
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-038cefd8
+    question: How must shore socket-outlets for inland navigation vessels be provided with overcurrent protection?
+    answers:
+      - text: Each by its own device
+        correct: true
+      - In pairs sharing one device
+      - In groups of four sharing one device
+      - All by one device at the distribution board
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at devices for protection against overcurrent.
+    explanation: Every socket-outlet is **individually protected** by an overcurrent protective device.
+    reference: BS 7671 Reg 730.533
+    find:
+      keys: [socket-outlets, overcurrent protection]
+      why: Section 730 says how overcurrent protection is arranged for these socket-outlets.
+      not_here: "43"
+      not_here_why: Chapter 43 gives the general rules on overcurrent, not the arrangement for shore socket-outlets.
+      index: Onshore supplies for inland navigation vessels, socket-outlets, overcurrent protection, individual
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9c6aec2a
+    question: What is the minimum provision of isolation in an onshore supply installation for inland navigation vessels?
+    answers:
+      - One device for each socket-outlet
+      - text: One device for each distribution board
+        correct: true
+      - One device for each berth
+      - One device for the whole installation
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at isolation.
+    explanation: At least one means of isolation is needed **for each distribution board**, and it must disconnect all live conductors.
+    reference: BS 7671 Reg 730.537.2.1
+    find:
+      keys: [isolation, inland navigation vessels]
+      why: Section 730 has its own requirement for isolating the supplies to vessels.
+      not_here: "537"
+      not_here_why: Section 537 gives the general rules for isolation devices, not how many these installations need.
+      index: Onshore supplies for inland navigation vessels, isolation
+    difficulty: 1
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f2d7a8bd
+    question: A shore socket-outlet for inland navigation vessels is on a floating pontoon, with added measures against splashing. To what height above the highest water level may it be lowered?
+    answers:
+      - 0.15 m
+      - text: 0.3 m
+        correct: true
+      - 0.5 m
+      - 0.6 m
+    hint: Look in Part 7, under shore connections for inland navigation vessels, at the height of socket-outlets.
+    explanation: The usual minimum of 1 m may drop to **0.3 m** on floating pontoons or walkways, provided extra measures guard against splashing.
+    reference: BS 7671 Reg 730.553.13
+    find:
+      keys: [socket-outlet, floating pontoon, highest water level]
+      why: Section 730 sets how high shore socket-outlets must be above the water.
+      not_here: "709"
+      not_here_why: Section 709 gives socket-outlet heights for marinas, not for inland navigation vessels.
+      index: Onshore supplies for inland navigation vessels, socket-outlets, types, grouping, placing of
+    difficulty: 2
+    tags: [other-special-locations]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a94103d6
     question: Which of these falls outside the scope of the special rules for electric surface heating?
     answers:
