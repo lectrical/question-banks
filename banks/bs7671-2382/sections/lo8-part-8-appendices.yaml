@@ -2568,3 +2568,361 @@ questions:
     difficulty: 1
     tags: [cable-ratings]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-517ec52e
+    question: What is dealt with in Section D of the model Electrical Installation Condition Report?
+    answers:
+      - Details of the installation being reported on
+      - Summary of the condition of the installation
+      - text: Extent and limitations of the inspection
+        correct: true
+      - Reason for producing the condition report
+    hint: Look in Appendix 6, at the headings of the model condition report.
+    explanation: Section D records **what the inspection covered and what limited it**, with reasons and who agreed them. The installation details, the reason and the summary each have their own section.
+    reference: "BS 7671 Appendix 6 (EICR form: extent and limitations)"
+    find:
+      keys: [Section D, Electrical Installation Condition Report]
+      why: Appendix 6 holds the model condition report with each of its lettered sections set out.
+      not_here: "653"
+      not_here_why: Section 653 says what a report has to include but does not letter the parts of the model form.
+      index: Electrical installation condition report, form of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fad3d6d1
+    question: Which of these is entered under supply characteristics, not installation particulars, on a condition report?
+    answers:
+      - Earth electrode resistance
+      - text: Nominal frequency
+        correct: true
+      - Earthing conductor size
+      - Main switch location
+    hint: Look in Appendix 6, at the later sections of the model condition report.
+    explanation: The supply characteristics section covers what arrives from the supply, such as **frequency and voltage**. The electrode, main conductors and main switch come under the installation's particulars.
+    reference: "BS 7671 Appendix 6 (EICR form: supply and particulars)"
+    find:
+      keys: [supply characteristics, installation particulars, condition report]
+      why: Appendix 6 shows the model condition report, including what goes under each of its headings.
+      not_here: "313"
+      not_here_why: Section 313 says which supply characteristics to find out, not where the report records them.
+      index: Electrical installation condition report, form of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-41e5ed4f
+    question: For which of these should an Electrical Installation Condition Report not be used?
+    answers:
+      - Reporting on an installation at a change of tenant
+      - Reporting on a landlord's periodic maintenance check
+      - Reporting on wiring designed to an earlier edition
+      - text: Reporting the replacement of a consumer unit
+        correct: true
+    hint: Look in Appendix 6, at the notes for the person producing the condition report.
+    explanation: The report is for the condition of an existing installation, **not for a consumer unit or distribution board replacement**. Older designs and routine or tenancy checks are proper uses.
+    reference: "BS 7671 Appendix 6 (EICR note 1: what it is for)"
+    find:
+      keys: [Electrical Installation Condition Report]
+      why: Appendix 6 gives the model report and the notes on what it should and should not be used for.
+      not_here: "644"
+      not_here_why: Section 644 deals with certificates for new work but does not limit the use of the condition report.
+      index: Electrical installation condition report, form of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ba458653
+    question: When should the extent of a condition report inspection be agreed with the person ordering it?
+    answers:
+      - text: Before the inspection and testing starts
+        correct: true
+      - When the first defect has been found
+      - After testing, before the report is signed
+      - When the finished report is handed over
+    hint: Look in Appendix 6, at the notes on completing the condition report.
+    explanation: What is and is not covered needs agreeing with whoever ordered the report, and others with an interest, **before work begins**.
+    reference: "BS 7671 Appendix 6 (EICR note 4: agreeing the extent)"
+    find:
+      keys: [extent, condition report, person ordering]
+      why: Appendix 6 has the notes on how the extent and limitations of the condition report are settled and recorded.
+      not_here: "653"
+      not_here_why: Section 653 requires limitations to be recorded, while the notes to the model form cover this timing.
+      index: Electrical installation condition report, form of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-13b8a16e
+    question: On a condition report, which code, if it is the only one given, should not make the assessment unsatisfactory?
+    answers:
+      - C1
+      - C2
+      - text: C3
+        correct: true
+      - FI
+    hint: Look in Appendix 6, at the notes on summarising the condition of an installation.
+    explanation: C1 and C2 observations make the overall condition unsatisfactory, as does FI. **C3 only recommends improvement**.
+    reference: "BS 7671 Appendix 6 (EICR note 7: overall assessment)"
+    find:
+      keys: [condition report, code, unsatisfactory]
+      why: Appendix 6 has the notes that link the observation codes to the overall assessment on the report.
+      not_here: "653"
+      not_here_why: Section 653 sets the general content of reports but not which codes decide the assessment.
+      index: Electrical installation condition report, form of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-55061011
+    question: An inspector cannot make a C1 'Danger present' item safe on discovery. What should they do?
+    answers:
+      - Record it for attention at the next periodic inspection
+      - text: Urgently notify the owner or user in writing
+        correct: true
+      - Recode it as C2 and recommend that work follows
+      - Note it as a limitation agreed with the client
+    hint: Look in Appendix 6, at the notes for the person producing the condition report.
+    explanation: Where a danger cannot be made safe at once, the owner or user should get **written notification as a matter of urgency**.
+    reference: "BS 7671 Appendix 6 (EICR note 8: danger present)"
+    find:
+      keys: [C1, Danger present, safe on discovery]
+      why: Appendix 6 has the notes on what the inspector does about each kind of observation on a condition report.
+      not_here: "653"
+      not_here_why: Section 653 deals with reports in general, not the action on a danger that cannot be removed.
+      index: Electrical installation condition report, form of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b39bf743
+    question: A deficiency cannot be fully identified during a condition inspection and may prove dangerous. How is it reported?
+    answers:
+      - Coded FI, with the installation satisfactory
+      - Coded C3, with the installation satisfactory
+      - Listed as a limitation, with the installation satisfactory
+      - text: Coded FI, with the installation unsatisfactory
+        correct: true
+    hint: Look in Appendix 6, at the notes on further investigation in condition reports.
+    explanation: If further investigation may reveal a C1 or C2 item, the observation is **coded FI and the condition marked unsatisfactory**.
+    reference: "BS 7671 Appendix 6 (EICR note 9: further investigation)"
+    find:
+      keys: [cannot be fully identified, condition inspection]
+      why: Appendix 6 has the notes on how an apparent deficiency that needs more investigation is shown on the report.
+      not_here: "653"
+      not_here_why: Section 653 covers reporting generally and does not give the rule for this code.
+      index: Electrical installation condition report, form of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-86090fde
+    question: To whom should deficiencies with intake equipment be reported when completing a condition report?
+    answers:
+      - The electricity distributor
+      - The meter operator
+      - text: The person ordering the work
+        correct: true
+      - The building control body
+    hint: Look in Appendix 6, at the notes for the person producing the condition report.
+    explanation: The inspector should report intake deficiencies to **the person who ordered the work**, rather than going straight to the supplier's side.
+    reference: "BS 7671 Appendix 6 (EICR note 11: next report)"
+    find:
+      keys: [intake equipment, condition report]
+      why: Appendix 6 has the notes on the condition report, including what to do about problems with the intake.
+      not_here: "653"
+      not_here_why: Section 653 sets out reporting on installations in service but does not deal with intake equipment this way.
+      index: Electrical installation condition report, form of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-10c204ff
+    question: A condition report gives exposed live parts a C1 code. What does this tell the owner about users' safety?
+    answers:
+      - Their safety may be at risk
+      - text: Their safety is at risk
+        correct: true
+      - Their safety could be improved
+      - Their safety needs investigating
+    hint: Look in Appendix 6, at the guidance for those receiving a condition report.
+    explanation: C1 means danger is present, so **users are at risk** and immediate remedial work is recommended. 'May be at risk' is the wording for C2.
+    reference: "BS 7671 Appendix 6 (EICR guidance: C1)"
+    find:
+      keys: [condition report, exposed live parts, C1]
+      why: Appendix 6 includes guidance for the recipient explaining what each observation code means.
+      not_here: "41"
+      not_here_why: Chapter 41 sets the rules for protection against shock but does not explain the report's codes.
+      index: Electrical installation condition report, form of
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fe15d9e0
+    question: What is recommended to the owner for an item coded C2 on a condition report?
+    answers:
+      - text: Urgent remedial work by a skilled person
+        correct: true
+      - Remedial work at the next periodic inspection
+      - Urgent investigation by the electricity distributor
+      - Urgent remedial work by the owner
+    hint: Look in Appendix 6, at the guidance for those receiving a condition report.
+    explanation: C2 is potentially dangerous, so a **skilled person competent in electrical installation work** should put it right as a matter of urgency.
+    reference: "BS 7671 Appendix 6 (EICR guidance: C2)"
+    find:
+      keys: [C2, condition report]
+      why: Appendix 6 includes guidance for the recipient on what to do about each observation code.
+      not_here: "653"
+      not_here_why: Section 653 deals with producing the report, not the owner's response to each code.
+      index: Electrical installation condition report, form of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-945a6a00
+    question: What does an FI code on a condition report tell the owner about the deficiency?
+    answers:
+      - It was fully identified and improvement is advised
+      - It was not fully identified but presents no danger
+      - text: It was not fully identified and may be dangerous
+        correct: true
+      - It was fully identified and made safe on site
+    hint: Look in Appendix 6, at the guidance for those receiving a condition report.
+    explanation: FI marks an apparent deficiency that the extent or limitations stopped being fully identified, which **may turn out to be C1 or C2**. It should be investigated without delay.
+    reference: "BS 7671 Appendix 6 (EICR guidance: FI)"
+    find:
+      keys: [FI code, condition report]
+      why: Appendix 6 includes guidance for the recipient explaining the further investigation code.
+      not_here: "653"
+      not_here_why: Section 653 covers reports in general and does not explain this code to the owner.
+      index: Electrical installation condition report, form of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-25b2da3b
+    question: When a condition report is issued, who should keep a duplicate of the original?
+    answers:
+      - The distributor
+      - text: The inspector
+        correct: true
+      - The occupier
+      - The designer
+    hint: Look in Appendix 6, at the guidance for those receiving a condition report.
+    explanation: The person ordering the report has the original and **the inspector retains a duplicate**.
+    reference: "BS 7671 Appendix 6 (EICR guidance: keeping the report)"
+    find:
+      keys: [condition report, duplicate]
+      why: Appendix 6 includes guidance on who holds the condition report and why it is kept.
+      not_here: "653"
+      not_here_why: Section 653 says who the report is issued to, not who holds the copy.
+      index: Electrical installation condition report, form of
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f6a16625
+    question: What should be recorded when inspecting cable terminations at enclosures for a condition report?
+    answers:
+      - text: Numbers and locations of items inspected
+        correct: true
+      - Tightening torque applied at each terminal
+      - Make and IP rating of each enclosure opened
+      - Length of sheath removed at each entry
+    hint: Look in Appendix 6, at the examples of items requiring inspection for a condition report.
+    explanation: For terminations at enclosures the examples ask the inspector to **identify and record how many items were inspected and where**.
+    reference: BS 7671 Appendix 6 (condition inspection items)
+    find:
+      keys: [cable terminations, enclosures, condition report]
+      why: Appendix 6 lists examples of the items to inspect for a condition report, with what to note for some.
+      not_here: "526"
+      not_here_why: Section 526 sets the rules for connections, not what an inspector writes down when checking them.
+      index: Electrical installation condition report, inspection schedule
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2aaee368
+    question: Which check is listed for isolators but not for emergency switching devices in condition report inspections?
+    answers:
+      - Correct operation has been verified
+      - Clearly identified by position or marking
+      - Appropriate devices present and in condition
+      - text: Can be secured in the OFF position
+        correct: true
+    hint: Look in Appendix 6, at the isolation and switching examples for condition reports.
+    explanation: Isolators are checked for being **capable of being secured OFF**. The other three checks are listed for emergency switching too.
+    reference: BS 7671 Appendix 6 (switches and isolation items)
+    find:
+      keys: [isolators, emergency switching, condition report]
+      why: Appendix 6 lists what to inspect for each kind of isolation and switching device for a condition report.
+      not_here: "46"
+      not_here_why: Chapter 46 says what each kind of device must do, not what the inspection examples list for it.
+      index: Electrical installation condition report, inspection schedule
+    difficulty: 3
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-1ce70750
+    question: On the condition report schedule for residential premises, how is an inadequacy in intake equipment marked?
+    answers:
+      - C2
+      - text: X
+        correct: true
+      - LIM
+      - N/V
+    hint: Look in Appendix 6, at the notes on the intake section of the inspection schedule.
+    explanation: For the intake section only, **an X is put against the item** and a comment made with the observations, instead of using the usual codes.
+    reference: BS 7671 Appendix 6 (inspection schedule outcomes)
+    find:
+      keys: [intake equipment, residential premises]
+      why: Appendix 6 holds the inspection schedule, whose notes say how intake items are marked.
+      not_here: "653"
+      not_here_why: Section 653 requires reports and schedules but does not give the marks used on them.
+      index: Electrical installation condition report, inspection schedule
+    difficulty: 3
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-53d7763a
+    question: A schedule of circuit details uses a maximum permitted Zs not taken from BS 7671 tables. What goes in Remarks?
+    answers:
+      - The ambient temperature
+      - The cable reference method
+      - text: The source of the data
+        correct: true
+      - The measured value of Zs
+    hint: Look in Appendix 6, at the footnotes to the schedule of circuit details.
+    explanation: Where the limit comes from somewhere other than the Chapter 41 tables, **its source is stated** in the Remarks column of the test results schedule.
+    reference: BS 7671 Appendix 6 (schedule of circuit details)
+    find:
+      keys: [schedule of circuit details, maximum permitted Zs]
+      why: Appendix 6 has the model schedule of circuit details and the footnotes explaining its columns.
+      not_here: "411"
+      not_here_why: Section 411 gives the tabulated impedance values, not how to record a value from elsewhere.
+    difficulty: 2
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fb5dc4b1
+    question: Which wiring type code is used for thermoplastic cables in non-metallic conduit on a circuit schedule?
+    answers:
+      - B
+      - text: C
+        correct: true
+      - D
+      - E
+    hint: Look in Appendix 6, at the codes under the schedule of circuit details.
+    explanation: "**C** is non-metallic conduit. B is metallic conduit, while D and E are metallic and non-metallic trunking."
+    reference: BS 7671 Appendix 6 (wiring type codes)
+    find:
+      keys: [wiring type code, non-metallic conduit]
+      why: Appendix 6 gives the code letters for types of wiring with the model schedule of circuit details.
+      not_here: "521"
+      not_here_why: Section 521 deals with kinds of wiring system but not the letters used on the schedule.
+    difficulty: 1
+    tags: [inspection-certification]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-418a98ac
+    question: According to the schedule of test results, what test is used to verify RCD effectiveness?
+    answers:
+      - text: AC test at the rated residual operating current
+        correct: true
+      - AC test at five times the rated residual current
+      - AC test at half the rated residual current
+      - DC test at the rated residual operating current
+    hint: Look in Appendix 6, at the footnotes to the schedule of test results.
+    explanation: The footnote says effectiveness is verified with an **alternating current test at IΔn**, and the time is entered in milliseconds.
+    reference: BS 7671 Appendix 6 (schedule of test results)
+    find:
+      keys: [schedule of test results, RCD effectiveness]
+      why: Appendix 6 has the model schedule of test results with footnotes on what its columns record.
+      not_here: "643"
+      not_here_why: Section 643 sets the tests for new installations, while the question is about the note on the model schedule.
+      index: Schedule of test results
+    difficulty: 2
+    tags: [testing]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
