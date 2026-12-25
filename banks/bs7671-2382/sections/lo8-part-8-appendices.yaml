@@ -3400,8 +3400,8 @@ questions:
     find:
       keys: [insects, small animals]
       why: Appendix 5 classifies external influences, and has separate codes for plant or mould growth and for animals.
-      not_here: "522"
-      not_here_why: Section 522 says how wiring is protected from fauna, not which code applies.
+      not_here: "512"
+      not_here_why: Section 512 requires equipment to suit its surroundings but does not set out the codes for animals.
       index: External influences, classification of
     difficulty: 2
     tags: [common-rules-identification]
@@ -3501,7 +3501,7 @@ questions:
       keys: [wind speed, external influence code]
       why: Appendix 5 classifies external influences, and gives the speed bands for movement of air and for wind.
       not_here: "522"
-      not_here_why: Section 522 says how wiring is to withstand wind, not the speed bands of each code.
+      not_here_why: Section 522 deals with wiring and movement of air, but gives no speed bands for either code.
       index: External influences, classification of
     difficulty: 2
     tags: [common-rules-identification]
@@ -3581,7 +3581,7 @@ questions:
       keys: [evacuation, high-rise hotel]
       why: Appendix 5 classifies external influences, and classes buildings by how crowded they are and how easy they are to leave.
       not_here: "422"
-      not_here_why: Section 422 gives the fire precautions for such conditions, not the descriptions of the classes.
+      not_here_why: Section 422 gives precautions for protected escape routes, not the codes for conditions of evacuation.
       index: External influences, classification of
     difficulty: 2
     tags: [common-rules-identification]
@@ -3620,8 +3620,8 @@ questions:
     find:
       keys: [construction materials, wood]
       why: Appendix 5 classifies external influences, including what a building is made of.
-      not_here: "422"
-      not_here_why: Section 422 gives the extra fire precautions for combustible buildings, not the table of classes.
+      not_here: "527"
+      not_here_why: Section 527 is about limiting the spread of fire through wiring, not coding what a building is made of.
       index: External influences, classification of
     difficulty: 2
     tags: [common-rules-identification]
@@ -3798,8 +3798,8 @@ questions:
     find:
       keys: [first periodic inspection]
       why: Appendix 6 has notes with the certificate form on the recommended interval to the next inspection.
-      not_here: "652"
-      not_here_why: Section 652 deals with the frequency of periodic inspection generally, while this note is about filling in the date on the new certificate.
+      not_here: "514"
+      not_here_why: Section 514 gives the notice that shows the next inspection date, not what to weigh in choosing it.
       index: Electrical installation certificate, form of
     difficulty: 1
     tags: [inspection-certification]
