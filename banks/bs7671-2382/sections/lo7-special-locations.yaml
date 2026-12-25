@@ -981,9 +981,9 @@ questions:
   - id: q-63a8fa54
     question: Which of these on a construction site is left to the general requirements rather than the special ones for such sites?
     answers:
-      - The earthworks area
       - text: The site canteen
         correct: true
+      - The earthworks area
       - A building being demolished
       - An extension being built
     hint: Look at the scope of the Part 7 section for construction sites.
@@ -1002,9 +1002,9 @@ questions:
     question: Equipment on a construction site should contain components of one installation only. For which of these circuits is an exception made?
     answers:
       - Lighting circuits
+      - Socket-outlet circuits
       - text: Control circuits
         correct: true
-      - Socket-outlet circuits
       - Heating circuits
     hint: Look at what the construction site section says about supplies.
     explanation: Equipment must suit and be identified with its own supply, but **control and signalling circuits** are let off, as are inputs fed from a standby source.
@@ -1021,9 +1021,9 @@ questions:
   - id: q-f70bc5ce
     question: Which of these protective measures must not be used on a construction site?
     answers:
-      - Automatic disconnection of supply
       - text: Placing out of reach
         correct: true
+      - Automatic disconnection of supply
       - Double or reinforced insulation
       - Extra-low voltage provided by SELV
     hint: Look at the protection against electric shock rules for construction sites.
@@ -1080,9 +1080,9 @@ questions:
     question: On what condition may a PME earthing facility be used as the means of earthing on a construction site?
     answers:
       - An earth electrode is added at the main earthing terminal
+      - Every final circuit has an RCD rated at 30 mA
       - text: All extraneous-conductive-parts are reliably bonded
         correct: true
-      - Every final circuit has an RCD rated at 30 mA
       - All exposed-conductive-parts have supplementary bonding
     hint: Look at the automatic disconnection rules for construction sites.
     explanation: It is barred unless **all extraneous-conductive-parts** have a dependable connection to the main earthing terminal, something very hard to achieve and keep up on a site.
@@ -1100,10 +1100,10 @@ questions:
     question: On a construction site, what is the maximum rated residual operating current of the RCD for a circuit supplying socket-outlets rated above 32 A?
     answers:
       - 30 mA
-      - text: 500 mA
-        correct: true
       - 100 mA
       - 300 mA
+      - text: 500 mA
+        correct: true
     hint: Look at the disconnection rules for construction sites.
     explanation: For socket-outlet circuits rated above 32 A, an RCD of not more than **500 mA** must disconnect a fault within the required time. 30 mA is the familiar figure for additional protection, not this limit.
     reference: BS 7671 Reg 704.411.3.2.1
@@ -1139,9 +1139,9 @@ questions:
   - id: q-960a2b3a
     question: Which standard must assemblies distributing electricity on construction sites comply with?
     answers:
-      - BS EN 61439-2
       - text: BS EN 61439-4
         correct: true
+      - BS EN 61439-2
       - BS EN 61439-3
       - BS EN 60309-2
     hint: Look at compliance with standards in the construction site section.
@@ -1160,10 +1160,10 @@ questions:
     question: Which of these is named as a risk of damage to consider for electrical equipment on a construction site?
     answers:
       - Lightning strikes
-      - text: Severing
-        correct: true
       - Solar radiation
       - Mould growth
+      - text: Severing
+        correct: true
     hint: Look at the external influences part of the construction site section.
     explanation: The risks listed include **severing**, abrasion, impact, flexing, corrosive substances, moving vehicles and the entry of liquids or solids.
     reference: BS 7671 Reg 704.512.2
@@ -1199,9 +1199,9 @@ questions:
   - id: q-8bdb66be
     question: A cable on a construction site cannot avoid crossing a site road. What must be provided?
     answers:
-      - A warning notice on each side of the road
       - text: Protection against damage and contact with plant
         correct: true
+      - A warning notice on each side of the road
       - A burial depth of at least 600 mm below the road
       - A reduced low voltage supply for that circuit
     hint: Look at the mechanical stress rules for wiring on construction sites.
@@ -1219,9 +1219,9 @@ questions:
   - id: q-454e206c
     question: What must the device isolating the incoming supply to an assembly for construction sites (ACS) be suitable for?
     answers:
-      - Tripping on residual current
       - text: Securing in the off position
         correct: true
+      - Tripping on residual current
       - Breaking the neutral before the lines
       - Operating from a remote position
     hint: Look at the isolation devices rules for construction sites.
@@ -1337,9 +1337,9 @@ questions:
   - id: q-846500fb
     question: A SELV circuit serves a horticultural building. Above what nominal voltage must basic protection be provided?
     answers:
+      - It is needed above 12 V a.c.
       - text: It is needed at any voltage
         correct: true
-      - It is needed above 12 V a.c.
       - It is needed above 25 V a.c.
       - It is needed above 50 V a.c.
     hint: Look in the Part 7 section for agricultural and horticultural premises, at SELV and PELV.
@@ -9177,11 +9177,11 @@ questions:
   - id: q-d31d87e0
     question: A PV array has UOC MAX of 849 V and no information is provided on withstand voltage. What rated impulse withstand voltage is taken for the inverter?
     answers:
-      - text: 4 000 V
-        correct: true
       - 2 500 V
       - 5 000 V
       - 6 000 V
+      - text: 4 000 V
+        correct: true
     hint: Look in the Part 7 section for solar PV, at the table used when choosing surge protective devices.
     explanation: At 849 V the inverter figure is **4 000 V**. The figure of 6 000 V on that row is for the PV generator and other equipment.
     reference: BS 7671 Table 712.1
