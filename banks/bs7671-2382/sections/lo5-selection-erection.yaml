@@ -1095,11 +1095,11 @@ questions:
   - id: q-a93f3cd1
     question: What does Table 4A2 give for the methods of installing cables?
     answers:
-      - A list of the only methods allowed
-      - The maximum length of each run of cable
+      - A list of the methods that are permitted, to the exclusion of others
+      - The maximum length of run that each installation method can have
       - text: Examples, including a reference method for current-carrying capacity
         correct: true
-      - The colours for identifying each conductor
+      - The colours that identify the conductors in each installation method
     hint: Look at Regulation 521.3, examples of wiring systems.
     explanation: The table is a set of **examples** with a reference method for finding current-carrying capacity. It does not make those methods compulsory or rule out others.
     reference: BS 7671 Reg 521.3
@@ -1133,10 +1133,10 @@ questions:
     tags: [wiring-systems]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a7fda192
-    question: A circuit is installed in a steel conduit. Which conductors must be in the same conduit?
+    question: An AC circuit is installed in a steel conduit. Which conductors must be in the same conduit?
     answers:
-      - All line conductors and any neutral only
-      - The line conductors and the protective conductor only
+      - All line conductors and any neutral, with no protective conductor
+      - The line conductors and the protective conductor, without any neutral
       - text: All line conductors, any neutral and the protective conductor
         correct: true
       - Each line conductor in its own conduit with its neutral
@@ -1173,15 +1173,15 @@ questions:
     tags: [wiring-systems]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-9e5acec4
-    question: What must every conductor or cable be able to withstand when carrying current?
+    question: What must every conductor or cable carrying current be strong enough, and installed well enough, to withstand?
     answers:
       - text: The electromechanical forces, including those of fault current
         correct: true
-      - The heat of the surrounding thermal insulation
-      - The voltage drop at the end of the circuit
-      - The harmonic currents of the load
-    hint: Look at Regulation 521.5.201, electromechanical stresses.
-    explanation: Current produces mechanical forces in and between conductors, and these are greatest at **fault current**. Cables must be strong enough and fixed well enough to withstand them.
+      - The heat given off by the surrounding thermal insulation
+      - The voltage drop that arises at the far end of the circuit
+      - The harmonic currents that the connected load produces
+    hint: Think about what current does physically to conductors lying close together. See Regulation 521.5.201.
+    explanation: Current produces mechanical forces, and those caused by **fault current** are included. Cables must be strong enough and installed well enough to withstand them.
     reference: BS 7671 Reg 521.5.201
     find:
       keys: [conductor or cable, carrying current]
@@ -1234,19 +1234,19 @@ questions:
   - id: q-42d01d99
     question: Why must the line and neutral conductors of one final circuit be electrically separate from those of another?
     answers:
-      - To limit the voltage drop in each circuit
+      - To limit the voltage drop in each of the two circuits concerned
       - text: To prevent a circuit that has been isolated being energised indirectly
         correct: true
-      - To keep the earth fault loop impedance low
-      - To allow each circuit its own protective conductor
+      - To keep the earth fault loop impedance of each circuit low enough
+      - To allow each of the circuits to have its own protective conductor
     hint: Look at Regulation 521.8.2, final circuits.
     explanation: If circuits shared line or neutral conductors, a circuit that had been isolated for work could be made live through the other. Keeping them **separate** prevents this.
     reference: BS 7671 Reg 521.8.2
     find:
       keys: [line and neutral conductors, final circuit]
       why: Section 521 covers circuit arrangements within wiring systems, including keeping final circuits apart.
-      not_here: "314"
-      not_here_why: Section 314 is about dividing an installation into circuits, not how their conductors are arranged in the wiring.
+      not_here: "537"
+      not_here_why: Section 537 is about devices for isolation and switching, not how one final circuit's conductors are kept apart from another's.
     difficulty: 2
     tags: [wiring-systems]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
@@ -1372,8 +1372,8 @@ questions:
   - id: q-ca27556f
     question: A wiring system must suit which local temperatures?
     answers:
-      - The average ambient temperature only
-      - The highest ambient temperature only
+      - The average ambient temperature over a year
+      - The highest ambient temperature, ignoring the lowest
       - text: The highest and lowest ambient temperatures
         correct: true
       - The temperature at the time of installation
@@ -1394,9 +1394,9 @@ questions:
     answers:
       - text: The product specification or the manufacturer
         correct: true
-      - The rated current of the circuit
-      - The design of the protective device
-      - The type of earthing system
+      - The rated current of the circuit that they serve
+      - The design of the circuit's protective device
+      - The type of earthing system of the installation
     hint: Look at Regulation 522.1.2, installing and handling temperatures.
     explanation: Components must only be installed or handled within the temperature limits in the **product specification** or given by the manufacturer.
     reference: BS 7671 Reg 522.1.2
@@ -1571,9 +1571,9 @@ questions:
   - id: q-27cdcbfb
     question: Which of these may touch each other only if special arrangements deal with the consequences?
     answers:
-      - Cables of different colours
-      - Conductors of different sizes
-      - Cables of different voltage bands
+      - Cables that have sheaths of different colours
+      - Conductors of different cross-sectional areas
+      - Cables supplied from different protective devices
       - text: Dissimilar metals liable to cause electrolytic action
         correct: true
     hint: Look at Regulation 522.5.2, corrosion and metals.
@@ -1709,13 +1709,13 @@ questions:
     tags: [rcd-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-0b2a72b0
-    question: Which of these is an accepted way of protecting a cable where an RCD is not relied on?
+    question: Which of these is a way under Regulation 522.6.204 of protecting a cable in a wall without relying on an RCD?
     answers:
       - text: Installing it in earthed conduit that serves as a protective conductor
         correct: true
-      - Installing it in plastic clips at 300 mm intervals
-      - Burying it at a depth of 100 mm
-      - Using a cable with a larger conductor size
+      - Installing it in plastic clips spaced at 300 mm along the whole run
+      - Running it diagonally across the wall between one accessory and another
+      - Using a cable with a larger conductor size than the circuit's load needs
     hint: Look at Regulation 522.6.204, ways of meeting 522.6.201, 522.6.202 and 522.6.203.
     explanation: The options include a cable with an earthed metallic covering, **earthed conduit** or earthed trunking or ducting that meets protective conductor requirements, mechanical protection against nails and screws, or a SELV or PELV circuit.
     reference: BS 7671 Reg 522.6.204
@@ -1729,13 +1729,13 @@ questions:
     tags: [rcd-protection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-cdbc4670
-    question: A wiring system is fixed to a structure subject to vibration of medium or high severity (AH2 or AH3). What must it be suitable for?
+    question: A wiring system is fixed to a structure subject to vibration of medium or high severity (AH2 or AH3). Where is particular care needed to make the wiring system suitable?
     answers:
-      - Those conditions, for cables only
-      - text: Those vibration conditions, especially cables and connections
+      - The colour identification of the conductors
+      - text: The cables and the cable connections
         correct: true
-      - Those conditions, for supports only
-      - Those conditions, for the protective device
+      - The ratings of the protective devices
+      - The circuit charts and labels
     hint: Look at Regulation 522.7.1, vibration.
     explanation: The wiring system must suit the vibration, with particular attention to **cables and cable connections**.
     reference: BS 7671 Reg 522.7.1
@@ -1773,9 +1773,9 @@ questions:
     answers:
       - text: Lubricants that could harm the cable or system
         correct: true
-      - Cable ties on a cable
-      - Cable clips on a cable
-      - Draw-in cord in conduit
+      - Cable ties used to bunch cables in an enclosure
+      - Cable clips used to fix a cable to a surface
+      - A draw-in cord used to pull cables into conduit
     hint: Look at Regulation 522.8.1, installation damage to cables and terminations.
     explanation: Lubricants that could **harm** the cable or system are banned. The system must also avoid damage to cable sheaths, insulation and terminations.
     reference: BS 7671 Reg 522.8.1
@@ -1831,11 +1831,11 @@ questions:
   - id: q-36bf3027
     question: Cables are not continuously supported. How must they be supported?
     answers:
-      - At equal intervals of 300 mm
-      - At intervals chosen by the cable colour
+      - At fixed intervals of 300 mm for every size of cable
+      - At intervals set by the current that the cables carry
       - text: At appropriate intervals so their own weight does not damage them
         correct: true
-      - At each termination only
+      - At each termination, so that the ends take the weight
     hint: Look at Regulation 522.8.4, support of cables.
     explanation: Suitable supports must be fitted at **appropriate intervals**, so the weight of the cable itself cannot harm it. No fixed spacing is given in this regulation.
     reference: BS 7671 Reg 522.8.4
@@ -1849,7 +1849,7 @@ questions:
     tags: [wiring-systems]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-f0116a8f
-    question: Which of these is included in the requirements for supporting cables so they are not under undue strain?
+    question: Which of these does the note on supporting cables without undue strain say is included?
     answers:
       - Earth electrodes
       - text: Consumer unit meter tails
@@ -1889,7 +1889,7 @@ questions:
     tags: [wiring-systems]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-66b28f14
-    question: What must a wiring system buried in a floor be protected against?
+    question: In the rules on mechanical stresses, what must a wiring system buried in a floor be protected against?
     answers:
       - text: Damage from the way the floor is used
         correct: true
@@ -1933,9 +1933,9 @@ questions:
     answers:
       - text: Edges that could damage the wiring system
         correct: true
-      - Fixings that are visible
-      - Holes for drainage
-      - A metallic finish
+      - Fixings that can be seen from inside the room
+      - Holes that allow water to drain out of them
+      - A metallic finish on any outer surface
     hint: Look in Section 522, mechanical stresses, at the regulation on supports and enclosures.
     explanation: Supports and enclosures must not have **sharp edges** that could cut into or wear the wiring system.
     reference: BS 7671 Reg 522.8.11
@@ -2015,9 +2015,9 @@ questions:
         correct: true
       - Using a larger conductor cross-sectional area
       - Fitting an additional RCD
-      - Mounting the wiring system higher
+      - Using a flexible wiring system
     hint: Look in Section 522, at the regulation on the AK2 hazard and its notes.
-    explanation: The notes list closed installation methods, **keeping distance from plants** and regular cleaning as possible measures. A larger conductor, an extra RCD or a higher mounting height are not among them.
+    explanation: The notes list closed installation methods, **keeping distance from plants** and regular cleaning as possible measures. A larger conductor, an extra RCD or a flexible wiring system are not among them.
     reference: BS 7671 Reg 522.9.1
     find:
       keys: [wiring system, AK2]
@@ -2069,14 +2069,14 @@ questions:
     tags: [wiring-systems]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-3cd43bca
-    question: Which hazard of the location must be considered when choosing and installing a wiring system?
+    question: Which hazard of the location, given the external influence code AP, must be considered when choosing and installing a wiring system?
     answers:
       - Flooding
       - Corrosive atmospheres
       - text: Seismic hazards
         correct: true
       - Wind loading
-    hint: Look in Section 522, at the regulation on seismic hazards (AP).
+    hint: Look in Section 522, for the external influence coded AP.
     explanation: "**Seismic hazards** at the location must be taken into account in choosing and erecting the wiring system."
     reference: BS 7671 Reg 522.12.1
     find:
@@ -2157,7 +2157,7 @@ questions:
       - 105 °C
       - 85 °C
     hint: Look at the insulation temperature table that Regulation 523.1 refers to.
-    explanation: The table in 523.1 gives **90 °C** at the conductor for thermosetting insulation. 70 °C is the figure for thermoplastic, and 105 °C applies to the sheath of a bare mineral cable not exposed to touch.
+    explanation: The table in 523.1 gives **90 °C** at the conductor for thermosetting insulation. 70 °C is the figure for thermoplastic, and 105 °C applies to the sheath of a bare mineral cable not exposed to touch or touching combustible material.
     reference: BS 7671 Reg 523.1
     find:
       keys: [conductor temperature limit, insulated cable]
