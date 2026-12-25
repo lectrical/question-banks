@@ -3819,3 +3819,478 @@ questions:
     difficulty: 2
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-092df4e6
+    question: What is a producer of electricity?
+    answers:
+      - A party that distributes electrical energy
+      - text: A party that generates electrical energy
+        correct: true
+      - A party that uses electrical energy
+      - A party that stores electrical energy
+    hint: Look up the term in Part 2.
+    explanation: A producer is defined by **generating** electrical energy. A distributor is the party that moves it to consumers, and a consumer is the one that uses it.
+    reference: "BS 7671 Part 2 (Definitions): Producer (of electricity)"
+    find:
+      keys: [producer of electricity]
+      why: Part 2 defines the parties involved in generating, distributing and using electricity.
+      not_here: "551"
+      not_here_why: Section 551 deals with generating sets as equipment, not with what the parties are called.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cc55708b
+    question: Prospective fault current results from a fault of negligible impedance between which parts?
+    answers:
+      - Protective conductors, or a protective conductor and an extraneous part
+      - Exposed-conductive-parts, or an exposed part and an extraneous part
+      - text: Two live conductors, or a live one and an exposed-conductive-part
+        correct: true
+      - Earth electrodes, or an earth electrode and the general mass of Earth
+    hint: Look up this current in Part 2.
+    explanation: The term covers faults **between live conductors** and faults from a live conductor to exposed metalwork, so short-circuits and earth faults of this kind both count.
+    reference: "BS 7671 Part 2 (Definitions): Prospective fault current (Ipf)"
+    find:
+      keys: [Prospective fault current, negligible impedance]
+      why: Part 2 defines each kind of current by the fault or condition that produces it.
+      not_here: "434"
+      not_here_why: Section 434 is about protecting against fault current rather than saying which faults the term covers.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f528ea22
+    question: What is the term for an entity that can both produce and consume electrical energy?
+    answers:
+      - Producer
+      - Consumer
+      - text: Prosumer
+        correct: true
+      - Distributor
+    hint: Look up the term in Part 2.
+    explanation: A **prosumer** can act in both roles. A producer generates energy and a consumer uses it.
+    reference: "BS 7671 Part 2 (Definitions): Prosumer"
+    find:
+      keys: [produce and consume]
+      why: Part 2 gives the names for the parties that generate, use and distribute electricity.
+      not_here: "82"
+      not_here_why: Chapter 82 gives requirements for these installations, while the name of the party is a definition.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b76cbef9
+    question: Which of these is a feature of every Prosumer's Electrical Installation (PEI)?
+    answers:
+      - text: It monitors and controls energy from its connected sources
+        correct: true
+      - It is connected to a public electricity distribution network
+      - It has both local power supplies and local storage units
+      - It exports surplus energy to a public distribution network
+    hint: Look up the term in Part 2.
+    explanation: A PEI **monitors and controls** the energy it delivers from its sources. It may or may not be connected to a public network, and local supplies and storage are an and/or choice.
+    reference: "BS 7671 Part 2 (Definitions): Prosumer's Electrical Installations (PEIs)"
+    find:
+      keys: [Prosumer's Electrical Installation, PEI]
+      why: Part 2 sets out what an installation needs in order to count as this kind of installation.
+      not_here: "82"
+      not_here_why: Chapter 82 gives the requirements for designing these installations rather than the meaning of the term.
+    difficulty: 3
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3c91eb3e
+    question: Which arrangement is a PEI collective?
+    answers:
+      - Several installations sharing their individual supplies and storage with each other
+      - A single installation that consumes or produces using its own supplies and storage
+      - Several installations on separate networks sharing one common set of supplies
+      - text: Several consuming installations sharing one common set of supplies and storage
+        correct: true
+    hint: Look up the term in Part 2.
+    explanation: In a collective PEI the consuming installations are on the same public network and have **one common set** of supplies and storage. Swapping their individual equipment between themselves describes a shared PEI.
+    reference: "BS 7671 Part 2 (Definitions): PEI collective"
+    find:
+      keys: [PEI collective]
+      why: Part 2 defines the three kinds of prosumer installation one after another, so they can be compared.
+      not_here: "82"
+      not_here_why: Chapter 82 gives requirements for prosumer installations, while the meaning of each kind is a definition.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ce0a2651
+    question: What does a PEI individual consist of?
+    answers:
+      - One installation that consumes but does not produce
+      - text: One installation that consumes, produces or does both
+        correct: true
+      - Several installations using one common set of supplies
+      - Several installations exchanging their own supplies
+    hint: Look up the term in Part 2.
+    explanation: An individual PEI is a **single** installation, and it may consume, produce or both.
+    reference: "BS 7671 Part 2 (Definitions): PEI individual"
+    find:
+      keys: [PEI individual]
+      why: Part 2 defines each kind of prosumer installation by how many installations it involves.
+      not_here: "82"
+      not_here_why: Chapter 82 covers requirements for these installations, not what each kind is made up of.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-52dd3b0d
+    question: Neighbouring installations on one low-voltage public network have their own power supplies and storage, and share them between themselves. What is this arrangement?
+    answers:
+      - text: PEI shared
+        correct: true
+      - PEI collective
+      - PEI individual
+      - Reduced low voltage system
+    hint: Look up the kinds of PEI in Part 2.
+    explanation: A **shared PEI** links installations that each have their own equipment and share it between them. A collective PEI has one common set for all of them.
+    reference: "BS 7671 Part 2 (Definitions): PEI shared"
+    find:
+      keys: [share them, low-voltage public network]
+      why: Part 2 defines the kinds of prosumer installation by how supplies and storage are arranged.
+      not_here: "82"
+      not_here_why: Chapter 82 gives requirements for prosumer installations rather than naming each arrangement.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-aaa7ec44
+    question: What sets a protected escape route apart from other escape routes?
+    answers:
+      - It is lit by an emergency supply along its whole length
+      - It is wired using cables that keep their circuit integrity
+      - text: It is enclosed by specified fire-resisting construction
+        correct: true
+      - It is fitted with automatic fire detection along its length
+    hint: Look up the term in Part 2.
+    explanation: "The defining feature is its **fire-resisting construction**: the route is enclosed by it and is intended to get people out to safety in an emergency."
+    reference: "BS 7671 Part 2 (Definitions): Protected escape route"
+    find:
+      keys: [protected escape route]
+      why: Part 2 defines both the plain and the protected kind of route to safety.
+      not_here: "422"
+      not_here_why: Section 422 gives precautions for places with particular fire risks rather than defining the route.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9a96fe02
+    question: Which conductor is a protective conductor provided for equipotential bonding for safety?
+    answers:
+      - Bypass bonding conductor
+      - text: Protective bonding conductor
+        correct: true
+      - Bonding ring conductor
+      - Circuit protective conductor
+    hint: Compare the kinds of conductor defined in Part 2.
+    explanation: A **protective bonding conductor** serves protective equipotential bonding. A circuit protective conductor joins exposed-conductive-parts to the main earthing terminal.
+    reference: "BS 7671 Part 2 (Definitions): Protective bonding conductor"
+    find:
+      keys: [protective conductor, equipotential bonding]
+      why: Part 2 defines each kind of conductor by the job it is provided to do.
+      not_here: "544"
+      not_here_why: Section 544 gives sizes and arrangements for these conductors rather than defining the names.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9b2dc5ef
+    question: Which of these is NOT among the things a protective conductor is intended to connect together?
+    answers:
+      - The earth electrodes of an installation
+      - The extraneous-conductive-parts
+      - The main earthing terminal
+      - text: The line terminals of the source
+        correct: true
+    hint: Look up the list given with this conductor in Part 2.
+    explanation: The list takes in exposed- and extraneous-conductive-parts, the main earthing terminal, earth electrodes and **the source's earthed point** (or an artificial neutral). Line terminals are live parts and are not on it.
+    reference: "BS 7671 Part 2 (Definitions): Protective conductor (PE)"
+    find:
+      keys: [protective conductor]
+      why: Part 2 lists the parts that this conductor is meant to join.
+      not_here: "543"
+      not_here_why: Section 543 deals with the types and sizes of these conductors, not the list of what they connect.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6b91043c
+    question: What does the term protective conductor current cover?
+    answers:
+      - text: Current in a protective conductor, such as from leakage or an insulation fault
+        correct: true
+      - Current a protective conductor can carry without exceeding its temperature limit
+      - Current in a PEN conductor caused by the normal load of the installation
+      - Current that would make a protective device disconnect within the required time
+    hint: Look up the term in Part 2.
+    explanation: It is any current **appearing in a protective conductor**, for example leakage or the result of an insulation fault. A conductor's carrying limit is a different idea.
+    reference: "BS 7671 Part 2 (Definitions): Protective conductor current"
+    find:
+      keys: [protective conductor current]
+      why: Part 2 defines the different currents, including those found outside the live conductors.
+      not_here: "543"
+      not_here_why: Section 543 covers the conductors themselves and their sizing rather than naming the current in them.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-165c045b
+    question: A point in a system is earthed for the purposes of safety. What is this called?
+    answers:
+      - Functional earthing
+      - text: Protective earthing
+        correct: true
+      - Protective separation
+      - Protective equipotential bonding
+    hint: Compare the terms in Part 2 that concern safety.
+    explanation: Earthing done **for safety**, of a point in a system, installation or equipment, is protective earthing. Bonding is about joining parts to reach a common potential.
+    reference: "BS 7671 Part 2 (Definitions): Protective earthing"
+    find:
+      keys: [earthed, safety]
+      why: Part 2 separates the kinds of earthing and bonding by their purpose.
+      not_here: "54"
+      not_here_why: Chapter 54 gives the requirements for earthing arrangements rather than the meaning of each term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-875a79c1
+    question: What is the purpose of equipotential bonding when it is described as protective?
+    answers:
+      - Correct working of equipment
+      - Reduction of electromagnetic disturbance
+      - text: Safety
+        correct: true
+      - A reference for signalling circuits
+    hint: Look up the term in Part 2.
+    explanation: Protective equipotential bonding is bonding done **for safety**. Bonding for other reasons, such as making equipment work properly, is not what this term means.
+    reference: "BS 7671 Part 2 (Definitions): Protective equipotential bonding"
+    find:
+      keys: [equipotential bonding, protective]
+      why: Part 2 distinguishes kinds of bonding by the purpose they serve.
+      not_here: "411"
+      not_here_why: Section 411 says where this bonding is needed for protection against shock, not what the term means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-da7a4f99
+    question: In which system of earthing is protective multiple earthing (PME) found?
+    answers:
+      - TN-S
+      - TT
+      - text: TN-C-S
+        correct: true
+      - IT
+    hint: Look up this earthing arrangement in Part 2.
+    explanation: PME is found in **TN-C-S** systems, where the supply neutral is used to connect the installation's earthing conductor with Earth.
+    reference: "BS 7671 Part 2 (Definitions): Protective multiple earthing (PME)"
+    find:
+      keys: [protective multiple earthing, PME]
+      why: Part 2 defines this arrangement and says which system it belongs to.
+      not_here: "312"
+      not_here_why: Section 312 deals with system types as part of assessing an installation, while this abbreviation is defined elsewhere.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-68e6f64c
+    question: Which of these gives protective separation of one circuit from another?
+    answers:
+      - text: Basic insulation with protective screening
+        correct: true
+      - Basic insulation without protective screening
+      - Functional insulation with protective screening
+      - Supplementary insulation without screening
+    hint: Look up the term in Part 2.
+    explanation: Protective separation needs double insulation, reinforced insulation, or **basic insulation plus electrically protective screening**. Basic insulation by itself gives only simple separation.
+    reference: "BS 7671 Part 2 (Definitions): Protective separation"
+    find:
+      keys: [protective separation, circuit]
+      why: Part 2 lists the means that count as this kind of separation.
+      not_here: "414"
+      not_here_why: Section 414 relies on this separation for SELV and PELV but the term itself is a definition.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d917ec0c
+    question: Which term means a current value used for specification, established for stated operating conditions of equipment?
+    answers:
+      - Design current
+      - Current-carrying capacity
+      - Residual operating current
+      - text: Rated current
+        correct: true
+    hint: Compare the current terms in Part 2.
+    explanation: "**Rated current** is the figure used to specify equipment under set conditions. Design current is what a circuit is meant to carry in normal service."
+    reference: "BS 7671 Part 2 (Definitions): Rated current"
+    find:
+      keys: [specification, operating conditions]
+      why: Part 2 defines the various current terms, which are easy to confuse.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing overcurrent devices and uses these terms without defining them.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9bad7c0d
+    question: For BS 7671, the rated impulse withstand voltage of equipment is considered between which points?
+    answers:
+      - Line conductors and neutral
+      - text: Live conductors and Earth
+        correct: true
+      - One line conductor and another
+      - Neutral and protective conductor
+    hint: Look up this voltage level in Part 2, including the note.
+    explanation: The level is assigned by the manufacturer, and BS 7671 considers only the withstand voltage **between live conductors and Earth**.
+    reference: "BS 7671 Part 2 (Definitions): Rated impulse withstand voltage level (Uw)"
+    find:
+      keys: [rated impulse withstand voltage]
+      why: Part 2 defines this level and has a note limiting what BS 7671 considers.
+      not_here: "534"
+      not_here_why: Section 534 uses the level when selecting surge protective devices, but the note on its meaning sits with the definition.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-7a9c86e9
+    question: What is the highest nominal line to Earth voltage in a reduced low voltage system?
+    answers:
+      - 50 V
+      - 55 V
+      - text: 63.5 V
+        correct: true
+      - 110 V
+    hint: Look up this system in Part 2.
+    explanation: A reduced low voltage system is limited to **63.5 V** line to Earth and 110 V between lines.
+    reference: "BS 7671 Part 2 (Definitions): Reduced low voltage system"
+    find:
+      keys: [line to Earth voltage, reduced low voltage system]
+      why: Part 2 gives the voltage limits that define this system.
+      not_here: "411"
+      not_here_why: Section 411 covers it as a protective measure, but the term and its limits are set out in the definitions.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b4da7470
+    question: Which statement about reinforced insulation is correct?
+    answers:
+      - text: It may have layers that cannot be tested singly
+        correct: true
+      - It must be made of one homogeneous piece
+      - It has two layers that are each tested separately
+      - It is an extra layer applied over basic insulation
+    hint: Look up the term in Part 2.
+    explanation: Reinforced insulation counts as single insulation, yet **may comprise several layers** that cannot be tested one by one. It gives protection equivalent to double insulation.
+    reference: "BS 7671 Part 2 (Definitions): Reinforced insulation"
+    find:
+      keys: [reinforced insulation]
+      why: Part 2 defines the grades of insulation and how they differ.
+      not_here: "412"
+      not_here_why: Section 412 sets out the protective measure that uses this insulation, not what the insulation consists of.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d4143fb6
+    question: What does the term reporting mean in BS 7671?
+    answers:
+      - Giving initial verification results to the distributor of the supply
+      - Giving periodic inspection results to the local building authority
+      - Giving initial verification results to the user of the installation
+      - text: Giving periodic inspection results to the person ordering the work
+        correct: true
+    hint: Look up the term in Part 2.
+    explanation: Reporting is passing the results of periodic inspection and testing to **the person ordering the work**.
+    reference: "BS 7671 Part 2 (Definitions): Reporting"
+    find:
+      keys: [reporting]
+      why: Part 2 says what this term means, including who receives the results.
+      not_here: "65"
+      not_here_why: Chapter 65 gives the rules for periodic inspection and its report rather than defining the term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ba912cdf
+    question: Which term means a relocatable dwelling, made in a factory, that is designed to be lived in permanently?
+    answers:
+      - Mobile home
+      - Caravan
+      - text: Residential park home
+        correct: true
+      - Leisure accommodation vehicle
+    hint: Compare the accommodation terms in Part 2.
+    explanation: A **residential park home** is designed for permanent residence, though it may be used for leisure. A mobile home is leisure accommodation.
+    reference: "BS 7671 Part 2 (Definitions): Residential park home"
+    find:
+      keys: [relocatable dwelling, factory]
+      why: Part 2 defines the different kinds of movable accommodation.
+      not_here: "708"
+      not_here_why: Section 708 covers installations in caravan and camping parks rather than defining each kind of dwelling.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e5544bbb
+    question: Residual current is the algebraic sum of the currents in which conductors at a point in an installation?
+    answers:
+      - The line conductors, leaving out the neutral
+      - text: The live conductors of a circuit
+        correct: true
+      - The protective conductors of a circuit
+      - The line and protective conductors together
+    hint: Look up the term in Part 2.
+    explanation: The sum is taken over the **live conductors**, and these include the neutral as well as the line conductors.
+    reference: "BS 7671 Part 2 (Definitions): Residual current"
+    find:
+      keys: [Residual current, algebraic sum]
+      why: Part 2 defines this current by how it is added up.
+      not_here: "531"
+      not_here_why: Section 531 is about selecting residual current devices rather than saying what the current is.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b127ea99
+    question: Which of these is named as a kind of residual current device (RCD)?
+    answers:
+      - RCM
+      - AFDD
+      - IMD
+      - text: MRCD
+        correct: true
+    hint: Read the notes under this device in Part 2.
+    explanation: The modular type, **MRCD**, counts as an RCD, as do RCCBs and RCBOs. An RCM, AFDD or IMD is not among the kinds of RCD named there.
+    reference: "BS 7671 Part 2 (Definitions): Residual current device (RCD)"
+    find:
+      keys: [residual current device, RCD]
+      why: Part 2 defines the device and has notes naming the kinds it takes in.
+      not_here: "531"
+      not_here_why: Section 531 covers choosing and fitting these devices rather than listing what the term includes.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c4b78e03
+    question: What is meant by residual operating current?
+    answers:
+      - text: Residual current that makes an RCD operate in specified conditions
+        correct: true
+      - Residual current that an RCD can carry without operating at all
+      - Residual current that flows in a circuit during normal service
+      - Load current that an RCD can break under normal service conditions
+    hint: Look up the term in Part 2.
+    explanation: It is the residual current that **causes the RCD to operate** under the specified conditions.
+    reference: "BS 7671 Part 2 (Definitions): Residual operating current"
+    find:
+      keys: [residual operating current]
+      why: Part 2 defines this current next to the other terms about residual current.
+      not_here: "531"
+      not_here_why: Section 531 uses the term when selecting devices but does not say what it means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e49d7c35
+    question: What is the resistance area of an earth electrode?
+    answers:
+      - Surface of the electrode that is in direct contact with the soil
+      - Ground surface around it where no voltage gradient can be detected
+      - text: Ground surface around it where a significant voltage gradient may exist
+        correct: true
+      - Cross-section of the electrode through which fault current passes
+    hint: Look up the term in Part 2.
+    explanation: It is the area of **ground around the electrode** where a significant voltage gradient may exist, not any part of the electrode itself.
+    reference: "BS 7671 Part 2 (Definitions): Resistance area (for an earth electrode only)"
+    find:
+      keys: [resistance area, earth electrode]
+      why: Part 2 has a separate entry for this term as it applies to electrodes.
+      not_here: "542"
+      not_here_why: Section 542 gives requirements for electrodes and earthing conductors rather than this meaning.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
