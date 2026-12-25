@@ -5244,3 +5244,41 @@ questions:
     difficulty: 1
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4d3e5a14
+    question: Which symbol means the rated current of one circuit, as given by the assembly manufacturer?
+    answers:
+      - InA
+      - text: Inc
+        correct: true
+      - Ink
+      - In
+    hint: Look in Part 2, at the list of symbols.
+    explanation: "**Inc** is the current of one circuit within the assembly, as its maker states it. InA is for the whole assembly, and In is the rating or setting of a protective device."
+    reference: BS 7671 Part 2 (Symbols)
+    find:
+      keys: [rated current, assembly manufacturer]
+      why: Part 2 lists the symbols used in BS 7671 with their meanings.
+      not_here: "536"
+      not_here_why: Section 536 applies ratings of assemblies, but the symbols are listed with their meanings in Part 2.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6d21865d
+    question: Which abbreviation means a circuit-breaker with built-in residual current protection that is not suitable for ordinary persons to use?
+    answers:
+      - RCBO
+      - RCCB
+      - text: CBR
+        correct: true
+      - RCM
+    hint: Look in Part 2, at the list of abbreviations.
+    explanation: A **CBR** is a circuit-breaker incorporating residual current protection that is not for ordinary persons. An RCM only monitors, and an RCCB has no integral overcurrent protection.
+    reference: BS 7671 Part 2 (Abbreviations)
+    find:
+      keys: [circuit-breaker, residual current protection, ordinary persons]
+      why: Part 2 lists the abbreviations used in BS 7671 and what each one stands for.
+      not_here: "531"
+      not_here_why: Section 531 deals with choosing residual current devices, not with spelling out their abbreviations.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]

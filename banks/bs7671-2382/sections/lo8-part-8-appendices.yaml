@@ -1890,6 +1890,286 @@ questions:
     difficulty: 2
     tags: [automatic-disconnection]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0e432a09
+    question: Which British Standard gives the supplementary requirements for low-voltage fuses for use by unskilled persons?
+    answers:
+      - BS 88-2
+      - text: BS 88-3
+        correct: true
+      - BS 1362
+      - BS 3036
+    hint: Look in Appendix 1, among the fuse standards.
+    explanation: "**BS 88-3** covers fuses for unskilled persons, mainly for household and similar use. BS 88-2 is for fuses used by authorised persons, mainly in industry."
+    reference: BS 7671 Appendix 1 (fuses)
+    find:
+      keys: [British Standard, fuses, unskilled persons]
+      why: Appendix 1 lists the British Standards referred to in BS 7671, with their titles.
+      not_here: "533"
+      not_here_why: Section 533 deals with selecting overcurrent devices, not with listing each standard by title.
+      index: British standards, reference in BS
+    difficulty: 2
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-03527a8f
+    question: Which British Standard covers PVC insulated and PVC sheathed cables rated up to 300/500 V for power and lighting?
+    answers:
+      - BS 5467
+      - text: BS 6004
+        correct: true
+      - BS 7211
+      - BS 8436
+    hint: Look in Appendix 1, among the cable standards.
+    explanation: "**BS 6004** is the PVC insulated and sheathed cable. BS 5467 is armoured thermosetting cable, BS 7211 is a low smoke type and BS 8436 is screened."
+    reference: BS 7671 Appendix 1 (cables)
+    find:
+      keys: [British Standard, PVC sheathed cables]
+      why: Appendix 1 lists the British Standards referred to in BS 7671, including those for cables.
+      not_here: "521"
+      not_here_why: Section 521 deals with types of wiring system, not with the titles of cable standards.
+      index: British standards, reference in BS
+    difficulty: 1
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5f9892c9
+    question: Which British Standard covers shaver socket-outlets and their reversible two-pin plugs?
+    answers:
+      - BS 546
+      - BS 1363-2
+      - text: BS 4573
+        correct: true
+      - BS EN 60309
+    hint: Look in Appendix 1, among the plug and socket-outlet standards.
+    explanation: "**BS 4573** is the shaver plug and socket-outlet standard. BS 546 covers two-pole and earthing-pin types, BS 1363-2 the 13 A socket-outlets and BS EN 60309 industrial types."
+    reference: BS 7671 Appendix 1 (plugs and socket-outlets)
+    find:
+      keys: [British Standard, shaver socket-outlets]
+      why: Appendix 1 lists the British Standards referred to in BS 7671, with what each one covers.
+      not_here: "553"
+      not_here_why: Section 553 deals with choosing and fitting accessories, while the titles of the standards are listed in the appendix.
+      index: British standards, reference in BS
+    difficulty: 1
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-86fc8e00
+    question: Which British Standard gives the general rules for RCBOs for household and similar uses?
+    answers:
+      - BS EN 60898-2
+      - BS EN 60947-2
+      - BS EN 61008-1
+      - text: BS EN 61009-1
+        correct: true
+    hint: Look in Appendix 1, among the standards for circuit-breakers and residual current devices.
+    explanation: "**BS EN 61009-1** covers RCBOs, which have overcurrent protection built in. BS EN 61008-1 is for RCCBs, which do not."
+    reference: BS 7671 Appendix 1 (circuit-breakers and RCDs)
+    find:
+      keys: [British Standard, RCBOs, household]
+      why: Appendix 1 lists the British Standards referred to in BS 7671, including those for protective devices.
+      not_here: "531"
+      not_here_why: Section 531 deals with choosing residual current devices, not with listing the standards by title.
+      index: British standards, reference in BS
+    difficulty: 2
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f305d0aa
+    question: Which British Standard covers distribution boards that ordinary persons are meant to operate?
+    answers:
+      - BS EN 60947-3
+      - text: BS EN 61439-3
+        correct: true
+      - BS EN 61439-4
+      - BS EN IEC 61439-7
+    hint: Look in Appendix 1, among the switchgear and controlgear standards.
+    explanation: "**BS EN 61439-3** covers these distribution boards. Part 4 is for construction site assemblies, part 7 for places such as marinas, and BS EN 60947-3 for switches and disconnectors."
+    reference: BS 7671 Appendix 1 (switchgear)
+    find:
+      keys: [British Standard, distribution boards, ordinary persons]
+      why: Appendix 1 lists the British Standards referred to in BS 7671, including the parts of each switchgear series.
+      not_here: "536"
+      not_here_why: Section 536 applies these assembly standards, but their titles are listed in the appendix.
+      index: British standards, reference in BS
+    difficulty: 2
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-59d4995b
+    question: Which statutory regulations apply to non-domestic installations in places of work?
+    answers:
+      - text: Electricity at Work Regulations 1989
+        correct: true
+      - Building Regulations 2010
+      - Supply of Machinery (Safety) Regulations 2008
+      - Electricity Safety, Quality and Continuity Regulations 2002
+    hint: Look in Appendix 2, at the table of classes of installation.
+    explanation: Work activity, places of work and non-domestic installations come under the **Electricity at Work Regulations**. The ESQCR apply to distributors' installations generally.
+    reference: BS 7671 Appendix 2 (1. classes of installation and their laws)
+    find:
+      keys: [non-domestic installations, places of work]
+      why: Appendix 2 sets out which statutory regulations apply to each class of installation.
+      not_here: "114"
+      not_here_why: Section 114 explains how BS 7671 stands in law, not which statute covers each class of installation.
+      index: Electricity at work regulations, applicable to places of work activity
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d3b0c597
+    question: A consumer's installation does not comply with Chapter 13. What position does this put the distributor in?
+    answers:
+      - It must disconnect the installation at once
+      - text: It need not start a supply to the installation
+        correct: true
+      - It must correct the installation at its own cost
+      - It must report the consumer to the licensing authority
+    hint: Look in Appendix 2, at what follows from failure to comply.
+    explanation: The distributor is **not compelled to start** the supply, and in some circumstances need not continue it. Nothing requires immediate disconnection or repairs.
+    reference: BS 7671 Appendix 2 (2. failure to comply)
+    find:
+      keys: [consumer's installation, distributor]
+      why: Appendix 2 covers statutory matters, including what a distributor may do about a consumer's installation.
+      not_here: "13"
+      not_here_why: Chapter 13 gives the principles the installation has to meet, not what happens to the supply if it does not.
+      index: Distributors, not compelled to give supply in certain circumstances
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-abe48448
+    question: Protective multiple earthing is to be used. Who must comply with the Electricity Safety, Quality and Continuity Regulations?
+    answers:
+      - The distributor alone
+      - The consumer alone
+      - text: The distributor and the consumer
+        correct: true
+      - The designer and the installer
+    hint: Look in Appendix 2, at the item on this method of earthing.
+    explanation: Where this form of earthing is intended, **both distributor and consumer** have to comply with the regulations.
+    reference: BS 7671 Appendix 2 (3. protective multiple earthing)
+    find:
+      keys: [Protective multiple earthing, Electricity Safety]
+      why: Appendix 2 lists statutory requirements, including those linked with protective multiple earthing.
+      not_here: "411"
+      not_here_why: Section 411 gives the shock protection rules for TN systems, not who is bound by the statutory regulations.
+      index: Electricity safety, quality and continuity regulations
+    difficulty: 2
+    tags: [supplies-assessment]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-b70ec5c3
+    question: Which publication gives further guidance on applying the Electricity at Work Regulations 1989?
+    answers:
+      - BS 8519
+      - HSE publication L64
+      - text: HSE publication HSR25
+        correct: true
+      - IET Guidance Note 3
+    hint: Look in Appendix 2, at the item about these Regulations.
+    explanation: "**HSR25** is the guidance on the Regulations. L64 deals with safety signs and signals."
+    reference: BS 7671 Appendix 2 (4. Electricity at Work Regulations guidance)
+    find:
+      keys: [further guidance, Electricity at Work Regulations]
+      why: Appendix 2 lists statutory regulations and where further guidance on them can be found.
+      not_here: "114"
+      not_here_why: Section 114 deals with how BS 7671 relates to statute, not with guidance publications.
+      index: Electricity at work regulations, further guidance on
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9a136fcc
+    question: Which of these should be referred to for an installation in a potentially explosive atmosphere?
+    answers:
+      - The Electrical Equipment (Safety) Regulations 2016
+      - The Supply of Machinery (Safety) Regulations 2008
+      - text: The Dangerous Substances regulations of 2002
+        correct: true
+      - The Cinematograph (Safety) Regulations 1955
+    hint: Look in Appendix 2, at the item on explosive atmospheres.
+    explanation: The list includes **DSEAR 2002**, along with the Electricity at Work Regulations and the petroleum regulations. The others deal with general equipment, machinery and cinemas.
+    reference: BS 7671 Appendix 2 (5. explosive atmospheres)
+    find:
+      keys: [potentially explosive atmosphere]
+      why: Appendix 2 lists the statutory regulations that bear on particular kinds of installation.
+      not_here: "422"
+      not_here_why: Section 422 deals with precautions where there is a particular fire risk, not with the statutes for explosive atmospheres.
+      index: Potentially explosive atmospheres, installations in, statutory regulations, etc.
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e73760f7
+    question: Model Standards for caravan sites were issued in 1977 as guidance for whom?
+    answers:
+      - Caravan park operators
+      - Electricity distributors
+      - Installation designers
+      - text: Local authorities
+        correct: true
+    hint: Look in Appendix 2, at the item on caravan parks.
+    explanation: The Model Standards were issued as guidance for **local authorities**. For an installation on a site, find out what the licensing authority requires.
+    reference: BS 7671 Appendix 2 (6. caravan parks)
+    find:
+      keys: [Model Standards, caravan sites]
+      why: Appendix 2 lists statutory matters, including what applies to caravan parks.
+      not_here: "708"
+      not_here_why: Section 708 gives the installation rules for caravan parks, not the legislation behind site licensing.
+      index: Regulations, statutory, list of
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-8ec66715
+    question: What equipment do the Electrical Equipment (Safety) Regulations 2016 set safety requirements for?
+    answers:
+      - text: Equipment suitable for general use
+        correct: true
+      - Equipment for high voltage supplies
+      - Equipment for potentially explosive atmospheres
+      - Equipment in a distributor's network
+    hint: Look in Appendix 2, at the item on these Regulations.
+    explanation: They contain safety requirements for equipment **designed or suitable for general use**. Explosive atmospheres have their own equipment regulations.
+    reference: BS 7671 Appendix 2 (8. Electrical Equipment (Safety) Regulations)
+    find:
+      keys: [Electrical Equipment, safety requirements]
+      why: Appendix 2 summarises the statutory regulations that affect installations and equipment.
+      not_here: "133"
+      not_here_why: Section 133 deals with choosing equipment to suit an installation, not with what the statute covers.
+      index: Regulations, statutory, list of
+    difficulty: 2
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2ca16066
+    question: The 1994 safety rules for plugs and sockets apply to accessories designed for use from what voltage upwards?
+    answers:
+      - 50 V
+      - 120 V
+      - text: 200 V
+        correct: true
+      - 400 V
+    hint: Look in Appendix 2, at the item on these Regulations.
+    explanation: The Regulations cover plugs, sockets, adaptors, fuse links and the like designed for **200 V or more**.
+    reference: BS 7671 Appendix 2 (9. Plugs and Sockets Regulations)
+    find:
+      keys: [plugs and sockets, voltage]
+      why: Appendix 2 summarises the statutory regulations, including the one for the safety of plugs and sockets.
+      not_here: "553"
+      not_here_why: Section 553 deals with choosing plugs and socket-outlets, not the scope of the statutory regulations.
+      index: Regulations, statutory, list of
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-27503b48
+    question: Under the 1996 regulations on safety signs and signals, who must provide safety signs?
+    answers:
+      - Designers
+      - Distributors
+      - text: Employers
+        correct: true
+      - Installers
+    hint: Look in Appendix 2, at the item on safety signs.
+    explanation: The duty to provide safety signs falls on **employers**. HSE guidance L64 then specifies the signs.
+    reference: BS 7671 Appendix 2 (10. safety signs)
+    find:
+      keys: [safety signs, signals]
+      why: Appendix 2 summarises statutory regulations, including the one on safety signs.
+      not_here: "514"
+      not_here_why: Section 514 deals with identification and notices within an installation, not with this statutory duty.
+      index: Safety signs regulations
+    difficulty: 1
+    tags: [scope-principles]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
   - id: q-a315fb42
     question: An employer makes a risk assessment under the 1999 regulations on managing health and safety. For the purposes of BS 7671, who should be involved in it?
     answers:
