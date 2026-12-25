@@ -2394,3 +2394,478 @@ questions:
     difficulty: 1
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-51b812fd
+    question: Which part of a fuse is designed to melt when the fuse operates?
+    answers:
+      - The fuse carrier
+      - The fuse link
+      - text: The fuse element
+        correct: true
+      - The fuse base
+    hint: Look up the fuse terms in Part 2.
+    explanation: The **fuse element** is the part made to melt. The fuse link is the replaceable part that includes the element, and the carrier is the movable part that holds the link.
+    reference: "BS 7671 Part 2 (Definitions): Fuse element"
+    find:
+      keys: [part of a fuse, melt]
+      why: Part 2 defines a fuse and each of its parts separately, so they can be told apart.
+      not_here: "533"
+      not_here_why: Section 533 is about choosing overcurrent devices, not naming the parts of a fuse.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-12ad94ad
+    question: After a fuse has operated, which part has to be replaced by a new or renewable one before the fuse goes back into service?
+    answers:
+      - The fuse carrier
+      - text: The fuse link
+        correct: true
+      - The fuse base
+      - The fuse holder
+    hint: Look up the fuse terms in Part 2.
+    explanation: The **fuse link**, which includes the fuse element or elements, is what gets replaced. The carrier is the movable part that holds it.
+    reference: "BS 7671 Part 2 (Definitions): Fuse link"
+    find:
+      keys: [fuse has operated, replaced]
+      why: Part 2 defines the parts of a fuse, including which one is renewed after operation.
+      not_here: "533"
+      not_here_why: Section 533 deals with selecting overcurrent devices rather than saying what each part of a fuse is called.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-41d7811b
+    question: What kind of fuse must a fused connection unit have provision for?
+    answers:
+      - text: A replaceable cartridge fuse link
+        correct: true
+      - A rewirable semi-enclosed fuse
+      - A sealed non-replaceable thermal fuse
+      - A high breaking capacity bolted fuse link
+    hint: Look up this accessory in Part 2.
+    explanation: A fused connection unit, part of the fixed wiring, lets appliances be connected and takes a **replaceable cartridge fuse link**.
+    reference: "BS 7671 Part 2 (Definitions): Fused connection unit"
+    find:
+      keys: [fused connection unit, fuse]
+      why: Part 2 defines the unit, including the sort of fuse it is made to take.
+      not_here: "553"
+      not_here_why: Section 553 covers plugs, socket-outlets and connections in use, not the wording that says what this unit is.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c8aefd6d
+    question: Which of these is a gas installation pipe?
+    answers:
+      - A pipe forming part of a gas cooker
+      - A service pipe upstream of the primary meter installation
+      - text: A pipe carrying gas from the meter to a consumer's boiler
+        correct: true
+      - A gas main in the street supplying many consumers
+    hint: Look up the term in Part 2.
+    explanation: It is a pipe conveying gas **for a particular consumer**, with its valves and fittings. Pipes within an appliance are left out, as are service pipes apart from any part within a primary meter installation.
+    reference: "BS 7671 Part 2 (Definitions): Gas installation pipe"
+    find:
+      keys: [gas installation pipe]
+      why: Part 2 says which pipes the term takes in and which it leaves out.
+      not_here: "544"
+      not_here_why: Section 544 deals with bonding conductors, not with which gas pipes the term covers.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f2d1a065
+    question: What does a generating set convert into electricity?
+    answers:
+      - High-voltage energy
+      - Direct current energy
+      - Reactive energy
+      - text: Non-electrical energy
+        correct: true
+    hint: Look up the term in Part 2.
+    explanation: A generating set is equipment that turns **non-electrical energy** into electricity. Changing one form of electricity into another is not what the term describes.
+    reference: "BS 7671 Part 2 (Definitions): Generating set"
+    find:
+      keys: [generating set, convert]
+      why: Part 2 gives the meaning of the term in terms of what goes in and what comes out.
+      not_here: "551"
+      not_here_why: Section 551 gives the requirements for installing generators, not the basic meaning of the term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c5df4488
+    question: A harmonised standard is drawn up by common agreement between which bodies?
+    answers:
+      - Equipment manufacturers' trade associations in each of the member states
+      - text: National bodies for standards, as notified to the European Commission
+        correct: true
+      - Electricity distributors licensed to operate within the member states
+      - Government safety inspectorates appointed by each of the member states
+    hint: Look up the term in Part 2.
+    explanation: It is agreed between **national standards bodies** that all member states have notified to the European Commission, and published under national procedures.
+    reference: "BS 7671 Part 2 (Definitions): Harmonized Standard"
+    find:
+      keys: [harmonised standard, common agreement]
+      why: Part 2 says who agrees such a standard and how it is published.
+      not_here: "511"
+      not_here_why: Section 511 requires equipment to meet standards but does not say who draws up this kind.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f5befa5a
+    question: What makes a live part a hazardous-live-part?
+    answers:
+      - It is intended to be energised in normal use
+      - It operates at a voltage above the extra-low range
+      - text: It can give an electric shock under certain external influences
+        correct: true
+      - It can be touched without removing a cover or using a tool
+    hint: Compare the terms for live parts in Part 2.
+    explanation: A hazardous-live-part is one that, under certain conditions of external influence, **can give an electric shock**. Being energised in normal use makes a part live, not necessarily hazardous.
+    reference: "BS 7671 Part 2 (Definitions): Hazardous-live-part"
+    find:
+      keys: [live part, hazardous-live-part]
+      why: Part 2 defines both a live part and the hazardous kind, so the difference can be read off.
+      not_here: "41"
+      not_here_why: Chapter 41 sets out how to protect against shock rather than what this term means.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5aa9a569
+    question: Which statement about the construction of a heating cable agrees with its definition?
+    answers:
+      - It must have both a shield and a metallic sheath
+      - It must have a shield but no metallic sheath
+      - It must have cold tails fitted at the factory
+      - text: It may or may not have a shield or metallic sheath
+        correct: true
+    hint: Look up the heating terms in Part 2.
+    explanation: A heating cable is one meant to give off heat, **with or without a shield or metallic sheath**. Cold tails come into the definition of a heating unit.
+    reference: "BS 7671 Part 2 (Definitions): Heating cable"
+    find:
+      keys: [heating cable, construction]
+      why: Part 2 defines the cable and what it may or may not include.
+      not_here: "753"
+      not_here_why: Section 753 gives requirements for heating systems, while the meaning of this term is listed with the definitions.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-35ea8ec1
+    question: Which of these describes a heating-free area?
+    answers:
+      - text: Unheated floor or ceiling that furniture will completely cover
+        correct: true
+      - Unheated strip of floor or ceiling around pipes and ducts
+      - Heated floor or ceiling that is switched off outside set hours
+      - Heated floor or ceiling limited to a lower surface temperature
+    hint: Look up the term in Part 2.
+    explanation: It is **unheated** floor or ceiling that is completely covered when furniture is placed, or is kept free for built-in furniture.
+    reference: "BS 7671 Part 2 (Definitions): Heating-free area"
+    find:
+      keys: [heating-free area]
+      why: Part 2 defines which parts of a floor or ceiling the term refers to.
+      not_here: "753"
+      not_here_why: Section 753 sets requirements for surface heating, not the meaning of this term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5db4a0bb
+    question: What is rigidly fixed to the cable or sheet element of a heating unit, for connection to the installation's terminals?
+    answers:
+      - Metallic shields or sheaths
+      - text: Cold tails or terminal fittings
+        correct: true
+      - Thermostats or temperature limiters
+      - Plugs or cable couplers
+    hint: Look up the heating terms in Part 2.
+    explanation: A heating unit is a heating cable or flexible sheet element with **cold tails or terminal fittings** rigidly fixed, and these connect to the installation.
+    reference: "BS 7671 Part 2 (Definitions): Heating unit"
+    find:
+      keys: [heating unit, rigidly fixed]
+      why: Part 2 describes what a heating unit is made up of.
+      not_here: "554"
+      not_here_why: Section 554 covers installing water heaters and heating cables, not what makes up a unit.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-52f28d97
+    question: What makes the breeding and rearing of livestock high-density?
+    answers:
+      - Animals are housed indoors throughout the year
+      - Stock numbers exceed a set figure per square metre
+      - text: Automatic systems are necessary for life support
+        correct: true
+      - Electric fences are needed to separate the animals
+    hint: Look up the term in Part 2 and read its note.
+    explanation: The test is that **automatic life support systems** are needed, such as those for ventilation, feeding and air-conditioning. No stocking figure is given.
+    reference: "BS 7671 Part 2 (Definitions): High-density livestock rearing"
+    find:
+      keys: [rearing of livestock, high-density]
+      why: Part 2 defines the term and gives examples in a note.
+      not_here: "705"
+      not_here_why: Section 705 gives the requirements for farms, while the meaning of this term is listed with the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-59575f26
+    question: Which of these is outside the meaning of a highway, even though the public may pass along it?
+    answers:
+      - A verge beside the road
+      - A bridge carrying the road
+      - A tunnel the road goes through
+      - text: A waterway
+        correct: true
+    hint: Look up the term in Part 2.
+    explanation: A highway is any way with public passage **other than a waterway**. Its verge, and any bridge or tunnel it passes over or through, are included.
+    reference: "BS 7671 Part 2 (Definitions): Highway"
+    find:
+      keys: [highway, public]
+      why: Part 2 says what the term includes and what it leaves out.
+      not_here: "714"
+      not_here_why: Section 714 is about outdoor lighting installations, not what counts as a highway.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-aba99c86
+    question: Which of these items of street furniture counts as a highway distribution board?
+    answers:
+      - text: A sign post supplying two separate circuits
+        correct: true
+      - A bollard with a single temporary load connected
+      - A lighting column supplying its own lantern
+      - A bus shelter fed by one circuit for one lamp
+    hint: Look up the highway terms in Part 2.
+    explanation: Street furniture that supplies **more than one circuit** is a highway distribution board. Connecting a single temporary load does not by itself make it one.
+    reference: "BS 7671 Part 2 (Definitions): Highway distribution board"
+    find:
+      keys: [street furniture, highway distribution board]
+      why: Part 2 defines the board and says when street furniture counts as one.
+      not_here: "714"
+      not_here_why: Section 714 gives requirements for outdoor lighting rather than saying what each highway term means.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e2817bea
+    question: A Band II circuit runs from the origin of an installation to a remote item of street furniture. What is it called?
+    answers:
+      - A final circuit
+      - A highway power supply
+      - text: A highway distribution circuit
+        correct: true
+      - An auxiliary circuit
+    hint: Look up the highway terms in Part 2.
+    explanation: A **highway distribution circuit** is a Band II circuit from the origin to a remote highway distribution board or street furniture. The power supply is the whole assembly.
+    reference: "BS 7671 Part 2 (Definitions): Highway distribution circuit"
+    find:
+      keys: [Band II circuit, street furniture]
+      why: Part 2 defines the highway terms, including the circuits that feed street furniture.
+      not_here: "714"
+      not_here_why: Section 714 covers outdoor lighting installations, not the names of the circuits feeding street furniture.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0345521f
+    question: What does the term highway power supply mean?
+    answers:
+      - The distributor's cable feeding one item of street furniture
+      - text: An assembly of circuits, boards and street furniture with a common origin
+        correct: true
+      - A fixed structure used to connect several circuits to a common origin
+      - The circuit running from the origin to a remote distribution board
+    hint: Look up the highway terms in Part 2.
+    explanation: It is an installation made of **associated circuits, boards and street furniture** fed from one origin. A single structure or a single circuit is only one part of it.
+    reference: "BS 7671 Part 2 (Definitions): Highway power supply"
+    find:
+      keys: [highway power supply]
+      why: Part 2 sets out the highway terms and what each one takes in.
+      not_here: "714"
+      not_here_why: Section 714 gives rules for outdoor lighting, not the meaning of this term.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f2bb8692
+    question: What kind of use is a houseboat designed or adapted for?
+    answers:
+      - Temporary or seasonal occupation
+      - Daytime leisure trips
+      - Overnight stops while cruising
+      - text: Permanent residence
+        correct: true
+    hint: Look up the term in Part 2.
+    explanation: It is a floating decked structure to be lived in as a **permanent residence**, and it often stays in one spot on inland water.
+    reference: "BS 7671 Part 2 (Definitions): Houseboat"
+    find:
+      keys: [houseboat, designed or adapted]
+      why: Part 2 defines the structure by how it is built and what it is used for.
+      not_here: "730"
+      not_here_why: Section 730 covers shore connections for inland vessels, not what counts as a houseboat.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-fcf866fc
+    question: To classify SPDs, impulse current Iimp is described by its peak current, its charge Q and what else?
+    answers:
+      - A voltage protection level Up
+      - text: A specific energy W/R
+        correct: true
+      - A follow current rating
+      - A maximum operating voltage Uc
+    hint: Look up this SPD parameter in Part 2.
+    explanation: "Three things define Iimp: the peak current, the charge Q and the **specific energy W/R**. Up and Uc are separate SPD parameters."
+    reference: "BS 7671 Part 2 (Definitions): Impulse current (Iimp)"
+    find:
+      keys: [impulse current, SPDs]
+      why: Part 2 defines the parameters used to describe SPDs, including what makes up each one.
+      not_here: "534"
+      not_here_why: Section 534 says how to choose and install SPDs rather than what defines this parameter.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-f0c3ab14
+    question: What is the term for the highest peak pulse voltage, of set form and polarity, that does not break down insulation?
+    answers:
+      - Voltage protection level
+      - Maximum continuous operating voltage
+      - text: Impulse withstand voltage
+        correct: true
+      - Temporary overvoltage
+    hint: Look up the voltage terms used for surge protection in Part 2.
+    explanation: This is the **impulse withstand voltage**, Uw, judged under specified conditions. The voltage protection level describes how well an SPD limits the voltage across its terminals.
+    reference: "BS 7671 Part 2 (Definitions): Impulse withstand voltage (Uw)"
+    find:
+      keys: [peak pulse voltage, insulation]
+      why: Part 2 defines the voltage terms used in surge protection.
+      not_here: "443"
+      not_here_why: Section 443 decides whether surge protection is needed, not the name of this voltage.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4be832e6
+    question: How does an indirect lightning stroke affect a network?
+    answers:
+      - It hits a component of the network itself
+      - It enters through the building's lightning protection system
+      - text: It induces an overvoltage without hitting the network
+        correct: true
+      - It hits the supply line where it enters the installation
+    hint: Look up the lightning terms in Part 2.
+    explanation: An indirect stroke does not strike any part of the network directly but **induces an overvoltage** in it.
+    reference: "BS 7671 Part 2 (Definitions): Indirect lightning stroke"
+    find:
+      keys: [indirect lightning stroke, network]
+      why: Part 2 defines the kinds of lightning strike by how they reach a network.
+      not_here: "443"
+      not_here_why: Section 443 is about deciding on surge protection rather than saying what this term means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c88781a3
+    question: When all appropriate senses are used to examine an electrical installation, what is this called?
+    answers:
+      - Testing
+      - text: Inspection
+        correct: true
+      - Verification
+      - Certification
+    hint: Look up the terms used for checking an installation in Part 2.
+    explanation: This is **inspection**. Testing uses measures such as instrument readings, and verification takes in inspection, testing and certification.
+    reference: "BS 7671 Part 2 (Definitions): Inspection"
+    find:
+      keys: [examine, senses]
+      why: Part 2 defines each of the words used for checking an installation.
+      not_here: "642"
+      not_here_why: Section 642 says what an inspection must cover, not what the word itself means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-4ba7b206
+    question: For a person to count as instructed (electrically), who must adequately advise or supervise them?
+    answers:
+      - text: A skilled person
+        correct: true
+      - An ordinary person
+      - Another instructed person
+      - The user of the installation
+    hint: Look up the terms for persons in Part 2.
+    explanation: An instructed person is advised or supervised by a **skilled person**, so that they can see the risks and avoid the hazards of electricity.
+    reference: "BS 7671 Part 2 (Definitions): Instructed person (electrically)"
+    find:
+      keys: [instructed, advise or supervise]
+      why: Part 2 defines the kinds of person by their knowledge and supervision.
+      not_here: "418"
+      not_here_why: Section 418 has protective measures that rely on supervision, not the meaning of this term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-49103b95
+    question: What is the term for suitable non-conductive material that encloses, surrounds or supports a conductor?
+    answers:
+      - Barrier
+      - Enclosure
+      - Obstacle
+      - text: Insulation
+        correct: true
+    hint: Compare the protective terms defined in Part 2.
+    explanation: This is **insulation**. Barriers, enclosures and obstacles are parts that limit access, not material defined by surrounding or supporting a conductor.
+    reference: "BS 7671 Part 2 (Definitions): Insulation"
+    find:
+      keys: [non-conductive material, conductor]
+      why: Part 2 defines the term and the other words for things that keep people from live parts.
+      not_here: "416"
+      not_here_why: Section 416 says how insulation is used for basic protection, not what the word means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e70f3513
+    question: In insulation coordination, which property of equipment is selected to suit the voltages that can appear on its system?
+    answers:
+      - Its current-carrying capacity
+      - text: Its electric strength
+        correct: true
+      - Its short-circuit rating
+      - Its degree of ingress protection
+    hint: Look up the term in Part 2.
+    explanation: It is the choice of the equipment's **electric strength** against those voltages, allowing for the service environment and the available protective devices.
+    reference: "BS 7671 Part 2 (Definitions): Insulation coordination"
+    find:
+      keys: [insulation coordination, voltages]
+      why: Part 2 defines the term and what is taken into account.
+      not_here: "534"
+      not_here_why: Section 534 deals with choosing and fitting SPDs, not with what this term means.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-72e12bde
+    question: When a prosumer's electrical installation is operating in island mode, what is its state?
+    answers:
+      - Disconnected from the public system and de-energised
+      - Connected to the public system and drawing from it
+      - text: Disconnected from the public system but still energised
+        correct: true
+      - Connected to the public system and feeding into it
+    hint: Look up the term in Part 2.
+    explanation: In island mode the installation is **disconnected but still energised**. This can come about automatically or by deliberate action.
+    reference: "BS 7671 Part 2 (Definitions): Island Mode"
+    find:
+      keys: [island mode, prosumer's electrical installation]
+      why: Part 2 defines the operating modes of these installations.
+      not_here: "82"
+      not_here_why: Chapter 82 gives the rules for prosumer installations, while this mode is defined with the other terms.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-079d3b5a
+    question: Which function makes all or part of an installation dead for safety by separating it from every source of electrical energy?
+    answers:
+      - text: Isolation
+        correct: true
+      - Emergency switching
+      - Functional switching
+      - Switching off for mechanical maintenance
+    hint: Compare the switching terms in Part 2.
+    explanation: This is **isolation**, which separates from every source. Functional switching is for normal operation, and emergency switching removes unexpected danger quickly.
+    reference: "BS 7671 Part 2 (Definitions): Isolation"
+    find:
+      keys: [dead for safety, source of electrical energy]
+      why: Part 2 defines each switching function by its purpose.
+      not_here: "46"
+      not_here_why: Chapter 46 says where isolation and switching are needed rather than giving the name that fits this description.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
