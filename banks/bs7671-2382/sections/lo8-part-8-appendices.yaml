@@ -1091,3 +1091,22 @@ questions:
     difficulty: 1
     tags: [cable-ratings]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-be2172cc
+    question: What minimum text size is recommended for a general label on an electrical installation that is lettered in white on a red background?
+    answers:
+      - 12 pt (4.2 mm)
+      - 14 pt (4.9 mm)
+      - text: 16 pt (5.6 mm)
+        correct: true
+      - 18 pt (6.3 mm)
+    hint: Look in Appendix 11, at the table of text and symbol sizes for labels.
+    explanation: White on red counts as low contrast, so a general label needs text of at least **16 pt (5.6 mm)**. 14 pt is for dark text on a light background, and 12 pt is for low-contrast text on very small surfaces.
+    reference: BS 7671 Table 11A
+    find:
+      keys: [minimum text size, general label]
+      why: Appendix 11 gives guidance on warning and instruction labels, including how large their lettering and symbols should be.
+      not_here: "514"
+      not_here_why: Section 514 says which notices and labels are needed and names the standards, but does not tabulate text sizes.
+    difficulty: 2
+    tags: [other-appendix-tables]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
