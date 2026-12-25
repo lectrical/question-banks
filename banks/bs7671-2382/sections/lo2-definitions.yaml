@@ -4294,3 +4294,478 @@ questions:
     difficulty: 1
     tags: [definitions]
     labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-67050a01
+    question: What is the response time of an auxiliary power supply measured between?
+    answers:
+      - Failure of the normal supply and the auxiliary supply reaching the end of its rated running time
+      - text: Failure of the normal supply and the auxiliary supply being able to energise the equipment
+        correct: true
+      - A start signal to the auxiliary supply and the equipment completing its own start-up sequence
+      - Return of the normal supply and the auxiliary supply being disconnected from the equipment
+    hint: Look up this term in Part 2.
+    explanation: The time runs **from failure of the normal supply** until the auxiliary supply is able to energise the equipment. The return of the normal supply plays no part in it.
+    reference: "BS 7671 Part 2 (Definitions): Response time"
+    find:
+      keys: [response time, auxiliary power supply]
+      why: Part 2 defines the times and supplies by name, including when this one starts and stops.
+      not_here: "56"
+      not_here_why: Chapter 56 deals with supplies for safety services, but what this time is measured between is in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-cfe027a3
+    question: A prosumer's installation is supplying the public network. What is this operating mode called?
+    answers:
+      - Direct feeding mode
+      - Island mode
+      - text: Reverse feeding mode
+        correct: true
+      - Connected mode
+    hint: Look up the operating modes in Part 2.
+    explanation: In **reverse feeding mode** the prosumer's installation supplies the public network. Connected mode is the wider term, which also takes in supply in the other direction.
+    reference: "BS 7671 Part 2 (Definitions): Reverse feeding mode"
+    find:
+      keys: [prosumer's installation, operating mode]
+      why: Part 2 names the operating modes of a prosumer's installation by where the energy flows.
+      not_here: "82"
+      not_here_why: Chapter 82 sets requirements for prosumer's installations, but the names of the modes are in the definitions.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6a29733d
+    question: How is a ring final circuit described in the definitions?
+    answers:
+      - text: Wired as a ring and fed from one point of supply
+        correct: true
+      - Wired as a ring and fed from two separate points of supply
+      - Wired as a branch and fed from one point of supply
+      - Wired as a ring and fed between two distribution boards
+    hint: Look up this circuit in Part 2.
+    explanation: A ring final circuit forms a ring that is fed from **one point of supply**.
+    reference: "BS 7671 Part 2 (Definitions): Ring final circuit"
+    find:
+      keys: [ring final circuit]
+      why: Part 2 defines the kinds of circuit by their arrangement and what they supply.
+      not_here: "433"
+      not_here_why: Section 433 deals with overload protection, including ring circuits, but not what makes a circuit a ring.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3b020fef
+    question: An electrical system is there to warn people when a hazard occurs. What does Part 2 call it?
+    answers:
+      - A standby electrical supply system
+      - An auxiliary circuit
+      - A functional extra-low voltage system
+      - text: A safety service
+        correct: true
+    hint: Look up the terms for systems and services in Part 2.
+    explanation: A system that **protects or warns persons**, or is essential to their evacuation, is a safety service. A standby system keeps an installation working for reasons other than safety.
+    reference: "BS 7671 Part 2 (Definitions): Safety service"
+    find:
+      keys: [warn people, hazard]
+      why: Part 2 defines the named services and systems by their purpose.
+      not_here: "56"
+      not_here_why: Chapter 56 gives the requirements for these systems once you know what they are; the meaning of the term is in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-5acf0025
+    question: Which of these describes the air in a sauna in service, as Part 2 defines it?
+    answers:
+      - Hot, normally humid, and dry for short periods
+      - Warm, normally dry, and humid for long periods
+      - text: Hot, normally dry, and humid for short periods
+        correct: true
+      - Hot, normally humid, throughout the time of use
+    hint: Look up this location in Part 2.
+    explanation: A sauna has air heated to high temperatures with **normally low relative humidity**, which rises only briefly when water is poured over the heater.
+    reference: "BS 7671 Part 2 (Definitions): Sauna"
+    find:
+      keys: [air, sauna]
+      why: Part 2 defines this location by the temperature and humidity of its air.
+      not_here: "703"
+      not_here_why: Section 703 gives the requirements for rooms with sauna heaters, while the description of the air is in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-33c13364
+    question: An extra-low voltage system is separated from Earth and from other systems so that a single fault cannot cause a risk of electric shock. What is it?
+    answers:
+      - PELV
+      - text: SELV
+        correct: true
+      - FELV
+      - Reduced low voltage
+    hint: Look up the extra-low voltage systems in Part 2.
+    explanation: SELV is **electrically separated from Earth** as well as from other systems. PELV meets the other requirements for SELV but is not separated from Earth.
+    reference: "BS 7671 Part 2 (Definitions): SELV (separated extra-low voltage)"
+    find:
+      keys: [extra-low voltage, separated from Earth]
+      why: Part 2 defines each extra-low voltage system, including how it stands in relation to Earth.
+      not_here: "414"
+      not_here_why: Section 414 sets the requirements for these systems as protective measures, but the short meaning of each term is in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-981ef35c
+    question: Two protective devices are in series. What does total selectivity require for overcurrents up to the breaking capacity of the downstream device?
+    answers:
+      - The upstream device operates and the downstream device does not
+      - Both devices operate together so that the fault is cleared sooner
+      - The downstream device operates and the upstream device backs it up
+      - text: The downstream device operates and the upstream device does not
+        correct: true
+    hint: Look up selectivity in Part 2, including its partial and total forms.
+    explanation: With total selectivity the device intended to act, here the downstream one, does so for **all overcurrents up to its breaking capacity**, while the other does not operate.
+    reference: "BS 7671 Part 2 (Definitions): Selectivity"
+    find:
+      keys: [total selectivity, downstream device]
+      why: Part 2 defines selectivity and its partial and total forms.
+      not_here: "536"
+      not_here_why: Section 536 covers how to achieve coordination between devices, but the meaning of total selectivity is in the definitions.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-63503471
+    question: A current flows through the body of a person or animal, causing electric shock, and is likely to do harm. What is it called?
+    answers:
+      - Fault current
+      - Residual current
+      - text: Shock current
+        correct: true
+      - Protective conductor current
+    hint: Look up the kinds of current in Part 2.
+    explanation: Shock current is defined by **its path through a body** and its likely effects. A fault current results from a fault, whether or not it passes through anyone.
+    reference: "BS 7671 Part 2 (Definitions): Shock current"
+    find:
+      keys: [body, electric shock]
+      why: Part 2 defines the different kinds of current by their cause and path.
+      not_here: "41"
+      not_here_why: Chapter 41 sets out protection against electric shock rather than naming the kinds of current.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c3e8572a
+    question: A fault of negligible impedance joins live conductors that are normally at different potentials. What is the resulting overcurrent called?
+    answers:
+      - text: Short-circuit current
+        correct: true
+      - Overload current
+      - Earth fault current
+      - Residual current
+    hint: Look up the kinds of current in Part 2.
+    explanation: Such a fault **between live conductors** gives a short-circuit current. An overload current occurs in a circuit that is electrically sound.
+    reference: "BS 7671 Part 2 (Definitions): Short-circuit current"
+    find:
+      keys: [negligible impedance, live conductors]
+      why: Part 2 defines the different kinds of current by what causes them and the path they take.
+      not_here: "434"
+      not_here_why: Section 434 covers protection against fault current, not the name for each kind of current.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ca2628cb
+    question: What is the short-circuit current rating (Isccr) of an SPD, used with its specified OCPD?
+    answers:
+      - The highest impulse current from a lightning strike that it is rated to divert to earth
+      - text: The highest prospective short-circuit current of the supply for which it is rated
+        correct: true
+      - The lowest prospective short-circuit current of the supply at which the OCPD operates
+      - The highest follow current of the supply that it is rated to interrupt on its own
+    hint: Look up this rating in Part 2.
+    explanation: Isccr rates the SPD, with its specified OCPD, against the **supply's prospective short-circuit current**. It is not a surge current rating.
+    reference: "BS 7671 Part 2 (Definitions): Short-circuit current rating (Isccr)"
+    find:
+      keys: [short-circuit current rating, SPD]
+      why: Part 2 defines the ratings of surge protective devices by their symbols.
+      not_here: "534"
+      not_here_why: Section 534 covers choosing and installing the devices, while the meaning of this rating is in the definitions.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-3db6dd82
+    question: To which of these does the term Isc stc apply?
+    answers:
+      - A PV inverter, convertor or charge controller
+      - A surge protective device and its OCPD
+      - text: A PV module, string, array or generator
+        correct: true
+      - A standby generating set and its alternator
+    hint: Look up the symbol in Part 2.
+    explanation: Isc stc is the short-circuit current of a **PV module, string, array or generator** under standard test conditions.
+    reference: "BS 7671 Part 2 (Definitions): Short-circuit current under standard test conditions (Isc stc)"
+    find:
+      keys: [Isc stc]
+      why: Part 2 spells out this symbol and what it is a current of.
+      not_here: "712"
+      not_here_why: Section 712 applies this value to solar PV installations, but the meaning of the symbol is in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-0c1f9a56
+    question: The term short-circuit maximum current refers to the maximum short-circuit current of what?
+    answers:
+      - text: A module, string or array in a PV system
+        correct: true
+      - A distribution transformer or its supply
+      - A surge protective device and its OCPD
+      - A generating set or its static convertor
+    hint: Look up the term in Part 2.
+    explanation: "The term belongs to PV equipment: it is the largest short-circuit current of a **module, string or array**."
+    reference: "BS 7671 Part 2 (Definitions): Short-circuit maximum current"
+    find:
+      keys: [short-circuit maximum current]
+      why: Part 2 defines this term and says which equipment the current belongs to.
+      not_here: "712"
+      not_here_why: Section 712 covers solar PV installations, but what this term refers to is in the definitions.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2dc0398f
+    question: A device interrupts short-circuit currents to protect a circuit, or part of one, against them. What is it?
+    answers:
+      - An SPD
+      - An RCCB
+      - An AFDD
+      - text: An SCPD
+        correct: true
+    hint: Look up the protective devices in Part 2.
+    explanation: A short-circuit protective device (**SCPD**) interrupts short-circuit currents. An SPD limits transient overvoltages and diverts surge currents.
+    reference: "BS 7671 Part 2 (Definitions): Short-circuit protective device (SCPD)"
+    find:
+      keys: [short-circuit currents, interrupts]
+      why: Part 2 defines the protective devices by what they protect against.
+      not_here: "434"
+      not_here_why: Section 434 sets the requirements for fault current protection, while the names of the devices are in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ad4adfd5
+    question: Which of these is a show, as Part 2 defines it?
+    answers:
+      - An event for selling products in any suitable location
+      - text: A display or presentation in any suitable location
+        correct: true
+      - An area or temporary structure used for marketing
+      - A mobile unit used to house equipment for pleasure
+    hint: Look up the exhibition and show terms in Part 2.
+    explanation: A show is a **display or presentation** in any suitable location. An event meant for displaying or selling products is an exhibition, and an area used for marketing is a stand.
+    reference: "BS 7671 Part 2 (Definitions): Show"
+    find:
+      keys: [show]
+      why: Part 2 defines the terms used for events and the places at them.
+      not_here: "711"
+      not_here_why: Section 711 gives the requirements for exhibitions, shows and stands, but what each word means is in the definitions.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-d2075fb3
+    question: What provides the separation in simple separation of one circuit from another, or from Earth?
+    answers:
+      - Double insulation
+      - Reinforced insulation
+      - text: Basic insulation
+        correct: true
+      - Supplementary insulation
+    hint: Look up the kinds of separation in Part 2.
+    explanation: "**Basic insulation** is what gives simple separation."
+    reference: "BS 7671 Part 2 (Definitions): Simple separation"
+    find:
+      keys: [simple separation]
+      why: Part 2 defines the kinds of separation by the insulation or screening that gives them.
+      not_here: "413"
+      not_here_why: Section 413 is the protective measure of electrical separation, not the meaning of this term.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-9928620c
+    question: When do conductive parts touchable at the same time by livestock count as simultaneously accessible parts?
+    answers:
+      - text: In locations specifically intended for livestock
+        correct: true
+      - In locations where persons and livestock meet
+      - In any location to which livestock could stray
+      - In locations where livestock are unsupervised
+    hint: Look up accessible parts in Part 2.
+    explanation: Parts that can be touched together by a person count anywhere, but for livestock it is **in locations specifically intended for them**.
+    reference: "BS 7671 Part 2 (Definitions): Simultaneously accessible parts"
+    find:
+      keys: [simultaneously accessible parts, livestock]
+      why: Part 2 defines which parts count and who must be able to touch them.
+      not_here: "705"
+      not_here_why: Section 705 covers agricultural premises, but the meaning of this term is in the definitions.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-ecf4bc07
+    question: What must a skilled person (electrically) be able to do, besides having adequate education, training and practical skills?
+    answers:
+      - Supervise other people so that they keep clear of the dangers
+      - Certify installations and report on the condition they are in
+      - Follow the advice given to them on keeping clear of the dangers
+      - text: Recognise the dangers of electricity and keep clear of them
+        correct: true
+    hint: Look up the kinds of person in Part 2.
+    explanation: A skilled person can **perceive the risks** and avoid electrical hazards. Needing advice or supervision to do so is what marks out an instructed person.
+    reference: "BS 7671 Part 2 (Definitions): Skilled person (electrically)"
+    find:
+      keys: [skilled person]
+      why: Part 2 defines the kinds of person by what they know and can do.
+      not_here: "13"
+      not_here_why: Chapter 13 sets out basic principles of safety, not what makes a person skilled.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-c5d87280
+    question: Which of these is stated not to be regarded as a socket-outlet system?
+    answers:
+      - A busbar trunking system
+      - text: A luminaire track system
+        correct: true
+      - A powertrack system
+      - A luminaire supporting coupler system
+    hint: Look up the term socket-outlet in Part 2.
+    explanation: The term expressly leaves out **a luminaire track system**.
+    reference: "BS 7671 Part 2 (Definitions): Socket-outlet"
+    find:
+      keys: [socket-outlet system]
+      why: Part 2 defines a socket-outlet and says what falls outside the term.
+      not_here: "553"
+      not_here_why: Section 553 covers choosing and fitting socket-outlets, not what the term leaves out.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-87c8d67f
+    question: What is the purpose of an SPD disconnector?
+    answers:
+      - To isolate the installation so that the SPD can be worked on safely
+      - To disconnect the installation from the power system during a surge
+      - text: To disconnect an SPD, or part of it, from the power system
+        correct: true
+      - To divert surge current away from an SPD that is close to failure
+    hint: Look up this device in Part 2, including its note.
+    explanation: An SPD disconnector **disconnects an SPD, or part of one**, from the power system. It need not have isolating capability for safety purposes.
+    reference: "BS 7671 Part 2 (Definitions): SPD disconnector"
+    find:
+      keys: [SPD disconnector]
+      why: Part 2 defines this device and notes what it is and is not for.
+      not_here: "534"
+      not_here_why: Section 534 covers selecting and installing surge protection, while what this device is for is in the definitions.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-dd9fa557
+    question: What is a spur?
+    answers:
+      - text: A branch taken off a ring or a radial final circuit
+        correct: true
+      - A branch taken off a ring or a radial distribution circuit
+      - A branch taken off the main earthing terminal to a socket-outlet
+      - A second ring fed from a point on a ring final circuit
+    hint: Look up this term in Part 2.
+    explanation: A spur branches off a **final circuit**, ring or radial, not off a distribution circuit.
+    reference: "BS 7671 Part 2 (Definitions): Spur"
+    find:
+      keys: [spur]
+      why: Part 2 defines the circuit terms, including this one.
+      not_here: "433"
+      not_here_why: Section 433 deals with overload protection of circuits, not what this word means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-6c1f2957
+    question: An area used for marketing or sales may be called a stand. What else does the term cover?
+    answers:
+      - A permanent structure used for storage
+      - A mobile unit used for pleasure rides
+      - text: A temporary structure used for display
+        correct: true
+      - A whole building used to hold an event
+    hint: Look up the term in Part 2.
+    explanation: Besides an area, the term covers a **temporary structure** where things are displayed, marketed or sold.
+    reference: "BS 7671 Part 2 (Definitions): Stand"
+    find:
+      keys: [stand, marketing]
+      why: Part 2 defines the terms used for events and the places at them.
+      not_here: "711"
+      not_here_why: Section 711 gives the requirements for exhibitions, shows and stands, but what each word means is in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-2a60e20d
+    question: Which standard specifies the standard test conditions (STC) for PV cells and PV modules?
+    answers:
+      - BS EN 61215
+      - text: BS EN 60904-3
+        correct: true
+      - BS EN 62446-1
+      - BS EN 61730-1
+    hint: Look up the term in Part 2.
+    explanation: PV cells and modules are tested under the conditions laid down in **BS EN 60904-3**.
+    reference: "BS 7671 Part 2 (Definitions): Standard test conditions (STC)"
+    find:
+      keys: [standard test conditions, PV cells]
+      why: Part 2 defines the term and names the standard behind it.
+      not_here: "712"
+      not_here_why: Section 712 covers solar PV installations, but the standard behind this term is named in the definitions.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-eb89a5d7
+    question: A source is meant to maintain the supply to an installation if the normal supply is interrupted, for reasons other than safety. What is it called?
+    answers:
+      - text: A standby electrical source
+        correct: true
+      - An electrical source for safety services
+      - An uninterruptible safety source
+      - A supplementary electrical source
+    hint: Look up the kinds of electrical source in Part 2.
+    explanation: A **standby** source maintains the supply for reasons other than safety. A source used as part of a supply system for safety services is named for that purpose.
+    reference: "BS 7671 Part 2 (Definitions): Standby electrical source"
+    find:
+      keys: [source, reasons other than safety]
+      why: Part 2 defines the kinds of source by why they are provided.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets, not the name given to a source according to its purpose.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-e9b1d380
+    question: For what purpose does a standby electrical supply system keep an installation working when the normal supply is interrupted?
+    answers:
+      - For the evacuation of persons
+      - For warning persons of a hazard
+      - For protecting persons from a hazard
+      - text: For reasons other than safety
+        correct: true
+    hint: Look up the standby terms in Part 2.
+    explanation: A standby supply system keeps an installation, or part of it, working **for reasons other than safety**. Protecting, warning and evacuating persons belong to safety services.
+    reference: "BS 7671 Part 2 (Definitions): Standby electrical supply system"
+    find:
+      keys: [standby electrical supply system]
+      why: Part 2 defines this system by why it is provided.
+      not_here: "56"
+      not_here_why: Chapter 56 deals with safety services, which are not what this system is for.
+    difficulty: 2
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
+  - id: q-93c11cc1
+    question: What sets a static convertor apart, as Part 2 describes it?
+    answers:
+      - It has no semiconductor devices
+      - It has a fixed output frequency
+      - text: It has no moving parts
+        correct: true
+      - It has a fixed mounting position
+    hint: Look up this convertor in Part 2.
+    explanation: A static convertor has **no moving parts** and notably uses semiconductor rectifiers. The word does not refer to how it is mounted.
+    reference: "BS 7671 Part 2 (Definitions): Static convertor"
+    find:
+      keys: [static convertor]
+      why: Part 2 defines the term by how the equipment is made.
+      not_here: "551"
+      not_here_why: Section 551 covers generating sets, including those using such convertors, rather than what the term means.
+    difficulty: 1
+    tags: [definitions]
+    labels: [claude-draft, "source: A2:2022+A3:2024"]
