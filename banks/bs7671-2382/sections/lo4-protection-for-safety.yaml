@@ -17,8 +17,9 @@ questions:
       not_here: "411"
       not_here_why: Section 411 covers protection by automatic disconnection, which deals with faults rather than normal-use contact.
       index: Basic protection, barriers or enclosures, requirements for
+    difficulty: 1
     tags: [other-shock-protection]
-    labels: [claude-draft, electric-shock, paper-q13]
+    labels: [claude-draft, electric-shock, paper-q13, "source: A2:2022+A3:2024"]
   - id: q-8f91e8e2
     question: A 20 A circuit supplies mobile equipment used outdoors. What is the highest rated residual operating current allowed for the RCD giving additional protection?
     answers:
@@ -36,8 +37,9 @@ questions:
       not_here: "531"
       not_here_why: Section 531 is about choosing and fitting the RCD itself, not about which circuits must have one.
       index: Automatic disconnection of supply, mobile equipment outdoors, RCD protection required
+    difficulty: 1
     tags: [rcd-protection]
-    labels: [claude-draft, rcd, additional-protection, paper-q14]
+    labels: [claude-draft, rcd, additional-protection, paper-q14, "source: A2:2022+A3:2024"]
   - id: q-2d564b45
     question: What is the highest temperature allowed for an accessible metal surface of equipment that is meant to be held in the hand?
     answers:
@@ -54,8 +56,9 @@ questions:
       why: Chapter 42 protects against thermal effects, including burns from touching hot parts of equipment, and its table sets the surface limits.
       not_here: "523"
       not_here_why: Section 523 is about cable temperatures and how much current they can carry, not the surfaces people can touch.
+    difficulty: 2
     tags: [fire-protection]
-    labels: [claude-draft, thermal-effects, paper-q15]
+    labels: [claude-draft, thermal-effects, paper-q15, "source: A2:2022+A3:2024"]
   - id: q-2457ea39
     question: Supplementary protective equipotential bonding is used as additional protection in an a.c. system. Which condition must its resistance R meet?
     answers:
@@ -73,8 +76,9 @@ questions:
       not_here: "544"
       not_here_why: Section 544 covers the sizes and types of bonding conductors, not when the bonding is effective enough.
       index: Bonding, additional protection
+    difficulty: 2
     tags: [protective-bonding]
-    labels: [claude-draft, bonding, paper-q16]
+    labels: [claude-draft, bonding, paper-q16, "source: A2:2022+A3:2024"]
   - id: q-018861dc
     question: A single-phase domestic installation has a main switch at the origin. Which conductors must it break when switched off?
     answers:
@@ -92,8 +96,9 @@ questions:
       not_here: "537"
       not_here_why: Section 537 covers which devices can do the switching and how they are installed, not what the main switch must open.
       index: Switching, main switch for installation
+    difficulty: 2
     tags: [isolation-switching]
-    labels: [claude-draft, isolation, paper-q17]
+    labels: [claude-draft, isolation, paper-q17, "source: A2:2022+A3:2024"]
   - id: q-06d50489
     question: Gas comes into a house through a plastic service pipe, then copper pipework runs to the cooker. What bonding does the copper pipework need?
     answers:
@@ -111,8 +116,9 @@ questions:
       not_here: "544"
       not_here_why: Section 544 gives the sizes and types of bonding conductors, not which pipes need bonding at all.
       index: Bonding, main, to extraneous-conductive-parts
+    difficulty: 2
     tags: [protective-bonding]
-    labels: [claude-draft, bonding, paper-q18]
+    labels: [claude-draft, bonding, paper-q18, "source: A2:2022+A3:2024"]
   - id: q-e5b9933f
     question: In a TT system, a 20 A final circuit is protected by an overcurrent device and all extraneous-conductive-parts are bonded to Regulation 411.3.1.2. What is the longest disconnection time allowed?
     answers:
@@ -130,8 +136,9 @@ questions:
       not_here: "531"
       not_here_why: Section 531 is about selecting and fitting the disconnecting devices, not the times they must achieve.
       index: Disconnection times, final circuits
+    difficulty: 3
     tags: [automatic-disconnection]
-    labels: [claude-draft, ads, disconnection-times, tt, paper-q19]
+    labels: [claude-draft, ads, disconnection-times, tt, paper-q19, "source: A2:2022+A3:2024"]
   - id: q-4c6f7836
     question: A distribution circuit in a TN system is protected by a 20 A BS 88-2 fuse. What is its maximum earth fault loop impedance?
     answers:
@@ -149,8 +156,9 @@ questions:
       not_here: "531"
       not_here_why: Section 531 deals with choosing and installing the protective devices, not the impedance limits for them.
       index: Disconnection times, distribution circuits
+    difficulty: 3
     tags: [automatic-disconnection]
-    labels: [claude-draft, ads, zs, paper-q20]
+    labels: [claude-draft, ads, zs, paper-q20, "source: A2:2022+A3:2024"]
   - id: q-888d5624
     question: For overload protection of a buried cable, using a ground temperature of 20 °C, what factor is applied to the cable's Iz for co-ordination?
     answers:
@@ -168,8 +176,9 @@ questions:
       not_here: "523"
       not_here_why: Section 523 gives the current a cable can carry in different installation methods, not the overload co-ordination rule.
       index: Current-carrying capacity, buried cables
+    difficulty: 3
     tags: [overcurrent-protection]
-    labels: [claude-draft, overload, paper-q21]
+    labels: [claude-draft, overload, paper-q21, "source: A2:2022+A3:2024"]
   - id: q-3462ff09
     question: Which a.c. final circuit must always have an AFDD to BS EN 62606?
     answers:
@@ -187,8 +196,9 @@ questions:
       not_here: "532"
       not_here_why: Section 532 covers how to select and install the devices that protect against fire, not where they are required.
       index: Arc fault detection devices (AFDD), recommendation for use
+    difficulty: 2
     tags: [fire-protection]
-    labels: [claude-draft, afdd, fire, paper-q22]
+    labels: [claude-draft, afdd, fire, paper-q22, "source: A2:2022+A3:2024"]
   - id: q-6752473b
     question: Cables are to be run in a building of national significance. Which method may be used to protect against thermal effects?
     answers:
@@ -205,8 +215,9 @@ questions:
       why: Section 422 deals with locations where there is a particular fire risk, including those holding irreplaceable property.
       not_here: "527"
       not_here_why: Section 527 is about stopping fire spreading through wiring, not the cable methods suited to such buildings.
+    difficulty: 2
     tags: [fire-protection]
-    labels: [claude-draft, fire, thermal-effects, paper-q23]
+    labels: [claude-draft, fire, thermal-effects, paper-q23, "source: A2:2022+A3:2024"]
   - id: q-cdc03b65
     question: A ring final circuit to BS 1363 socket-outlets is protected by a 32 A RCBO. What is the lowest current-carrying capacity (Iz) allowed for its conductors?
     answers:
@@ -224,8 +235,9 @@ questions:
       not_here: "533"
       not_here_why: Section 533 is about choosing the protective devices, not the cable capacity needed behind them.
       index: Ring final circuit, overload protection of
+    difficulty: 2
     tags: [overcurrent-protection]
-    labels: [claude-draft, ring-final, overload, paper-q24]
+    labels: [claude-draft, ring-final, overload, paper-q24, "source: A2:2022+A3:2024"]
   - id: q-bc0a0574
     question: A circuit wired in 6 mm² copper with 70 °C thermoplastic insulation carries a short-circuit current of 290 A. About how long until the insulation reaches its limiting temperature?
     answers:
@@ -243,6 +255,7 @@ questions:
       not_here: "533"
       not_here_why: Section 533 covers choosing the protective devices, not the heating effect of fault current on the cable.
       index: Thermal effects of fault current
+    difficulty: 3
     tags: [overcurrent-protection]
     labels: [claude-draft, fault-current, adiabatic, calculation, paper-q25]
   - id: q-60782c16
@@ -262,8 +275,9 @@ questions:
       not_here: "542"
       not_here_why: Section 542 covers earth electrodes, earthing conductors and the main earthing terminal in general, not the extra steps taken against interference.
       index: Electromagnetic disturbances, measures against
+    difficulty: 3
     tags: [voltage-disturbances-emc]
-    labels: [claude-draft, emc, earthing, paper-q26, check]
+    labels: [claude-draft, emc, earthing, paper-q26, check, "source: A2:2022+A3:2024"]
   - id: q-ee2511ec
     question: An isolator is used to switch off machinery for mechanical maintenance. If the person doing the work can't watch it all the time, what must the isolator allow?
     answers:
@@ -281,8 +295,9 @@ questions:
       not_here: "46"
       not_here_why: Chapter 46 says where and why switching off is needed, not what the device itself must be capable of.
       index: Mechanical maintenance switching, devices for
+    difficulty: 1
     tags: [isolation-switching]
-    labels: [claude-draft, isolation, switching, paper-q27]
+    labels: [claude-draft, isolation, switching, paper-q27, "source: A2:2022+A3:2024"]
   - id: q-da81cc4e
     question: In BS 7671, what is the largest rms ripple voltage, as a percentage of the DC component, that still counts as ripple-free DC?
     answers:

@@ -16,8 +16,9 @@ questions:
       why: Section 133, among the basic principles, sets the fundamental rules on choosing equipment, including the standards it is judged against.
       not_here: "134"
       not_here_why: Section 134 is about erecting the installation and checking it, not about which standards equipment may be made to.
+    difficulty: 2
     tags: [scope-principles]
-    labels: [claude-draft, equipment-standards, paper-q28]
+    labels: [claude-draft, equipment-standards, paper-q28, "source: A2:2022+A3:2024"]
   - id: q-92f270b7
     question: In a two-wire d.c. circuit, what colour identifies the positive (L+) conductor?
     answers:
@@ -35,8 +36,9 @@ questions:
       not_here: "312"
       not_here_why: Section 312 is about the arrangements of live conductors and earthing, not how each conductor is marked.
       index: Colour, identification of cables and conductors
+    difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, identification, dc, paper-q29]
+    labels: [claude-draft, identification, dc, paper-q29, "source: A2:2022+A3:2024"]
   - id: q-194ac6c5
     question: A label is fitted next to an RCD in a factory. How often should it say the test button is pressed?
     answers:
@@ -54,8 +56,9 @@ questions:
       not_here: "531"
       not_here_why: Section 531 is about choosing and installing the devices, not the notices placed beside them.
       index: Notices, residual current devices, periodic testing
+    difficulty: 1
     tags: [common-rules-identification]
-    labels: [claude-draft, rcd, notices, paper-q30]
+    labels: [claude-draft, rcd, notices, paper-q30, "source: A2:2022+A3:2024"]
   - id: q-4783a6f3
     question: In which case may identification by colour or marking be left off?
     answers:
@@ -73,8 +76,9 @@ questions:
       not_here: "543"
       not_here_why: Section 543 deals with sizes and types of protective conductor, not how conductors are marked.
       index: Colour, identification of cables and conductors
+    difficulty: 2
     tags: [common-rules-identification]
-    labels: [claude-draft, identification, paper-q31]
+    labels: [claude-draft, identification, paper-q31, "source: A2:2022+A3:2024"]
   - id: q-aef41836
     question: Trunking holds non-sheathed 230 V cables. What is the lowest degree of protection it must give?
     answers:
@@ -92,8 +96,9 @@ questions:
       not_here: "416"
       not_here_why: Section 416 is about barriers and enclosures against touching live parts, not the containment that types of cable need.
       index: Non-sheathed cables, to be enclosed
+    difficulty: 2
     tags: [wiring-systems]
-    labels: [claude-draft, wiring-systems, ip-rating, paper-q32]
+    labels: [claude-draft, wiring-systems, ip-rating, paper-q32, "source: A2:2022+A3:2024"]
   - id: q-83fb41f4
     question: A junction box will be fixed where it can't be reached later. What mark must it carry?
     answers:
@@ -111,8 +116,9 @@ questions:
       not_here: "522"
       not_here_why: Section 522 is about wiring coping with its surroundings, not how joints are made or reached.
       index: Joints, cable, accessibility of
+    difficulty: 1
     tags: [wiring-systems]
-    labels: [claude-draft, connections, paper-q33]
+    labels: [claude-draft, connections, paper-q33, "source: A2:2022+A3:2024"]
   - id: q-e4ee5406
     question: A non-armoured cable is buried less than 50 mm deep in a wall, in a prescribed zone along the top of the wall. Up to what distance from the top may it run?
     answers:
@@ -130,8 +136,9 @@ questions:
       not_here: "512"
       not_here_why: Section 512 gives general rules on conditions of use for all equipment, not where hidden cables may be routed.
       index: Concealed cables in walls or partitions
+    difficulty: 1
     tags: [rcd-protection]
-    labels: [claude-draft, concealed-cables, paper-q34]
+    labels: [claude-draft, concealed-cables, paper-q34, "source: A2:2022+A3:2024"]
   - id: q-179e5066
     question: Where should an AFDD to BS EN 62606 be fitted to protect a circuit against fire?
     answers:
@@ -149,8 +156,9 @@ questions:
       not_here: "421"
       not_here_why: Section 421 is about when fire precautions such as AFDDs are called for, rather than how the devices are installed.
       index: Arc fault detection devices (AFDD)
+    difficulty: 1
     tags: [fire-protection]
-    labels: [claude-draft, afdd, fire, paper-q35]
+    labels: [claude-draft, afdd, fire, paper-q35, "source: A2:2022+A3:2024"]
   - id: q-45734a8e
     question: When may a Type AC RCD be used?
     answers:
@@ -168,8 +176,9 @@ questions:
       not_here: "415"
       not_here_why: Section 415 is about where RCDs give additional protection, not which type to choose.
       index: Residual current devices (RCDs), types
+    difficulty: 2
     tags: [rcd-protection]
-    labels: [claude-draft, rcd, paper-q36]
+    labels: [claude-draft, rcd, paper-q36, "source: A2:2022+A3:2024"]
   - id: q-b97e3b56
     question: The steel armour of a 90 °C thermosetting SWA cable is used as the circuit protective conductor. What k value is used to check its csa against fault current?
     answers:
@@ -186,8 +195,9 @@ questions:
       why: Chapter 54 covers earthing and protective conductors, including the data used to check a protective conductor's size against fault current.
       not_here: "434"
       not_here_why: Section 434 is about fault current protection of circuit conductors, not the sizing of protective conductors.
+    difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, protective-conductors, paper-q37]
+    labels: [claude-draft, protective-conductors, paper-q37, "source: A2:2022+A3:2024"]
   - id: q-5deacb2c
     question: In a PME (TN-C-S) supply with a 70 mm² PEN conductor, what is the smallest main protective bonding conductor allowed?
     answers:
@@ -205,8 +215,9 @@ questions:
       not_here: "411"
       not_here_why: Section 411 says when main bonding is needed, not how large the conductor must be.
       index: Bonding, conductors, main
+    difficulty: 2
     tags: [earthing-arrangements]
-    labels: [claude-draft, bonding, pme, paper-q38]
+    labels: [claude-draft, bonding, pme, paper-q38, "source: A2:2022+A3:2024"]
   - id: q-7afd657f
     question: A supply is chosen for a d.c. auxiliary control circuit. What is the highest voltage it should preferably use?
     answers:
@@ -224,8 +235,9 @@ questions:
       not_here: "414"
       not_here_why: Section 414 is about SELV and PELV as protective measures, not the supply of control circuits in general.
       index: Auxiliary circuits, requirements for
+    difficulty: 2
     tags: [other-equipment]
-    labels: [claude-draft, auxiliary-circuits, paper-q39]
+    labels: [claude-draft, auxiliary-circuits, paper-q39, "source: A2:2022+A3:2024"]
   - id: q-aa3b5e03
     question: A lighting circuit has E14 lampholders. What is the highest protective device rating allowed?
     answers:
@@ -243,8 +255,9 @@ questions:
       not_here: "533"
       not_here_why: Section 533 is about choosing overcurrent devices generally, not the special limits for lighting fittings.
       index: Lampholders, overcurrent protection of
+    difficulty: 1
     tags: [other-equipment]
-    labels: [claude-draft, lighting, paper-q40]
+    labels: [claude-draft, lighting, paper-q40, "source: A2:2022+A3:2024"]
   - id: q-a39feadc
     question: A safety service supply is classed as "short break". What is the longest changeover time allowed?
     answers:
@@ -262,8 +275,9 @@ questions:
       not_here: "351"
       not_here_why: Section 351 only introduces safety services and their sources in the assessment stage, without classing the supplies.
       index: Safety services, automatic supply, availability of
+    difficulty: 1
     tags: [safety-services]
-    labels: [claude-draft, safety-services, paper-q41]
+    labels: [claude-draft, safety-services, paper-q41, "source: A2:2022+A3:2024"]
   - id: q-077dc3f7
     question: Which of these must be taken into account when selecting and erecting every item of equipment?
     answers:
